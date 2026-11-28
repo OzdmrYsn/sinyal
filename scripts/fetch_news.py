@@ -36,7 +36,8 @@ DATA_FILE = ROOT / "data" / "news.json"
 MAX_AGE_DAYS = 21      # bundan eski haberler siteden düşer
 MAX_ITEMS = 500        # sitede tutulacak en fazla haber
 DEFAULT_LIMIT = 20     # her kaynaktan her çalışmada alınacak en fazla haber
-SUMMARY_CHARS = 280
+SUMMARY_CHARS = 280    # kartlarda gösterilen kısa özet
+EXCERPT_CHARS = 700    # okuma panelinde gösterilen özet (yalnızca RSS'teki özet alanından)
 TIMEOUT = 25
 USER_AGENT = "Mozilla/5.0 (compatible; YapayZekaHaberleri/1.0; RSS okuyucu)"
 
@@ -52,13 +53,16 @@ AI_ACRONYMS = re.compile(r"\b(AI|YZ|AGI)\b")  # büyük/küçük harf duyarlı
 
 TRACKING_PARAMS = re.compile(r"^(utm_|fbclid|gclid|mc_|ref$|source$)")
 FOOTER_PATTERNS = [
-    re.compile(r"\s*The post .{0,300}? appeared first on .{0,200}$", re.S),
+    re.compile(r"\s*The (post|article) .{0,300}? appeared first on .{0,200}$", re.S),
     re.compile(r"\s*\S[^.]{0,300}? (yazısı|haberi|içeriği) ilk (önce|olarak) .{0,200}$", re.S),
     re.compile(r"\s*(Continue reading|Read more|Devamını oku|Devamı).{0,80}$", re.S | re.I),
 ]
 IMG_IN_HTML = re.compile(r"<img[^>]+src=[\"']([^\"']+)[\"']", re.I)
 
 TR_MAP = str.maketrans("çğıöşüÇĞİÖŞÜâîû", "cgiosucgiosuaiu")
+
+
+BLOCK_TAGS = {"p", "br", "div", "li", "ul", "ol", "blockquote", "h1", "h2", "h3", "h4", "h5", "h6", "section"}
 
 
 class _TextExtractor(HTMLParser):
@@ -70,19 +74,23 @@ class _TextExtractor(HTMLParser):
     def handle_starttag(self, tag, attrs):
         if tag in ("script", "style", "figcaption"):
             self._skip += 1
+        elif tag in BLOCK_TAGS:
+            self.parts.append("\n")
 
     def handle_endtag(self, tag):
         if tag in ("script", "style", "figcaption") and self._skip:
             self._skip -= 1
+        elif tag in BLOCK_TAGS:
+            self.parts.append("\n")
 
     def handle_data(self, data):
         if not self._skip:
             self.parts.append(data)
 
 
-def html_to_text(value: str) -> str:
+def html_to_paragraphs(value: str) -> list[str]:
     if not value:
-        return ""
+        return []
     parser = _TextExtractor()
     try:
         parser.feed(value)
@@ -91,7 +99,12 @@ def html_to_text(value: str) -> str:
     except Exception:
         text = re.sub(r"<[^>]+>", " ", value)
     text = html.unescape(text)
-    return re.sub(r"\s+", " ", text).strip()
+    paragraphs = (re.sub(r"\s+", " ", chunk).strip() for chunk in text.split("\n"))
+    return [p for p in paragraphs if p]
+
+
+def html_to_text(value: str) -> str:
+    return " ".join(html_to_paragraphs(value))
 
 
 def shorten(text: str, limit: int = SUMMARY_CHARS) -> str:
@@ -102,6 +115,21 @@ def shorten(text: str, limit: int = SUMMARY_CHARS) -> str:
         return text
     cut = text[:limit].rsplit(" ", 1)[0].rstrip(",;:-–— ")
     return cut + "…"
+
+
+def make_excerpt(paragraphs: list[str], limit: int = EXCERPT_CHARS) -> str:
+    """Paragrafları koruyarak en fazla `limit` karakterlik özet üretir."""
+    text = "\n\n".join(paragraphs)
+    for pattern in FOOTER_PATTERNS:
+        text = pattern.sub("", text)
+    text = text.strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    sentence_end = max(cut.rfind(". "), cut.rfind(".\n"), cut.rfind("! "), cut.rfind("? "))
+    if sentence_end > limit * 0.6:
+        return cut[: sentence_end + 1].strip()
+    return cut.rsplit(" ", 1)[0].rstrip(",;:-–— ") + "…"
 
 
 def slugify(value: str) -> str:
@@ -161,6 +189,12 @@ def entry_summary(entry) -> str:
     return shorten(html_to_text(raw))
 
 
+def entry_excerpt(entry) -> str:
+    # Bilinçli olarak yalnızca yayıncının özet alanı (description) kullanılır;
+    # bazı akışların gönderdiği haber metninin tamamı (content) sitede gösterilmez.
+    return make_excerpt(html_to_paragraphs(entry.get("summary") or ""))
+
+
 def fetch(url: str) -> bytes:
     req = Request(url, headers={
         "User-Agent": USER_AGENT,
@@ -196,6 +230,7 @@ def read_feed(feed: dict, now: float, known_sources: set[str]) -> tuple[dict, li
         source_name = feed["name"]
         via = None
         summary = ""
+        excerpt = ""
         image = None
 
         if feed.get("google_news"):
@@ -213,6 +248,7 @@ def read_feed(feed: dict, now: float, known_sources: set[str]) -> tuple[dict, li
             title = re.sub(r"\s+\|\s+[^|]{1,40}$", "", title)  # "... | Sağlık Haberleri" ekini at
         else:
             summary = entry_summary(entry)
+            excerpt = entry_excerpt(entry)
             image = entry_image(entry)
 
         if feed.get("filter"):
@@ -232,6 +268,8 @@ def read_feed(feed: dict, now: float, known_sources: set[str]) -> tuple[dict, li
             "summary": summary,
             "image": image,
         }
+        if excerpt and excerpt.replace("\n\n", " ") != summary:
+            item["excerpt"] = excerpt
         if via:
             item["via"] = via
         items.append(item)
@@ -280,8 +318,9 @@ def main() -> int:
         for item in items:
             old = merged.get(item["id"])
             if old:
-                if not old.get("image") and item.get("image"):
-                    old["image"] = item["image"]
+                for key in ("image", "excerpt"):
+                    if not old.get(key) and item.get(key):
+                        old[key] = item[key]
                 continue
             # Tarihi olmayan haberler ilk görüldükleri an ile kaydedilir
             item["published"] = iso(item["published"] or now)

@@ -80,7 +80,7 @@ def render_ticker(items: list[dict]) -> str:
             if not link:
                 continue
             out.append(
-                f'<a href="{escape(link)}" target="_blank" rel="noopener" style="--h:{hue(item["source"])}"{extra}>'
+                f'<a href="{escape(link)}" target="_blank" rel="noopener" data-id="{item["id"]}" style="--h:{hue(item["source"])}"{extra}>'
                 f'<span class="t-src">{escape(item["source"])}</span>{escape(item["title"])}</a>'
             )
         return "".join(out)
@@ -112,7 +112,7 @@ def render_featured(items: list[dict]) -> str:
     for i, item in enumerate(items):
         loading = "eager" if i == 0 else "lazy"
         cards.append(
-            f'<a class="feat" href="{escape(item["link"])}" target="_blank" rel="noopener" style="--h:{hue(item["source"])}">'
+            f'<a class="feat" href="{escape(item["link"])}" target="_blank" rel="noopener" data-id="{item["id"]}" style="--h:{hue(item["source"])}">'
             f'<img src="{escape(item["image"])}" alt="" loading="{loading}" decoding="async" referrerpolicy="no-referrer" '
             'onerror="this.remove()">'
             f'<div class="feat-body">{meta_html(item)}<h3{lang_attr(item)}>{escape(item["title"])}</h3></div></a>'
@@ -130,9 +130,12 @@ def render_item(item: dict) -> str:
     link = safe_url(item["link"])
     if not link:
         return ""
+    image = safe_url(item.get("image"))
+    img_attr = f' data-img="{escape(image)}"' if image else ""
     parts = [
-        f'<article class="item" data-lang="{escape(item["lang"])}" data-src="{escape(filter_key(item))}" '
-        f'style="--h:{hue(item["source"])}"><div class="card"><div class="item-body">',
+        f'<article class="item" id="h-{item["id"]}" data-id="{item["id"]}" data-lang="{escape(item["lang"])}" '
+        f'data-src="{escape(filter_key(item))}"{img_attr} style="--h:{hue(item["source"])}">'
+        '<div class="card"><div class="item-body">',
         meta_html(item),
         f'<h3{lang_attr(item)}><a href="{escape(link)}" target="_blank" rel="noopener">{escape(item["title"])}</a></h3>',
     ]
@@ -142,7 +145,6 @@ def render_item(item: dict) -> str:
         tr_url = "https://translate.google.com/translate?sl=auto&tl=tr&u=" + quote(link, safe="")
         parts.append(f'<a class="tr-link" href="{escape(tr_url)}" target="_blank" rel="noopener">Türkçe oku →</a>')
     parts.append("</div>")
-    image = safe_url(item.get("image"))
     if image:
         parts.append(
             f'<div class="thumb"><img src="{escape(image)}" alt="" loading="lazy" decoding="async" '
@@ -210,6 +212,9 @@ def main() -> None:
     for name in ("style.css", "app.js"):
         shutil.copy2(SITE_SRC / name, OUT / name)
     shutil.copy2(DATA_FILE, OUT / "news.json")
+    # Okuma paneli için uzun özetler ayrı ve küçük bir dosyada; panel açılınca yüklenir.
+    excerpts = {i["id"]: i["excerpt"] for i in items if i.get("excerpt")}
+    (OUT / "excerpts.json").write_text(json.dumps(excerpts, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     assets = (SITE_SRC / "style.css").read_bytes() + (SITE_SRC / "app.js").read_bytes()
     day_count = sum(1 for i in items if parse_iso(i["published"]) >= now - timedelta(hours=24))

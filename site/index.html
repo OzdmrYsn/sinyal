@@ -108,6 +108,41 @@
     <p class="fine">“Türkçe oku” bağlantısı İngilizce haberi Google Çeviri ile açar. Kısayol: aramak için <kbd>/</kbd> tuşuna bas.</p>
   </footer>
 
+  <!-- Okuma paneli: habere tıklayınca Sinyal'in içinde açılır -->
+  <div class="reader" id="reader" hidden>
+    <div class="reader-backdrop" data-close></div>
+    <div class="reader-sheet" role="dialog" aria-modal="true" aria-labelledby="reader-title" tabindex="-1">
+      <div class="reader-bar">
+        <div class="reader-nav">
+          <button type="button" class="icon-btn" data-prev aria-label="Önceki haber" title="Önceki haber (←)">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="icon-btn" data-next aria-label="Sonraki haber" title="Sonraki haber (→)">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <span class="reader-pos" id="reader-pos"></span>
+        </div>
+        <button type="button" class="icon-btn" data-close aria-label="Kapat" title="Kapat (Esc)">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="reader-scroll" id="reader-scroll">
+        <figure class="reader-fig" id="reader-fig"><img id="reader-img" alt="" referrerpolicy="no-referrer"></figure>
+        <div class="reader-body">
+          <div class="meta" id="reader-meta"></div>
+          <h2 id="reader-title"></h2>
+          <div class="reader-text" id="reader-text"></div>
+          <div class="reader-actions">
+            <a class="btn-primary" id="reader-source" target="_blank" rel="noopener">Haberin tamamı · <span id="reader-source-name"></span> <span aria-hidden="true">↗</span></a>
+            <a class="btn-ghost" id="reader-tr" target="_blank" rel="noopener" hidden>Türkçe çeviriyle oku <span aria-hidden="true">↗</span></a>
+            <button type="button" class="btn-ghost" id="reader-copy">Bağlantıyı kopyala</button>
+          </div>
+          <p class="reader-note" id="reader-note"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script src="app.js?v={{ASSET_VERSION}}" defer></script>
 </body>
 </html>

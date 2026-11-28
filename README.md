@@ -21,6 +21,11 @@ Filtreler adres çubuğuna yazılır, yani filtrelenmiş bir bağlantıyı doğr
 - Yalnızca İngilizce haberler: `.../?dil=en`
 - Belirli bir konu: `.../?ara=eğitim`
 - Tek kaynak: `.../?kaynak=webrazzi`
+- Tek bir haber: habere tıklayınca açılan okuma panelindeki **“Bağlantıyı kopyala”** (telefonda **“Paylaş”**) düğmesi, haberi doğrudan Sinyal'in içinde açan bir bağlantı verir (`.../#h-…`).
+
+## Okuma paneli
+
+Habere tıklayınca kaynağa gitmek yerine Sinyal'in içinde bir okuma paneli açılır: görsel, başlık, yayıncının RSS akışında paylaştığı özet (en fazla ~700 karakter) ve kaynağa bağlantı. Bazı akışlar haberin tamamını da gönderir; telif nedeniyle panelde bilinçli olarak yalnızca yayıncının özet alanı gösterilir. Ctrl/Cmd + tık haberi doğrudan kaynağında açar. Panelde ← → tuşları önceki/sonraki habere geçer, Esc kapatır.
 
 ## Sık yapılan değişiklikler
 

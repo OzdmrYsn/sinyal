@@ -78,6 +78,7 @@
   });
   document.addEventListener("keydown", function (e) {
     var tag = (document.activeElement && document.activeElement.tagName) || "";
+    if (document.documentElement.classList.contains("reader-open")) return;
     if (e.key === "/" && tag !== "INPUT" && tag !== "SELECT" && tag !== "TEXTAREA") {
       e.preventDefault();
       q.focus();
@@ -330,6 +331,231 @@
   }
 
   /* =========================================================
+     4) Okuma paneli: haberler Sinyal'in içinde açılır
+     ========================================================= */
+  function reader() {
+    var root = $("#reader");
+    if (!root) return;
+    var sheet = $(".reader-sheet", root);
+    var fig = $("#reader-fig"), img = $("#reader-img");
+    var meta = $("#reader-meta"), title = $("#reader-title"), textEl = $("#reader-text");
+    var srcLink = $("#reader-source"), srcName = $("#reader-source-name");
+    var trLink = $("#reader-tr"), copyBtn = $("#reader-copy"), note = $("#reader-note");
+    var pos = $("#reader-pos"), scroller = $("#reader-scroll");
+    var prevBtn = $("[data-prev]", root), nextBtn = $("[data-next]", root);
+    var canShare = !!navigator.share && matchMedia("(pointer: coarse)").matches;
+    var shareLabel = canShare ? "Paylaş" : "Bağlantıyı kopyala";
+    var byId = {};
+    items.forEach(function (el) { byId[el.dataset.id] = el; });
+
+    var current = null, lastFocus = null, pushed = false, closeTimer = 0;
+    var excerpts = null, excerptsPromise = null;
+
+    function loadExcerpts() {
+      if (!excerptsPromise) {
+        excerptsPromise = fetch("excerpts.json")
+          .then(function (r) { return r.ok ? r.json() : {}; })
+          .catch(function () { return {}; })
+          .then(function (d) { excerpts = d || {}; return excerpts; });
+      }
+      return excerptsPromise;
+    }
+
+    function readItem(el) {
+      var a = $("h3 a", el), t = $("time", el), sum = $(".sum", el);
+      return {
+        id: el.dataset.id,
+        title: a.textContent,
+        link: a.href,
+        source: $(".src", el).textContent,
+        hue: el.style.getPropertyValue("--h"),
+        time: t ? t.getAttribute("datetime") : "",
+        when: t ? t.title : "",
+        lang: el.dataset.lang,
+        image: el.dataset.img || "",
+        summary: sum ? sum.textContent : ""
+      };
+    }
+
+    function setLang(node, lang) {
+      if (lang === "en") node.setAttribute("lang", "en"); else node.removeAttribute("lang");
+    }
+
+    function renderText(d) {
+      var text = (excerpts && excerpts[d.id]) || d.summary;
+      textEl.textContent = "";
+      setLang(textEl, d.lang);
+      if (!text) {
+        var p = document.createElement("p");
+        p.textContent = "Bu haber için yayıncı bir özet paylaşmamış. Haberin tamamını aşağıdaki bağlantıdan, kaynağında okuyabilirsin.";
+        textEl.appendChild(p);
+        setLang(textEl, "tr");
+        textEl.classList.remove("dropcap");
+        return;
+      }
+      text.split(/\n{2,}/).forEach(function (chunk) {
+        var p = document.createElement("p");
+        p.textContent = chunk;
+        textEl.appendChild(p);
+      });
+      textEl.classList.toggle("dropcap", text.length > 220);
+    }
+
+    function renderMeta(d) {
+      meta.textContent = "";
+      var s = document.createElement("span");
+      s.className = "src";
+      s.textContent = d.source;
+      meta.appendChild(s);
+      var t = document.createElement("time");
+      t.setAttribute("datetime", d.time);
+      t.textContent = d.when;
+      meta.appendChild(t);
+      if (d.lang === "en") {
+        var b = document.createElement("span");
+        b.className = "badge";
+        b.textContent = "EN";
+        meta.appendChild(b);
+      }
+    }
+
+    function visibleItems() { return items.filter(function (el) { return !el.hidden; }); }
+
+    function updateNav() {
+      var list = visibleItems(), i = list.indexOf(current);
+      prevBtn.disabled = i <= 0;
+      nextBtn.disabled = i < 0 || i >= list.length - 1;
+      pos.textContent = i >= 0 ? i + 1 + " / " + list.length : "";
+    }
+
+    function open(id, mode) {
+      var el = byId[id];
+      if (!el) return false;
+      var d = readItem(el);
+      current = el;
+      sheet.style.setProperty("--h", d.hue);
+
+      if (d.image) { fig.hidden = false; img.src = d.image; }
+      else { fig.hidden = true; img.removeAttribute("src"); }
+      renderMeta(d);
+      title.textContent = d.title;
+      setLang(title, d.lang);
+      srcLink.href = d.link;
+      srcName.textContent = d.source;
+      trLink.hidden = d.lang !== "en";
+      if (d.lang === "en") trLink.href = "https://translate.google.com/translate?sl=auto&tl=tr&u=" + encodeURIComponent(d.link);
+      note.textContent = "Özet ve görsel: " + d.source + ". Haberin tamamı ve tüm hakları yayıncıya aittir.";
+      copyBtn.textContent = shareLabel;
+      renderText(d);
+      if (!excerpts) loadExcerpts().then(function () { if (current === el) renderText(d); });
+      updateNav();
+      scroller.scrollTop = 0;
+
+      if (root.hidden || !root.classList.contains("open")) {
+        if (root.hidden) lastFocus = document.activeElement;
+        clearTimeout(closeTimer);
+        root.hidden = false;
+        document.documentElement.classList.add("reader-open");
+        void sheet.offsetWidth; // geçiş animasyonu için yeniden çizim
+        root.classList.add("open");
+        sheet.focus({ preventScroll: true });
+      }
+
+      var hash = "#h-" + id;
+      if (mode === "push" && location.hash !== hash) {
+        history.pushState({ reader: id }, "", location.pathname + location.search + hash);
+        pushed = true;
+      } else if (mode === "replace") {
+        history.replaceState({ reader: id }, "", location.pathname + location.search + hash);
+      }
+      return true;
+    }
+
+    function close(fromHistory) {
+      if (!current) return;
+      current = null;
+      root.classList.remove("open");
+      document.documentElement.classList.remove("reader-open");
+      closeTimer = setTimeout(function () { root.hidden = true; img.removeAttribute("src"); }, reduceMotion ? 0 : 480);
+      if (!fromHistory) {
+        if (pushed) history.back();
+        else if (/^#h-/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search);
+      }
+      pushed = false;
+      if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+    }
+
+    function step(dir) {
+      var list = visibleItems(), next = list[list.indexOf(current) + dir];
+      if (current && next) open(next.dataset.id, "replace");
+    }
+
+    img.addEventListener("error", function () { fig.hidden = true; });
+
+    // Habere tıklayınca kaynağa gitmek yerine paneli aç (Ctrl/Cmd+tık yine yeni sekmede kaynağı açar)
+    document.addEventListener("click", function (e) {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var a = e.target.closest && e.target.closest(".item h3 a, a.feat, .ticker a");
+      if (!a) return;
+      var host = a.closest("[data-id]");
+      if (host && byId[host.dataset.id]) {
+        e.preventDefault();
+        open(host.dataset.id, "push");
+      }
+    });
+
+    root.addEventListener("click", function (e) {
+      if (e.target.closest("[data-close]")) close();
+      else if (e.target.closest("[data-prev]")) step(-1);
+      else if (e.target.closest("[data-next]")) step(1);
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (!current) return;
+      if (e.key === "Escape") { e.preventDefault(); close(); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+      else if (e.key === "Tab") {
+        var f = $$("button:not([disabled]), a[href]:not([hidden])", sheet);
+        if (!f.length) return;
+        var first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && (document.activeElement === first || document.activeElement === sheet)) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+
+    copyBtn.addEventListener("click", function () {
+      if (!current) return;
+      var url = location.origin + location.pathname + "#h-" + current.dataset.id;
+      var t = $("#reader-title").textContent;
+      function done() {
+        copyBtn.textContent = "Kopyalandı ✓";
+        setTimeout(function () { copyBtn.textContent = shareLabel; }, 1800);
+      }
+      if (canShare) {
+        navigator.share({ title: t + " · Sinyal", url: url }).catch(function () {});
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, function () { window.prompt("Bağlantı:", url); });
+      } else {
+        window.prompt("Bağlantı:", url);
+      }
+    });
+
+    addEventListener("popstate", function () {
+      var m = location.hash.match(/^#h-([0-9a-f]+)$/);
+      if (m && byId[m[1]]) { open(m[1], "none"); }
+      else close(true);
+    });
+
+    // Paylaşılan bağlantı (…/sinyal/#h-abc123) doğrudan o haberi açar
+    var m = location.hash.match(/^#h-([0-9a-f]+)$/);
+    if (m && byId[m[1]]) open(m[1], "none");
+
+    // Uzun özet dosyası küçük; sayfa yüklendikten biraz sonra arka planda alınır
+    setTimeout(loadExcerpts, 2500);
+  }
+
+  /* =========================================================
      Başlat
      ========================================================= */
   loadFromUrl();
@@ -343,4 +569,5 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(tickerSpeed);
   reveal();
   neuralNet();
+  reader();
 })();
