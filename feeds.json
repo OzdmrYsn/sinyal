@@ -1,0 +1,22 @@
+[
+  { "name": "Webrazzi", "url": "https://webrazzi.com/kategori/yapay-zeka/feed/", "lang": "tr", "site": "https://webrazzi.com/kategori/yapay-zeka/" },
+  { "name": "Webtekno", "url": "https://www.webtekno.com/rss.xml", "lang": "tr", "site": "https://www.webtekno.com", "filter": true },
+  { "name": "ShiftDelete.Net", "url": "https://shiftdelete.net/feed", "lang": "tr", "site": "https://shiftdelete.net", "filter": true },
+  { "name": "DonanımHaber", "url": "https://www.donanimhaber.com/rss/tum/", "lang": "tr", "site": "https://www.donanimhaber.com", "filter": true },
+  { "name": "CHIP Online", "url": "https://www.chip.com.tr/rss", "lang": "tr", "site": "https://www.chip.com.tr", "filter": true },
+  { "name": "LOG", "url": "https://www.log.com.tr/feed/", "lang": "tr", "site": "https://www.log.com.tr", "filter": true },
+  { "name": "Google Haberler", "url": "https://news.google.com/rss/search?q=%22yapay+zeka%22+when:2d&hl=tr&gl=TR&ceid=TR:tr", "lang": "tr", "site": "https://news.google.com", "google_news": true, "limit": 25,
+    "allow": ["Anadolu Ajansı", "TRT Haber", "NTV", "CNN Türk", "Habertürk", "Hürriyet", "Milliyet", "Sabah", "Sözcü", "Cumhuriyet", "Yeni Şafak", "Karar", "T24", "Gazete Oksijen", "BBC", "DW", "Euronews", "Independent Türkçe", "Bloomberg HT", "Ekonomim", "Dünya", "CNBC-e", "Forbes Türkiye", "Fortune Türkiye", "Bilim ve Gelecek", "Bilimfili", "Evrim Ağacı", "Popular Science Türkiye"] },
+
+  { "name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "lang": "en", "site": "https://www.theverge.com/ai-artificial-intelligence" },
+  { "name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "lang": "en", "site": "https://techcrunch.com/category/artificial-intelligence/" },
+  { "name": "MIT Technology Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "lang": "en", "site": "https://www.technologyreview.com/topic/artificial-intelligence/" },
+  { "name": "Ars Technica", "url": "https://arstechnica.com/ai/feed/", "lang": "en", "site": "https://arstechnica.com/ai/" },
+  { "name": "Wired", "url": "https://www.wired.com/feed/tag/ai/latest/rss", "lang": "en", "site": "https://www.wired.com/tag/artificial-intelligence/" },
+  { "name": "The Decoder", "url": "https://the-decoder.com/feed/", "lang": "en", "site": "https://the-decoder.com" },
+  { "name": "VentureBeat", "url": "https://venturebeat.com/category/ai/feed/", "lang": "en", "site": "https://venturebeat.com/category/ai/" },
+  { "name": "OpenAI", "url": "https://openai.com/news/rss.xml", "lang": "en", "site": "https://openai.com/news/", "limit": 10 },
+  { "name": "Google AI", "url": "https://blog.google/technology/ai/rss/", "lang": "en", "site": "https://blog.google/technology/ai/" },
+  { "name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "lang": "en", "site": "https://deepmind.google/blog/" },
+  { "name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "lang": "en", "site": "https://huggingface.co/blog", "limit": 10 }
+]

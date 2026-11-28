@@ -1,0 +1,66 @@
+name: Haberleri güncelle ve yayınla
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # her saat başı (:23'te). GitHub bazen birkaç dakika geciktirebilir.
+  workflow_dispatch:        # Actions sekmesinden elle çalıştırmak için
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: haber-guncelleme
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Bağımlılıkları kur
+        run: pip install -r requirements.txt
+
+      - name: Haberleri çek
+        run: python scripts/fetch_news.py
+
+      - name: Yeni haberleri depoya kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          if git diff --staged --quiet; then
+            echo "Yeni haber yok."
+          else
+            git commit -m "Haberler güncellendi"
+            git pull --rebase --autostash origin main
+            git push
+          fi
+
+      - name: Siteyi oluştur
+        run: python scripts/build_site.py
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
