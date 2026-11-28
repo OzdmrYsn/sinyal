@@ -9,7 +9,8 @@
    "lang": "en",
    "published": "2026-11-28T10:48:18Z",
    "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for…",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/embo_logo.png"
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/embo_logo.png",
+   "excerpt": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robotics AI accelerates."
   },
   {
    "id": "02fabcb3617a",
@@ -234,7 +235,8 @@
    "lang": "tr",
    "published": "2026-11-28T07:10:55Z",
    "summary": "Apple, en son iOS 27.3, iPadOS 27.3 ve macOS 27.3 betalarıyla birlikte Apple Intelligence ve Siri AI altyapılarına yönelik kullanım sınırlarını test etmeye başladı. Şirket, bu sınırları sunucu erişimi gerektiren, yani cihaz üzerinde yerel olarak çalışmayan yapay zeka…",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/09/apple-onumuzdeki-ekim-ayinda-bu-yeni-urunleri-tanitabilir-660x371.jpg"
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/09/apple-onumuzdeki-ekim-ayinda-bu-yeni-urunleri-tanitabilir-660x371.jpg",
+   "excerpt": "Apple, en son iOS 27.3, iPadOS 27.3 ve macOS 27.3 betalarıyla birlikte Apple Intelligence ve Siri AI altyapılarına yönelik kullanım sınırlarını test etmeye başladı. Şirket, bu sınırları sunucu erişimi gerektiren, yani cihaz üzerinde yerel olarak çalışmayan yapay zeka özelliklerine uygulayacak. Her cihazın kendi sınırları olacağını, yani iCloud üzerinden ortak bir uygulama yapılmayacağını aktaran Apple, konuya ilişkin resmi paylaşımında, “Bazı Apple Intelligence özellikleri, güçlü sunucu taraflı modellerden yararlanır ve herkese yüksek kaliteli, güvenilir bir deneyim sunmak için kullanım sınırlarına tabidir.” ifadelerini kullanarak, sınırların temelde Siri AI, düzeltme, genişletme ve uzamsal…"
   },
   {
    "id": "9712653e3559",
@@ -445,7 +447,8 @@
    "lang": "en",
    "published": "2026-11-27T19:38:37Z",
    "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building…",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_apple.png"
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_apple.png",
+   "excerpt": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to compete directly with Apple."
   },
   {
    "id": "b97dd26ec1ad",
@@ -467,7 +470,8 @@
    "lang": "en",
    "published": "2026-11-27T18:27:02Z",
    "summary": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A serial number led Bloomberg to Taiwanese manufacturer Gigabyte. Exporting these chips to China without a US license is…",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china.png"
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china.png",
+   "excerpt": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A serial number led Bloomberg to Taiwanese manufacturer Gigabyte. Exporting these chips to China without a US license is illegal."
   },
   {
    "id": "b05cc2ef6fc9",
@@ -489,7 +493,8 @@
    "lang": "en",
    "published": "2026-11-27T16:58:56Z",
    "summary": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs. The JEPA architecture aims to give machines an internal world model that captures cause and effect. Three new studies show progress in robot planning, more efficient training, and…",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/lecun_wireframe.png"
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/lecun_wireframe.png",
+   "excerpt": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs. The JEPA architecture aims to give machines an internal world model that captures cause and effect. Three new studies show progress in robot planning, more efficient training, and error correction, though the pieces still need to grow together."
   },
   {
    "id": "44e9dbac4476",
@@ -522,7 +527,8 @@
    "lang": "en",
    "published": "2026-11-27T16:05:23Z",
    "summary": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct competition with Snowflake and…",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png"
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png",
+   "excerpt": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct competition with Snowflake and Databricks."
   },
   {
    "id": "2aeb5c7ea9b3",
@@ -533,7 +539,8 @@
    "lang": "en",
    "published": "2026-11-27T15:37:47Z",
    "summary": "More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so much that an early unofficial multiplayer mode is…",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/Rockstar-logo-reihe.png"
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/Rockstar-logo-reihe.png",
+   "excerpt": "More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so much that an early unofficial multiplayer mode is already running. Rockstar's delayed PC business model is coming under pressure."
   },
   {
    "id": "880d4f99a3d4",
@@ -654,7 +661,8 @@
    "lang": "tr",
    "published": "2026-11-27T11:30:00Z",
    "summary": "Büyük ölçekli şirketlerde belgelerin dijitalleşmesi, onay süreçlerindeki manuel iş yükünü tamamen ortadan kaldırmıyor. İzometri, elektronik imzadan banka talimatlarına ve resmi tebligatlara kadar farklı işlemleri tek platformda toplarken yapay zeka destekli belge yönetimi…",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/26/yilda-2-milyon-belge-dijital-ortamda-imzalaniyor-sirada-yapay-zeka-var-p3ph.jpg"
+   "image": "https://img.chip.com.tr/storage/files/images/2026/11/26/yilda-2-milyon-belge-dijital-ortamda-imzalaniyor-sirada-yapay-zeka-var-p3ph.jpg",
+   "excerpt": "Büyük ölçekli şirketlerde belgelerin dijitalleşmesi, onay süreçlerindeki manuel iş yükünü tamamen ortadan kaldırmıyor. İzometri, elektronik imzadan banka talimatlarına ve resmi tebligatlara kadar farklı işlemleri tek platformda toplarken yapay zeka destekli belge yönetimi üzerinde de çalışıyor."
   },
   {
    "id": "bc139c4a5424",
@@ -841,7 +849,8 @@
    "lang": "en",
    "published": "2026-11-26T19:31:46Z",
    "summary": "Complexity theorist and former OpenAI researcher Scott Aaronson argues that AI's recent math breakthroughs matter far beyond academia. The possible consequences, he writes, range from reshaping the global economy to threatening all life on Earth. He's also \"virtually certain\"…",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/09/math_geometry_openai_hodge.png"
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/math_geometry_openai_hodge.png",
+   "excerpt": "Complexity theorist and former OpenAI researcher Scott Aaronson argues that AI's recent math breakthroughs matter far beyond academia. The possible consequences, he writes, range from reshaping the global economy to threatening all life on Earth. He's also \"virtually certain\" that AI labs are sitting on \"one or more bombshells\" in cryptography."
   },
   {
    "id": "72bda6882bb6",
@@ -885,7 +894,8 @@
    "lang": "en",
    "published": "2026-11-26T17:28:56Z",
    "summary": "OpenAI says a billing bug gave GPT-6.2 users incorrect discounts. After the fix, Astra and Sol users hit their limits 40 and 25 percent faster than last week. As an apology, subscribers get an extra reset, and business users get free Fast Mode through year-end. OpenAI is also…",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai.png"
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai.png",
+   "excerpt": "OpenAI says a billing bug gave GPT-6.2 users incorrect discounts. After the fix, Astra and Sol users hit their limits 40 and 25 percent faster than last week. As an apology, subscribers get an extra reset, and business users get free Fast Mode through year-end. OpenAI is also testing a Chat and Work mode merger."
   },
   {
    "id": "16b838c96e72",
@@ -1061,7 +1071,8 @@
    "lang": "en",
    "published": "2026-11-26T09:54:40Z",
    "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "excerpt": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]"
   },
   {
    "id": "487b9dcc8acc",
@@ -1182,7 +1193,8 @@
    "lang": "en",
    "published": "2026-11-25T21:51:26Z",
    "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-25-at-11.34.07-AM.png?quality=90&strip=all&crop=2.859375,3.7218027238494,93.788122558594,91.658221639303"
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-25-at-11.34.07-AM.png?quality=90&strip=all&crop=2.859375,3.7218027238494,93.788122558594,91.658221639303",
+   "excerpt": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]"
   },
   {
    "id": "dc85126b0ac7",
@@ -1248,7 +1260,8 @@
    "lang": "en",
    "published": "2026-11-25T17:44:51Z",
    "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/gettyimages-2269580650.jpg?quality=90&strip=all&crop=0,0,100,100"
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/gettyimages-2269580650.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "excerpt": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency […]"
   },
   {
    "id": "16ddaf7683c8",
@@ -1292,7 +1305,8 @@
    "lang": "en",
    "published": "2026-11-25T16:00:59Z",
    "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ear 3, the Ear Note's…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ear-note-nothing.jpeg?quality=90&strip=all&crop=0,0,100,100"
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ear-note-nothing.jpeg?quality=90&strip=all&crop=0,0,100,100",
+   "excerpt": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ear 3, the Ear Note's microphone-equipped case comes with a \"Talk\" button that you […]"
   },
   {
    "id": "b47f021e12d7",
@@ -1303,7 +1317,8 @@
    "lang": "en",
    "published": "2026-11-25T15:41:43Z",
    "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch…",
-   "image": null
+   "image": null,
+   "excerpt": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been selling exactly that. […]"
   },
   {
    "id": "b1173f082580",
@@ -1325,7 +1340,8 @@
    "lang": "en",
    "published": "2026-11-25T14:12:33Z",
    "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKB394_MUSE_AI_CVIRGINIA_D.png?quality=90&strip=all&crop=0,0,100,100"
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKB394_MUSE_AI_CVIRGINIA_D.png?quality=90&strip=all&crop=0,0,100,100",
+   "excerpt": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue. As reported by Fortune, […]"
   },
   {
    "id": "61cb6e1f95ec",
@@ -1369,7 +1385,8 @@
    "lang": "en",
    "published": "2026-11-25T13:00:00Z",
    "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/vibe_coding_synths_.jpg?quality=90&strip=all&crop=0,0,100,100"
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/vibe_coding_synths_.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "excerpt": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no […]"
   },
   {
    "id": "e97fae54855e",
@@ -1446,7 +1463,8 @@
    "lang": "en",
    "published": "2026-11-25T10:00:00Z",
    "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure…",
-   "image": null
+   "image": null,
+   "excerpt": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he…"
   },
   {
    "id": "f64dae7a923c",
@@ -1501,7 +1519,8 @@
    "lang": "en",
    "published": "2026-11-25T00:12:02Z",
    "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the…",
-   "image": null
+   "image": null,
+   "excerpt": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the country is celebrating a company that has helped put advanced chips in its adversaries' hands."
   },
   {
    "id": "d8d6777ecf09",
@@ -1600,7 +1619,8 @@
    "lang": "en",
    "published": "2026-11-24T20:02:03Z",
    "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2300373989.jpg?quality=90&strip=all&crop=0,0,100,100"
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2300373989.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "excerpt": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbasket's Marisa Kabas. During the meeting, Huang […]"
   },
   {
    "id": "11c9e9b6eedc",
@@ -1633,7 +1653,8 @@
    "lang": "en",
    "published": "2026-11-24T18:15:00Z",
    "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0363314_R2.jpg?quality=90&strip=all&crop=20.001873779297,0,79.998126220703,100"
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0363314_R2.jpg?quality=90&strip=all&crop=20.001873779297,0,79.998126220703,100",
+   "excerpt": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it […]"
   },
   {
    "id": "cb0d7372f9a0",
@@ -1677,7 +1698,8 @@
    "lang": "en",
    "published": "2026-11-24T17:17:09Z",
    "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen. The move comes just months…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25319678/STK301_Tidal_01.jpg?quality=90&strip=all&crop=0,0,100,100"
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25319678/STK301_Tidal_01.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "excerpt": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen. The move comes just months after Tidal began labeling and demonetizing tracks identified as 100 […]"
   },
   {
    "id": "eaadf2423721",
@@ -1908,7 +1930,8 @@
    "lang": "en",
    "published": "2026-11-23T17:36:08Z",
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing.…",
-   "image": null
+   "image": null,
+   "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we approach model sentience and moral…"
   },
   {
    "id": "c5903c8754bb",
@@ -2051,7 +2074,8 @@
    "lang": "en",
    "published": "2026-11-20T18:15:15Z",
    "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to…",
-   "image": null
+   "image": null,
+   "excerpt": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time horizon plot, which was widely…"
   },
   {
    "id": "3ea993db7e3c",
@@ -2183,7 +2207,8 @@
    "lang": "en",
    "published": "2026-11-18T14:42:44Z",
    "summary": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean…",
-   "image": null
+   "image": null,
+   "excerpt": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go to the supermarket, and…"
   },
   {
    "id": "d1dd49b4f83d",
@@ -2194,7 +2219,8 @@
    "lang": "en",
    "published": "2026-11-18T10:20:30Z",
    "summary": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training…",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Copy-of-Copy-of-BH1_6183_Ben_Hider_250430.jpg?w=840"
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Copy-of-Copy-of-BH1_6183_Ben_Hider_250430.jpg?w=840",
+   "excerpt": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training data for what AI startup Osmo calls the world’s first foundation…"
   },
   {
    "id": "ab50b7af668b",
@@ -2271,7 +2297,8 @@
    "lang": "en",
    "published": "2026-11-16T18:38:47Z",
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. On Friday, a petition to reinstate Jensen Huang as CEO of Nvidia began circulating on social media, and by Monday it listed some notable…",
-   "image": null
+   "image": null,
+   "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. On Friday, a petition to reinstate Jensen Huang as CEO of Nvidia began circulating on social media, and by Monday it listed some notable signatories, including Elon Musk and several influential Nvidia…"
   },
   {
    "id": "adba844aff17",
@@ -2282,7 +2309,8 @@
    "lang": "en",
    "published": "2026-11-16T16:04:28Z",
    "summary": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other removed its monitoring integration during migration, then said it…",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/BA5098150_Post-NEXUS_MIT_1920x1080.jpg?w=840"
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/BA5098150_Post-NEXUS_MIT_1920x1080.jpg?w=840",
+   "excerpt": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other removed its monitoring integration during migration, then said it hadn’t. No rule had told the agents to do…"
   },
   {
    "id": "717626b76ea0",
@@ -2304,7 +2332,8 @@
    "lang": "en",
    "published": "2026-11-16T13:00:00Z",
    "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows…",
-   "image": null
+   "image": null,
+   "excerpt": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a deeper challenge: rethinking how data, business processes, governance,…"
   },
   {
    "id": "07356858caea",
@@ -2315,7 +2344,8 @@
    "lang": "en",
    "published": "2026-11-12T20:16:24Z",
    "summary": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group…",
-   "image": null
+   "image": null,
+   "excerpt": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group claimed they were “potentially infeasible.” Foster, a Democrat who serves on the Committee on…"
   },
   {
    "id": "4bad5afe01a1",
