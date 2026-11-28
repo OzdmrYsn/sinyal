@@ -1,5 +1,6 @@
 [
   { "name": "Webrazzi", "url": "https://webrazzi.com/kategori/yapay-zeka/feed/", "lang": "tr", "site": "https://webrazzi.com/kategori/yapay-zeka/" },
+  { "name": "Yapay TU", "url": "https://yapaytu.com/rss.xml", "lang": "tr", "site": "https://yapaytu.com" },
   { "name": "Webtekno", "url": "https://www.webtekno.com/rss.xml", "lang": "tr", "site": "https://www.webtekno.com", "filter": true },
   { "name": "ShiftDelete.Net", "url": "https://shiftdelete.net/feed", "lang": "tr", "site": "https://shiftdelete.net", "filter": true },
   { "name": "DonanımHaber", "url": "https://www.donanimhaber.com/rss/tum/", "lang": "tr", "site": "https://www.donanimhaber.com", "filter": true },
