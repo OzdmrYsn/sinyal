@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "2709044ad7d0",
+   "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+   "link": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+   "source": "The Decoder",
+   "source_id": "the-decoder",
+   "lang": "en",
+   "published": "2026-11-28T10:48:18Z",
+   "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/embo_logo.png"
+  },
+  {
    "id": "02fabcb3617a",
    "title": "Yapay zekâ destekli zararlı yazılım: Bazuka",
    "link": "https://www.donanimhaber.com/yapay-zek-siber-saldiri-yapiyor--213506",
@@ -297,6 +308,17 @@
    "via": "Google Haberler"
   },
   {
+   "id": "8c6580b7f325",
+   "title": "OpenAI, Apple'a ticari sır iddialarıyla karşı dava açtı",
+   "link": "https://yapaytu.com/openai-apple-karsi-dava-ticari-sirlar/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-28T06:15:00Z",
+   "summary": "OpenAI, Apple'ı ticari sırlarını almak ve ortak tedarikçilere baskı yapmakla suçladı. Apple yanıt verdi; anlaşmazlık yeni cihaz çalışmalarını kapsıyor.",
+   "image": null
+  },
+  {
    "id": "792fcf43282f",
    "title": "ChatGPT, Android'de Gemini'nin işine göz dikti",
    "link": "https://shiftdelete.net/chatgpt-android-telefon-arama-sms-ekran-erisimi",
@@ -448,6 +470,17 @@
    "image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china.png"
   },
   {
+   "id": "b05cc2ef6fc9",
+   "title": "Hugging Face, Trainium3'te sesli video üretimini hızlandırdı",
+   "link": "https://yapaytu.com/hugging-face-trainium3-ltx-2-5-video/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-27T17:10:00Z",
+   "summary": "Hugging Face, LTX-2.5 ile 10 saniyelik sesli videoyu Trainium3 üzerinde 22-23 saniyede üretti. Ölçüm, modeller yüklendikten sonraki çalışmayı kapsıyor.",
+   "image": null
+  },
+  {
    "id": "ee0e28b34a19",
    "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
    "link": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
@@ -514,6 +547,17 @@
    "image": "https://the-decoder.com/wp-content/uploads/2026/05/SAP-Logo-Silouette.png"
   },
   {
+   "id": "30a6cbe10732",
+   "title": "ComfyUI modelleri başka diske nasıl taşınır?",
+   "link": "https://yapaytu.com/comfyui-modelleri-baska-diske-tasima/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-27T14:45:00Z",
+   "summary": "ComfyUI modellerini başka diske taşı, Portable ve Desktop için yolları ayarla. Aynı dosyaları farklı kurulumlarda kullan; görünmeyen modelleri kontrol et.",
+   "image": null
+  },
+  {
    "id": "4af2e5138f67",
    "title": "ChatGPT ve Gemini için tablet seçimi: AI için tabletler",
    "link": "https://www.donanimhaber.com/yapay-zeka-destekli-tabletler--213389",
@@ -545,6 +589,17 @@
    "published": "2026-11-27T14:00:00Z",
    "summary": "Bu hafta yapay zeka dünyasında gelişmiş modellerin kontrolü, bilimsel araştırmalarda yapay zeka kullanımı ve şirketlerin yeni ürünleri dikkat çekti. Anthropic ve OpenAI'ın matematik alanındaki çalışma...",
    "image": "https://cdn.webrazzi.com/uploads/2026/11/yapay-zeka-gundemi-95-859_240x135.png"
+  },
+  {
+   "id": "084f4a834899",
+   "title": "CV'ni yapay zekâya yazdırmadan önce: tek cümle, 3 kontrol",
+   "link": "https://yapaytu.com/instagram/cv-yapay-zeka-uc-model-yaris/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-27T14:00:00Z",
+   "summary": "ChatGPT, Gemini ve Claude CV yazarken vermediğin bilgiyi ekleyebiliyor. Komuta eklenecek tek cümle ve üçünü karşılaştırmak için 3 kontrol burada.",
+   "image": null
   },
   {
    "id": "b36442bc53de",
@@ -602,6 +657,17 @@
    "image": "https://img.chip.com.tr/storage/files/images/2026/11/26/yilda-2-milyon-belge-dijital-ortamda-imzalaniyor-sirada-yapay-zeka-var-p3ph.jpg"
   },
   {
+   "id": "bc139c4a5424",
+   "title": "Q.ANT, ışıkla hesaplama yapan çiplerini IONOS'ta deniyor",
+   "link": "https://yapaytu.com/qant-fotonik-islemci-ionos-yapay-zeka/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-27T11:15:00Z",
+   "summary": "Q.ANT, yapay zekâ hesaplamaları için geliştirdiği fotonik çipleri IONOS veri merkezlerinde deniyor. Enerji tasarrufu henüz gerçek donanımda gösterilmedi.",
+   "image": null
+  },
+  {
    "id": "df4b44238df6",
    "title": "Yapay zeka fırsat bulsa kuralları çiğner mi?",
    "link": "https://shiftdelete.net/anthropic-siren-yapay-zeka-ajan-tuzak-testi-claude",
@@ -644,6 +710,17 @@
    "published": "2026-11-27T09:00:00Z",
    "summary": "Yapay zeka ajanlarının web üzerinde kullanıcı adına işlem gerçekleştirmesi, son dönemde hem büyük teknoloji şirketlerinin hem de girişimlerin odaklandığı alanlardan biri haline geldi. Bu yıl Emre Soku...",
    "image": "https://cdn.webrazzi.com/uploads/2026/11/webbrian-262_240x135.png"
+  },
+  {
+   "id": "892d0fdc08fe",
+   "title": "GitHub toplu dosya indirme: yalnızca gereken klasörleri al",
+   "link": "https://yapaytu.com/github-toplu-dosya-indirme-klasor-secme/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-27T08:15:00Z",
+   "summary": "GitHub toplu dosya indirme için yalnızca gereken klasörleri seç. Yapay zekâ depolarında sparse-checkout komutlarını, indirme sınırlarını ve hataları öğren.",
+   "image": null
   },
   {
    "id": "111d07bd37f7",
@@ -710,6 +787,17 @@
    "published": "2026-11-27T06:33:00Z",
    "summary": "ABD'nin iletişim kurumu FCC, SpaceX'in yapay zekâ hesaplaması için tasarlanan Starmind projesine 1 milyon uyduya kadar izin verdi. Ağ 2040'a kadar tamamlanmalı.",
    "image": "https://img.chip.com.tr/storage/files/images/2026/11/27/starmind-onaylandi-spacex-yapay-zeka-icin-uzaya-dev-bir-uydu-agi-kuracak-3fb9.jpg"
+  },
+  {
+   "id": "80c5e997521e",
+   "title": "Readdle, Documents’a yapay zekâlı sesli not ekledi",
+   "link": "https://yapaytu.com/readdle-documents-sesli-not-yapay-zeka/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-27T06:15:00Z",
+   "summary": "Readdle, Documents uygulamasına kayıtları yazıya döken ve özetleyen Voice Notes özelliğini ekledi. iPhone ve iPad’de kullanım için Plus aboneliği gerekiyor.",
+   "image": null
   },
   {
    "id": "2484bdbc2d39",
@@ -811,6 +899,28 @@
    "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/galaxy-ai-sahne-kapak-1611.webp"
   },
   {
+   "id": "f104c0ccf6f5",
+   "title": "ggml-org, AMD için llama.cpp performans panosunu açtı",
+   "link": "https://yapaytu.com/ggml-org-amd-llama-cpp-performans-panosu/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-26T17:15:00Z",
+   "summary": "ggml-org, AMD donanımlarında llama.cpp hızını izleyen bir pano yayımladı. Geliştiriciler model, sürüm ve sayısal hassasiyete göre sonuçları karşılaştırabiliyor.",
+   "image": null
+  },
+  {
+   "id": "a4528a1f7dfb",
+   "title": "Samsung'un beta kodunda Galaxy AI özel bulut izleri bulundu",
+   "link": "https://yapaytu.com/samsung-galaxy-ai-spac-ozel-bulut-hazirligi/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-26T17:15:00Z",
+   "summary": "Samsung'un One UI 9.5 beta kodunda, Galaxy AI isteklerini gizli işlemek için SPAC adlı altyapı bulundu. Özellik henüz duyurulmadı ve testte devreye girmedi.",
+   "image": null
+  },
+  {
    "id": "e5c5d8632474",
    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
    "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
@@ -910,6 +1020,17 @@
    "image": "https://img.chip.com.tr/storage/files/images/2026/11/25/dram-ile-ssd-arasindaki-boslugu-dolduracak-kioxia-xl-flash-3-nesil-geliyor-8ruz.jpg"
   },
   {
+   "id": "742d4d6d7d17",
+   "title": "Character.AI sohbetlerinin satışına eyaletlerden itiraz",
+   "link": "https://yapaytu.com/character-ai-sohbet-verisi-satisina-itiraz/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-26T11:15:00Z",
+   "summary": "ABD eyaletleri, Character.AI sohbetlerinin açık artırmayla satışına itiraz etti. Başvuru, çocukların verileri ve alıcının gizlilik yükümlülüklerine odaklanıyor.",
+   "image": null
+  },
+  {
    "id": "03e2ee1c63ee",
    "title": "Amazon ve Meta, Muse'un alışveriş engelini kaldırmak için görüşüyor",
    "link": "https://webrazzi.com/2026/11/26/amazon-ve-meta-museun-alisveris-engelini-kaldirmak-icin-gorusuyor/",
@@ -954,6 +1075,17 @@
    "image": "https://cdn.webrazzi.com/uploads/2026/11/gemini-notebook-flashcards-806_240x135.png"
   },
   {
+   "id": "1c06d7f1758d",
+   "title": "ComfyUI workflow ile toplu görsel nasıl üretilir?",
+   "link": "https://yapaytu.com/comfyui-workflow-toplu-gorsel-uretme/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-26T08:15:00Z",
+   "summary": "ComfyUI workflow ile aynı prompttan görseller üret. Batch size, çalıştırma sayısı ve seed ayarını öğren; belleği zorlamadan çıktıları kaydet ve karşılaştır.",
+   "image": null
+  },
+  {
    "id": "e988d6ef0c7c",
    "title": "OpenAI, ChatGPT'nin kullanım limitlerini birleştiriyor: Bazı aboneler sınırlara daha erken ulaşabilir",
    "link": "https://webrazzi.com/2026/11/26/openai-chatgpt-nin-kullanim-limitlerini-birlestiriyor-bazi-aboneler-sinirlara-daha-erken-ulasabilir/",
@@ -985,6 +1117,28 @@
    "published": "2026-11-26T07:21:00Z",
    "summary": "Amazon, Decart'ın yapay zekâ modellerini çiplerde daha verimli çalıştıran yazılımını ve kurucu ekibini alıyor. Hedef, Trainium çiplerini Nvidia'ya karşı güçlendirmek.",
    "image": "https://img.chip.com.tr/storage/files/images/2026/11/26/amazon-nvidiaya-karsi-yazilim-kozu-decartin-cip-optimizasyon-teknolojisi-icin-anlasma-imzalandi-tktd.jpg"
+  },
+  {
+   "id": "7515fe8fda77",
+   "title": "NVIDIA, Nemotron 3.5 Parse için eğitim verilerini açtı",
+   "link": "https://yapaytu.com/nvidia-nemotron-35-parse-veri-egitim-hiz/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-26T06:15:00Z",
+   "summary": "NVIDIA, Nemotron 3.5 Parse için üç veri seti, modele ek eğitim verme tarifi ve hızlandırma aracı paylaştı. Geliştiriciler kendi belgeleriyle çalışabilecek.",
+   "image": null
+  },
+  {
+   "id": "70b2eaf02d95",
+   "title": "Wispr, Canto-2 ses modelini Flow kullanıcılarına açıyor",
+   "link": "https://yapaytu.com/wispr-canto-2-dikte-ses-modeli/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-26T06:15:00Z",
+   "summary": "Wispr, Canto-2 modelinin 14 dilde dikte hatalarını azalttığını açıkladı. Yeni model özel adları daha iyi tanımayı hedefliyor; Türkiye dağıtım tarihi belirsiz.",
+   "image": null
   },
   {
    "id": "d3aa48daa62d",
@@ -1108,6 +1262,17 @@
    "image": null
   },
   {
+   "id": "7b85d843fd3a",
+   "title": "Anthropic, işyerinde yapay zekânın takıldığı işleri inceledi",
+   "link": "https://yapaytu.com/anthropic-isyerinde-yapay-zeka-is-akisi-arastirmasi/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-25T17:15:00Z",
+   "summary": "Anthropic, 58 şirkette yapay zekâ kullanımını araştırdı. Görüşmeler, hızlı üretilen işlerin denetim ve bakım yüküyle nasıl yavaşladığını örneklerle anlatıyor.",
+   "image": null
+  },
+  {
    "id": "148a75b422c2",
    "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
    "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
@@ -1141,6 +1306,17 @@
    "image": null
   },
   {
+   "id": "b1173f082580",
+   "title": "ComfyUI workflow ile görsel büyütme nasıl yapılır?",
+   "link": "https://yapaytu.com/comfyui-workflow-gorsel-buyutme/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-25T14:50:00Z",
+   "summary": "ComfyUI workflow ile görsel büyütmek için gereken modeli ve düğüm bağlantılarını öğren. Fotoğrafını işle, hedef boyutu ayarla ve bozulmaları kontrol et.",
+   "image": null
+  },
+  {
    "id": "e1845ee0b548",
    "title": "Amazon is reportedly in talks to end Muse AI shopping block",
    "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
@@ -1160,6 +1336,17 @@
    "lang": "en",
    "published": "2026-11-25T14:10:18Z",
    "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
+   "image": null
+  },
+  {
+   "id": "95bad8fb5a14",
+   "title": "Claude hafıza: kendini her sohbette baştan anlatma",
+   "link": "https://yapaytu.com/instagram/claude-hafiza-5-ayar/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-25T14:00:00Z",
+   "summary": "Claude her yeni sohbette seni unutuyorsa beş ayara bak: talimatlar, sohbetlerden hafıza, geçmiş sohbet arama, projeler ve Claude Code için CLAUDE.md.",
    "image": null
   },
   {
@@ -1205,6 +1392,28 @@
    "published": "2026-11-25T11:30:00Z",
    "summary": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
    "image": "https://media.wired.com/photos/6b0548d39ef0144d4a117a16/master/pass/GettyImages-1291069581.jpg"
+  },
+  {
+   "id": "e30cf3492881",
+   "title": "Google, Gemini Notebook'a görselli çalışma kartları ekledi",
+   "link": "https://yapaytu.com/google-gemini-notebook-gorselli-calisma-kartlari/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-25T11:15:00Z",
+   "summary": "Google, Gemini Notebook çalışma kartlarına kaynak görselleri, kronometre ve mobil hatırlatmalar ekledi. Yenilikler kişisel Google hesaplarına da açık.",
+   "image": null
+  },
+  {
+   "id": "2b4d9dae2414",
+   "title": "Google, Gemini'ye alışveriş ekranında öneriler ekliyor",
+   "link": "https://yapaytu.com/google-gemini-android-alisveris-ekran-onerileri/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-25T11:15:00Z",
+   "summary": "Gemini, Android'deki alışveriş sayfalarında fiyat karşılaştırma ve garanti kontrolü önerileri gösteriyor. Analiz, ekranda görünen içerikle sınırlı kalıyor.",
+   "image": null
   },
   {
    "id": "4aa684064f75",
@@ -1260,6 +1469,28 @@
    "published": "2026-11-25T08:45:00Z",
    "summary": "Yapay zeka şirketi Anthropic, Claude üzerinden oluşturulan araçları masaüstü uygulamalarına dönüştürmeyi sağlayan yeni özelliğini duyurdu. Install as app adı verilen özellik sayesinde kullanıcılar, Cl...",
    "image": "https://cdn.webrazzi.com/uploads/2026/11/claude-install-as-app-511_240x135.png"
+  },
+  {
+   "id": "9347e2283936",
+   "title": "Tidal, yapay zekâ üretimi müzikleri 9 Aralık'ta kaldırmaya başlıyor",
+   "link": "https://yapaytu.com/tidal-yapay-zeka-muzik-kaldirma-karari/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-25T06:15:00Z",
+   "summary": "Tidal, tamamen yapay zekâyla üretilen parçaları 9 Aralık'tan itibaren kaldıracak. Karar, müziğini platforma gönderen üreticileri doğrudan ilgilendiriyor.",
+   "image": null
+  },
+  {
+   "id": "139f1800d37c",
+   "title": "PrismML, Bonsai 2.5 modelini yerel kodlama için yayımladı",
+   "link": "https://yapaytu.com/prismml-bonsai-2-5-yerel-kodlama-modeli/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-25T06:15:00Z",
+   "summary": "PrismML, Bonsai 2.5 ağırlıklarını Apache 2.0 lisansıyla açtı. Model, cihaz üzerinde kodlama ve araç kullanımı için geliştirildi; Apple paketi yaklaşık 8,9 GB.",
+   "image": null
   },
   {
    "id": "05f887d0221c",
