@@ -238,12 +238,18 @@ def _keyword(text: str, x: float, y_mid: float, avail: float, max_size: float, p
             f'stroke="{p["bg"]}" stroke-width="{_n(size * 0.12)}" stroke-linejoin="round" paint-order="stroke">{escape(text)}</text>')
 
 
-def cover_svg(item: dict, variant: str = "wide") -> str:
+def category(item: dict) -> str:
+    """Haberin konu etiketi (ör. EĞİTİM, SAĞLIK, ŞİRKETLER, GÜNDEM)."""
+    return topic(item)[1]
+
+
+def cover_svg(item: dict, variant: str = "wide", word: str | None = None, label: str | None = None) -> str:
     seed = int(hashlib.sha1(item["id"].encode()).hexdigest(), 16)
     r = random.Random(seed)
     p = PALETTES[seed % len(PALETTES)]
     template = TEMPLATES[(seed // 7) % len(TEMPLATES)]
-    word, label = topic(item)
+    auto_word, auto_label = topic(item)
+    word, label = word or auto_word, label or auto_label
     head = '<svg class="cover" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" '
 
     if variant == "mini":

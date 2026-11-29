@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import shutil
 from collections import Counter
@@ -16,13 +17,20 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from covers import cover_svg
+from covers import category, cover_svg
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "news.json"
 FEEDS_FILE = ROOT / "feeds.json"
 SITE_SRC = ROOT / "site"
 OUT = ROOT / "_site"
+OG_DIR = ROOT / "_og"  # render_og.py'nin ürettiği önizleme resimleri
+SITE_URL = (os.environ.get("SITE_URL") or "https://ozdmrysn.github.io/sinyal").rstrip("/")
+FONTS_LINK = (
+    '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800'
+    '&family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,400;6..72,500'
+    '&family=Unbounded:wght@600;800&display=swap">'
+)
 
 TR_TZ = timezone(timedelta(hours=3))  # Türkiye saati (UTC+3, yaz/kış saati yok)
 MONTHS = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
@@ -68,8 +76,23 @@ def safe_url(url: str | None) -> str | None:
     return url if url and url.startswith(("https://", "http://")) else None
 
 
+def tr_capitalize(text: str) -> str:
+    """Türkçe kurallarıyla: "YARATICILIK" -> "Yaratıcılık", "İŞ DÜNYASI" -> "İş dünyası"."""
+    low = text.replace("I", "ı").replace("İ", "i").lower()
+    return {"i": "İ", "ı": "I"}.get(low[:1], low[:1].upper()) + low[1:]
+
+
+def cat(item: dict) -> str:
+    return category(item)
+
+
 def filter_key(item: dict) -> str:
-    return slugify(item["via"]) if item.get("via") else item["source_id"]
+    return slugify(cat(item))
+
+
+def visible_items(items: list[dict]) -> list[dict]:
+    """Sitede yalnızca kendi cümlelerimizle yazılmış (ve yapay zekâyla ilgili) haberler gösterilir."""
+    return [i for i in items if (i.get("ai") or {}).get("text") and i["ai"].get("relevant", True)]
 
 
 def page_slug(item: dict) -> str:
@@ -86,7 +109,7 @@ def meta_html(item: dict, relative: bool = True) -> str:
     rel = " data-rel" if relative else ""
     shown = f"{t:%H:%M}" if relative else full_date(item["published"])
     return (
-        f'<div class="meta"><span class="src">{escape(item["source"])}</span>'
+        f'<div class="meta"><span class="src">{escape(cat(item))}</span>'
         f'<time datetime="{escape(item["published"])}" title="{full_date(item["published"])}"{rel}>{shown}</time></div>'
     )
 
@@ -112,7 +135,7 @@ def head_common(root: str) -> str:
     return f"""  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%235b3df5'/%3E%3Cstop offset='.55' stop-color='%231f6feb'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23f6f3ec'/%3E%3Ccircle cx='32' cy='32' r='6' fill='url(%23g)'/%3E%3Cpath d='M21 21a15.5 15.5 0 0 0 0 22M43 21a15.5 15.5 0 0 1 0 22M13 13a27 27 0 0 0 0 38M51 13a27 27 0 0 1 0 38' fill='none' stroke='url(%23g)' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Unbounded:wght@600;800&display=swap">
+  {FONTS_LINK}
   <link rel="stylesheet" href="{root}style.css?v={ASSET_VERSION}">
   <script>document.documentElement.className = "js";</script>"""
 
@@ -136,17 +159,21 @@ def topbar(root: str, now: datetime) -> str:
   </header>"""
 
 
-def footer(feeds: list[dict]) -> str:
-    links = []
-    for feed in feeds:
-        site = safe_url(feed.get("site")) or safe_url(feed["url"])
-        links.append(f'<a href="{escape(site)}" target="_blank" rel="noopener">{escape(feed["name"])}</a>')
-    return f"""  <footer class="foot wrap">
+def footer() -> str:
+    return """  <footer class="foot wrap">
     <div class="foot-word" aria-hidden="true">SİNYAL</div>
-    <p>Haberler aşağıdaki sitelerin herkese açık RSS akışlarından otomatik olarak alınır ve yapay zekâ yardımıyla kendi cümlelerimizle Türkçe yeniden yazılır; her haberin altında kaynağına bağlantı vardır. Kapak görselleri yapay zekâ kullanılmadan, kodla otomatik çizilir.</p>
-    <p class="sources">{" · ".join(links)}</p>
-    <p class="fine">Kısayol: aramak için <kbd>/</kbd> tuşuna bas.</p>
+    <p>Sinyal, Türkiye'de yayımlanan yapay zekâ haberlerini her saat derler ve yapay zekâ yardımıyla sade, anlaşılır Türkçe metinler olarak yeniden yazar. Her haberin altında bilginin kaynağı belirtilir. Kapak görselleri yapay zekâ kullanılmadan, kodla otomatik çizilir.</p>
+    <p class="fine">Yapay zekâ ile yazılan metinlerde hata olabilir; önemli bilgileri kaynağından kontrol edin. Kısayol: aramak için <kbd>/</kbd> tuşuna bas.</p>
   </footer>"""
+
+
+def og_meta(path: str, available: bool) -> str:
+    if not available:
+        return '  <meta name="twitter:card" content="summary">'
+    url = f"{SITE_URL}/{path}"
+    return (f'  <meta property="og:image" content="{url}">\n'
+            '  <meta property="og:image:width" content="1200">\n  <meta property="og:image:height" content="675">\n'
+            f'  <meta name="twitter:card" content="summary_large_image">\n  <meta name="twitter:image" content="{url}">')
 
 
 # ---------------------------------------------------------------- ana sayfa
@@ -175,7 +202,7 @@ def render_featured(items: list[dict]) -> str:
     cards = []
     for item in items:
         cards.append(
-            f'<a class="feat" href="{page_url(item, "")}" style="--h:{hue(item["source"])}">'
+            f'<a class="feat" href="{page_url(item, "")}" style="--h:{hue(cat(item))}">'
             f'<div class="feat-cover">{cover_svg(item, "wide")}</div>'
             f'<div class="feat-body">{meta_html(item)}<h3>{escape(item["title"])}</h3></div></a>'
         )
@@ -191,7 +218,7 @@ def render_featured(items: list[dict]) -> str:
 def render_item(item: dict) -> str:
     parts = [
         f'<article class="item" data-id="{item["id"]}" data-src="{escape(filter_key(item))}" '
-        f'style="--h:{hue(item["source"])}"><div class="card"><div class="item-body">',
+        f'style="--h:{hue(cat(item))}"><div class="card"><div class="item-body">',
         meta_html(item),
         f'<h3><a href="{page_url(item, "")}">{escape(item["title"])}</a></h3>',
     ]
@@ -221,14 +248,12 @@ def render_days(items: list[dict]) -> str:
     return "\n".join(out)
 
 
-def render_source_options(items: list[dict], feeds: list[dict]) -> str:
-    counts = Counter(filter_key(i) for i in items)
-    out = []
-    for feed in feeds:
-        key = slugify(feed["name"])
-        if counts.get(key):
-            out.append(f'          <option value="{escape(key)}">{escape(feed["name"])} ({counts[key]})</option>')
-    return "\n".join(out)
+def render_topic_options(items: list[dict]) -> str:
+    counts = Counter(cat(i) for i in items)
+    return "\n".join(
+        f'          <option value="{escape(slugify(label))}">{escape(tr_capitalize(label))} ({n})</option>'
+        for label, n in counts.most_common()
+    )
 
 
 # ---------------------------------------------------------------- haber sayfaları
@@ -267,7 +292,7 @@ def render_related(related: list[dict], root: str) -> str:
     cards = []
     for item in related:
         cards.append(
-            f'<a class="rcard" href="{page_url(item, root)}" style="--h:{hue(item["source"])}">'
+            f'<a class="rcard" href="{page_url(item, root)}" style="--h:{hue(cat(item))}">'
             f'<div class="rcard-img">{cover_svg(item, "wide")}</div>'
             f'<div class="rcard-body">{meta_html(item, relative=False)}<h3>{escape(item["title"])}</h3></div></a>'
         )
@@ -303,10 +328,7 @@ def render_article(item: dict, newer, older, related, feeds, now, template: str)
         paras = ["Bu haber için yayıncı bir özet paylaşmamış. Haberin tamamını aşağıdaki kaynak bağlantısından okuyabilirsin."]
     text = "\n".join(f"      <p>{escape(p)}</p>" for p in paras)
     figure = f'    <figure class="art-fig">{cover_svg(item, "wide")}</figure>'
-    og_image = (
-        f'  <meta property="og:image" content="{escape(image)}">\n  <meta name="twitter:card" content="summary_large_image">'
-        if image else '  <meta name="twitter:card" content="summary">'
-    )
+    og_image = og_meta(f"haber/{page_slug(item)}/kapak.png", (OG_DIR / f"{item['id']}.png").exists())
     host = urlsplit(link).netloc.removeprefix("www.")
     description = card_summary(item) or item["title"]
     info = ai(item)
@@ -320,22 +342,18 @@ def render_article(item: dict, newer, older, related, feeds, now, template: str)
             f"<div><dt>{escape(g['term'])}</dt><dd>{escape(g['explain'])}</dd></div>" for g in info["glossary"]
         )
         glossary = f'    <aside class="art-gloss" aria-label="Sözlük"><h2>Sözlük</h2><dl>{rows}</dl></aside>'
-    if info.get("text"):
-        note = (f"Bu metin, {escape(item['source'])} kaynağındaki haberden yararlanılarak yapay zekâ ile Türkçe olarak "
-                "yeniden yazılmıştır. Kapak görseli Sinyal tarafından otomatik oluşturulmuştur.")
-    else:
-        note = (f"Özet {escape(item['source'])} kaynaklıdır; tüm hakları yayıncıya aittir. "
-                "Kapak görseli Sinyal tarafından otomatik oluşturulmuştur.")
+    note = ("Bu haber, kaynaktaki bilgilere dayanarak yapay zekâ yardımıyla Türkçe olarak yazılmıştır; "
+            "hata olabilir, önemli bilgileri kaynağından kontrol edin. Kapak görseli Sinyal tarafından otomatik çizilmiştir.")
     replacements = {
         "{{HEAD_COMMON}}": head_common(root),
         "{{TOPBAR}}": topbar(root, now),
-        "{{FOOTER}}": footer(feeds),
+        "{{FOOTER}}": footer(),
         "{{ROOT}}": root,
         "{{ASSET_VERSION}}": ASSET_VERSION,
         "{{TITLE}}": escape(item["title"]),
         "{{DESCRIPTION}}": escape(description),
         "{{OG_IMAGE}}": og_image,
-        "{{HUE}}": str(hue(item["source"])),
+        "{{HUE}}": str(hue(cat(item))),
         "{{META}}": meta_html(item, relative=False).removeprefix('<div class="meta">').removesuffix("</div>"),
         "{{FIGURE}}": figure,
         "{{DROPCAP}}": " dropcap" if sum(len(p) for p in paras) > 220 else "",
@@ -382,7 +400,7 @@ def main() -> None:
     global ASSET_VERSION
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     feeds = json.loads(FEEDS_FILE.read_text(encoding="utf-8"))
-    items = [i for i in data.get("items", []) if ai(i).get("relevant", True)]
+    items = visible_items(data.get("items", []))
     now = datetime.now(TR_TZ)
 
     if OUT.exists():
@@ -392,6 +410,8 @@ def main() -> None:
         shutil.copy2(SITE_SRC / name, OUT / name)
     shutil.copy2(DATA_FILE, OUT / "news.json")
     (OUT / "404.html").write_text(NOT_FOUND, encoding="utf-8")
+    if (OG_DIR / "sinyal.png").exists():
+        shutil.copy2(OG_DIR / "sinyal.png", OUT / "kapak.png")
 
     assets = (SITE_SRC / "style.css").read_bytes() + (SITE_SRC / "app.js").read_bytes()
     ASSET_VERSION = hashlib.sha1(assets).hexdigest()[:8]
@@ -401,15 +421,16 @@ def main() -> None:
     replacements = {
         "{{HEAD_COMMON}}": head_common(""),
         "{{TOPBAR}}": topbar("", now),
-        "{{FOOTER}}": footer(feeds),
+        "{{FOOTER}}": footer(),
         "{{ROOT}}": "",
         "{{ASSET_VERSION}}": ASSET_VERSION,
         "{{COUNT}}": str(len(items)),
         "{{DAY_COUNT}}": str(day_count),
-        "{{SOURCE_COUNT}}": str(len({i["source"] for i in items})),
+        "{{WEEK_COUNT}}": str(sum(1 for i in items if parse_iso(i["published"]) >= now - timedelta(days=7))),
+        "{{OG_IMAGE}}": og_meta("kapak.png", (OG_DIR / "sinyal.png").exists()),
         "{{LATEST_ISO}}": items[0]["published"] if items else "",
         "{{FEATURED}}": render_featured(pick_featured(items, now)),
-        "{{SOURCE_OPTIONS}}": render_source_options(items, feeds),
+        "{{TOPIC_OPTIONS}}": render_topic_options(items),
         "{{DAYS}}": render_days(items),
     }
     page = (SITE_SRC / "index.html").read_text(encoding="utf-8")
@@ -427,6 +448,9 @@ def main() -> None:
         target = OUT / "haber" / page_slug(item) / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(html_page, encoding="utf-8")
+        png = OG_DIR / f"{item['id']}.png"
+        if png.exists():
+            shutil.copy2(png, target.parent / "kapak.png")
 
     print(f"_site oluşturuldu: ana sayfa + {len(items)} haber sayfası")
 

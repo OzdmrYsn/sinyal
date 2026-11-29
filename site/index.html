@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sinyal · Yapay Zekâ Haberleri</title>
-  <meta name="description" content="Sinyal: Türkiye'nin yapay zekâ gündemi tek sayfada. Her saat otomatik güncellenir.">
+  <meta name="description" content="Sinyal: yapay zekâ gündemi, sade ve anlaşılır Türkçe haberlerle. Her saat otomatik güncellenir.">
   <meta property="og:title" content="Sinyal · Yapay Zekâ Haberleri">
-  <meta property="og:description" content="Yapay zekâ gündemi. Gürültüsüz. Türk basınından yapay zekâ haberleri, her saat otomatik güncellenir.">
+  <meta property="og:description" content="Yapay zekâ gündemi. Gürültüsüz. Sade ve anlaşılır Türkçe haberler, her saat otomatik güncellenir.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#f6f3ec">
+{{OG_IMAGE}}
 {{HEAD_COMMON}}
 </head>
 <body>
@@ -17,20 +18,20 @@
 {{TOPBAR}}
 
   <section class="hero wrap">
-    <p class="eyebrow">// yapay zekâ gündemi · türk basınından</p>
+    <p class="eyebrow">// yapay zekâ gündemi · türkçe</p>
     <h1>
       <span class="h1-line">Yapay zekâ gündemi.</span>
       <span class="h1-line grad" data-scramble>Gürültüsüz.</span>
     </h1>
-    <p class="lede">Türkiye'nin önde gelen haber ve teknoloji sitelerinden yapay zekâ haberleri, her saat otomatik olarak tek bir akışta. Bir habere dokun, Sinyal'de oku.</p>
+    <p class="lede">Yapay zekâ dünyasında olup bitenler, sade ve anlaşılır Türkçe haberlerle. Her saat otomatik güncellenir; bir habere dokun, Sinyal'de oku.</p>
     <dl class="stats">
       <div class="stat">
         <dt>Son 24 saat</dt>
         <dd><span class="stat-num" data-stat="day">{{DAY_COUNT}}</span><span class="stat-unit">haber</span></dd>
       </div>
       <div class="stat">
-        <dt>Kaynak</dt>
-        <dd><span class="stat-num" data-count="{{SOURCE_COUNT}}">{{SOURCE_COUNT}}</span><span class="stat-unit">yayıncı</span></dd>
+        <dt>Bu hafta</dt>
+        <dd><span class="stat-num" data-count="{{WEEK_COUNT}}">{{WEEK_COUNT}}</span><span class="stat-unit">haber</span></dd>
       </div>
       <div class="stat">
         <dt>Son haber</dt>
@@ -50,10 +51,10 @@
         <kbd aria-hidden="true">/</kbd>
       </label>
       <label class="select">
-        <span class="sr-only">Kaynak</span>
+        <span class="sr-only">Konu</span>
         <select id="source">
-          <option value="">Tüm kaynaklar</option>
-{{SOURCE_OPTIONS}}
+          <option value="">Tüm konular</option>
+{{TOPIC_OPTIONS}}
         </select>
       </label>
     </div>

@@ -11,7 +11,7 @@ Sunucu gerekmez: GitHub Actions haberleri çeker, GitHub Pages siteyi ücretsiz 
 2. `scripts/fetch_news.py`, `feeds.json` içindeki RSS kaynaklarını okur. Genel teknoloji/haber sitelerinden yalnızca yapay zekâ ile ilgili haberleri alır, tekrar eden haberleri ayıklar ve `data/news.json` dosyasına kaydeder (son 21 gün, en fazla 500 haber). `feeds.json`'dan çıkarılan bir kaynağın eski haberleri de bir sonraki çalışmada silinir.
 3. `scripts/build_site.py`, `site/` klasöründeki şablonlardan ana sayfayı ve **her haber için ayrı bir sayfa** üretir, GitHub Pages'e yükler.
 
-Ana sayfada son 48 saatin öne çıkan haberleri, arama ve kaynak filtresi vardır. Bir habere tıklayınca Sinyal'deki haber sayfası açılır (`.../haber/<başlık>-<kimlik>/`): büyük görsel, başlık, yayıncının RSS akışında paylaştığı özet, en altta kaynak bağlantısı, önceki/sonraki haber ve “İlgili haberler”.
+Ana sayfada son 48 saatin öne çıkan haberleri, arama ve **konu filtresi** (Eğitim, Sağlık, Hukuk…) vardır. Sitede yalnızca Gemini ile kendi cümlelerimizle yazılmış haberler gösterilir; yayıncı adları kartlarda yer almaz. Bir habere tıklayınca Sinyal'deki haber sayfası açılır (`.../haber/<başlık>-<kimlik>/`): kapak, başlık, Türkçe metin, “Öne çıkanlar”, “Sözlük”, en altta küçük bir kaynak satırı, önceki/sonraki haber ve “İlgili haberler”.
 
 > Gemini anahtarı tanımlıysa haber sayfasında yapay zekânın kendi cümleleriyle yazdığı Türkçe metin, değilse (ya da o haber henüz işlenmediyse) yayıncının RSS'te paylaştığı **özet** gösterilir. Kaynak sitelerin haber metni telif nedeniyle hiçbir zaman olduğu gibi yayınlanmaz.
 
@@ -37,11 +37,17 @@ ses çubukları, çapraz bantlar, Bauhaus şekilleri, sinir ağı) + haberin kon
 (OpenAI, NVIDIA, ROBOT, EĞİTİM…) ve kategori etiketi. Kapak haberin kimliğinden türetildiği için her haber kendine
 özgü ve hep aynı kapağı alır. Renkler `PALETTES`, konu kelimeleri `ENTITIES` ve `TOPICS` listelerinden değiştirilebilir.
 
+### Bağlantı önizlemeleri
+
+`scripts/render_og.py`, kapakların PNG hâlini sunucudaki Google Chrome ile çizer (Playwright). Böylece WhatsApp,
+Telegram, X gibi uygulamalarda paylaşılan Sinyal bağlantıları kendi kapağımızla görünür. Ana sayfa için de ayrı bir
+“Sinyal” kapağı üretilir. Chrome bulunamazsa adım atlanır, site önizleme resmi olmadan yayınlanır.
+
 ## Öğrencilerle paylaşma
 
 - Ana sayfa: `https://ozdmrysn.github.io/sinyal/`
 - Belirli bir konu: `.../?ara=eğitim`
-- Tek kaynak: `.../?kaynak=webrazzi`
+- Tek konu: `.../?konu=egitim` (ya da `saglik`, `hukuk`, `guvenlik`…)
 - Tek bir haber: haber sayfasındaki **“Bağlantıyı kopyala”** (telefonda **“Paylaş”**) düğmesi.
 
 ## Sık yapılan değişiklikler

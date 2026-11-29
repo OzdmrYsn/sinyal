@@ -50,11 +50,11 @@
     saveToUrl();
   }
 
-  // Filtreler adreste tutulur: ?kaynak=webrazzi&ara=chatgpt
+  // Filtreler adreste tutulur: ?konu=egitim&ara=chatgpt
   function saveToUrl() {
     if (!history.replaceState) return;
     var p = new URLSearchParams();
-    if (source.value) p.set("kaynak", source.value);
+    if (source.value) p.set("konu", source.value);
     if (q.value.trim()) p.set("ara", q.value.trim());
     var s = p.toString();
     history.replaceState(null, "", location.pathname + (s ? "?" + s : "") + location.hash);
@@ -62,7 +62,7 @@
 
   function loadFromUrl() {
     var p = new URLSearchParams(location.search);
-    var k = p.get("kaynak");
+    var k = p.get("konu");
     if (k && $$("#source option").some(function (o) { return o.value === k; })) source.value = k;
     if (p.get("ara")) q.value = p.get("ara");
   }

@@ -56,10 +56,20 @@ jobs:
             git push
           fi
 
-      - name: Siteyi oluştur
-        run: python scripts/build_site.py
+      - id: pages
+        uses: actions/configure-pages@v5
 
-      - uses: actions/configure-pages@v5
+      # Kapakların PNG hâli (WhatsApp/Telegram/X bağlantı önizlemeleri için).
+      # Sunucudaki Google Chrome ile çizilir; başarısız olursa site önizleme resmi olmadan yayınlanır.
+      - name: Önizleme resimlerini üret
+        run: python scripts/render_og.py
+        timeout-minutes: 10
+        continue-on-error: true
+
+      - name: Siteyi oluştur
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python scripts/build_site.py
 
       - uses: actions/upload-pages-artifact@v4
         with:

@@ -2,3 +2,4 @@ feedparser==6.0.11
 certifi
 google-genai==3.6.1
 trafilatura==2.4.0
+playwright==1.65.2
