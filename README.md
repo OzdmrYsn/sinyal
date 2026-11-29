@@ -27,7 +27,7 @@ sitede gösterilmez.
   Name: `GEMINI_API_KEY`. Anahtarı sohbete, koda ya da bir dosyaya yazmayın.
 - **Model:** varsayılan olarak anahtarın erişebildiği en yeni *Flash-Lite* modeli seçilir (ücretsiz katmanda günlük
   kotası en yüksek aile). Değiştirmek için Settings → Secrets and variables → Actions → **Variables** sekmesine `GEMINI_MODEL` ekleyin.
-- Her çalışmada en fazla 20 haber işlenir; kota dolarsa kalanlar bir sonraki saate kalır.
+- Her çalışmada en fazla 30 haber işlenir; kota dolarsa kalanlar bir sonraki saate kalır. Sayfası GitHub sunucularına kapalı olan siteler (ör. ShiftDelete) yayıncı özetiyle gösterilir.
 
 ## Öğrencilerle paylaşma
 

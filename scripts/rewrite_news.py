@@ -30,12 +30,13 @@ from pydantic import BaseModel
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch_news import DATA_FILE, SSL_CONTEXT, USER_AGENT  # noqa: E402
 
-MAX_PER_RUN = int(os.environ.get("GEMINI_MAX_PER_RUN", "20"))  # her saatlik çalışmada en fazla
+MAX_PER_RUN = int(os.environ.get("GEMINI_MAX_PER_RUN", "30"))  # her saatlik çalışmada en fazla
 MIN_INTERVAL = 4.5        # iki istek arası saniye (ücretsiz katman: dakikada ~15 istek)
 MIN_SOURCE_CHARS = 500    # bundan kısa kaynak metinden yazdırma (uydurmasın diye)
 MAX_SOURCE_CHARS = 12000  # çok uzun metinleri kırp
 MAX_TRIES = 3             # başarısız olan haber en fazla bu kadar denenir
 FALLBACK_MODEL = "gemini-3.5-flash-lite"
+PROMPT_VERSION = 2  # talimat değişince "ilgisiz" bulunan haberler yeniden değerlendirilir
 
 SYSTEM = """Sen lise ve üniversite öğrencilerine yönelik "Sinyal" adlı bir yapay zekâ haber sitesinin editörüsün.
 Sana bir haberin başlığı ve kaynak metni verilecek. Haberi, okuyucu kaynağa gitmeden anlayabilsin diye
@@ -48,15 +49,19 @@ Kurallar:
 - Kaynak sitenin, muhabirin ya da editörün adını yazma. Reklam, abonelik, bülten, "devamını oku",
   "ilgili haberler" gibi sayfa öğelerini ve sitenin kendi "yapay zekâ özeti" kutularını yok say.
 - Tarafsız, sade ve akıcı bir dil kullan. Teknik terimleri ilk geçtikleri yerde kısaca açıkla.
+  Türkçede yaygın olan kullanımı tercih et (ör. "sosyal medya").
 
 Alanlar:
-- "metin": 3-5 paragraf, toplam 180-320 kelime. Her paragraf ayrı bir dize olsun.
+- "metin": 3-5 paragraf, toplam 180-320 kelime; kaynak metin kısaysa daha kısa yaz, dolgu ekleme.
+  Her paragraf ayrı bir dize olsun.
 - "ozet": haberin tek cümlelik özeti, en fazla 30 kelime.
 - "one_cikanlar": haberden 3 kısa madde, her biri en fazla 15 kelime.
 - "sozluk": metinde geçen en fazla 3 teknik terim ve bir lise öğrencisinin anlayacağı tek cümlelik açıklaması.
   Gerek yoksa boş liste.
-- "yapay_zeka_ile_ilgili": haber gerçekten yapay zekâ (araçları, modelleri, şirketleri, araştırmaları ya da
-  etkileri) hakkındaysa true; yapay zekâ yalnızca geçerken anılıyorsa false.
+- "yapay_zeka_ile_ilgili": haber yapay zekâ araçları, modelleri, araştırmaları, etkileri ya da yapay zekâ
+  şirketleri (OpenAI, Anthropic, Google DeepMind, Nvidia, Mistral vb.) hakkındaysa true. Bu şirketlerin dava,
+  yatırım, yönetim ve iş haberleri de ilgilidir. Yalnızca yapay zekâ geçerken anılan, konusu başka olan
+  haberlerde (ör. sıradan bir ürün kampanyası) false.
 Kaynak metin bir rehber ya da deneme yazısıysa da aynı kurallarla kısa ve bilgilendirici bir metin yaz."""
 
 
@@ -157,7 +162,8 @@ def copied_sequences(new_text: str, source: str, n: int = 10) -> int:
 def validate(result: Haber, source: str) -> str | None:
     paragraphs = [p.strip() for p in result.metin if p.strip()]
     body = " ".join(paragraphs)
-    if result.yapay_zeka_ile_ilgili and len(words(body)) < 90:
+    min_words = max(45, min(90, int(len(words(source)) * 0.35)))  # kısa kaynakta daha kısa metin olabilir
+    if result.yapay_zeka_ile_ilgili and len(words(body)) < min_words:
         return "metin çok kısa"
     if copied_sequences(body, source) > 2:
         return "kaynaktan birebir kopyalanmış cümleler var"
@@ -183,7 +189,14 @@ def main() -> int:
         return 0
 
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
-    todo = [i for i in data["items"] if "ai" not in i and i.get("ai_tries", 0) < MAX_TRIES][:MAX_PER_RUN]
+    def needs_work(i: dict) -> bool:
+        if i.get("ai_tries", 0) >= MAX_TRIES:
+            return False
+        if "ai" not in i:
+            return True
+        return not i["ai"].get("relevant", True) and i["ai"].get("v", 1) < PROMPT_VERSION
+
+    todo = [i for i in data["items"] if needs_work(i)][:MAX_PER_RUN]
     if not todo:
         print("Yeniden yazılacak yeni haber yok.")
         return 0
@@ -247,6 +260,7 @@ def main() -> int:
             "points": [p.strip() for p in result.one_cikanlar if p.strip()][:3],
             "glossary": [{"term": t.terim.strip(), "explain": t.aciklama.strip()} for t in result.sozluk][:3],
             "model": model,
+            "v": PROMPT_VERSION,
             "at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         }
         item.pop("ai_tries", None)
