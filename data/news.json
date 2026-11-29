@@ -1,6 +1,64 @@
 {
  "items": [
   {
+   "id": "0eb8fa70473e",
+   "title": "OpenAI Codex ile NASA verisinde gezegen adayı",
+   "link": "https://www.techinside.com/openai-codex-nasa-verisi-gezegen-adayi",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-11-29T10:28:52Z",
+   "summary": "OpenAI Codex ve GPT-6.2 Astra kullanan iki amatör astronom, herkese açık NASA verilerinde yeni gezegen adayları buldu. İki sinyal bağımsız olarak doğrulandı, gezegen kanıtı henüz yok.",
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/d96a541ed284c184ccd9fd46875fdca91fe92d87.webp"
+  },
+  {
+   "id": "8de7c2b6dcd4",
+   "title": "OpenAI, Apple’a ticari sır hırsızlığı ve tedarikçileri tehdit etme suçlamalarıyla karşı dava açtı",
+   "link": "https://www.log.com.tr/openai-applea-ticari-sir-hirsizligi-ve-tedarikcileri-tehdit-etme-suclamalariyla-karsi-dava-acti/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-11-29T09:59:01Z",
+   "summary": "ChatGPT’nin geliştiricisi OpenAI, Apple’ı ticari sırlarını çalmak ve ilk ürünü için donanım tedarikçilerine erişimini engellemekle suçlayarak karşı dava açtı. Şu anda birden fazla donanım ürünü üzerinde çalışan OpenAI’a göre Apple, haksız rekabet için her yolu deniyor. OpenAI…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/03/openai-sora-2yi-yakinda-chatgptye-de-entegre-edebilir-660x371.jpg",
+   "excerpt": "ChatGPT’nin geliştiricisi OpenAI, Apple’ı ticari sırlarını çalmak ve ilk ürünü için donanım tedarikçilerine erişimini engellemekle suçlayarak karşı dava açtı. Şu anda birden fazla donanım ürünü üzerinde çalışan OpenAI’a göre Apple, haksız rekabet için her yolu deniyor. OpenAI, Apple’a geri dönen bir çalışanın çok sayıda ticari sırrı beraberinde götürdüğünü ve bunu Apple’ın talebi üzerine yaptığını öne sürüyor. Peki bu olayın arkasında tam olarak ne yer alıyor? Apple, 11 Temmuz’da OpenAI’a ticari sır hırsızlığı iddiasıyla dava açtı."
+  },
+  {
+   "id": "0ae8a4303cfa",
+   "title": "Gigabyte’ın sorunlar nedeniyle Control Center yazılımını geliştiren ekibin tamamını kovduğu iddia ediliyor",
+   "link": "https://www.log.com.tr/gigabytein-sorunlar-nedeniyle-control-center-yazilimini-gelistiren-ekibin-tamamini-kovdugu-iddia-ediliyor/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-11-29T09:31:08Z",
+   "summary": "Gigabyte Control Center (GCC) yazılımı bugün yine bir sıkıntıyla gündemde yer alıyor. Yapay zekadan yardım alınarak yapılan detaylı bir araştırma, GCC’nin Gigabyte’ın dahili ekrana ve RGB aydınlatmaya sahip bir GeForce ekran kartının kullanıldığı PC’de can sıkıcı mikro…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/2026-11-29_12-25-44_zpOZH-660x371.jpg",
+   "excerpt": "Gigabyte Control Center (GCC) yazılımı bugün yine bir sıkıntıyla gündemde yer alıyor. Yapay zekadan yardım alınarak yapılan detaylı bir araştırma, GCC’nin Gigabyte’ın dahili ekrana ve RGB aydınlatmaya sahip bir GeForce ekran kartının kullanıldığı PC’de can sıkıcı mikro takılmalara yol açtığını ortaya koydu. Başta Ryzen 9800X3D işlemciden kaynaklandığı düşünülen takılmaların, daha sonra ekran kartındaki RGB animasyonuyla aynı anda yaşandığı fark edildi ve bu durum incelemeler sonrasında doğrudan GCC’ye bağlandı. PC performansını olumsuz etkileyen bu ve benzeri sorunlar nedeniyle Gigabyte’ın Control Center yazılımını geliştiren ekibin tamamını kovduğu iddia ediliyor."
+  },
+  {
+   "id": "b0352a908583",
+   "title": "BİM marketler LG akıllı televizyon ve soundbar satacak",
+   "link": "https://www.donanimhaber.com/6-aralik-bim-aktuel-katalogunda-neler-var--213528",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-11-29T09:30:00Z",
+   "summary": "6 Aralık BİM Aktüel teknoloji ürünleri arasında LG markasına ait 65 inçlik QNED MiniLED AI akıllı televizyon ve A20S soundbar modelleri yer alıyor.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213528/1200x6756-aralik-bim-aktuel-katalogunda-neler-var.jpg"
+  },
+  {
+   "id": "86cad305e122",
+   "title": "Google'ın yapay zeka politikasına okullardan rest: Yapay zeka özetleri engellendi",
+   "link": "https://www.milliyet.com.tr/teknoloji/googlein-yapay-zeka-politikasina-okullardan-rest-googlein-yapay-zeka-ozetleri-engellendi-7710289",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-11-29T09:29:37Z",
+   "summary": "HABER MERKEZİ - Yapay zekanın kullanım oranı her sektörde tartışma konusu olmaya devam ederken, asıl tartışmalar ise eğitim kurumları ve firmalar arasında yaşanıyor. Yaklaşık 500 bin öğrencinin eğitim gördüğü Los Angeles Birleşik Okul Bölgesi, Google aramalarında kullanıcıların…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aec383a0e691fff90b20792.jpg",
+   "excerpt": "HABER MERKEZİ - Yapay zekanın kullanım oranı her sektörde tartışma konusu olmaya devam ederken, asıl tartışmalar ise eğitim kurumları ve firmalar arasında yaşanıyor. Yaklaşık 500 bin öğrencinin eğitim gördüğü Los Angeles Birleşik Okul Bölgesi, Google aramalarında kullanıcıların karşısına çıkan yapay zeka destekli AI Overview (Yapay zeka özetleri) özelliğini geçici olarak engellemeyi başardı.\n\nGoogle'ın desteği olmadan gerçekleştirilen bu işlemde üçüncü taraf bir yazılımdan yararlanıldı. Kullanılan sistemin teknik detayları ve hangi şirket tarafından geliştirildiği ise açıklanmadı."
+  },
+  {
    "id": "9903a64199f7",
    "title": "OpenAI'dan Apple'a karşı dava: Ticari sırları çalmakla suçlanıyor",
    "link": "https://www.milliyet.com.tr/teknoloji/openaidan-applea-karsi-dava-ticari-sirlari-calmakla-suclaniyor-7710288",
