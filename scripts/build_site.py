@@ -89,9 +89,19 @@ def meta_html(item: dict, relative: bool = True) -> str:
     )
 
 
+def ai(item: dict) -> dict:
+    return item.get("ai") or {}
+
+
 def paragraphs(item: dict) -> list[str]:
+    if ai(item).get("text"):
+        return ai(item)["text"]
     text = item.get("excerpt") or item.get("summary") or ""
     return [p.strip() for p in text.split("\n\n") if p.strip()]
+
+
+def card_summary(item: dict) -> str:
+    return ai(item).get("summary") or item.get("summary") or ""
 
 
 # ---------------------------------------------------------------- ortak parçalar
@@ -183,8 +193,8 @@ def render_item(item: dict) -> str:
         meta_html(item),
         f'<h3><a href="{page_url(item, "")}">{escape(item["title"])}</a></h3>',
     ]
-    if item.get("summary"):
-        parts.append(f'<p class="sum">{escape(item["summary"])}</p>')
+    if card_summary(item):
+        parts.append(f'<p class="sum">{escape(card_summary(item))}</p>')
     parts.append("</div>")
     if image:
         parts.append(
@@ -308,7 +318,23 @@ def render_article(item: dict, newer, older, related, feeds, now, template: str)
         if image else '  <meta name="twitter:card" content="summary">'
     )
     host = urlsplit(link).netloc.removeprefix("www.")
-    description = item.get("summary") or item["title"]
+    description = card_summary(item) or item["title"]
+    info = ai(item)
+    points = ""
+    if info.get("points"):
+        lis = "".join(f"<li>{escape(p)}</li>" for p in info["points"])
+        points = f'    <aside class="art-points" aria-label="Öne çıkanlar"><h2>Öne çıkanlar</h2><ul>{lis}</ul></aside>'
+    glossary = ""
+    if info.get("glossary"):
+        rows = "".join(
+            f"<div><dt>{escape(g['term'])}</dt><dd>{escape(g['explain'])}</dd></div>" for g in info["glossary"]
+        )
+        glossary = f'    <aside class="art-gloss" aria-label="Sözlük"><h2>Sözlük</h2><dl>{rows}</dl></aside>'
+    if info.get("text"):
+        note = (f"Bu metin, {escape(item['source'])} kaynağındaki haberden yararlanılarak yapay zekâ ile Türkçe olarak "
+                f"yeniden yazılmıştır. Görsel: {escape(item['source'])}.")
+    else:
+        note = f"Özet ve görsel {escape(item['source'])} kaynaklıdır; tüm hakları yayıncıya aittir."
     replacements = {
         "{{HEAD_COMMON}}": head_common(root),
         "{{TOPBAR}}": topbar(root, now),
@@ -323,6 +349,9 @@ def render_article(item: dict, newer, older, related, feeds, now, template: str)
         "{{FIGURE}}": figure,
         "{{DROPCAP}}": " dropcap" if sum(len(p) for p in paras) > 220 else "",
         "{{TEXT}}": text,
+        "{{POINTS}}": points,
+        "{{GLOSSARY}}": glossary,
+        "{{NOTE}}": note,
         "{{LINK}}": escape(link),
         "{{SOURCE}}": escape(item["source"]),
         "{{HOST}}": escape(host),
@@ -362,7 +391,7 @@ def main() -> None:
     global ASSET_VERSION
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     feeds = json.loads(FEEDS_FILE.read_text(encoding="utf-8"))
-    items = data.get("items", [])
+    items = [i for i in data.get("items", []) if ai(i).get("relevant", True)]
     now = datetime.now(TR_TZ)
 
     if OUT.exists():

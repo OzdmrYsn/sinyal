@@ -13,7 +13,21 @@ Sunucu gerekmez: GitHub Actions haberleri çeker, GitHub Pages siteyi ücretsiz 
 
 Ana sayfada son 48 saatin öne çıkan haberleri, arama ve kaynak filtresi vardır. Bir habere tıklayınca Sinyal'deki haber sayfası açılır (`.../haber/<başlık>-<kimlik>/`): büyük görsel, başlık, yayıncının RSS akışında paylaştığı özet, en altta kaynak bağlantısı, önceki/sonraki haber ve “İlgili haberler”.
 
-> Haber sayfasında yayıncının RSS'te paylaştığı **özet** gösterilir (en fazla ~700 karakter). Bazı akışlar haberin tamamını da gönderir; telif nedeniyle bu metin bilinçli olarak sitede yayınlanmaz.
+> Gemini anahtarı tanımlıysa haber sayfasında yapay zekânın kendi cümleleriyle yazdığı Türkçe metin, değilse (ya da o haber henüz işlenmediyse) yayıncının RSS'te paylaştığı **özet** gösterilir. Kaynak sitelerin haber metni telif nedeniyle hiçbir zaman olduğu gibi yayınlanmaz.
+
+## Yapay zekâ ile Türkçe metin (Gemini)
+
+`GEMINI_API_KEY` tanımlıysa `scripts/rewrite_news.py` her saat yeni haberleri işler: kaynak sayfadaki metni okur ve
+Google Gemini'ye haberi **kendi cümleleriyle** Türkçe yazdırır (3-5 paragraf), ayrıca “Öne çıkanlar” ve “Sözlük”
+üretir. Kaynak metin yalnızca girdi olarak kullanılır; sitede yayınlanmaz, depoya kaydedilmez. Kaynaktan birebir
+kopyalanmış cümleler içeren sonuçlar otomatik reddedilir. Yapay zekânın “yapay zekâyla ilgisiz” bulduğu haberler
+sitede gösterilmez.
+
+- **Anahtarı ekleme:** GitHub'da depo → Settings → Secrets and variables → Actions → New repository secret →
+  Name: `GEMINI_API_KEY`. Anahtarı sohbete, koda ya da bir dosyaya yazmayın.
+- **Model:** varsayılan olarak anahtarın erişebildiği en yeni *Flash-Lite* modeli seçilir (ücretsiz katmanda günlük
+  kotası en yüksek aile). Değiştirmek için Settings → Secrets and variables → Actions → **Variables** sekmesine `GEMINI_MODEL` ekleyin.
+- Her çalışmada en fazla 20 haber işlenir; kota dolarsa kalanlar bir sonraki saate kalır.
 
 ## Öğrencilerle paylaşma
 
