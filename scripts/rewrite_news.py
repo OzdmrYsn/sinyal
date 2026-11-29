@@ -128,8 +128,12 @@ def pick_model(client: genai.Client) -> str:
     return best or FALLBACK_MODEL
 
 
-def rewrite(client: genai.Client, model: str, item: dict, text: str) -> Haber:
-    prompt = f"Başlık: {item['title']}\n\nKaynak metin:\n{text}"
+RETRY_NOTE = ("\n\nÖNEMLİ: Önceki denemende kaynak metindeki bazı cümleleri neredeyse aynen kullandın. "
+              "Bu kez hiçbir cümleyi kaynaktaki sırayla ve kelimelerle kurma; bilgileri kendi cümle yapılarınla anlat.")
+
+
+def rewrite(client: genai.Client, model: str, item: dict, text: str, extra: str = "") -> Haber:
+    prompt = f"Başlık: {item['title']}\n\nKaynak metin:\n{text}{extra}"
     resp = client.models.generate_content(
         model=model,
         contents=prompt,
@@ -253,6 +257,21 @@ def main() -> int:
             continue
 
         problem = validate(result, text)
+        if problem and "kopyalanmış" in problem and calls < MAX_PER_RUN:
+            # Kopya çıktıysa aynı çalışmada bir kez daha, uyarıyla dene
+            time.sleep(max(0.0, MIN_INTERVAL - (time.time() - last_call)))
+            last_call = time.time()
+            calls += 1
+            try:
+                result = rewrite(client, model, item, text, extra=RETRY_NOTE)
+                problem = validate(result, text)
+            except errors.APIError as exc:
+                if exc.code == 429:
+                    fail(item, problem)
+                    print("  ! Gemini kotası doldu; kalan haberler bir sonraki çalışmada işlenecek.")
+                    break
+            except Exception:
+                pass
         if problem:
             fail(item, problem)
             continue
