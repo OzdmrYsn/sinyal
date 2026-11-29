@@ -79,6 +79,12 @@ kbd {
   background: var(--surface);
 }
 
+/* Sinyal kapakları (scripts/covers.py üretir) */
+.cover { display: block; width: 100%; height: 100%; }
+.cover .k { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; }
+.cover .l { font-family: var(--mono); font-weight: 700; letter-spacing: 0.14em; }
+.cover .b { font-family: var(--display); font-weight: 800; letter-spacing: 0.08em; }
+
 /* Kâğıt dokusu */
 .grain {
   position: fixed;
@@ -222,61 +228,42 @@ kbd {
 .bento[data-n="3"] { grid-template-columns: 1.55fr 1fr; }
 .feat {
   position: relative;
-  isolation: isolate;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
   min-width: 0;
   overflow: hidden;
   border-radius: 22px;
   text-decoration: none;
   color: #fff;
-  background:
-    radial-gradient(120% 90% at 0% 0%, hsl(var(--h) 80% 50% / 0.9), transparent 60%),
-    radial-gradient(100% 80% at 100% 100%, hsl(calc(var(--h) + 70) 80% 45% / 0.85), transparent 60%),
-    #1d1b26;
+  background: #16161b;
   box-shadow: var(--shadow-md);
   transition: transform 0.5s var(--ease), box-shadow 0.4s;
 }
 .feat:first-child { grid-row: span 2; }
-.feat img {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.9s var(--ease);
-}
-.feat::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(180deg, rgba(10, 10, 16, 0) 28%, rgba(10, 10, 16, 0.55) 55%, rgba(10, 10, 16, 0.9));
-}
+.feat-cover { flex: 1; min-height: 0; overflow: hidden; }
+.feat-cover .cover { transition: transform 0.9s var(--ease); }
 .feat:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(24, 22, 30, 0.06), 0 22px 44px rgba(24, 22, 30, 0.16); }
-.feat:hover img { transform: scale(1.05); }
+.feat:hover .feat-cover .cover { transform: scale(1.04); }
 .feat:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
-.feat-body { padding: 18px 20px 20px; }
+.feat-body { flex: none; padding: 14px 18px 16px; }
 .feat h3 {
-  margin: 8px 0 0;
-  font: 700 1.02rem/1.32 var(--sans);
+  margin: 6px 0 0;
+  font: 700 0.98rem/1.32 var(--sans);
   letter-spacing: -0.01em;
   text-wrap: balance;
   display: -webkit-box;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
 .feat:first-child h3 {
-  font-size: clamp(1.3rem, 2.4vw, 1.9rem);
-  line-height: 1.18;
+  font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+  line-height: 1.2;
   letter-spacing: -0.02em;
-  -webkit-line-clamp: 4;
+  -webkit-line-clamp: 3;
 }
-.feat:first-child .feat-body { padding: 26px 28px 28px; }
-.feat .meta { color: rgba(255, 255, 255, 0.82); }
+.feat:first-child .feat-body { padding: 20px 24px 22px; }
+.feat .meta { color: rgba(255, 255, 255, 0.7); }
 .feat .src { color: #fff; }
 
 /* ---------- Ortak meta satırı ---------- */
@@ -492,20 +479,14 @@ kbd {
 
 .thumb {
   flex: none;
-  width: 148px;
+  width: 96px;
   height: 96px;
   overflow: hidden;
-  border-radius: 12px;
+  border-radius: 14px;
   background: var(--bg-2);
 }
-.thumb img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.6s var(--ease);
-}
-.item:hover .thumb img { transform: scale(1.06); }
+.thumb .cover { transition: transform 0.6s var(--ease); }
+.item:hover .thumb .cover { transform: scale(1.06); }
 
 /* Kaydırınca beliren kartlar (yalnızca JS açıkken) */
 .js .item.reveal { opacity: 0; transform: translateY(14px); }
@@ -564,7 +545,6 @@ kbd {
     var(--bg-2);
   box-shadow: var(--shadow-md);
 }
-.art-fig img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .art-text { margin-top: 30px; }
 .art-text p {
   margin: 0 0 1.1em;
@@ -716,7 +696,7 @@ kbd {
     radial-gradient(100% 80% at 100% 100%, hsl(calc(var(--h) + 70) 80% 55% / 0.35), transparent 60%),
     var(--bg-2);
 }
-.rcard-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.rcard-img { overflow: hidden; }
 .rcard-body { padding: 14px 16px 16px; }
 .rcard h3 {
   margin: 6px 0 0;
@@ -783,8 +763,8 @@ kbd {
   .bento::-webkit-scrollbar { display: none; }
   .feat,
   .feat:first-child { grid-row: auto; grid-column: auto; scroll-snap-align: start; }
-  .feat:first-child h3 { font-size: 1.3rem; }
-  .feat:first-child .feat-body { padding: 18px 20px 20px; }
+  .feat:first-child h3 { font-size: 1.15rem; }
+  .feat:first-child .feat-body { padding: 14px 18px 16px; }
 
   .filters { position: relative; top: 0; margin-top: 36px; }
   .filters-inner { gap: 6px; padding: 6px; border-radius: 18px; }

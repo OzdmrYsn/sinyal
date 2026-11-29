@@ -16,6 +16,8 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from covers import cover_svg
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "news.json"
 FEEDS_FILE = ROOT / "feeds.json"
@@ -141,7 +143,7 @@ def footer(feeds: list[dict]) -> str:
         links.append(f'<a href="{escape(site)}" target="_blank" rel="noopener">{escape(feed["name"])}</a>')
     return f"""  <footer class="foot wrap">
     <div class="foot-word" aria-hidden="true">SİNYAL</div>
-    <p>Haberler aşağıdaki sitelerin herkese açık RSS akışlarından otomatik olarak alınır. Sinyal'de yayıncının paylaştığı özet ve görsel gösterilir; her haberin altında kaynağına bağlantı vardır. İçeriklerin hakları ilgili yayıncılara aittir.</p>
+    <p>Haberler aşağıdaki sitelerin herkese açık RSS akışlarından otomatik olarak alınır ve yapay zekâ yardımıyla kendi cümlelerimizle Türkçe yeniden yazılır; her haberin altında kaynağına bağlantı vardır. Kapak görselleri yapay zekâ kullanılmadan, kodla otomatik çizilir.</p>
     <p class="sources">{" · ".join(links)}</p>
     <p class="fine">Kısayol: aramak için <kbd>/</kbd> tuşuna bas.</p>
   </footer>"""
@@ -151,9 +153,12 @@ def footer(feeds: list[dict]) -> str:
 
 def pick_featured(items: list[dict], now: datetime) -> list[dict]:
     cutoff = now - timedelta(hours=FEATURED_HOURS)
+    recent = [i for i in items if parse_iso(i["published"]) >= cutoff]
+    # Sitede tam metni okunabilen (yapay zekâyla yazılmış) haberler önce gelir
+    recent.sort(key=lambda i: not ai(i).get("text"))
     picked, seen = [], set()
-    for item in items:
-        if not safe_url(item.get("image")) or parse_iso(item["published"]) < cutoff or item["source"] in seen:
+    for item in recent:
+        if item["source"] in seen:
             continue
         picked.append(item)
         seen.add(item["source"])
@@ -168,12 +173,10 @@ def render_featured(items: list[dict]) -> str:
     if not items:
         return ""
     cards = []
-    for i, item in enumerate(items):
-        loading = "eager" if i == 0 else "lazy"
+    for item in items:
         cards.append(
             f'<a class="feat" href="{page_url(item, "")}" style="--h:{hue(item["source"])}">'
-            f'<img src="{escape(item["image"])}" alt="" loading="{loading}" decoding="async" referrerpolicy="no-referrer" '
-            'onerror="this.remove()">'
+            f'<div class="feat-cover">{cover_svg(item, "wide")}</div>'
             f'<div class="feat-body">{meta_html(item)}<h3>{escape(item["title"])}</h3></div></a>'
         )
     return (
@@ -186,7 +189,6 @@ def render_featured(items: list[dict]) -> str:
 
 
 def render_item(item: dict) -> str:
-    image = safe_url(item.get("image"))
     parts = [
         f'<article class="item" data-id="{item["id"]}" data-src="{escape(filter_key(item))}" '
         f'style="--h:{hue(item["source"])}"><div class="card"><div class="item-body">',
@@ -196,11 +198,7 @@ def render_item(item: dict) -> str:
     if card_summary(item):
         parts.append(f'<p class="sum">{escape(card_summary(item))}</p>')
     parts.append("</div>")
-    if image:
-        parts.append(
-            f'<div class="thumb"><img src="{escape(image)}" alt="" loading="lazy" decoding="async" '
-            'referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>'
-        )
+    parts.append(f'<div class="thumb">{cover_svg(item, "mini")}</div>')
     parts.append("</div></article>")
     return "".join(parts)
 
@@ -268,14 +266,9 @@ def related_items(items: list[dict]) -> dict[str, list[dict]]:
 def render_related(related: list[dict], root: str) -> str:
     cards = []
     for item in related:
-        image = safe_url(item.get("image"))
-        img = (
-            f'<img src="{escape(image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" '
-            'onerror="this.remove()">' if image else ""
-        )
         cards.append(
             f'<a class="rcard" href="{page_url(item, root)}" style="--h:{hue(item["source"])}">'
-            f'<div class="rcard-img">{img}</div>'
+            f'<div class="rcard-img">{cover_svg(item, "wide")}</div>'
             f'<div class="rcard-body">{meta_html(item, relative=False)}<h3>{escape(item["title"])}</h3></div></a>'
         )
     return (
@@ -309,10 +302,7 @@ def render_article(item: dict, newer, older, related, feeds, now, template: str)
     if not paras:
         paras = ["Bu haber için yayıncı bir özet paylaşmamış. Haberin tamamını aşağıdaki kaynak bağlantısından okuyabilirsin."]
     text = "\n".join(f"      <p>{escape(p)}</p>" for p in paras)
-    figure = (
-        f'    <figure class="art-fig"><img src="{escape(image)}" alt="" decoding="async" referrerpolicy="no-referrer" '
-        'onerror="this.parentNode.remove()"></figure>' if image else ""
-    )
+    figure = f'    <figure class="art-fig">{cover_svg(item, "wide")}</figure>'
     og_image = (
         f'  <meta property="og:image" content="{escape(image)}">\n  <meta name="twitter:card" content="summary_large_image">'
         if image else '  <meta name="twitter:card" content="summary">'
@@ -332,9 +322,10 @@ def render_article(item: dict, newer, older, related, feeds, now, template: str)
         glossary = f'    <aside class="art-gloss" aria-label="Sözlük"><h2>Sözlük</h2><dl>{rows}</dl></aside>'
     if info.get("text"):
         note = (f"Bu metin, {escape(item['source'])} kaynağındaki haberden yararlanılarak yapay zekâ ile Türkçe olarak "
-                f"yeniden yazılmıştır. Görsel: {escape(item['source'])}.")
+                "yeniden yazılmıştır. Kapak görseli Sinyal tarafından otomatik oluşturulmuştur.")
     else:
-        note = f"Özet ve görsel {escape(item['source'])} kaynaklıdır; tüm hakları yayıncıya aittir."
+        note = (f"Özet {escape(item['source'])} kaynaklıdır; tüm hakları yayıncıya aittir. "
+                "Kapak görseli Sinyal tarafından otomatik oluşturulmuştur.")
     replacements = {
         "{{HEAD_COMMON}}": head_common(root),
         "{{TOPBAR}}": topbar(root, now),

@@ -29,6 +29,14 @@ sitede gösterilmez.
   kotası en yüksek aile). Değiştirmek için Settings → Secrets and variables → Actions → **Variables** sekmesine `GEMINI_MODEL` ekleyin.
 - Her çalışmada en fazla 30 haber işlenir; kota dolarsa kalanlar bir sonraki saate kalır. Sayfası GitHub sunucularına kapalı olan siteler (ör. ShiftDelete) yayıncı özetiyle gösterilir.
 
+## Kapak görselleri
+
+Sitede yayıncıların fotoğrafları kullanılmaz. Her haberin kapağı `scripts/covers.py` tarafından **yapay zekâ
+kullanılmadan, kodla** (SVG) çizilir: 6 renk paleti × 7 şekil düzeni (sinyal dalgaları, piksel ızgarası, yörüngeler,
+ses çubukları, çapraz bantlar, Bauhaus şekilleri, sinir ağı) + haberin konusuna göre büyük bir anahtar kelime
+(OpenAI, NVIDIA, ROBOT, EĞİTİM…) ve kategori etiketi. Kapak haberin kimliğinden türetildiği için her haber kendine
+özgü ve hep aynı kapağı alır. Renkler `PALETTES`, konu kelimeleri `ENTITIES` ve `TOPICS` listelerinden değiştirilebilir.
+
 ## Öğrencilerle paylaşma
 
 - Ana sayfa: `https://ozdmrysn.github.io/sinyal/`
