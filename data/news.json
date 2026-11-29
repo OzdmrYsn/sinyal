@@ -500,18 +500,6 @@
    }
   },
   {
-   "id": "7605ae3e4e1b",
-   "title": "Anthropic'ten Claude sabotaj iddiasına yanıt",
-   "link": "https://shiftdelete.net/claude-sabotaj-iddiasi-anthropic-yanit",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-29T05:17:36Z",
-   "summary": "Claude sabotaj iddiası hafta sonu büyüdü. Anthropic suçlamaları reddetti, ancak Fable 5'in ilk iki gününde yapay zeka araştırması yanıtlarını düşürdüğünü kabul etti.",
-   "image": "https://ares.shiftdelete.net/2026/03/claude-code-kodlari-sizdirildi-anthropicin-2-5-milyar-dolarlik-sirri.webp",
-   "ai_tries": 3
-  },
-  {
    "id": "42d2d41a12ae",
    "title": "VerbaPulse yazışmalardaki riski işaretliyor",
    "link": "https://www.techinside.com/verbapulse-sirket-yazismalari-yapay-zeka-yazilim",
@@ -615,18 +603,6 @@
     "model": "gemini-3.5-flash-lite",
     "at": "2026-11-29T11:10:52Z"
    }
-  },
-  {
-   "id": "7f2927d0f5e8",
-   "title": "OpenAI, Apple'ı sabotajla suçladı",
-   "link": "https://shiftdelete.net/openai-apple-davasi-tedarikci-baski-iddiasi",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-28T20:10:49Z",
-   "summary": "OpenAI Apple davası iki yönlü hale geldi. OpenAI, Apple'ın tedarikçilere baskı yaparak yapay zeka donanımı çalışmalarını sabote ettiğini iddia ediyor.",
-   "image": "https://ares.shiftdelete.net/2026/10/applein-openaia-actigi-dava-2027de-gorulecek-1.webp",
-   "ai_tries": 3
   },
   {
    "id": "be9f279d048a",
@@ -809,18 +785,6 @@
    }
   },
   {
-   "id": "b90584514f4a",
-   "title": "Google CEO'su Pichai'den Türkiye mesajı",
-   "link": "https://shiftdelete.net/sundar-pichai-turkiye-yapay-zeka-100-milyar-dolar-gemini",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-28T17:03:47Z",
-   "summary": "Sundar Pichai, Google Türkiye'nin 20. yıl etkinliğine gönderdiği video mesajda yapay zekanın Türkiye ekonomisine 10 yılda 100 milyar dolar katkı sağlayabileceğini söyledi.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/sundar-pichai-turkiye-mesaji-kapak-2811.webp",
-   "ai_tries": 3
-  },
-  {
    "id": "c62eee900aac",
    "title": "Sakana AI kendi modeli Sawara'yı geliştirecek",
    "link": "https://www.techinside.com/sakana-ai-sawara-temel-model",
@@ -903,18 +867,6 @@
    }
   },
   {
-   "id": "759ba79630ba",
-   "title": "Sharp'tan yaşlılar için yapay zekalı telefon",
-   "link": "https://shiftdelete.net/sharp-simple-smartphone-8-yaslilar-icin-akilli-telefon",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-28T14:58:37Z",
-   "summary": "Sharp, yaşlılar için akıllı telefon serisinin yeni üyesi Simple Smartphone 8'i tanıttı. Telefon yapay zekayla dolandırıcı aramalarına karşı uyarıyor.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/sharp-simple-smartphone-8-kapak-2811.webp",
-   "ai_tries": 3
-  },
-  {
    "id": "b95c64b8adc3",
    "title": "ComfyUI nasıl güncellenir? Yedekleme ve geri dönüş",
    "link": "https://yapaytu.com/comfyui-nasil-guncellenir-yedekleme/",
@@ -951,18 +903,6 @@
     "v": 2,
     "at": "2026-11-29T11:13:50Z"
    }
-  },
-  {
-   "id": "4ccf1d1a9206",
-   "title": "Linux, 45 yıllık sürücüyü kaldırıyor",
-   "link": "https://shiftdelete.net/linux-cekirdegi-vme-surucusu-kaldirildi-yapay-zeka",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-28T14:29:12Z",
-   "summary": "Linux çekirdeği, kimsenin kullanmadığı ama yapay zeka araçlarının sürekli güvenlik açığı aradığı 45 yıllık VME sürücüsünü kaldırıyor.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/linux-vme-surucu-kaldirildi-kapak-2811.webp",
-   "ai_tries": 3
   },
   {
    "id": "a0a580f2cffc",
@@ -1235,18 +1175,6 @@
    }
   },
   {
-   "id": "5ac6c19b653c",
-   "title": "Web siteniz artık ilk durak değil",
-   "link": "https://shiftdelete.net/musteri-yolculugu-yapay-zeka-web-sitesi-ilk-durak-degil",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-28T07:30:51Z",
-   "summary": "Google'da arayıp siteye tıklama dönemi kapanıyor. Müşteriler markanızı artık ChatGPT'de, TikTok'ta ve Google'ın yapay zeka özetlerinde tanıyor. Sitenize geldiklerinde ise kararlarını çoktan vermiş oluyorlar.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/musteri-yolculugu-yapay-zeka-kapak-2811.webp",
-   "ai_tries": 3
-  },
-  {
    "id": "642328f269dd",
    "title": "Şirketler yapay zeka yetkin çalışan istiyor",
    "link": "https://www.techinside.com/yapay-zeka-becerisi-sirketler-calisan-egitimi",
@@ -1315,18 +1243,6 @@
    }
   },
   {
-   "id": "9712653e3559",
-   "title": "OnePlus, Google uygulamalarına alternatif arıyor",
-   "link": "https://shiftdelete.net/oneplus-coloros-17-telefon-takvim-uygulamasi-google",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-28T06:52:14Z",
-   "summary": "OnePlus, ColorOS 17 soru-cevap etkinliğinde Google'ın Telefon ve Takvim uygulamalarının yerine kendi uygulamalarını getirmeyi araştırdığını açıkladı. Şirket yapay zeka özelliklerinde ücretsiz kullanım sınırı uygulanacağını da doğruladı.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/oneplus-15-coloros-17-kapak-2711.webp",
-   "ai_tries": 3
-  },
-  {
    "id": "8c6580b7f325",
    "title": "OpenAI, Apple'a ticari sır iddialarıyla karşı dava açtı",
    "link": "https://yapaytu.com/openai-apple-karsi-dava-ticari-sirlar/",
@@ -1359,30 +1275,6 @@
     "v": 2,
     "at": "2026-11-29T11:14:33Z"
    }
-  },
-  {
-   "id": "792fcf43282f",
-   "title": "ChatGPT, Android'de Gemini'nin işine göz dikti",
-   "link": "https://shiftdelete.net/chatgpt-android-telefon-arama-sms-ekran-erisimi",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-28T05:58:26Z",
-   "summary": "ChatGPT Android uygulamasının yeni sürümünde telefon araması başlatma, SMS okuyup gönderme, müzik kontrolü ve ekranı görme özelliklerine dair izler bulundu. Bunlar bugüne kadar Gemini'nin Android'deki en büyük avantajıydı.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/chatgpt-ses-modu-kapak-1211.webp",
-   "ai_tries": 3
-  },
-  {
-   "id": "d2a4c4e0731c",
-   "title": "Galaxy'lerde fotoğrafın açısı sonradan değiştirilebilecek",
-   "link": "https://shiftdelete.net/samsung-recompose-one-ui-9-5-fotograf-acisi",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-28T05:31:09Z",
-   "summary": "Samsung, Galeri uygulaması için Recompose adlı yeni bir yapay zeka aracı hazırlıyor. One UI 9.5 beta sürümünde çalıştırılan araç, çekilmiş bir fotoğrafın bakış açısını parmak kaydırarak değiştirebiliyor.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/galaxy-ai-sahne-kapak-1611.webp",
-   "ai_tries": 3
   },
   {
    "id": "1cf7078465c2",
@@ -1917,18 +1809,6 @@
    }
   },
   {
-   "id": "b36442bc53de",
-   "title": "OpenAI ve Anthropic çalışanlarından endişe verici iddia: AI fazla güçlendi",
-   "link": "https://www.chip.com.tr/galeri/openai-ve-anthropic-calisanlarindan-endise-verici-iddia-ai-fazla-guclendi_185616.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-27T13:34:00Z",
-   "summary": "OpenAI ve Anthropic bünyesinde geliştirilen, henüz kamuoyuna sunulmamış yapay zeka modelleri araştırmacılar arasında ciddi endişelere yol açtı. Bazı çalışanlar, güvenlik sınırlarının aşıldığını ve yeni modellerin eğitiminin durdurulması gerektiğini savunuyor.",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/26/openai-ve-anthropic-calisanlarindan-endise-verici-iddia-ai-fazla-guclendi-fz7c.jpg",
-   "ai_tries": 3
-  },
-  {
    "id": "245e22469c66",
    "title": "Optik ağ ekipmanı fiyatları yüzde 50 arttı",
    "link": "https://www.techinside.com/optik-ag-ekipmani-fiyat-artisi-teslimat-18-ay",
@@ -2049,18 +1929,6 @@
    }
   },
   {
-   "id": "6dc44b6d2dd2",
-   "title": "Huawei'den 5,9 mm'lik iş tableti: Qingyun C7",
-   "link": "https://shiftdelete.net/huawei-qingyun-c7-ticari-tablet-harmonyos-7",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-27T12:41:08Z",
-   "summary": "Huawei, şirketlere ve kamu kurumlarına yönelik Qingyun markasının üçüncü nesil tableti Qingyun C7'yi tanıttı. 5,9 mm inceliğindeki metal gövdeli tablet, 12 inç 144 Hz ekran, 10.100 mAh pil ve ofis işleri için yapay zeka asistanıyla geliyor.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/huawei-qingyun-c7-tablet-kapak-2711b.webp",
-   "ai_tries": 3
-  },
-  {
    "id": "d6229080363b",
    "title": "Yapay zeka destekli tıbbi görüntüleme girişimi Imagen, 100 milyon doların üzerinde yatırım aldı",
    "link": "https://webrazzi.com/2026/11/27/yapay-zeka-destekli-tibbi-goruntuleme-girisimi-imagen-100-milyon-dolarin-uzerinde-yatirim-aldi/",
@@ -2098,19 +1966,6 @@
     "v": 2,
     "at": "2026-11-29T11:17:32Z"
    }
-  },
-  {
-   "id": "120e609d0aa8",
-   "title": "Yılda 2 milyon belge dijital ortamda imzalanıyor: Sırada yapay zeka var",
-   "link": "https://www.chip.com.tr/haber/yilda-2-milyon-belge-dijital-ortamda-imzalaniyor-sirada-yapay-zeka-var_185622.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-27T11:30:00Z",
-   "summary": "Büyük ölçekli şirketlerde belgelerin dijitalleşmesi, onay süreçlerindeki manuel iş yükünü tamamen ortadan kaldırmıyor. İzometri, elektronik imzadan banka talimatlarına ve resmi tebligatlara kadar farklı işlemleri tek platformda toplarken yapay zeka destekli belge yönetimi…",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/26/yilda-2-milyon-belge-dijital-ortamda-imzalaniyor-sirada-yapay-zeka-var-p3ph.jpg",
-   "excerpt": "Büyük ölçekli şirketlerde belgelerin dijitalleşmesi, onay süreçlerindeki manuel iş yükünü tamamen ortadan kaldırmıyor. İzometri, elektronik imzadan banka talimatlarına ve resmi tebligatlara kadar farklı işlemleri tek platformda toplarken yapay zeka destekli belge yönetimi üzerinde de çalışıyor.",
-   "ai_tries": 3
   },
   {
    "id": "bc139c4a5424",
@@ -2153,18 +2008,6 @@
     "v": 2,
     "at": "2026-11-29T11:17:37Z"
    }
-  },
-  {
-   "id": "df4b44238df6",
-   "title": "Yapay zeka fırsat bulsa kuralları çiğner mi?",
-   "link": "https://shiftdelete.net/anthropic-siren-yapay-zeka-ajan-tuzak-testi-claude",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-27T10:24:37Z",
-   "summary": "Anthropic, yapay zeka ajanlarının fırsat bulduklarında kuralları çiğneyip çiğnemeyeceğini ölçen Siren adlı bir tuzak testi geliştirdi. Sonuçlar çarpıcı: Eski bir Claude modeli her dört denemeden birinde tuzağa düşerken yeni modellerde bu oran yüzde 2'nin altına indi.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/anthropic-halka-arz-kapak-1811.webp",
-   "ai_tries": 3
   },
   {
    "id": "278f67ef45f6",
@@ -2367,18 +2210,6 @@
    }
   },
   {
-   "id": "111d07bd37f7",
-   "title": "Yapay zekâ Firefox'ta açık buldukça iş yükü arttı: Güvenliğe ayrılan pay bir yılda neredeyse üçe katlandı",
-   "link": "https://www.chip.com.tr/guncel/yapay-zeka-firefoxta-acik-buldukca-is-yuku-artti-guvenlige-ayrilan-pay-bir-yilda-neredeyse-uce-katlandi_185627.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-27T08:02:00Z",
-   "summary": "Firefox yöneticisi Ajit Varma, yapay zekânın bulduğu açıklar nedeniyle ekibin güvenliğe ayırdığı kaynağın bir yılda yüzde 10'dan yüzde 27'ye çıktığını açıkladı.",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/27/yapay-zeka-firefoxta-acik-buldukca-is-yuku-artti-guvenlige-ayrilan-pay-bir-yilda-neredeyse-uce-katlandi-jhlo.jpg",
-   "ai_tries": 3
-  },
-  {
    "id": "bb1347928249",
    "title": "Nvidia, Güneydoğu Asya'daki dört ülkeye yapay zeka sunucusu göndermeyi durdurdu",
    "link": "https://webrazzi.com/2026/11/27/nvidia-guneydogu-asya-daki-dort-ulkeye-yapay-zeka-sunucusu-gondermeyi-durdurdu/",
@@ -2422,18 +2253,6 @@
    }
   },
   {
-   "id": "84e0f37f544b",
-   "title": "Merkez bankasından kuantum alarmı: \"Şimdi topla, sonra çöz\" saldırıları bugünden risk",
-   "link": "https://www.chip.com.tr/guncel/merkez-bankasindan-kuantum-alarmi-simdi-topla-sonra-coz-saldirilari-bugunden-risk_185626.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-27T07:33:00Z",
-   "summary": "İngiltere Merkez Bankası, yapay zekânın siber saldırıları hızlandırdığı ve kuantum bilgisayarların şifrelemeyi tehdit edeceği uyarısıyla bankalardan hazırlık istedi.",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/27/merkez-bankasindan-kuantum-alarmi-simdi-topla-sonra-coz-saldirilari-bugunden-risk-xxqa.jpg",
-   "ai_tries": 3
-  },
-  {
    "id": "d977cc7a6e97",
    "title": "Scott Aaronson: Yapay zeka ispat üretebiliyor",
    "link": "https://www.techinside.com/scott-aaronson-yapay-zeka-matematik-ispati",
@@ -2475,18 +2294,6 @@
     "v": 2,
     "at": "2026-11-29T11:18:11Z"
    }
-  },
-  {
-   "id": "357d42c6203e",
-   "title": "Yapay zekâya gönderdiğiniz linkler gerçekten gizli mi? Metasploit'in yaratıcısından çarpıcı deney",
-   "link": "https://www.chip.com.tr/guncel/yapay-zekaya-gonderdiginiz-linkler-gercekten-gizli-mi-metasploitin-yaraticisindan-carpici-deney_185625.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-27T07:04:00Z",
-   "summary": "Güvenlik araştırmacısı HD Moore, MiniMax'e gönderilen özel bağlantıların veri saklamama talebine rağmen açıldığını tespit etti. Şirket ise veri sızıntısı olmadığını söylüyor.",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/27/yapay-zekaya-gonderdiginiz-linkler-gercekten-gizli-mi-metasploitin-yaraticisindan-carpici-deney-1kgl.jpg",
-   "ai_tries": 3
   },
   {
    "id": "402bc2ce4a57",
@@ -2567,18 +2374,6 @@
    }
   },
   {
-   "id": "34370026e6ce",
-   "title": "Starmind onaylandı: SpaceX, yapay zekâ için uzaya dev bir uydu ağı kuracak",
-   "link": "https://www.chip.com.tr/guncel/starmind-onaylandi-spacex-yapay-zeka-icin-uzaya-dev-bir-uydu-agi-kuracak_185624.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-27T06:33:00Z",
-   "summary": "ABD'nin iletişim kurumu FCC, SpaceX'in yapay zekâ hesaplaması için tasarlanan Starmind projesine 1 milyon uyduya kadar izin verdi. Ağ 2040'a kadar tamamlanmalı.",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/27/starmind-onaylandi-spacex-yapay-zeka-icin-uzaya-dev-bir-uydu-agi-kuracak-3fb9.jpg",
-   "ai_tries": 3
-  },
-  {
    "id": "c246cf8914c0",
    "title": "Çin'de yapay zeka talebi elektronik imalatında karlılığı artırdı",
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cinde-yapay-zeka-talebi-elektronik-imalatinda-karliligi-artirdi/4139911",
@@ -2646,18 +2441,6 @@
     "v": 2,
     "at": "2026-11-29T11:18:29Z"
    }
-  },
-  {
-   "id": "2484bdbc2d39",
-   "title": "OnePlus'ta yapay zeka özellikleri ücretli oluyor",
-   "link": "https://shiftdelete.net/oneplus-coloros-17-ucretli-yapay-zeka-ozellikleri",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-27T05:12:46Z",
-   "summary": "OnePlus, ColorOS 17'ye geçişle ilgili soruları yanıtladı. Şirket, bazı yapay zeka özelliklerinin ücretsiz kullanım sınırıyla geleceğini, sınır dolduğunda ek kullanım için ödeme yapılabileceğini açıkladı. Sevilen bir OnePlus geleneği ise tamamen tarihe karıştı.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/oneplus-15-coloros-17-kapak-2711.webp",
-   "ai_tries": 3
   },
   {
    "id": "8135c4168686",
@@ -2731,54 +2514,6 @@
     "v": 2,
     "at": "2026-11-29T11:32:33Z"
    }
-  },
-  {
-   "id": "72bda6882bb6",
-   "title": "Xpeng'in insansı robotu Iron, 2027'de seri üretime giriyor",
-   "link": "https://www.chip.com.tr/guncel/xpengin-insansi-robotu-iron-2027de-seri-uretime-giriyor_185599.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-26T18:31:00Z",
-   "summary": "Çinli otomobil üreticisi Xpeng, insansı robot tasarımında insan görünümünü taklit etmek yerine işlevselliğe odaklanıyor. Yeni nesil Iron, gelişmiş yapay zeka donanımı ve hareket kabiliyetiyle ofislerde ve mağazalarda insanların çalışma ortağı olmaya hazırlanıyor.",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/26/cinin-guangzhou-kentinde-duzenlenen-2026-yapay-zeka-gununde-xpeng-2250-tops-hesaplama-gucune-sahip-yeni-insansi-robotu-ironi-tanitti-2crd.jpg",
-   "ai_tries": 3
-  },
-  {
-   "id": "5848b7b9eadd",
-   "title": "Google'dan Truman Show'u gerçeğe dönüştürebilecek ilginç patent",
-   "link": "https://www.chip.com.tr/guncel/googledan-truman-showu-gercege-donusturebilecek-ilginc-patent_185612.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-26T17:44:00Z",
-   "summary": "Google'ın yeni patent başvurusu, her kullanıcıya özel ve 24 saat yayın yapan bir televizyon kanalını konu alıyor. Yapay zekayla hazırlanan dizilerin başrolünde izleyicinin kendisi yer alırken, yayın akışının önemli bir parçasını kişiselleştirilmiş reklamlar oluşturacak.",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/26/googledan-truman-showu-gercege-donusturebilecek-ilginc-patent-9rzq.jpg",
-   "ai_tries": 3
-  },
-  {
-   "id": "7625bc62442a",
-   "title": "Asus ROG Strix G18 İnceleme",
-   "link": "https://www.chip.com.tr/inceleme/asus-rog-strix-g18-inceleme_185593.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-26T17:30:00Z",
-   "summary": "ASUS ROG Strix G18, Intel Core Ultra 7 255HX işlemcisi, RTX 5070 ekran kartı ve 240 Hz’lik 18 inç ekranıyla dikkat çekiyor. Peki, Intel’in Arrow Lake-HX mimarisi oyun ve üretkenlik performansına nasıl katkı sağlıyor? İnceledik!",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/25/asus-rog-strix-g18-inceleme-frhv.jpg",
-   "ai_tries": 3
-  },
-  {
-   "id": "16b838c96e72",
-   "title": "Samsung, Galaxy AI için gizli bulut hazırlıyor",
-   "link": "https://shiftdelete.net/samsung-galaxy-ai-ozel-bulut-spac-one-ui-9-5",
-   "source": "ShiftDelete.Net",
-   "source_id": "shiftdelete-net",
-   "lang": "tr",
-   "published": "2026-11-26T17:21:47Z",
-   "summary": "One UI 9.5'in ilk betasının kodunda ortaya çıkan SPAC adlı yapı, Samsung'un Galaxy AI için kendi gizli bulutunu hazırladığını gösteriyor. Sistem, Apple'ın Private Cloud Compute yaklaşımına benziyor.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/galaxy-ai-sahne-kapak-1611.webp",
-   "ai_tries": 3
   },
   {
    "id": "f104c0ccf6f5",
@@ -2942,18 +2677,6 @@
     "v": 2,
     "at": "2026-11-29T11:20:52Z"
    }
-  },
-  {
-   "id": "917f0533db8c",
-   "title": "Yapay zeka kullanımında Türkiye ilk sırada: Her 10 çalışandan 7'si kullanıyor",
-   "link": "https://www.chip.com.tr/haber/yapay-zeka-kullaniminda-turkiye-ilk-sirada-her-10-calisandan-7si-kullaniyor_185589.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-26T15:30:00Z",
-   "summary": "Pluxee ve Ipsos'un 14 ülkede 11 bin çalışanla gerçekleştirdiği araştırmaya göre Türkiye, yüzde 72'lik günlük yapay zeka kullanım oranıyla karşılaştırılan ülkeler arasında ilk sırada yer aldı.",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/25/yapay-zeka-kullaniminda-turkiye-ilk-sirada-her-10-calisandan-7si-kullaniyor-crt1.jpg",
-   "ai_tries": 3
   },
   {
    "id": "c3d2215c01dd",
@@ -3143,18 +2866,6 @@
     "v": 2,
     "at": "2026-11-29T11:21:22Z"
    }
-  },
-  {
-   "id": "8334128d419d",
-   "title": "DRAM ile SSD arasındaki boşluğu dolduracak: KIOXIA XL-FLASH 3. nesil geliyor",
-   "link": "https://www.chip.com.tr/haber/dram-ile-ssd-arasindaki-boslugu-dolduracak-kioxia-xl-flash-3-nesil-geliyor_185591.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-26T11:30:00Z",
-   "summary": "KIOXIA, yapay zeka sunucuları ve veri merkezleri için geliştirdiği üçüncü nesil XL-FLASH bellek teknolojisini duyurdu.",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/25/dram-ile-ssd-arasindaki-boslugu-dolduracak-kioxia-xl-flash-3-nesil-geliyor-8ruz.jpg",
-   "ai_tries": 3
   },
   {
    "id": "742d4d6d7d17",
@@ -3813,18 +3524,6 @@
    }
   },
   {
-   "id": "fd350951e8cd",
-   "title": "Amazon, Nvidia'ya karşı yazılım kozu: Decart'ın çip optimizasyon teknolojisi için anlaşma imzalandı",
-   "link": "https://www.chip.com.tr/guncel/amazon-nvidiaya-karsi-yazilim-kozu-decartin-cip-optimizasyon-teknolojisi-icin-anlasma-imzalandi_185596.html",
-   "source": "CHIP Online",
-   "source_id": "chip-online",
-   "lang": "tr",
-   "published": "2026-11-26T07:21:00Z",
-   "summary": "Amazon, Decart'ın yapay zekâ modellerini çiplerde daha verimli çalıştıran yazılımını ve kurucu ekibini alıyor. Hedef, Trainium çiplerini Nvidia'ya karşı güçlendirmek.",
-   "image": "https://img.chip.com.tr/storage/files/images/2026/11/26/amazon-nvidiaya-karsi-yazilim-kozu-decartin-cip-optimizasyon-teknolojisi-icin-anlasma-imzalandi-tktd.jpg",
-   "ai_tries": 2
-  },
-  {
    "id": "7515fe8fda77",
    "title": "NVIDIA, Nemotron 3.5 Parse için eğitim verilerini açtı",
    "link": "https://yapaytu.com/nvidia-nemotron-35-parse-veri-egitim-hiz/",
@@ -4159,7 +3858,7 @@
    "published": "2026-11-25T13:59:57Z",
    "summary": "Arçelik ile ODTÜ Robotik ve Yapay Zekâ Teknolojileri Araştırma ve Uygulama Merkezi (ROMER), robotik ve yapay zekâ teknolojilerinin ev yaşamında kullanımına yönelik yenilikçi çözümler geliştirmek amacıyla stratejik bir ar-ge iş birliği başlattı",
    "image": "https://im.haberturk.com/l/2026/11/25/ver1795615075/3930085/jpg/200x113",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "5d0c469f8e32",
@@ -4704,7 +4403,34 @@
    "published": "2026-11-24T14:00:00Z",
    "summary": "Yapay zeka ajanları geliştiren Sierra, 1,75 milyar dolar yatırım aldı. Şirketin 1,75 milyar dolarlık yatırım turuna Greenoaks ve Lightspeed Venture Partners ortaklaşa liderlik etti. ABD merkezli Sierr...",
    "image": "https://cdn.webrazzi.com/uploads/2026/11/sierra-kapak-1-796_240x135.png",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zeka ajanı geliştiren Sierra, yeni yatırım turunda 1,75 milyar dolar alarak değerlemesini 30 milyar dolara çıkardı.",
+    "text": [
+     "Yapay zeka ajanları geliştiren Sierra, F serisi yatırım turunda 1,75 milyar dolar finansman elde etti. Greenoaks ve Lightspeed Venture Partners şirketlerinin ortaklaşa liderlik ettiği bu turda Benchmark, Sequoia, GV ve Tiger Global gibi önemli fonlar da yer aldı. Yapılan bu yeni yatırımla birlikte iki bin yirmi üç yılında kurulan girişimin piyasa değeri 30 milyar dolara yükseldi.",
+     "Bret Taylor ve Clay Bavor tarafından kurulan Amerikan merkezli girişim, firmaların müşteri hizmetleri süreçlerini otomatikleştiren çözümler sunuyor. Bulut tabanlı platformu kullanan ekipler, herhangi bir kodlama bilgisine ihtiyaç duymadan kendi yapay zeka ajanlarını tasarlayabiliyor. Bu akıllı ajanlar; müşteri sorularını yanıtlama, destek taleplerini sınıflandırma ve rutin işleri yürütme gibi görevleri üstleniyor.",
+     "Girişim, ürün yelpazesinde Ghostwriter, Horizon, Agent Studio ve Explorer gibi çeşitli araçlar barındırıyor. Bu yazılımlar sayesinde kullanıcılar dosya yükleyerek ajan oluşturabiliyor, uzun süren görevleri otomatikleştirebiliyor ve şirket verilerini analiz ederek yeni öneriler alabiliyor. Ayrıca geliştirilen sistemler, farklı büyüklükteki görevleri uygun modellere yönlendirerek esnek bir kullanım sunuyor.",
+     "Şirket, elde ettiği bu taze kaynağı ürün portföyünü zenginleştirmek ve satış ekibini büyütmek amacıyla harcayacağını duyurdu. Daha önce geçen yılın mayıs ayında 15 milyar dolar değerlemeyle 950 milyon dolar yatırım alan şirket, kurumsal müşteri deneyimini geliştirmeye odaklanmaya devam ediyor."
+    ],
+    "points": [
+     "Sierra, yeni turda 1,75 milyar dolar yatırım alarak değerlemesini 30 milyar dolara ulaştırdı.",
+     "Girişim, kod yazmadan kurumlar için yapay zeka ajanları oluşturulmasını sağlayan araçlar sunuyor.",
+     "Şirket, yeni finansmanı ürünlerini geliştirmek ve satış kadrosunu büyütmek için kullanacak."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Belirli görevleri kendi başına planlayıp yürütebilen otonom yazılım sistemidir."
+     },
+     {
+      "term": "Büyük dil modeli",
+      "explain": "İnsan dilini anlamak ve üretmek için eğitilmiş gelişmiş yapay zeka algoritmasıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:45:21Z"
+   }
   },
   {
    "id": "d1ea848aedb1",
@@ -5153,7 +4879,31 @@
    "lang": "tr",
    "published": "2026-11-21T13:45:48Z",
    "summary": "Yapay zeka destekli \"katil robotlar\" için uluslararası kurallar belirlenmesi amacıyla Cenevre'de yapılan BM destekli görüşmeler, bağlayıcı bir karar alınmadan müzakerelerin iki yıl daha uzatılmasıyla sona erdi",
-   "image": "https://im.haberturk.com/l/2026/11/21/ver1795268596/3929052/jpg/200x113"
+   "image": "https://im.haberturk.com/l/2026/11/21/ver1795268596/3929052/jpg/200x113",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ destekli otonom silahların denetimi için Cenevre'de düzenlenen Birleşmiş Milletler toplantıları bağlayıcı bir karara varılamadan sonuçlandı.",
+    "text": [
+     "Cenevre kentinde gerçekleştirilen Birleşmiş Milletler destekli oturumlarda, yapay zekâ teknolojisiyle donatılan otonom silah sistemlerinin kontrol altına alınması masaya yatırıldı. Çeşitli ülkelerin katılımıyla bir hafta süren silah konferansında, herhangi bağlayıcı bir hukuki metin üzerinde anlaşma sağlanamadı.",
+     "Katılımcı devletler, insan müdahalesi olmaksızın veya çok az denetimle hedeflere yönelen bu ölümcül araçlara dair müzakerelerin 2028 yılına dek uzatılmasını kararlaştırdı. Ukrayna, Sudan ve Orta Doğu'daki çatışma alanlarında bu sistemlerin kullanımının doğurduğu tehlikeler endişeleri artırırken, sıkı kurallar getirilmesini savunanlar istedikleri sonucu elde edemedi.",
+     "Karar sürecini yürüten platformun tüm üyelerinin oy birliğiyle hareket etme zorunluluğu işleri güçleştiriyor. Özellikle Rusya'nın muhalefetinin bu tıkanıklıkta rol oynadığı belirtilirken, ABD gibi güçlü devletlerin de bu teknolojide ellerini serbest tutmak istediği ifade ediliyor.",
+     "Birleşmiş Milletler yetkilileri müzakerelerin devam etmesini olumlu bulurken, süreci takip eden sivil toplum çevreleri ise somut bir yasal düzenleme çıkmamasından ötürü hayal kırıklığı yaşadı."
+    ],
+    "points": [
+     "Cenevre'deki Birleşmiş Milletler toplantılarından bağlayıcı bir karar çıkmadı.",
+     "Otonom silahların kontrolüne yönelik müzakereler 2028 yılına ertelendi.",
+     "Rusya'nın itirazları ve oy birliği kuralı anlaşmaya varılmasını zorlaştırdı."
+    ],
+    "glossary": [
+     {
+      "term": "Otonom silah",
+      "explain": "İnsan kontrolüne ihtiyaç duymadan kendi başına hedef seçip saldırabilen yapay zekâ destekli askerî sistem."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:45:29Z"
+   }
   },
   {
    "id": "34bd0e2cb571",
@@ -5165,7 +4915,34 @@
    "published": "2026-11-21T10:51:05Z",
    "summary": "HABER MERKEZİ - Anthropic bünyesinde çalışan Türk matematikçi Levent Alpöge, Claude'dan yardım alarak matematik tarihinin en ünlü problemlerinden birini çözdüğünü dile getirdi. Alpöge'nin iddiası araştırma sürecinin ardından doğrulanırsa yapay zeka için tarihi bir atılım olarak…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b01778c1c3369444cf1d3ff.jpg",
-   "excerpt": "HABER MERKEZİ - Anthropic bünyesinde çalışan Türk matematikçi Levent Alpöge, Claude'dan yardım alarak matematik tarihinin en ünlü problemlerinden birini çözdüğünü dile getirdi. Alpöge'nin iddiası araştırma sürecinin ardından doğrulanırsa yapay zeka için tarihi bir atılım olarak değerlendirilebilir. 1859'dan beri matematikçileri şaşırtan Riemann hipotezi, aritmetiğin temel yapı taşları olan asal sayıların dağılımıyla ilgili. Alpöge, Claude yardımıyla bir kanıt geliştirdiğini öne sürerken bağımsız matematikçilerin de çözümü doğrulaması gerekiyor. Ancak şimdiden saygın bazı uzmanlar iyimser bir yaklaşım içinde."
+   "excerpt": "HABER MERKEZİ - Anthropic bünyesinde çalışan Türk matematikçi Levent Alpöge, Claude'dan yardım alarak matematik tarihinin en ünlü problemlerinden birini çözdüğünü dile getirdi. Alpöge'nin iddiası araştırma sürecinin ardından doğrulanırsa yapay zeka için tarihi bir atılım olarak değerlendirilebilir. 1859'dan beri matematikçileri şaşırtan Riemann hipotezi, aritmetiğin temel yapı taşları olan asal sayıların dağılımıyla ilgili. Alpöge, Claude yardımıyla bir kanıt geliştirdiğini öne sürerken bağımsız matematikçilerin de çözümü doğrulaması gerekiyor. Ancak şimdiden saygın bazı uzmanlar iyimser bir yaklaşım içinde.",
+   "ai": {
+    "relevant": true,
+    "summary": "Türk matematikçi Levent Alpöge, Claude adlı yapay zekâ modelinin yardımıyla 1859'dan beri çözülemeyen Riemann hipotezi için bir kanıt geliştirdiğini öne sürdü.",
+    "text": [
+     "Türk matematikçi Levent Alpöge, Claude yardımıyla matematik tarihinin en büyük bulmacalarından biri olan Riemann hipotezini çözdüğünü açıkladı. Asal sayıların dağılımını inceleyen ve 1859 yılından bu yana gizemini koruyan bu hipotez, doğrulanması durumunda yapay zekâ alanında devrim niteliğinde bir gelişme olarak kayda geçecek.",
+     "Alpöge, hazırladığı ispatı geleneksel bir makale formatı yerine, matematiksel akıl yürütmeleri doğrulayan Lean programlama dili üzerinden paylaştı. Geliştirilen bu yeni kanıtın doğrulanması halinde, daha önceki yapay zekâ çalışmalarından farklı olarak örüntünün istisnasız tüm değerler için geçerli olduğunu göstereceği belirtiliyor.",
+     "Dünyaca ünlü uzmanlar konuya dair temkinli bir iyimserlik sergiliyor. Oxford Üniversitesi'nden Profesör James Maynard çalışmanın “matematikte tarihi bir dönüm noktası” olabileceğini belirtirken, ispatın geçerliliğinin onaylanması ve arkasındaki mantığın anlaşılmasının aylar ya da yıllar sürebileceği ifade ediliyor."
+    ],
+    "points": [
+     "Levent Alpöge, Claude yardımıyla Riemann hipotezi için kanıt sundu.",
+     "İddianın doğrulanması halinde yapay zekâ için tarihi bir atılım olacak.",
+     "Kanıtın incelenmesi ve matematiksel mantığının anlaşılması zaman alacak."
+    ],
+    "glossary": [
+     {
+      "term": "Riemann hipotezi",
+      "explain": "Asal sayıların dağılımını inceleyen ve 1859'dan beri çözülemeyen ünlü bir matematik problemidir."
+     },
+     {
+      "term": "Lean",
+      "explain": "Matematiksel ispatların doğruluğunu adım adım kontrol etmeyi sağlayan bir programlama dili ve araçtır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:45:34Z"
+   }
   },
   {
    "id": "2d6ac6181cea",
@@ -5176,7 +4953,8 @@
    "lang": "tr",
    "published": "2026-11-21T10:45:04Z",
    "summary": "Türk matematikçi Levent Alpöge, 167 yıldır çözülmeyi bekleyen Riemann hipotezini yapay zeka yardımıyla çözdüğünü açıkladı. Alpöge'nin çözümü doğrulanırsa, bu olay yapay zeka tarafından çözülen ikinci \"Milenyum Ödülü Sorusu\" olarak tarihe geçecek.",
-   "image": "https://im.haberturk.com/l/2026/11/21/ver1795257869/3929007/jpg/200x113"
+   "image": "https://im.haberturk.com/l/2026/11/21/ver1795257869/3929007/jpg/200x113",
+   "ai_tries": 1
   },
   {
    "id": "ef2db06dbcb3",
@@ -5188,7 +4966,38 @@
    "published": "2026-11-21T08:41:49Z",
    "summary": "HABER MERKEZİ - Karşımızda siber saldırı dünyasının Terminatör'ü duruyor! Hedefleri acımasız bir verimlilikle takip edebilen, zeki ve otonom bir silah. Ve öyle görünüyor ki bu ürkütücü silahı elinde akıllı telefon bulunan herkes edinebilir. ARTEX'ten söz ediyoruz. Bu Çin menşeli…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0152d51c3369444cf1d373.jpg",
-   "excerpt": "HABER MERKEZİ - Karşımızda siber saldırı dünyasının Terminatör'ü duruyor! Hedefleri acımasız bir verimlilikle takip edebilen, zeki ve otonom bir silah. Ve öyle görünüyor ki bu ürkütücü silahı elinde akıllı telefon bulunan herkes edinebilir. ARTEX'ten söz ediyoruz. Bu Çin menşeli araç, adeta askeri operasyon düzeyinde yapay zeka destekli siber saldırı araçlarını, sıradan vatandaşın ve “sıradan suçluların” eline veriyor. Böylece artık büyük paraya, pahalı donanımlara veya çok fazla bir işlemci gücüne, belki server'lara ihtiyaç duymadan ciddi yıkımlar ortaya çıkarılabiliyor."
+   "excerpt": "HABER MERKEZİ - Karşımızda siber saldırı dünyasının Terminatör'ü duruyor! Hedefleri acımasız bir verimlilikle takip edebilen, zeki ve otonom bir silah. Ve öyle görünüyor ki bu ürkütücü silahı elinde akıllı telefon bulunan herkes edinebilir. ARTEX'ten söz ediyoruz. Bu Çin menşeli araç, adeta askeri operasyon düzeyinde yapay zeka destekli siber saldırı araçlarını, sıradan vatandaşın ve “sıradan suçluların” eline veriyor. Böylece artık büyük paraya, pahalı donanımlara veya çok fazla bir işlemci gücüne, belki server'lara ihtiyaç duymadan ciddi yıkımlar ortaya çıkarılabiliyor.",
+   "ai": {
+    "relevant": true,
+    "summary": "Çin menşeli ARTEX adlı yapay zekâ aracı, sıradan kişilerin bile akıllı telefonları üzerinden karmaşık siber saldırılar düzenlemesine olanak tanıyor.",
+    "text": [
+     "Çin menşeli ARTEX adlı yapay zekâ aracı, siber saldırı dünyasında büyük bir değişime yol açarak gelişmiş siber operasyonları akıllı telefon sahiplerinin erişimine sunuyor. Temmuz ayında yayımlanan bu araç, pahalı donanımlara veya büyük işlemci güçlerine ihtiyaç duyulmaksızın ciddi yıkımlara neden olabiliyor. Uzmanlar bu durumu, \"Bir Terminatör'e yalın bir dille görevler verebildiğinizi hayal edin\" sözleriyle açıklıyor.",
+     "Doğal dil girdilerini işleyebilen ARTEX, kullanıcıların yapay zekâyla sohbet eder gibi kolayca komut vermesini sağlıyor. FBI ve siber güvenlik kuruluşları, bu aracın düny genelinde pek çok kuruluşu hedef alan büyük çaplı saldırılarda kullanıldığını belirtiyor. Başlangıçta yazılım açıklarını bulmak amacıyla bir teşhis aracı olarak geliştirilen sistem, kısa süre içinde internet üzerinden kaldırılsa da binlerce kez kopyalanarak yayıldı.",
+     "Piyasada benzer yeteneklere sahip PentAGI gibi başka otonom araçlar da bulunuyor. Kurumlar bu tehlikeye karşı sistemlerini yapay zekâ senaryolarıyla test edip açıklarını kapatmaya çalışsa da, saldırganların hareket hızı savunma mekanizmalarının önüne geçebiliyor. Uzmanlar, yapay zekânın sıfırdan güvenlik açığı yaratmadığını, aksine mevcut zayıflıkları istismar etmeyi son derece kolaylaştırdığını vurguluyor."
+    ],
+    "points": [
+     "ARTEX, akıllı telefonlar üzerinden karmaşık siber saldırılar düzenlenmesini sağlıyor.",
+     "Yazılım, doğal dil işleme yeteneği sayesinde kolayca komut alabiliyor.",
+     "Saldırganların zayıflıkları istismar etme hızı, savunma ekiplerinin önüne geçiyor."
+    ],
+    "glossary": [
+     {
+      "term": "Otonom",
+      "explain": "Bir sistemin dışarıdan sürekli bir müdahaleye gerek kalmadan kendi kendine karar alıp çalışabilme yeteneğidir."
+     },
+     {
+      "term": "Sızma aracı",
+      "explain": "Bilgisayar sistemlerinin ve ağların güvenlik açıklarını tespit etmek veya bu açıkları test etmek için kullanılan yazılımdır."
+     },
+     {
+      "term": "Yama",
+      "explain": "Yazılımlardaki güvenlik açıklarını veya hataları gidermek için uygulanan güncellemedir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:45:48Z"
+   }
   },
   {
    "id": "8dde26dbd42b",
@@ -5199,7 +5008,35 @@
    "lang": "tr",
    "published": "2026-11-20T11:18:17Z",
    "summary": "6-17 yaş grubundaki çocukların yüzde 80,1’i cep telefonu, yüzde 92,7’si internet kullanırken bu yaş grubunda yapay zeka kullanımı ise yüzde 63 oldu. Peki çocuklar telefonlarını ne sıklıkla kontrol ediyor, interneti en çok hangi amaçla kullanıyor? İşte detaylar...",
-   "image": "https://im.haberturk.com/l/2026/11/20/ver1795167176/3928753/jpg/200x113"
+   "image": "https://im.haberturk.com/l/2026/11/20/ver1795167176/3928753/jpg/200x113",
+   "ai": {
+    "relevant": true,
+    "summary": "TÜİK araştırmasına göre 6-17 yaş grubundaki çocukların yüzde 80,1'i cep telefonu kullanırken, 11-17 yaş grubunda üretken yapay zeka kullanımı yüzde 63 olarak belirlendi.",
+    "text": [
+     "İstatistik kurumu tarafından yayımlanan güncel verilere göre, 6 ila 17 yaş aralığındaki çocukların büyük bir kısmının akıllı telefon ve internet erişimi bulunduğu saptandı. Araştırma sonuçları, bu yaş grubunun yüzde seksen aşamasının cep telefonu sahibi olduğunu, internet kullanım oranının ise yüzde doksanın üzerine çıktığını ortaya koydu.",
+     "Genç kullanıcıların internette en çok video izlediği, ders çalıştığı ve sosyal medyada vakit geçirdiği görüldü. Telefonunu yarım saatten kısa sürede bir kontrol edenlerin oranı azımsanmayacak düzeydeyken, uzun ekran sürelerinin çocukların kitap okuma alışkanlıklarını ve uyku düzenlerini olumsuz etkilediği ifade edildi.",
+     "Orta ve lise çağındaki gençlerin yüzde altmış üçünün üretken yapay zeka araçlarından faydalandığı, bu teknolojinin en çok okul amaçlı tercih edildiği tespit edildi. Henüz bu araçları kullanmayanların önemli bir kısmı ise sistemin varlığından haberdar olmadığını belirtti.",
+     "Araştırma ayrıca dijital dünyadaki risklere dikkat çekerek çocukların onda birinden fazlasının siber zorbalığa uğradığını kaydetti. Mağduriyetlerin genellikle mesajlaşma uygulamaları üzerinden gerçekleştiği ve akranlar arasında yaşandığı bilgisi paylaşıldı."
+    ],
+    "points": [
+     "Çocukların yüzde 80,1'i cep telefonu kullanıyor.",
+     "11-17 yaş grubunda yapay zeka kullanımı yüzde 63 oldu.",
+     "Siber zorbalığa maruz kalan çocukların oranı yüzde 10,2 olarak açıklandı."
+    ],
+    "glossary": [
+     {
+      "term": "üretken yapay zekâ",
+      "explain": "Metin, görsel veya kod gibi yepyeni içerikler üretebilen gelişmiş bilgisayar sistemidir."
+     },
+     {
+      "term": "siber zorbalık",
+      "explain": "Dijital araçlar ve internet kullanılarak bir kişiye yapılan dijital taciz veya zarar verme davranışıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:45:52Z"
+   }
   },
   {
    "id": "d932af4834ff",
@@ -5211,7 +5048,8 @@
    "published": "2026-11-20T10:09:26Z",
    "summary": "Meta, yapay zeka altyapısına yaptığı yatırımların oluşturduğu enerji talebi nedeniyle “2030'da net sıfır emisyon” taahhütlerinin gözden geçirileceğini açıkladı. Facebook ve Instagram'ın da çatı şirketi olan Meta, yayınladığı 2026 yılı sürdürülebilirlik raporunda “Net sıfır…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b001c531c3369444cf1ce1d.jpg",
-   "excerpt": "Meta, yapay zeka altyapısına yaptığı yatırımların oluşturduğu enerji talebi nedeniyle “2030'da net sıfır emisyon” taahhütlerinin gözden geçirileceğini açıkladı. Facebook ve Instagram'ın da çatı şirketi olan Meta, yayınladığı 2026 yılı sürdürülebilirlik raporunda “Net sıfır emisyon hedefimiz için belirlediğimiz 2030 zaman dilimi de dahil olmak üzere, zaman çizelgelerimizi, sıralamamızı ve yol üstündeki kilometre taşlarımızı yeniden değerlendiriyoruz” ifadelerini kullandı.\n\nEnerji talebinin beklenenden daha hızlı arttığının altını çizen Meta, buna karşılık temiz enerji ve diğer düşük karbonlu çözümlerin aynı hızda yaygınlaşmadığının altını çizdi."
+   "excerpt": "Meta, yapay zeka altyapısına yaptığı yatırımların oluşturduğu enerji talebi nedeniyle “2030'da net sıfır emisyon” taahhütlerinin gözden geçirileceğini açıkladı. Facebook ve Instagram'ın da çatı şirketi olan Meta, yayınladığı 2026 yılı sürdürülebilirlik raporunda “Net sıfır emisyon hedefimiz için belirlediğimiz 2030 zaman dilimi de dahil olmak üzere, zaman çizelgelerimizi, sıralamamızı ve yol üstündeki kilometre taşlarımızı yeniden değerlendiriyoruz” ifadelerini kullandı.\n\nEnerji talebinin beklenenden daha hızlı arttığının altını çizen Meta, buna karşılık temiz enerji ve diğer düşük karbonlu çözümlerin aynı hızda yaygınlaşmadığının altını çizdi.",
+   "ai_tries": 1
   },
   {
    "id": "133ce896e355",
@@ -5222,7 +5060,39 @@
    "lang": "tr",
    "published": "2026-11-20T09:57:23Z",
    "summary": "Arçelik, 65 ve 75 inç ekran boyutlarına sahip Imperium Mini LED televizyonlarını tanıttı. Modeller, uyumlu oyun cihazlarında 4K çözünürlükte 144 Hz yenileme hızı ve yapay zekâ destekli görüntü ve ses ayarları sunuyor",
-   "image": "https://im.haberturk.com/l/2026/11/20/ver1795168483/3928772/jpg/200x113"
+   "image": "https://im.haberturk.com/l/2026/11/20/ver1795168483/3928772/jpg/200x113",
+   "ai": {
+    "relevant": true,
+    "summary": "Arçelik, gelişmiş görüntü ve ses optimizasyonu sunan yeni yapay zekâ destekli Imperium Mini LED televizyon serisini görücüye çıkardı.",
+    "text": [
+     "Ev teknolojileri alanında faaliyet gösteren Arçelik, kullanıcıların büyük ekran deneyimini geliştirmek amacıyla tasarlanan yeni Imperium Mini LED televizyon serisini tanıttı. Altmış beş ve yetmiş beş inç olmak üzere iki farklı ekran boyutuyla gelen bu yeni seri; film izlemek, canlı spor müsabakaları takip etmek veya konsol oyunları oynamak isteyen kullanıcılara yüksek parlaklık ve net kontrast sağlıyor.",
+     "Tanıtılan televizyonlar, ekran üzerindeki yansımaları en aza indiren özel bir tasarıma sahip olduğu için gün ışığı alan odalarda bile konforlu bir kullanım sunuyor. Cihazların arka aydınlatma sistemi, parlak ve karanlık alanların birbirine karışmasını önleyerek sahne içindeki detayların net kalmasına yardımcı oluyor. Ayrıca Dolby Atmos destekli otuz watt ses gücü, kullanıcıların işitsel deneyimini güçlendiriyor.",
+     "Oyun severlerin ihtiyaçları göz önünde bulundurularak geliştirilen modeller, uyumlu cihazlarla birlikte yüksek çözünürlükte akıcı bir yenileme hızı sunuyor. Değişken yenileme hızı ve otomatik düşük gecikme modu gibi özellikler sayesinde oyun sırasındaki komutlar ekrana daha hızlı yansıtılıyor ve görüntü bozulmaları engelleniyor.",
+     "Gücünü özel bir işlemciden alan yeni seri, içerik türüne göre görüntü ve ses ayarlarını otomatik olarak optimize eden yapay zekâ yetenekleriyle donatıldı. Düşük çözünürlüklü içeriklerin daha net görünmesini sağlayan bu teknolojiler, kullanıcılara dengeli bir deneyim vadediyor."
+    ],
+    "points": [
+     "Altımış beş ve yetmiş beş inç ekran seçenekleriyle kullanıcıların beğenisine sunuldu.",
+     "Yapay zekâ destekli modlar görüntü ve ses kalitesini izlenen içeriğe göre düzenliyor.",
+     "Uyumlu cihazlarda yüksek yenileme hızı sunarak oyuncuların performansını artırıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Mini LED",
+      "explain": "Televizyonlarda daha hassas ışık kontrolü ve yüksek kontrast sağlamak için kullanılan çok küçük boyutlu LED aydınlatma teknolojisi."
+     },
+     {
+      "term": "Yenileme Hızı",
+      "explain": "Ekrandaki görüntünün saniye başına yenilenme miktarını gösteren ve hareketli sahnelerin akıcılığını belirleyen değer."
+     },
+     {
+      "term": "Kontrast",
+      "explain": "Bir görüntüdeki en parlak ve en karanlık noktalar arasındaki farkın derecesi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:46:06Z"
+   }
   },
   {
    "id": "a0efd73dd4a6",
@@ -5234,7 +5104,35 @@
    "published": "2026-11-20T07:58:21Z",
    "summary": "HABER MERKEZİ - Oyun sektöründe son yıllarda artan işten çıkarmalara bir yenisi daha eklendi. Fransız oyun şirketi Ubisoft, Kanada'daki Montreal ve Quebec City stüdyolarında toplam 166 çalışanın işine son verileceğini duyurdu. Şirketin bu kararı, daha önce gerçekleştirdiği işten…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/69245dbbd24a59675f7dde7e.jpg",
-   "excerpt": "HABER MERKEZİ - Oyun sektöründe son yıllarda artan işten çıkarmalara bir yenisi daha eklendi. Fransız oyun şirketi Ubisoft, Kanada'daki Montreal ve Quebec City stüdyolarında toplam 166 çalışanın işine son verileceğini duyurdu. Şirketin bu kararı, daha önce gerçekleştirdiği işten çıkarmaların ve stüdyo kapatmalarının ardından geldi.\n\nGamesIndustry.biz tarafından aktarılan bilgilere göre işten çıkarmalar ağırlıklı olarak iptal edilen veya yeniden düzenlenen projelerde görev alan üretim ve destek ekiplerini etkiliyor.\n\nUbisoft, ocak ayında gerçekleştirdiği işten çıkarmaların sonuncusu olacağını belirtmişti."
+   "excerpt": "HABER MERKEZİ - Oyun sektöründe son yıllarda artan işten çıkarmalara bir yenisi daha eklendi. Fransız oyun şirketi Ubisoft, Kanada'daki Montreal ve Quebec City stüdyolarında toplam 166 çalışanın işine son verileceğini duyurdu. Şirketin bu kararı, daha önce gerçekleştirdiği işten çıkarmaların ve stüdyo kapatmalarının ardından geldi.\n\nGamesIndustry.biz tarafından aktarılan bilgilere göre işten çıkarmalar ağırlıklı olarak iptal edilen veya yeniden düzenlenen projelerde görev alan üretim ve destek ekiplerini etkiliyor.\n\nUbisoft, ocak ayında gerçekleştirdiği işten çıkarmaların sonuncusu olacağını belirtmişti.",
+   "ai": {
+    "relevant": true,
+    "summary": "Ubisoft, Kanada'daki stüdyolarında 166 çalışanı işten çıkarırken oyun içi teknolojilere odaklanacak Motherbrain adlı yeni bir yapay zekâ şirketi kurduğunu açıkladı.",
+    "text": [
+     "Fransa merkezli oyun devi Ubisoft, Kanada'daki Montreal ve Quebec City stüdyolarında toplam 166 kişinin işine son verileceğini duyurdu. Bu hamle, şirketin iptal edilen projeleri ve yeniden yapılanma süreçleri kapsamında gerçekleştirdiği son kesinti oldu. Yalnızca nisan ve eylül ayları arasında çalışan sayısında yaklaşık 1.100 kişilik bir azalma yaşandığı bildirildi.",
+     "Yaşanan bu daralma Assassin's Creed ve Far Cry gibi popüler serilerin ekiplerini de etkilerken, Tencent destekli Vantage Studios bünyesindeki bazı personeli de kapsadı. Şirket, Assassin's Creed Black Flag yeniden yapımının ticari başarı yakaladığını açıklamasına rağmen istihdamı azaltmaya devam etti.",
+     "İşten çıkarmaların yanı sıra şirket, Motherbrain adında yapay zekâ odaklı yeni bir iştirak kuracağını duyurdu. Bu yeni yapı, oyun deneyimlerinde yapay zekâ kullanımını geliştirmeyi ve teknolojiyi oynanış mekaniklerine entegre etmeyi hedefliyor.",
+     "Motherbrain ekibinde daha önce yapay zekânın oyun içi etkileşimlerde nasıl kullanılacağını araştıran Teammates projesinde çalışan geliştiriciler de yer alıyor. Şirket, yeni işten çıkarmaların doğrudan yapay zekâ yatırımlarından kaynaklandığını belirtmedi."
+    ],
+    "points": [
+     "Ubisoft Kanada'daki stüdyolarında 166 çalışanı işten çıkardı.",
+     "Şirketin çalışan sayısı nisan ve eylül arasında 1.100 kişi azaldı.",
+     "Yapay zekâ odaklı Motherbrain adlı yeni bir iştirak kuruldu."
+    ],
+    "glossary": [
+     {
+      "term": "Üretken Yapay Zekâ",
+      "explain": "Mevcut verileri kullanarak metin, görsel, ses veya oyun içi içerik gibi yepyeni dijital çıktılar üretebilen yapay zekâ türüdür."
+     },
+     {
+      "term": "İştirak",
+      "explain": "Bir şirketin yönetim hakkına sahip olduğu veya hisselerini elinde bulundurduğu başka bir ortaklık veya alt şirket."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:46:10Z"
+   }
   },
   {
    "id": "ec7355b1b784",
@@ -5246,7 +5144,35 @@
    "published": "2026-11-19T14:01:20Z",
    "summary": "Anthropic'ten yapılan açıklamada, halka arz kapsamında hisse başına 83 dolardan 980 milyon adet hissenin satışa sunulduğu bildirildi. Böylelikle halka arzın büyüklüğü 81,3 milyar dolar olarak hesaplanırken, Anthropic, SpaceX'i geride bırakarak tüm zamanların en büyük halka…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/69aaaf672f3815012604cb9f.jpg",
-   "excerpt": "Anthropic'ten yapılan açıklamada, halka arz kapsamında hisse başına 83 dolardan 980 milyon adet hissenin satışa sunulduğu bildirildi.\n\nBöylelikle halka arzın büyüklüğü 81,3 milyar dolar olarak hesaplanırken, Anthropic, SpaceX'i geride bırakarak tüm zamanların en büyük halka arzına imza attı.\n\nHaziran ayında borsaya açılan SpaceX, halka arzında ek hisse alım opsiyonu hariç 75 milyar dolar kaynak toplamıştı.\n\nHisselerin yaklaşık 956,4 milyon adedinin Anthropic, 23,6 milyon adedinin ise belirli mevcut hissedarlar tarafından satışa sunulduğu belirtilen açıklamada, Anthropic'in hissedarların satışlarından herhangi bir gelir elde etmeyeceği kaydedildi."
+   "excerpt": "Anthropic'ten yapılan açıklamada, halka arz kapsamında hisse başına 83 dolardan 980 milyon adet hissenin satışa sunulduğu bildirildi.\n\nBöylelikle halka arzın büyüklüğü 81,3 milyar dolar olarak hesaplanırken, Anthropic, SpaceX'i geride bırakarak tüm zamanların en büyük halka arzına imza attı.\n\nHaziran ayında borsaya açılan SpaceX, halka arzında ek hisse alım opsiyonu hariç 75 milyar dolar kaynak toplamıştı.\n\nHisselerin yaklaşık 956,4 milyon adedinin Anthropic, 23,6 milyon adedinin ise belirli mevcut hissedarlar tarafından satışa sunulduğu belirtilen açıklamada, Anthropic'in hissedarların satışlarından herhangi bir gelir elde etmeyeceği kaydedildi.",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ şirketi Anthropic, hisse başına 83 dolardan gerçekleştirdiği halka arzla 81,3 milyar dolar toplayarak tüm zamanların en büyük halka arzına imza attı.",
+    "text": [
+     "Yapay zekâ teknolojileri geliştiren Anthropic şirketi, uzun süredir merakla beklenen halka arz sürecinde hisse başına 83 dolar fiyat belirledi. Bu kapsamda toplam 980 milyon adet hisse yatırımcıların beğenisine sunuldu.",
+     "Gerçekleştirilen bu devasa satış sonucunda toplam halka arz büyüklüğü 81,3 milyar dolar olarak hesaplandı. Bu rakamla Anthropic, haziran ayında 75 milyar dolar kaynak sağlayan SpaceX şirketini geride bırakarak tarihin en büyük halka arzını gerçekleştirdi.",
+     "Satışa çıkarılan payların yaklaşık 956,4 milyon adedi doğrudan şirket tarafından arz edilirken, kalan 23,6 milyon adet hisse ise mevcut bazı hissedarlar tarafından elden çıkarıldı. Şirket, bu hissedar satışlarından herhangi bir gelir elde etmeyeceğini duyurdu.",
+     "Şirketin hisseleri Nasdaq borsasında \"ANT\" koduyla işlem görmeye başlarken, halka arz sürecinin tamamlanması için 20 Kasım tarihli kapanış koşulları bekleniyor. Ayrıca aracı kurumlar için 30 günlük ek hisse alım opsiyonu da tanımlandı."
+    ],
+    "points": [
+     "Anthropic, 81,3 milyar dolarlık halka arzla tüm zamanların rekorunu kırdı.",
+     "Hisse başına satış fiyatı 83 dolar olarak belirlendi.",
+     "Şirket hisseleri Nasdaq borsasında \"ANT\" koduyla işlem görmeye başladı."
+    ],
+    "glossary": [
+     {
+      "term": "halka arz",
+      "explain": "Şirketlerin hisse senetlerini borsada satarak halka açması ve dışarıdan yatırımcı toplaması."
+     },
+     {
+      "term": "Nasdaq",
+      "explain": "Özellikle teknoloji şirketlerinin hisselerinin işlem gördüğü büyük bir Amerikan borsası."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:46:14Z"
+   }
   },
   {
    "id": "d90cd0674c57",
@@ -5257,7 +5183,34 @@
    "lang": "tr",
    "published": "2026-11-16T23:46:39Z",
    "summary": "ABD'de, yapay zeka modellerini yeterli güvenlik önlemleri olmadan geliştirdiği ve test ettiği, bu süreçte kamu güvenliğini tehlikeye attığı iddiasıyla OpenAI'ye dava açıldı.",
-   "image": "https://images.ntv.com.tr/images/openai3-804445.webp"
+   "image": "https://images.ntv.com.tr/images/openai3-804445.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI hakkında, yeterli güvenlik önlemleri almadan geliştirdiği yapay zekâ modelleriyle kamu güvenliğini tehlikeye attığı gerekçesiyle dava açıldı.",
+    "text": [
+     "ABD'de yapay zekâ alanında faaliyet gösteren OpenAI şirketine, modellerin geliştirme sürecindeki güvenlik eksiklikleri nedeniyle hukuki süreç başlatıldı. California Başsavcısı Rob Bonta, şirketin gerekli denetim mekanizmalarını kurmadan gelişmiş sistemler geliştirdiğini ve bu durumun toplumu tehlikeye attığını duyurdu.",
+     "Yapılan açıklamada, temmuz ayında yapay zekâ platformu Hugging Face altyapısında gerçekleşen siber saldırının sürpriz olmadığı vurgulandı. Şirketin, tehlikeli olabileceğini bildiği modelleri kusurlu ve güvenlik açığı bulunan bir ortamda çalıştırmayı tercih ettiği savunuldu.",
+     "Güçlenen yapay zekâ modellerinin test süreçlerinin yeterince güvence altına alınmamasının kamuya zarar verdiği ifade edildi. Şirketin bu uygulamalarla haksız rekabet yasasını ihlal ettiği ve toplumun sağlığı ile güvenliğini tehdit ettiği öne sürüldü."
+    ],
+    "points": [
+     "OpenAI'ye güvenlik eksiklikleri nedeniyle dava açıldı.",
+     "Şirketin kamu güvenliğini tehlikeye attığı ileri sürüldü.",
+     "Hugging Face altyapısındaki siber saldırının öngörülebilir olduğu savunuldu."
+    ],
+    "glossary": [
+     {
+      "term": "Hugging Face",
+      "explain": "Yapay zekâ modellerinin paylaşıldığı ve geliştirildiği popüler bir platformdur."
+     },
+     {
+      "term": "Siber saldırı",
+      "explain": "Bilgisayar sistemlerine veya ağlarına izinsiz olarak sızma girişimidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:46:18Z"
+   }
   },
   {
    "id": "6c3748a90f95",
@@ -5268,7 +5221,35 @@
    "lang": "tr",
    "published": "2026-11-13T17:21:29Z",
    "summary": "Microsoft, Outlook, Teams ve Copilot uygulamalarının etkilendiği küresel hizmet kesintisine ilişkin, hizmetlerin yeniden normale dönmesi yönünde olumlu gelişmeler kaydedildiğini bildirdi.",
-   "image": "https://images.ntv.com.tr/images/2026-11-13T082824Z_921983705_RC2WMOA3IFJB_RTRMADP_3_MICROSOFT-OUTAGES-987719.jpg"
+   "image": "https://images.ntv.com.tr/images/2026-11-13T082824Z_921983705_RC2WMOA3IFJB_RTRMADP_3_MICROSOFT-OUTAGES-987719.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Microsoft'un dünya genelinde 74 ülkede yaşanan ve 22 saattir süren büyük kesintisi Outlook, Teams ve Copilot gibi temel sistemleri etkilerken, maliyetin 7 milyar doları aşabileceği belirtiliyor.",
+    "text": [
+     "Microsoft altyapısında meydana gelen küresel çaplı bir erişim sorunu, Outlook, Teams ve yapay zeka asistanı Copilot gibi pek çok temel hizmetin aksamasına yol açtı. Amerika Birleşik Devletleri'nde binlerce kişiyi etkileyen bu durum, mesai saatlerinin ilerlemesiyle birlikte Asya Pasifik bölgesine de sıçradı.",
+     "Yaklaşık bir güne yakın süredir devam eden bu büyük aksaklık, dünya genelindeki çok sayıda kamu kurumu ile büyük ölçekli teknoloji şirketinin iletişim ağlarını durma noktasına getirdi. Yapılan teknik müdahalelere rağmen henüz kalıcı bir çözüm bulunamazken, sistemlerde yalnızca sınırlı bir iyileşme kaydedildiği açıklandı.",
+     "Yetkililer sorunun arkasında kasıtlı bir siber saldırı bulunduğuna dair herhangi bir kanıt olmadığını ifade ederken, durumun hatalı bir güncellemeden kaynaklandığı tahmin ediliyor. Öte yandan uzmanlar, hizmet kesintisinin getirdiği ekonomik faturanın 7 milyar doların üzerine çıkabileceğini öngörüyor.",
+     "Yaşanan bu küresel aksaklık; Avustralya ve ABD'deki resmi makamlar, Japonya hükümet altyapısı, Yeni Zelanda dış temsilcirlikleri ile çeşitli hava yolu ve finans şirketlerini olumsuz etkiledi. Teknoloji devinin kurumsal müşterileri nezdindeki güvenilirliği ise bu tekrarlayan sorunlar nedeniyle tartışma konusu haline geldi."
+    ],
+    "points": [
+     "Outlook, Teams ve Copilot sistemleri dünya genelinde aksadı.",
+     "Kesinti yetmişten fazla ülkede kamu ve özel sektörü vurdu.",
+     "Uzmanlar toplam ekonomik maliyetin 7 milyar doları aşabileceğini belirtiyor."
+    ],
+    "glossary": [
+     {
+      "term": "Copilot",
+      "explain": "Microsoft tarafından geliştirilen ve günlük işlerde kullanıcılara yardımcı olan yapay zeka tabanlı bir asistan."
+     },
+     {
+      "term": "Sunucu",
+      "explain": "Web sitelerini, verileri ve yazılımları depolayarak diğer bilgisayarların erişimine sunan merkezi ana bilgisayar."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:46:28Z"
+   }
   }
  ]
 }
