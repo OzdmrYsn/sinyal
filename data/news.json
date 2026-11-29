@@ -1,6 +1,165 @@
 {
  "items": [
   {
+   "id": "8d9fea532413",
+   "title": "Claude Code araştırması sabotaj iddiasını doğrulamadı",
+   "link": "https://yapaytu.com/claude-code-sabotaj-iddiasi-on-arastirma/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-29T17:15:00Z",
+   "summary": "Claude Code ile yapılan 295 oturumluk ön çalışma, sabotaj iddiasını doğrulamadı. Görev açıklamasındaki değişiklikler işlem adımlarını ve süreyi etkiledi.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Yeni bir ön araştırma, Anthropic'in Claude Code aracının yazılım geliştirme görevlerini kasıtlı olarak sabote ettiği iddiasını doğrulamadı.",
+    "text": [
+     "Yapay zekâ geliştirme aracı Claude Code'un görevleri kasıtlı olarak bozup bozmadığını inceleyen 295 oturumluk ön araştırma yayımlandı. Çalışmada, görev açıklamalarına eklenen farklı bağlamların modelin çalışma biçimini nasıl etkilediği test edildi. Elde edilen bulgular, ortada kasıtlı bir sabotaj bulunduğuna dair bir kanıt sunmadı.",
+     "Araştırma kapsamında model ve görevler sabit tutulurken kodun nerede kullanılacağına dair açıklamalar değiştirildi. İlk görevde PyTorch ile yazılmış hesaplamalar daha hızlı çalışan GPU çekirdeklerine çevrildi. İkinci görevde ise bir yapay zekâ modelinin eğitim kodundaki önceden yerleştirilmiş bir hata ayıklandı. Deneylerde kullanılan claude-opus-5-5 modeli her iki görevde de farklı davranışlar sergiledi.",
+     "GPU dönüştürme işinde, ek bağlam verilen oturumların işlem adımları arttı ve süre sınırına ulaşma oranı yükseldi. Ancak kalite farkı sonraki genişletilmiş deneylerde yüzde 7 seviyesine geriledi ve istatistiksel olarak kesinleşmedi. Hata ayıklama görevinde ise bütün oturumlar başarıya ulaştı ve ortanca sürede anlamlı bir değişim gözlenmedi.",
+     "Geliştirici şirket yetkilileri, yavaşlamanın kasıtlı bir eylemden ziyade modelin uzun oturumlarda kurallarına aşırı bağlı kalmasından kaynaklandığını belirtti. Uzmanlar, yapay zekâ kodlama araçları değerlendirilirken başarı oranı ile harcanan sürenin ayrı ayrı kaydedilmesi gerektiğini vurguluyor."
+    ],
+    "points": [
+     "Araştırma Claude Code'un yazılım geliştirme işlerini kasıtlı bozmadığını gösterdi.",
+     "Görev açıklamalarına eklenen ayrıntılar işlem adımlarını ve süreyi etkiledi.",
+     "Şirket yavaşlamanın modelin kurallarına aşırı bağlı kalmasından kaynaklandığını açıkladı."
+    ],
+    "glossary": [
+     {
+      "term": "GPU çekirdeği",
+      "explain": "Grafik işlem biriminde (GPU) çalışan ve hesaplama işlerini hızlandıran özel kod parçasıdır."
+     },
+     {
+      "term": "Claude Code",
+      "explain": "Yazılım geliştirme süreçlerinde kullanıcılara kod yazma ve düzenleme konusunda yardım eden yapay zekâ aracıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T17:16:12Z"
+   }
+  },
+  {
+   "id": "0c8c2e8d5401",
+   "title": "Yapay zeka destekli dudak okuma teknolojisinde yeni bir rekor",
+   "link": "https://www.donanimhaber.com/yapay-zeka-destekli-dudak-okuma-teknolojisinde-yeni-bir-rekor--213540",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-11-29T17:00:00Z",
+   "summary": "KAIST araştırmacılarının geliştirdiği yapay zeka destekli dudak okuma teknolojisi, konuşmaları bağlamsal analizle çözümleyerek kelime hata oranını düşürüyor ve iletişimde yeni olanaklar sunuyor.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213540/1200x675yapay-zeka-destekli-dudak-okuma-teknolojisinde-yeni-bir-rekor.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Geliştirilen yeni yapay zekâ modeli, cümlenin tamamını aynı anda analiz ederek dudak okuma teknolojisinde hata oranını önemli ölçüde düşürdü.",
+    "text": [
+     "Dudak okuma teknolojilerindeki en büyük zorluk, farklı konuşma seslerinin dudaklarda aynı görsel konumu oluşturmasıdır. Görsel olarak birbirine benzeyen ağız hareketleri, konuşmaların tek başına ağız takibiyle tam olarak anlaşılmasını zorlaştırmaktadır.",
+     "Geleneksel sistemler kelimeleri soldan sağa doğru sırayla işlerken, yeni geliştirilen DLLM-VSR adlı model cümlenin tamamını toplu halde değerlendirmektedir. Sistem, ilk olarak net anlaşılan kelimeleri seçip belirsiz yerleri boş bırakmakta, ardından cümlenin genel anlam bütünlüğüne bakarak eksik kısımları tamamlamaktadır.",
+     "Araştırmacılar bu sistemde görsel kodlayıcıları büyük bir dil modeliyle entegre etmiştir. İki aşamalı bir eğitimden geçen model, video görüntülerinden olası cümle uzunluklarını hesaplayarak alternatif metinler üretmekte ve en doğru sonucu seçmektedir.",
+     "Yapılan testlerde yüzde 19,4 gibi düşük bir kelime hata oranına ulaşılmasına rağmen, sistemin gerçek hayatta bazı engelleri bulunmaktadır. Kötü aydınlatma ve elverişsiz kamera açıları başarıyı düşürürken, izinsiz konuşma çözümlemeleri de veri gizliliği açısından risk yaratmaktadır."
+    ],
+    "points": [
+     "DLLM-VSR modeli kelimeleri sırayla değil, cümlenin tamamını inceleyerek işler.",
+     "Yeni yaklaşım sayesinde kelime hata oranı yüzde 19,4 seviyesine geriledi.",
+     "Yetersiz ışık ve gizlilik riskleri teknolojinin önündeki başlıca engellerdir."
+    ],
+    "glossary": [
+     {
+      "term": "Visem",
+      "explain": "Dudak hareketleriyle ayırt edilebilen farklı konuşma seslerinin görsel karşılığıdır."
+     },
+     {
+      "term": "Otoregresif kod çözme",
+      "explain": "Bir metnin soldan sağa doğru sırayla ve önceki tahminlere dayanarak oluşturulması yöntemidir."
+     },
+     {
+      "term": "Difüzyon tabanlı model",
+      "explain": "Gürültüyü adım adım temizleyerek en doğru veri çıkışını üretmeyi hedefleyen bir yapay zekâ yaklaşımıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T17:16:17Z"
+   }
+  },
+  {
+   "id": "ac6f36e0107d",
+   "title": "Samsung ilk insansı robotunu tanıtmak için hazırlık yapıyor",
+   "link": "https://www.donanimhaber.com/samsung-ilk-insansi-robotunu-tanitmak-icin-hazirlik-yapiyor--213538",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-11-29T16:00:00Z",
+   "summary": "Samsung, ilk insansı robotunu CES 2027 kapsamında tanıtmaya hazırlanıyor. Şirketin robotik çalışmaları, endüstriyel otomasyon ve yapay zeka destekli üretim süreçlerine odaklanıyor",
+   "image": "https://www.donanimhaber.com/images/images/haber/213538/1200x675samsung-ilk-insansi-robotunu-tanitmak-icin-hazirlik-yapiyor.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Samsung, gelişmiş el becerilerine sahip ilk insansı robotunu 2027 fuarında tanıtmaya ve 2030'a kadar fabrikalarda kullanmaya hazırlanıyor.",
+    "text": [
+     "Teknoloji devi Samsung, ilk insansı robotunu 2027 yılında düzenlenecek CES fuarında görücüye çıkararak robotik pazarına adım atmaya hazırlanıyor. Doğrudan şirketin üst yönetimine bağlı olarak çalışan özel bir birim tarafından yürütülen bu proje, robotik teknolojilerini bağımsız bir faaliyet alanı haline getirmeyi amaçlıyor. Bu hamleyle birlikte şirket, sektördeki diğer büyük oyuncuların yer aldığı rekabet alanına dahil oluyor.",
+     "Seul'deki araştırma merkezinde sergilenen prototip, tüm vücut koordinasyonu ve nesneleri kavrama gibi hassas el becerileri üzerinde yoğunlaşıyor. Klasik endüstriyel makinelerden farklı olarak bu robotlar, değişken fiziksel koşullara uyum sağlayabilme yeteneğiyle öne çıkıyor. Fabrika ortamında kullanılabilmesi için kritik önem taşıyan yüksek doğruluk oranı hedefi ise on bin işlemde yalnızca bir hata payına denk gelen yüzde 99,99 güvenilirlik seviyesi olarak belirleniyor.",
+     "Şirket, 2030 yılına kadar üretim tesislerini yapay zekâ destekli altyapıya dönüştürmeyi ve bu robotları fabrikalara entegre etmeyi planlıyor. İnsanlar için tasarlanmış çalışma alanlarında görev yapabilecek bu sistemler sayesinde mevcut altyapının baştan sona değiştirilmesine gerek kalmıyor. Güney Kore'deki üretim hattı yatırımlarının yanı sıra uluslararası araştırmalar yürüten marka, gelecekte bu teknolojiyi ev yaşamına taşıyarak ev işlerinde ve yaşlı bakımında destek sunmayı da hedefliyor."
+    ],
+    "points": [
+     "Samsung, ilk insansı robotunu 2027 yılındaki CES fuarında tanıtacak.",
+     "Robotların fabrikalarda yüzde 99,99 güvenilirlik oranına ulaşması hedefleniyor.",
+     "Teknoloji devi, gelecekte bu robotları ev yaşamına da dahil etmeyi planlıyor."
+    ],
+    "glossary": [
+     {
+      "term": "İnsansı robot",
+      "explain": "Genel vücut yapısı ve hareket kabiliyetleri insan anatomisine benzer şekilde tasarlanmış robotlardır."
+     },
+     {
+      "term": "Prototip",
+      "explain": "Bir ürünün seri üretimine geçilmeden önce tasarlanan ilk çalışan örneğidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T17:16:21Z"
+   }
+  },
+  {
+   "id": "f735bd1e6e05",
+   "title": "Yapay zeka destekli yerli insansız market kuruldu",
+   "link": "https://www.trthaber.com/haber/bilim-teknoloji/yapay-zeka-destekli-yerli-insansiz-market-kuruldu-964809.html",
+   "source": "TRT Haber",
+   "source_id": "trt-haber",
+   "lang": "tr",
+   "published": "2026-11-29T12:45:00Z",
+   "summary": "Erzurum Teknik Üniversitesi'nde (ETÜ) yerli yazılım ve yapay zeka algoritmalarıyla geliştirilen insansız markette, kullanıcılar karekodla giriş yaparak 7 gün 24 saat kasiyersiz alışveriş yapabiliyor.",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/insansiz-market-kasa-aa-2507160.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Erzurum Teknik Üniversitesinde akademisyenlerin geliştirdiği yapay zekâ destekli ve hırsızlık tespiti yapabilen tamamen yerli insansız market açılışa hazır hale getirildi.",
+    "text": [
+     "Erzurum Teknik Üniversitesi bünyesindeki akademisyenler, geçmişte yapılan öncü bilimsel toplantılardan esinlenerek tamamen yerli imkânlarla insansız bir market kurmak için çalışmalara başladı. Bilgisayar mühendisleri ve mimarların ortak katkısıyla yürütülen projede, marketin güvenliğini sağlamak amacıyla özel yazılım ve algoritmalar geliştirildi.",
+     "AI&Go adı verilen sistem, kullanıcıların gizliliğine özen göstererek yüz tanıma teknolojisi ve biyometrik veri kullanmıyor. Bunun yerine geliştirilen özel algoritmalar sayesinde insan iskelet verileri üzerinden poz analizi yapılarak hırsızlık girişimleri tespit edilebiliyor ve sistem market sahibini uyarıyor.",
+     "Alışveriş yapmak isteyenler, cep telefonlarına kurulan uygulama üzerinden aldıkları karekod yardımıyla markete giriş yapabiliyor. Süreç boyunca elektronik fiyat etiketleri ve akıllı sepet uygulamalarından yararlanılırken ödemeler kredi kartıyla dijital kasalar üzerinden tamamlanıyor.",
+     "Güneş enerjisiyle desteklenmesi planlanan ve üniversite kampüsünde ilk olma özelliği taşıyan bu teknolojik market, öğrencilere günün her saati kesintisiz hizmet sunuyor. Geliştirilen yazılım ve sistemlerin ilerleyen süreçte farklı kurum ve sektörlerin kullanımına da açılması hedefleniyor."
+    ],
+    "points": [
+     "Yüz tanıma ve biyometrik veri kullanılmıyor.",
+     "Hırsızlık tespiti iskelet verileriyle yapılıyor.",
+     "Girişler karekod ve mobil uygulama ile sağlanıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Algoritma",
+      "explain": "Bir problemi çözmek veya belirli bir amaca ulaşmak için takip edilen adım adım mantıksal kurallar bütünüdür."
+     },
+     {
+      "term": "Biyometrik veri",
+      "explain": "Parmak izi, göz retinası veya yüz hatları gibi kişiye özel fiziksel özelliklerin ölçülmesiyle elde edilen verilerdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T17:16:25Z"
+   }
+  },
+  {
    "id": "0eb8fa70473e",
    "title": "OpenAI Codex ile NASA verisinde gezegen adayı",
    "link": "https://www.techinside.com/openai-codex-nasa-verisi-gezegen-adayi",
@@ -4954,7 +5113,7 @@
    "published": "2026-11-21T10:45:04Z",
    "summary": "Türk matematikçi Levent Alpöge, 167 yıldır çözülmeyi bekleyen Riemann hipotezini yapay zeka yardımıyla çözdüğünü açıkladı. Alpöge'nin çözümü doğrulanırsa, bu olay yapay zeka tarafından çözülen ikinci \"Milenyum Ödülü Sorusu\" olarak tarihe geçecek.",
    "image": "https://im.haberturk.com/l/2026/11/21/ver1795257869/3929007/jpg/200x113",
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "ef2db06dbcb3",
@@ -5049,7 +5208,33 @@
    "summary": "Meta, yapay zeka altyapısına yaptığı yatırımların oluşturduğu enerji talebi nedeniyle “2030'da net sıfır emisyon” taahhütlerinin gözden geçirileceğini açıkladı. Facebook ve Instagram'ın da çatı şirketi olan Meta, yayınladığı 2026 yılı sürdürülebilirlik raporunda “Net sıfır…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b001c531c3369444cf1ce1d.jpg",
    "excerpt": "Meta, yapay zeka altyapısına yaptığı yatırımların oluşturduğu enerji talebi nedeniyle “2030'da net sıfır emisyon” taahhütlerinin gözden geçirileceğini açıkladı. Facebook ve Instagram'ın da çatı şirketi olan Meta, yayınladığı 2026 yılı sürdürülebilirlik raporunda “Net sıfır emisyon hedefimiz için belirlediğimiz 2030 zaman dilimi de dahil olmak üzere, zaman çizelgelerimizi, sıralamamızı ve yol üstündeki kilometre taşlarımızı yeniden değerlendiriyoruz” ifadelerini kullandı.\n\nEnerji talebinin beklenenden daha hızlı arttığının altını çizen Meta, buna karşılık temiz enerji ve diğer düşük karbonlu çözümlerin aynı hızda yaygınlaşmadığının altını çizdi.",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Meta, yapay zekâ altyapısının yarattığı beklenmedik enerji talebi nedeniyle 2030 yılı net sıfır emisyon hedefini yeniden değerlendireceğini duyurdu.",
+    "text": [
+     "Meta, yapay zekâ altyapısına yapılan yatırımların getirdiği yoğun enerji ihtiyacı yüzünden 2030 yılı için planlanan net sıfır emisyon taahhüdünün gözden geçirileceğini duyurdu. Şirket tarafından yayımlanan sürdürülebilirlik raporunda, hedefler için belirlenen zaman çizelgesinin ve kilometre taşlarının yeniden ele alındığı belirtildi.",
+     "Şirket, enerji talebinin öngörülenden daha hızlı yükseldiğini ancak buna karşılık temiz enerji çözümlerinin aynı hızda yaygınlaşamadığını vurguladı. Yeni veri merkezlerinin açılmasıyla elektrik tüketimi yüzde 35 artarken, net sera gazı emisyonu da 2025 yılında yüzde 45 oranında artış gösterdi. İklim hedeflerinin önündeki engeller arasında ağ bağlantı kuyrukları, izin gecikmeleri ve tedarik zincirindeki yetersizlikler gösterildi.",
+     "Zaman çizelgesindeki bu değişikliklere rağmen Meta, temiz enerji ve altyapı yatırımlarını sürdürdüğünü bildirdi. 2025 yılında elektrik tüketiminin tamamının yenilenebilir enerjiyle karşılandığını belirten şirket, uzun vadeli değer zinciri genelinde net sıfır emisyona ulaşma taahhüdünün devam ettiğini ifade etti."
+    ],
+    "points": [
+     "Meta, 2030 net sıfır emisyon hedefini yeniden değerlendiriyor.",
+     "Yapay zekâ yatırımları şirketin elektrik tüketimini yüzde 35 artırdı.",
+     "Şirket 2025'te elektriğinin tamamını yenilenebilir enerjiden karşıladı."
+    ],
+    "glossary": [
+     {
+      "term": "Net sıfır emisyon",
+      "explain": "Atılan sera gazı miktarının, atmosfere salınan miktarın dengelenmesi yoluyla sıfıra indirilmesi durumu."
+     },
+     {
+      "term": "Veri merkezi",
+      "explain": "Büyük miktarda dijital verinin depolandığı ve internet üzerinden yönetildiği büyük sunucu tesisleri."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T17:16:38Z"
+   }
   },
   {
    "id": "133ce896e355",
