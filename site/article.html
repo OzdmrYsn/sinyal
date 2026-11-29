@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}} · Sinyal</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Sinyal · Yapay Zekâ Haberleri">
+{{OG_IMAGE}}
+  <meta name="theme-color" content="#f6f3ec">
+{{HEAD_COMMON}}
+</head>
+<body class="article-page">
+  <div class="grain" aria-hidden="true"></div>
+
+{{TOPBAR}}
+
+  <main class="article wrap narrow" style="--h:{{HUE}}">
+    <a class="back" href="{{ROOT}}">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Tüm haberler
+    </a>
+
+    <div class="meta art-meta">{{META}}</div>
+    <h1 class="art-title">{{TITLE}}</h1>
+{{FIGURE}}
+    <div class="art-text{{DROPCAP}}">
+{{TEXT}}
+    </div>
+
+    <aside class="art-source" aria-label="Kaynak">
+      <span class="art-source-label">Kaynak</span>
+      <a class="art-source-link" href="{{LINK}}" target="_blank" rel="noopener">
+        <span class="art-source-name">{{SOURCE}}</span>
+        <span class="art-source-url">{{HOST}} <span aria-hidden="true">↗</span></span>
+      </a>
+      <p class="art-source-note">Özet ve görsel {{SOURCE}} kaynaklıdır; tüm hakları yayıncıya aittir.</p>
+    </aside>
+
+    <div class="art-actions">
+      <button type="button" class="btn-ghost" id="share">Bağlantıyı kopyala</button>
+    </div>
+
+{{PAGER}}
+  </main>
+
+{{RELATED}}
+
+{{FOOTER}}
+
+  <script src="{{ROOT}}app.js?v={{ASSET_VERSION}}" defer></script>
+</body>
+</html>

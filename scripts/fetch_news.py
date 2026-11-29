@@ -329,9 +329,16 @@ def main() -> int:
         new_count += added
         print(f"  ✓ {feed['name']}: {len(items)} haber ({added} yeni)")
 
+    # feeds.json'dan çıkarılmış kaynakların eski haberlerini at
+    feed_keys = {slugify(f["name"]) for f in feeds}
+    current = [
+        i for i in merged.values()
+        if (slugify(i["via"]) if i.get("via") else i["source_id"]) in feed_keys
+    ]
+
     # Aynı başlıklı haberleri tekilleştir (doğrudan kaynak, Google Haberler'e tercih edilir)
     by_title: dict[str, dict] = {}
-    for item in sorted(merged.values(), key=lambda i: (bool(i.get("via")), i["published"])):
+    for item in sorted(current, key=lambda i: (bool(i.get("via")), i["published"])):
         by_title.setdefault(title_key(item["title"]), item)
 
     cutoff = now - MAX_AGE_DAYS * 86400

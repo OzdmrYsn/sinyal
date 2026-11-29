@@ -2,43 +2,38 @@
 
 > Yapay zekâ gündemi. Gürültüsüz.
 
-Türkiye'den ve dünyadan yapay zekâ haberlerini **her saat otomatik olarak** toplayan ve tek bir sayfada yayınlayan site.
+Türk basınından yapay zekâ haberlerini **her saat otomatik olarak** toplayan ve yayınlayan site.
 Sunucu gerekmez: GitHub Actions haberleri çeker, GitHub Pages siteyi ücretsiz yayınlar.
 
 ## Nasıl çalışır?
 
 1. `.github/workflows/update.yml` her saat çalışır.
-2. `scripts/fetch_news.py`, `feeds.json` içindeki RSS kaynaklarını okur. Genel teknoloji sitelerinden yalnızca yapay zeka ile ilgili haberleri alır, tekrar eden haberleri ayıklar ve `data/news.json` dosyasına kaydeder (son 21 gün, en fazla 500 haber).
-3. `scripts/build_site.py`, `site/` klasöründeki şablondan sayfayı üretir ve GitHub Pages'e yükler.
+2. `scripts/fetch_news.py`, `feeds.json` içindeki RSS kaynaklarını okur. Genel teknoloji/haber sitelerinden yalnızca yapay zekâ ile ilgili haberleri alır, tekrar eden haberleri ayıklar ve `data/news.json` dosyasına kaydeder (son 21 gün, en fazla 500 haber). `feeds.json`'dan çıkarılan bir kaynağın eski haberleri de bir sonraki çalışmada silinir.
+3. `scripts/build_site.py`, `site/` klasöründeki şablonlardan ana sayfayı ve **her haber için ayrı bir sayfa** üretir, GitHub Pages'e yükler.
 
-Sayfada canlı haber bandı, son 48 saatin öne çıkan haberleri, arama, dil (Türkçe / İngilizce) ve kaynak filtreleri vardır. Arka plandaki sinir ağı animasyonu, cihazda “hareketi azalt” ayarı açıksa durur. İngilizce haberlerde **“Türkçe oku”** bağlantısı haberi Google Çeviri ile açar.
+Ana sayfada son 48 saatin öne çıkan haberleri, arama ve kaynak filtresi vardır. Bir habere tıklayınca Sinyal'deki haber sayfası açılır (`.../haber/<başlık>-<kimlik>/`): büyük görsel, başlık, yayıncının RSS akışında paylaştığı özet, en altta kaynak bağlantısı, önceki/sonraki haber ve “İlgili haberler”.
+
+> Haber sayfasında yayıncının RSS'te paylaştığı **özet** gösterilir (en fazla ~700 karakter). Bazı akışlar haberin tamamını da gönderir; telif nedeniyle bu metin bilinçli olarak sitede yayınlanmaz.
 
 ## Öğrencilerle paylaşma
 
-Filtreler adres çubuğuna yazılır, yani filtrelenmiş bir bağlantıyı doğrudan paylaşabilirsiniz:
-
-- Yalnızca Türkçe haberler: `.../?dil=tr`
-- Yalnızca İngilizce haberler: `.../?dil=en`
+- Ana sayfa: `https://ozdmrysn.github.io/sinyal/`
 - Belirli bir konu: `.../?ara=eğitim`
 - Tek kaynak: `.../?kaynak=webrazzi`
-- Tek bir haber: habere tıklayınca açılan okuma panelindeki **“Bağlantıyı kopyala”** (telefonda **“Paylaş”**) düğmesi, haberi doğrudan Sinyal'in içinde açan bir bağlantı verir (`.../#h-…`).
-
-## Okuma paneli
-
-Habere tıklayınca kaynağa gitmek yerine Sinyal'in içinde bir okuma paneli açılır: görsel, başlık, yayıncının RSS akışında paylaştığı özet (en fazla ~700 karakter) ve kaynağa bağlantı. Bazı akışlar haberin tamamını da gönderir; telif nedeniyle panelde bilinçli olarak yalnızca yayıncının özet alanı gösterilir. Ctrl/Cmd + tık haberi doğrudan kaynağında açar. Panelde ← → tuşları önceki/sonraki habere geçer, Esc kapatır.
+- Tek bir haber: haber sayfasındaki **“Bağlantıyı kopyala”** (telefonda **“Paylaş”**) düğmesi.
 
 ## Sık yapılan değişiklikler
 
 | Ne yapmak istiyorsunuz? | Nereyi değiştirin? |
 |---|---|
 | Kaynak eklemek / çıkarmak | `feeds.json` (her satır bir RSS kaynağı) |
-| Genel bir teknoloji sitesinden yalnızca YZ haberlerini almak | kaynağa `"filter": true` ekleyin |
+| Genel bir siteden yalnızca YZ haberlerini almak | kaynağa `"filter": true` ekleyin |
 | Güncelleme sıklığı | `.github/workflows/update.yml` içindeki `cron` satırı |
 | Saklanan haber sayısı / gün | `scripts/fetch_news.py` içindeki `MAX_ITEMS`, `MAX_AGE_DAYS` |
-| Site adı, başlık, açıklama | `site/index.html` |
+| Ana sayfa metinleri | `site/index.html` |
+| Haber sayfası düzeni | `site/article.html` |
 | Renkler, yazı tipleri, düzen | `site/style.css` (en üstteki `:root` renkleri) |
-| Animasyonlar | `site/app.js` |
-| Google Haberler'de izin verilen yayıncılar | `feeds.json` içindeki `"allow"` listesi |
+| “İlgili haberler” sayısı | `scripts/build_site.py` içindeki `RELATED_COUNT` |
 
 Değişikliği GitHub'a gönderdiğiniz anda site yeniden oluşturulur. Hemen güncellemek için:
 **Actions → “Haberleri güncelle ve yayınla” → Run workflow**.
@@ -56,5 +51,6 @@ Ardından tarayıcıda `http://localhost:8765` adresini açın.
 
 ## Notlar
 
-- Bir kaynak geçici olarak hata verirse (ör. çok fazla istek) diğerleri etkilenmez; bir sonraki saatte tekrar denenir.
-- Sayfada yalnızca başlık, kısa özet ve kaynağa bağlantı gösterilir; haberlerin hakları ilgili yayıncılara aittir.
+- Bir kaynak geçici olarak hata verirse diğerleri etkilenmez; bir sonraki saatte tekrar denenir.
+- Arşivden düşen (21 günden eski) bir haberin bağlantısı açılırsa “Bu haber artık burada değil” sayfası gösterilir.
+- Özetlerin ve görsellerin hakları ilgili yayıncılara aittir; her haber sayfasında kaynağa bağlantı verilir.
