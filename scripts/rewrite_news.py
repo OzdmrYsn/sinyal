@@ -196,14 +196,15 @@ def main() -> int:
             return True
         return not i["ai"].get("relevant", True) and i["ai"].get("v", 1) < PROMPT_VERSION
 
-    todo = [i for i in data["items"] if needs_work(i)][:MAX_PER_RUN]
+    # Sayfası alınamayan haberler Gemini kotası harcamaz; sınır yalnızca Gemini isteklerini sayar.
+    todo = [i for i in data["items"] if needs_work(i)]
     if not todo:
         print("Yeniden yazılacak yeni haber yok.")
         return 0
 
     if dry_run:
-        print(f"[deneme] {len(todo)} haber işlenecekti:")
-        for item in todo:
+        print(f"[deneme] {min(len(todo), MAX_PER_RUN)} haber işlenecekti:")
+        for item in todo[:MAX_PER_RUN]:
             try:
                 n = len(extract_text(fetch_page(item["link"])))
             except Exception as exc:
@@ -213,10 +214,12 @@ def main() -> int:
 
     client = genai.Client(api_key=key)
     model = pick_model(client)
-    print(f"Model: {model} · işlenecek haber: {len(todo)}")
-    done, last_call = 0, 0.0
+    print(f"Model: {model} · bekleyen haber: {len(todo)} · bu çalışmada en fazla {MAX_PER_RUN} istek")
+    done, calls, last_call = 0, 0, 0.0
 
     for item in todo:
+        if calls >= MAX_PER_RUN:
+            break
         try:
             text = extract_text(fetch_page(item["link"]))
         except Exception as exc:
@@ -230,6 +233,7 @@ def main() -> int:
         if wait > 0:
             time.sleep(wait)
         last_call = time.time()
+        calls += 1
         try:
             result = rewrite(client, model, item, text)
         except errors.APIError as exc:
