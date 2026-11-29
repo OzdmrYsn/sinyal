@@ -127,20 +127,30 @@
    "image": "https://www.donanimhaber.com/images/images/haber/213528/1200x6756-aralik-bim-aktuel-katalogunda-neler-var.jpg",
    "ai": {
     "relevant": false,
-    "summary": "BİM marketler, 6 Aralık tarihli aktüel kataloğunda LG marka akıllı televizyon ve soundbar cihazını satışa çıkarıyor.",
+    "summary": "Bim marketleri, 6 Aralık tarihli aktüel kataloğunda LG marka akıllı televizyon ve soundbar modelini satışa çıkarıyor.",
     "text": [
-     "Alışveriş zinciri BİM, aralık ayının ilk haftasında tüketicilerle buluşturacağı yeni aktüel teknoloji ürünlerini duyurdu. Bu kapsamda teknoloji meraklılarının ilgisini çekebilecek büyük ekranlı bir televizyon ve bu cihazla uyumlu ses sistemi raflardaki yerini alacak.",
-     "Katalogda yer alan 65 inçlik LG QNED akıllı televizyon modeli, yüksek çözünürlüklü ekranı ve özel işlemcisiyle dikkat çekiyor. Cihazın belirlenen satış fiyatı ise 46 bin 900 lira olarak açıklandı.",
-     "Televizyonun yanı sıra ses deneyimini artırmak isteyenler için 50 watt gücündeki LG soundbar modeli de listede bulunuyor. Çeşitli ses teknolojileri barındıran bu hoparlör sistemi ise 4 bin 250 liralık fiyat etiketiyle alıcılarını bekliyor."
+     "Bim mağazalarında teknoloji ürünlerinin yer aldığı yeni aktüel kataloğu açıklandı ve satışa çıkacak cihazlar belirlendi.",
+     "Katalogdaki en dikkat çeken ürünlerin başında 46 bin 900 lira fiyatla raflarda yerini alacak olan 65 inçlik LG QNED akıllı televizyon geliyor. Bu cihaz yüksek görüntü kalitesinin yanı sıra özel bir işlemci barındırıyor.",
+     "Televizyon ile birlikte uyumlu şekilde çalışabilen 50 watt çıkış gücüne sahip LG soundbar modeli de 4 bin 250 liralık etiketle alıcılara sunuluyor. Katalogda bu ses ve görüntü sistemlerinin dışında çeşitli ev eşyaları da bulunuyor."
     ],
     "points": [
-     "BİM, 6 Aralık kataloğunda teknoloji ürünleri satışa sunuyor.",
-     "65 inç LG QNED akıllı televizyon 46 bin 900 liradan satılacak.",
-     "50 wattlık LG soundbar modeli ise 4 bin 250 lira fiyatla alıcı bekliyor."
+     "Bim, 6 Aralık kataloğunda teknoloji ürünleri satışa sunuyor.",
+     "LG 65 inç akıllı televizyon 46 bin 900 liradan satılacak.",
+     "LG soundbar modeli 4 bin 250 lira fiyatla raflarda olacak."
     ],
-    "glossary": [],
+    "glossary": [
+     {
+      "term": "Soundbar",
+      "explain": "Televizyonların ses kalitesini artırmak için tasarlanmış uzun ve yatay hoparlör sistemidir."
+     },
+     {
+      "term": "QNED",
+      "explain": "Görüntü kalitesini artırmak için gelişmiş teknolojileri birleştiren bir ekran türüdür."
+     }
+    ],
     "model": "gemini-3.5-flash-lite",
-    "at": "2026-11-29T11:09:57Z"
+    "v": 2,
+    "at": "2026-11-29T11:13:12Z"
    }
   },
   {
@@ -198,22 +208,31 @@
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6a4ecbc0774653f687aa8d7c.jpg",
    "excerpt": "HABER MERKEZİ - Bir dönem ChatGPT'nin iPhone'lara entegre edilmesi için iş birliği yapan Apple ve OpenAI, şimdi mahkemede karşı karşıya geliyor. Financial Times'ın haberine göre OpenAI, Apple'a karşı ticari sırların çalındığı iddiasıyla dava açtı.\n\nOpenAI, dava dosyasında Apple'ın her türlü yönteme başvurarak haksız rekabet etmeye çalıştığını öne sürdü. Şirket ayrıca Apple'ı, her iki teknoloji deviyle çalışan tedarikçilere baskı yapmak ve çalışanları kurumsal dosyaları kişisel cihazlarında ve bulut depolama hesaplarında saklamaya teşvik etmekle suçladı.",
    "ai": {
-    "relevant": false,
-    "summary": "Daha önce iş birliği yapan OpenAI ve Apple, ticari sırların çalınması ve haksız rekabet iddialarıyla mahkemede karşı karşıya geldi.",
+    "relevant": true,
+    "summary": "ChatGPT'nin üreticisi OpenAI, eski çalışanlar aracılığıyla gizli bilgileri sızdırdığı ve haksız rekabet yarattığı iddiasıyla Apple'a dava açtı.",
     "text": [
-     "Geçmişte ChatGPT'yi iPhone cihazlarına entegre etmek için ortaklık kuran Apple ile OpenAI arasındaki ilişkiler bozuldu ve iki teknoloji devi hukuki bir mücadeleye girişti. Medyaya yansıyan bilgilere göre OpenAI, haksız rekabet yapıldığı gerekçesiyle Apple aleyhine resmi bir dava süreci başlattı.",
-     "Mahkemeye sunulan dosyada Apple, ortak tedarikçilere baskı uygulamakla ve çalışanları gizli kurumsal dosyaları kişisel cihazları ile bulut hesaplarında depolamaya yönlendirmekle suçlanıyor. Ayrıca dava sürecinin merkezinde, Apple bünyesine dönen eski bir çalışanın henüz açıklanmamış ürün planları ile tedarikçi bilgilerini sızdırdığı iddiası yer alıyor.",
-     "Daha önce de Apple, OpenAI'ın tasarım odaklı bir girişimi satın almasının ardından benzer suçlamalarla hukuki yola başvurmuştu. Apple yönetimi, eski çalışanların gizli proje dosyalarını ve mühendislik sunumlarını izinsiz şekilde kopyaladığını savunmuştu.",
-     "OpenAI şirketinin kendi donanım cihazlarını üretme hazırlığı yapması, iki dev şirket arasındaki bağların ortaklıktan doğrudan bir rekabete evrilmesine yol açtı. Apple cephesi açılan son davaya ilişkin henüz bir açıklama yapmazken, iddiaların doğruluğu mahkeme tarafından incelenecek."
+     "Geçmişte yapay zekâ sohbet botunun akıllı telefonlara entegrasyonu için ortaklık kuran iki teknoloji devi OpenAI ile Apple, bu kez mahkemede birbirine rakip oldu. Basına yansıyan bilgilere göre OpenAI, eski ortaklık kurucusuna karşı gizli verilerin hukuka aykırı şekilde ele geçirildiği gerekçesiyle yasal süreç başlattı.",
+     "Mahkeme dosyasına sunulan iddialara göre Apple, ortak tedarikçilere baskı uyguluyor ve personeli kurumsal bilgileri kendi kişisel hesaplarına taşımaya yönlendiriyor. OpenAI, ayrılan bir eski çalışanın şirketin henüz kamuoyuna açıklanmamış ürün stratejilerini ve tedarik zinciri detaylarını Apple ile paylaştığını öne sürüyor.",
+     "İki şirket arasındaki gerilim, OpenAI'ın kendi donanım cihazlarını üretme girişimleriyle birlikte derinleşti. Daha önce Apple da benzer şekilde OpenAI'ı gizli mühendislik sunumlarını ve henüz çıkmamış ürünlerin teknik özelliklerini izinsiz kopyalamakla suçlamıştı. Konuyla ilgili yargı süreci devam ederken Apple cephesinden henüz resmi bir açıklama yapılmadı."
     ],
     "points": [
-     "OpenAI, ticari sırların çalındığı iddiasıyla Apple'a dava açtı.",
-     "Davanın odağında eski çalışanların sızdırdığı gizli ürün planları bulunuyor.",
-     "İki şirket kendi donanım ürünlerini geliştirme süreciyle doğrudan rakip oldu."
+     "OpenAI, Apple'a ticari sırların çalındığı iddiasıyla dava açtı.",
+     "Apple'ın tedarikçilere baskı yaptığı ve çalışanları bilgi sızdırmaya teşvik ettiği öne sürüldü.",
+     "İki şirket arasındaki ilişki ortaklıktan donanım alanında rekabete dönüştü."
     ],
-    "glossary": [],
+    "glossary": [
+     {
+      "term": "Ticari sır",
+      "explain": "Şirketlerin rakiplerine karşı avantaj sağlamasını engelleyen ve gizli tutulması gereken ekonomik değer taşıyan bilgilerdir."
+     },
+     {
+      "term": "Entegrasyon",
+      "explain": "Farklı sistemlerin veya yazılımların birbirleriyle uyumlu hale getirilerek birlikte çalışır duruma getirilmesidir."
+     }
+    ],
     "model": "gemini-3.5-flash-lite",
-    "at": "2026-11-29T11:10:05Z"
+    "v": 2,
+    "at": "2026-11-29T11:13:16Z"
    }
   },
   {
@@ -340,7 +359,33 @@
    "published": "2026-11-29T06:19:54Z",
    "summary": "SpaceX'in Üst Yöneticisi (CEO) Elon Musk, Google'ın yapay zeka modelleri için SpaceX'ten daha fazla işlem kapasitesi kiralayabileceğini bildirdi.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Elon Musk, Google'ın yapay zeka modellerini desteklemek amacıyla SpaceX'ten işlem gücü kiralamakla ilgilendiğini duyurdu.",
+    "text": [
+     "Uzay ve teknoloji alanlarında faaliyet gösteren SpaceX'in yöneticisi Elon Musk, sosyal medya üzerinden yaptığı bir açıklamada Google ile olası bir iş birliğine işaret etti. Musk, bir kullanıcının Google'ın diğer yapay zeka girişimlerine kıyasla SpaceX'ten daha fazla işlem kapasitesi edinebileceği yönündeki iddiasına yanıt verdi.",
+     "Kimlerin ne kadar kapasite satın alacağı konusunda net bir öngörüsü olmadığını belirten Musk, Google tarafının kendilerinden işlem gücü kiralamak istediğini açıkça dile getirdiğini ifade etti. Bu durum, uzay şirketi olarak tanınan yapının farklı teknoloji alanlarında da hizmet sunduğunu gösteriyor.",
+     "Öte yandan SpaceX, dışarıdaki diğer şirketlere ihtiyaç duydukları işlem kapasitesini sağlayabilmek adına yeni veri merkezleri kurarak altyapı yatırımlarını sürdürüyor. Şirket bu hamlelerle teknoloji sektöründeki varlığını genişletmeyi hedefliyor."
+    ],
+    "points": [
+     "Musk, Google'ın SpaceX'ten işlem gücü kiralamak istediğini belirtti.",
+     "SpaceX, işlem kapasitesi satmak için yeni veri merkezleri kuruyor.",
+     "Açıklama sosyal medya platformundaki bir paylaşıma yanıt olarak yapıldı."
+    ],
+    "glossary": [
+     {
+      "term": "Veri merkezi",
+      "explain": "Çok sayıda bilgisayar sunucusunu barındıran, büyük verileri işleyen ve depolayan tesis."
+     },
+     {
+      "term": "İşlem kapasitesi",
+      "explain": "Bilgisayar sistemlerinin veri işleme ve hesaplama yapma gücü."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:13:21Z"
+   }
   },
   {
    "id": "b115e688587a",
@@ -464,7 +509,7 @@
    "published": "2026-11-29T05:17:36Z",
    "summary": "Claude sabotaj iddiası hafta sonu büyüdü. Anthropic suçlamaları reddetti, ancak Fable 5'in ilk iki gününde yapay zeka araştırması yanıtlarını düşürdüğünü kabul etti.",
    "image": "https://ares.shiftdelete.net/2026/03/claude-code-kodlari-sizdirildi-anthropicin-2-5-milyar-dolarlik-sirri.webp",
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "42d2d41a12ae",
@@ -581,7 +626,7 @@
    "published": "2026-11-28T20:10:49Z",
    "summary": "OpenAI Apple davası iki yönlü hale geldi. OpenAI, Apple'ın tedarikçilere baskı yaparak yapay zeka donanımı çalışmalarını sabote ettiğini iddia ediyor.",
    "image": "https://ares.shiftdelete.net/2026/10/applein-openaia-actigi-dava-2027de-gorulecek-1.webp",
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "be9f279d048a",
@@ -668,7 +713,31 @@
    "published": "2026-11-28T19:13:14Z",
    "summary": "Hacettepe Üniversitesi Tıp Fakültesi İç Hastalıkları Ana Bilim Dalı Öğretim Üyesi ve Tıpta Yapay Zeka Derneği Başkanı Doç. Dr. Cem Şimşek, yapay zeka destekli dijital sağlık uygulamalarının obeziteyle mücadelede kişiye özel tedavi planları oluşturulmasına ve hastaların uzun…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0b27c1545758672f57a423.jpg",
-   "excerpt": "Hacettepe Üniversitesi Tıp Fakültesi İç Hastalıkları Ana Bilim Dalı Öğretim Üyesi ve Tıpta Yapay Zeka Derneği Başkanı Doç. Dr. Cem Şimşek, yapay zeka destekli dijital sağlık uygulamalarının obeziteyle mücadelede kişiye özel tedavi planları oluşturulmasına ve hastaların uzun dönemli takibine katkı sağladığını bildirdi. Şimşek, Antalya'da düzenlenen HIMSS Eurasia 2026 kapsamında yaptığı açıklamada, obezitenin Türkiye'de ve dünyada yaygın görülen önemli sağlık sorunlarından biri olduğunu söyledi. Obezitenin farklı nedenlerden kaynaklandığını belirten Şimşek, her hastanın kilo alma nedeninin ve kilo verme sürecinin farklı olduğunu ifade etti."
+   "excerpt": "Hacettepe Üniversitesi Tıp Fakültesi İç Hastalıkları Ana Bilim Dalı Öğretim Üyesi ve Tıpta Yapay Zeka Derneği Başkanı Doç. Dr. Cem Şimşek, yapay zeka destekli dijital sağlık uygulamalarının obeziteyle mücadelede kişiye özel tedavi planları oluşturulmasına ve hastaların uzun dönemli takibine katkı sağladığını bildirdi. Şimşek, Antalya'da düzenlenen HIMSS Eurasia 2026 kapsamında yaptığı açıklamada, obezitenin Türkiye'de ve dünyada yaygın görülen önemli sağlık sorunlarından biri olduğunu söyledi. Obezitenin farklı nedenlerden kaynaklandığını belirten Şimşek, her hastanın kilo alma nedeninin ve kilo verme sürecinin farklı olduğunu ifade etti.",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ destekli dijital sağlık uygulamaları, obezite tedavisinde kişiye özel programlar sunarak süreçleri daha verimli hâle getiriyor.",
+    "text": [
+     "Yapay zekâ temelli dijital sağlık araçları, dünya genelinde yaygın bir sağlık sorunu olan obeziteyle mücadelede bireylere özel tedavi planları hazırlanmasına ve uzun süreli takiplere imkân tanıyor. Obezitenin ortaya çıkış nedenlerinin ve kilo verme süreçlerinin kişiden kişiye değişiklik göstermesi, bu alanda özelleştirilmiş çözümlere duyulan ihtiyacı artırıyor.",
+     "Geniş veri setlerini analiz edebilen ve hastalarla sürekli iletişim kurabilen yapay zekâ sistemleri, kilo yönetimi programlarının başarısını artırıyor. Üniversite hastanelerinde tanılama ve takip aşamalarında kullanılan bu teknolojiler sayesinde hastaların memnuniyeti yükselirken, süreçle ilgili bilgi ve ilgileri de çoğalıyor. Böylece bireylerin kilolarını koruması daha başarılı bir şekilde gerçekleştirilebiliyor.",
+     "Türkiye'nin sahip olduğu dijital sağlık altyapısı ve e-Nabız sistemi, obeziteyle mücadele çalışmalarında önemli veri kaynakları arasında yer alıyor. Sağlık Bakanlığı iş birliğiyle yürütülen projelerde, bu verilerden yararlanılarak hastaların yakın takibe alınması ve sağlıklı yaşam bilincinin yükseltilmesi amaçlanıyor.",
+     "Yapay zekâ uygulamaları hekim ile hasta arasındaki iletişimin yerini almayıp aksine bu bağı güçlendiriyor. Sınırlı muayene süreleri içinde hastaların günlük yaşam alışkanlıklarına dair detaylı bilgileri hekimlere aktaran sistemler, görüşmelerin çok daha verimli geçmesini sağlıyor. Bu amaçla geliştirilen Metabolik Anamnez Yapay Zeka Asistanı (MAYA) gibi programlar, obezite hastalarının sağlık verilerini kaydederek tedavi süreçlerinin bilimsel ve hızlı yürütülmesine katkı sunuyor."
+    ],
+    "points": [
+     "Yapay zekâ obezite tedavisinde kişiye özel kilo yönetimi programları oluşturulmasını sağlıyor.",
+     "e-Nabız verileri kullanılarak obezite hastalarının takibi ve yönlendirilmesi hedefleniyor.",
+     "MAYA adlı yapay zekâ asistanı obezite hastalarının sağlık verilerini düzenli olarak kaydediyor."
+    ],
+    "glossary": [
+     {
+      "term": "Metabolik Anamnez Yapay Zeka Asistanı (MAYA)",
+      "explain": "Obezite hastalarının sağlık verilerini kaydedip güncelleyerek takip ve tedavi süreçlerini hızlandıran yapay zekâ programıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:13:26Z"
+   }
   },
   {
    "id": "f3429b2487db",
@@ -679,7 +748,31 @@
    "lang": "tr",
    "published": "2026-11-28T18:00:00Z",
    "summary": "OpenAI, ChatGPT'nin Android uygulamasına telefon görüşmeleri yapma, SMS gönderme, rehbere erişme ve medya oynatımını kontrol etme yetenekleri kazandırmaya hazırlanıyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213493/1200x675chatgpt-android-telefonlarda-arama-yapip-mesaj-gonderebilecek.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213493/1200x675chatgpt-android-telefonlarda-arama-yapip-mesaj-gonderebilecek.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "ChatGPT, Android cihazlarda arama yapma, mesaj gönderme ve kilit ekranında asistan olarak çalışma gibi yeni yetenekler kazanmaya hazırlanıyor.",
+    "text": [
+     "OpenAI, popüler yapay zekâ sohbet botu ChatGPT'yi Android telefonlar için daha kapsamlı bir dijital asistana dönüştürmek amacıyla yeni özellikler test ediyor. Uygulamanın güncel sürüm kodlarında keşfedilen detaylar, yapay zekânın cihaz içerisinde çok daha geniş sistem izinlerine sahip olacağını gösteriyor.",
+     "Ortaya çıkan bilgilere göre ChatGPT, kullanıcıların rehberine erişebilecek, telefon aramaları başlatabilecek ve SMS mesajları okuyup gönderebilecek. Bunun yanı sıra telefonda çalan müzik gibi medya içeriklerini duraklatma veya sonraki parçaya geçme gibi komutlarla yönetebilecek. Ancak sistem, doğrudan yeni bir müzik uygulaması açamayacak ve yalnızca halihazırda süren oynatma oturumlarını kontrol edebilecek.",
+     "Yeni özellikler arasında ekran ve uygulama verilerinin bağlam olarak kullanılması da yer alıyor. Bu sayede yapay zekâ, kullanıcıların ekrandaki içerikle ilgili sorularını daha iyi yanıtlayabilecek. Ayrıca kodlarda bulunan bazı yapılandırmalar, bu araçların telefon kilitliyken bile çalışabileceğini ve Android'in varsayılan asistanı olabileceğini ortaya koyuyor.",
+     "Şirketin bu yenilikleri ne zaman resmi olarak yayınlayacağı henüz bilinmiyor ve kodlarda yer alan her özelliğin son sürümde yer alması kesin değil. Planlanan bu değişikliklerin hayata geçmesi durumunda ChatGPT, mobil cihazlarda sadece soru yanıtlayan bir araç olmaktan çıkıp günlük işlemleri yöneten ana asistan haline gelebilecek."
+    ],
+    "points": [
+     "ChatGPT, Android telefonlarda arama yapma ve SMS gönderme yeteneği kazanıyor.",
+     "Yapay zekâ, telefonda çalmakta olan medya içeriklerini kontrol edebilecek.",
+     "Geliştirilen özellikler sayesinde ChatGPT, kilit ekranında varsayılan asistan olarak çalışabilecek."
+    ],
+    "glossary": [
+     {
+      "term": "Dijital asistan",
+      "explain": "Kullanıcıların sesli veya yazılı komutlarıyla günlük işleri yöneten akıllı yazılım."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:13:30Z"
+   }
   },
   {
    "id": "3cd38cba714f",
@@ -690,7 +783,30 @@
    "lang": "tr",
    "published": "2026-11-28T17:10:00Z",
    "summary": "İngiliz Parlamento komitesi, Anthropic'ten METR raporunun çıkarılan bölümlerini ve gerekçelerini istedi. Yanıt için verilen tarih 4 Aralık 2026.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Birleşik Krallık parlamento komitesi, Anthropic'ten bağımsız güvenlik kuruluşu METR'nin yapay zekâ araştırma hızına dair raporunun tam metnini talep etti.",
+    "text": [
+     "Birleşik Krallık Parlamentosu'na bağlı bir komite, Anthropic şirketinden bağımsız bir kuruluş olan METR tarafından hazırlanan araştırma hızı raporunun eksiksiz halini talep etti. Komite başkanı Liam Byrne imzasıyla gönderilen yazıda, rapordan çıkarılan bölümlerin ve bu çıkarma işleminin gerekçelerinin 4 Aralık tarihine kadar paylaşılması istendi.",
+     "Söz konusu rapor, Anthropic'in yapay zekâ geliştirme hızının geçmiş döneme kıyasla iki katına çıktığını ortaya koyuyordu. Ancak güvenlik değerlendirmesini yapan METR, şirketin gizli bilgileri koruma hakkını kullanması nedeniyle sonuçlara en çok katkı sağlayan kanıtların önemli bir bölümünün rapordan çıkarıldığını açıklamıştı.",
+     "Parlamento komitesi bu eksik kanıtların incelenmesini talep ederken, tam raporun kamuoyuna doğrudan açılacağına dair henüz kesin bir karar bulunmuyor. Araştırmacılar, kamuya açık olmayan bu detayların bağımsız denetimleri zorlaştırdığına ve okurların ekibin yargılarına güvenmek zorunda kaldığına dikkat çekiyor."
+    ],
+    "points": [
+     "İngiliz vekiller Anthropic'ten METR raporunun tamamını istedi.",
+     "Rapordaki gizli bilgiler güvenlik gerekçesiyle kamuoyundan saklanmıştı.",
+     "Komite, çıkarılan bölümlerin gerekçesini 4 Aralık'a kadar bekliyor."
+    ],
+    "glossary": [
+     {
+      "term": "METR",
+      "explain": "Yapay zekâ sistemlerinin güvenliğini ve yeteneklerini bağımsız olarak değerlendiren bir araştırma kuruluşu."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:13:34Z"
+   }
   },
   {
    "id": "b90584514f4a",
@@ -701,7 +817,8 @@
    "lang": "tr",
    "published": "2026-11-28T17:03:47Z",
    "summary": "Sundar Pichai, Google Türkiye'nin 20. yıl etkinliğine gönderdiği video mesajda yapay zekanın Türkiye ekonomisine 10 yılda 100 milyar dolar katkı sağlayabileceğini söyledi.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/sundar-pichai-turkiye-mesaji-kapak-2811.webp"
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/sundar-pichai-turkiye-mesaji-kapak-2811.webp",
+   "ai_tries": 1
   },
   {
    "id": "c62eee900aac",
@@ -712,7 +829,39 @@
    "lang": "tr",
    "published": "2026-11-28T16:21:53Z",
    "summary": "Japon girişim Sakana AI, kendi temel modeli Sawara'yı bu ay geliştirmeye başlıyor. CEO David Ha, projenin yalnızca ulusal güvenlikle sınırlı olmadığını söyledi.",
-   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/75f89eacbd726ce96abd631581627a7c24e3b7bc.webp"
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/75f89eacbd726ce96abd631581627a7c24e3b7bc.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Japon yapay zekâ girişimi Sakana AI, ülkenin sanayi ve güvenlik ihtiyaçları için Sawara adlı kendi temel modelini geliştirmeye bu ay başlıyor.",
+    "text": [
+     "Japonya merkezli yapay zekâ girişimi Sakana AI, ülkenin sanayi, imalat ve güvenlik alanlarındaki ihtiyaçlarını karşılamak üzere kendi temel modeli Sawara'nın eğitimine bu ay başlıyor. Şirket yöneticisi David Ha, yabancı teknolojilere bağımlılığı azaltmak ve hassas uygulamalar için yerli bir alternatife sahip olmak istediklerini belirtti.",
+     "Proje takvimine göre ilk olarak 2027 yılının başında daha küçük ölçekli bir model kullanıcılarla buluşacak, ardından büyük sürüm yayınlanacak. Küçük modelin, siber güvenlik gibi alanlarda şirket içi sunucularda çalışan çözümler için oldukça faydalı olması öngörülüyor.",
+     "Sakana AI daha önce Fugu ve Namazu gibi sistemler geliştirerek yabancı modellere dayalı çözümler sunmuştu. Ancak mevcut dış kaynaklı modellerin Japon kültürü ve politikası konusunda zaman zaman yetersiz kaldığı veya önyargı taşıdığı ifade ediliyor.",
+     "Şirket, yerli bir temel modelin dışa bağımlılığı tamamen ortadan kaldırmayacağını ancak ulusal savunma ve kamu kurumlarının katı kuralları için gerekli olduğunu vurguluyor. Öte yandan, medyada yer alan halka arz iddialarının aksine yakın vadede böyle bir plan bulunmadığı, ancak gelecekte Japonya'da borsaya açılabilecekleri ifade edildi."
+    ],
+    "points": [
+     "Sakana AI, Sawara adlı kendi temel modelini geliştirmeye bu ay başlıyor.",
+     "İlk küçük ölçekli model 2027 yılının başında piyasaya çıkacak.",
+     "Şirket yöneticisi David Ha, yakın vadede halka arz planları olmadığını belirtti."
+    ],
+    "glossary": [
+     {
+      "term": "Temel model",
+      "explain": "Çeşitli görevlerde kullanılmak üzere geniş veri setleriyle önceden eğitilmiş büyük ölçekli yapay zekâ sistemi."
+     },
+     {
+      "term": "Açık ağırlıklı model",
+      "explain": "Geliştiricilerin üzerinde değişiklik yapmasına ve kendi ihtiyaçlarına göre ince ayar çekmesine izin verilen yapay zekâ modeli."
+     },
+     {
+      "term": "Şirket içi sunucu",
+      "explain": "Verilerin dışarıya gönderilmeden, doğrudan kurumun kendi fiziksel bilgisayarlarında işlenmesini sağlayan sistem."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:13:40Z"
+   }
   },
   {
    "id": "9b061ebbff47",
@@ -723,7 +872,35 @@
    "lang": "tr",
    "published": "2026-11-28T15:30:00Z",
    "summary": "Yapay zekadaki ilerlemeler insansı robotların yaygınlaşmasını hızlandırıyor. Evlerden fabrikalara uzanacak bu dönüşüm, birçok mesleği ve küresel ekonomiyi değiştirebilir.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213511/1200x675the-economist-yazdi-insansi-robotlar-ekonomiyi-degistirebilir.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213511/1200x675the-economist-yazdi-insansi-robotlar-ekonomiyi-degistirebilir.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Gelişen yapay zekâ modelleri ve ucuzlayan üretim maliyetleri, insansı robotların evlerde ve iş yerlerinde yaygınlaşmasını hızlandırıyor.",
+    "text": [
+     "Yapay zekâ teknolojilerindeki gelişmeler ve büyük dil modellerinin gücü, insansı robotların karmaşık görevleri planlamasını ve fiziksel dünyaya uyum sağlamasını kolaylaştırıyor. Bilim kurgu dünyasından çıkıp gerçeğe dönüşen bu makineler, elektrikli araçlar için üretilen bileşenler sayesinde daha küçük, güçlü ve verimli hâle geliyor.",
+     "Üretim maliyetlerindeki büyük düşüş, Çinli üreticilerin öncülüğünde piyasayı hareketlendiriyor. Birkaç yıl önce milyonlarca dolara mal olan robotlar günümüzde çok daha uygun fiyatlarla temin edilebiliyor. Bu durum yatırımcı ilgisini artırırken uzmanlar robotların kapasitesinin hızla katlandığına dikkat çekiyor.",
+     "İnsansı robotların ilk olarak ev ortamında, mutfak ve çamaşır odası gibi alanlarda yaygınlaşması öngörülüyor. Ev işlerinde yüksek fiziksel güç gerektirmediği için güvenlik riskleri azalıyor ve toplumsal direnç düşük kalıyor.",
+     "Buna rağmen robotların gerçek dünyada aşması gereken önemli engeller bulunuyor. Simülasyonlarda öğrenilen hareketlerin beklenmedik engeller karşısında zorlanması, fiziksel dayanıklılık sorunları ve insan elinin hassasiyetini taklit etmenin zorluğu mühendisleri bekleyen başlıca zorluklar arasında yer alıyor."
+    ],
+    "points": [
+     "Büyük dil modelleri robotların karmaşık görevleri planlamasını ve uyum sağlamasını destekliyor.",
+     "Çinli üreticilerin geliştirdiği insansı robotların fiyatları son yıllarda yüzde yetmişin üzerinde ucuzladı.",
+     "İlk kullanım alanının evler olması ve önümüzdeki on yılda milyonlarca robotun evlere girmesi bekleniyor."
+    ],
+    "glossary": [
+     {
+      "term": "Büyük dil modelleri",
+      "explain": "İnsan dilini anlamak, metin üretmek ve karmaşık komutları yorumlamak için eğitilmiş gelişmiş yapay zekâ sistemleridir."
+     },
+     {
+      "term": "Dünya modelleri",
+      "explain": "Gerçek dünyadaki fiziksel ortamları ve olayları simüle ederek yapay zekâların farklı koşullara hazırlanmasını sağlayan sistemlerdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:13:46Z"
+   }
   },
   {
    "id": "759ba79630ba",
@@ -734,7 +911,8 @@
    "lang": "tr",
    "published": "2026-11-28T14:58:37Z",
    "summary": "Sharp, yaşlılar için akıllı telefon serisinin yeni üyesi Simple Smartphone 8'i tanıttı. Telefon yapay zekayla dolandırıcı aramalarına karşı uyarıyor.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/sharp-simple-smartphone-8-kapak-2811.webp"
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/sharp-simple-smartphone-8-kapak-2811.webp",
+   "ai_tries": 1
   },
   {
    "id": "b95c64b8adc3",
@@ -745,7 +923,34 @@
    "lang": "tr",
    "published": "2026-11-28T14:45:00Z",
    "summary": "ComfyUI güncellemesini Desktop veya Windows Portable kurulumuna göre yap. Workflow ve dosyalarını yedeklemeyi, hata çıkarsa önceki kuruluma dönmeyi öğren.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Görsel üretim aracı ComfyUI güncellenirken yaşanabilecek uyumsuzlukların önüne geçmek için yedekleme yapmak, doğru sürüm kanalını seçmek ve güncelleme sonrasında iş akışlarını test etmek gerekir.",
+    "text": [
+     "Yapay zekâ tabanlı görsel üretim araçlarından biri olan ComfyUI güncellenirken, kullanılan yöntemin kuruluma göre belirlenmesi önemlidir. Masaüstü uygulaması üzerinden yönetilen sürüm ile arşiv dosyasıyla açılan Windows Portable sürümünün adımları farklıdır. Güncelleme işlemine başlamadan önce çalışan iş akışının, kullanılan girdi dosyalarının ve çıktıların yedeklenmesi gerekir. Masaüstü uygulamasındaki sürüm durumunu kaydeden kayıt noktaları modelleri ve görselleri kapsamadığından, bu dosyaların ayrıca saklanması zorunludur.",
+     "Güncelleme aşamasında kararlı sürümler veya en güncel kod değişikliklerini içeren geliştirme kanalları tercih edilebilir. Masaüstü sürümünde yönetim ekranındaki seçenekler kullanılırken, Windows Portable sürümünde ilgili klasörün içindeki komut dosyaları çalıştırılır. İşlem sonrasında sonradan eklenen özel düğüm paketleri ile yeni sürüm arasında uyumsuzluklar yaşanabilir. Açılış veya arayüz sorunlarıyla karşılaşılması durumunda, tüm özel düğümler geçici olarak devre dışı bırakılarak programın çalışıp çalışmadığı test edilebilir.",
+     "Güncelleme sonrasında sistem düzgün çalışmazsa eski sürüme geri dönmek mümkündür. Masaüstü uygulamasında önceki kayıt noktalarına dönebilir, Portable sürümünde ise güncellemeden önce alınan tam klasör yedeği kullanılabilir. Üretim sürecinde herhangi bir aksama yaşamamak için yeni sürüme geçiş planı yaparken yeterli disk alanının bulunduğundan emin olunmalı ve kritik işler tamamlanmadan önce mutlaka test denemeleri gerçekleştirilmelidir."
+    ],
+    "points": [
+     "Güncelleme öncesinde mutlaka iş akışı ve dosyalar yedeklenmelidir.",
+     "Masaüstü kayıt noktaları modelleri ve görselleri kapsamaz.",
+     "Sorun yaşanması durumunda eski sürüme geri dönülebilir."
+    ],
+    "glossary": [
+     {
+      "term": "ComfyUI",
+      "explain": "Görsel ve içerik üretmek için kullanılan, düğüm tabanlı bir yapay zekâ arayüzüdür."
+     },
+     {
+      "term": "PyTorch",
+      "explain": "Yapay zekâ modellerinin çalışmasında ve hesaplamalarında kullanılan bir yazılım kütüphanesidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:13:50Z"
+   }
   },
   {
    "id": "4ccf1d1a9206",
@@ -756,7 +961,8 @@
    "lang": "tr",
    "published": "2026-11-28T14:29:12Z",
    "summary": "Linux çekirdeği, kimsenin kullanmadığı ama yapay zeka araçlarının sürekli güvenlik açığı aradığı 45 yıllık VME sürücüsünü kaldırıyor.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/linux-vme-surucu-kaldirildi-kapak-2811.webp"
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/linux-vme-surucu-kaldirildi-kapak-2811.webp",
+   "ai_tries": 1
   },
   {
    "id": "a0a580f2cffc",
@@ -767,7 +973,35 @@
    "lang": "tr",
    "published": "2026-11-28T13:06:29Z",
    "summary": "OpenAI, Apple'ı eski bir çalışanı aracılığıyla ticari sırlarını çalmakla suçluyor; aylardır Apple, ChatGPT sağlayıcısına benzer bir dava açmıştı.",
-   "image": "https://images.euronews.com/articles/stories/10/01/23/55/696x392_cmsv2_f1468341-f5b7-5250-8da2-e66c89c4c25a-10012355.jpg"
+   "image": "https://images.euronews.com/articles/stories/10/01/23/55/696x392_cmsv2_f1468341-f5b7-5250-8da2-e66c89c4c25a-10012355.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, Apple'a karşı ticari sır hırsızlığı ve haksız rekabet suçlamasıyla karşı dava açtı.",
+    "text": [
+     "ChatGPT geliştiricisi OpenAI, Apple'a karşı ticari sırların çalındığı iddiasıyla federal mahkemede karşı dava başvurusunda bulundu. Bu hamle, yaz aylarında Apple'ın OpenAI ve eski çalışanlarına açtığı davanın ardından geldi.",
+     "İki teknoloji devi, 2024 yılında ChatGPT'nin Apple cihazlarına entegre edilmesiyle iş birliği yapmaya başlamıştı. Ancak OpenAI'nin, Apple'ın eski tasarım şefi Jony Ive ile yapay zekâ odaklı yeni bir cihaz geliştirmesi iki şirketi rekabete sürükledi.",
+     "OpenAI'nin mahkemeye sunduğu belgelere göre Apple, ortak tedarikçilere baskı yaparak OpenAI projelerini engellemeye çalıştı. Bazı tedarikçilerin Apple'ın tepkisinden çekindiği için toplantıların yerini değiştirdiği veya planlanan çalışmaları iptal ettiği öne sürüldü. Ayrıca Apple'ın eski bir çalışanı, şirkete döndüğünde OpenAI belgelerini sızdırmakla suçlandı.",
+     "Apple cephesi ise OpenAI'nin hamlesini kendi davalarındaki iddialardan dikkati dağıtma çabası olarak değerlendirdi. Bir Apple sözcüsü, sürecin OpenAI çalışanlarının gizli bilgileri kasıtlı olarak ele geçirmesiyle ilgili olduğunu savundu."
+    ],
+    "points": [
+     "OpenAI, Apple'a karşı ticari sır hırsızlığı iddiasıyla dava açtı.",
+     "Apple'ın ortak tedarikçilere OpenAI projelerini engellemek için baskı yaptığı öne sürüldü.",
+     "Apple sözcüsü, davanın gizli bilgilerin kasıtlı olarak çalınmasıyla ilgili olduğunu belirtti."
+    ],
+    "glossary": [
+     {
+      "term": "Ticari sır",
+      "explain": "Şirketlerin rakiplerine karşı avantaj sağlamasını ve gizli kalmasını istediği ekonomik değer taşıyan bilgiler."
+     },
+     {
+      "term": "Prototip",
+      "explain": "Yeni geliştirilen bir ürünün test edilmesi amacıyla üretilen ilk örnek modeli."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:13:53Z"
+   }
   },
   {
    "id": "ca5f758b4381",
@@ -778,7 +1012,34 @@
    "lang": "tr",
    "published": "2026-11-28T11:35:00Z",
    "summary": "Uzun yıllar şirketlere otomasyon yazılımları ve bulut dönüşümleri satan Alman devi SAP küçülmeye gidiyor. Şirket iş gücünün yaklaşık yüzde 9’unu kesiyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213507/1200x675yazilim-dunyasinda-buyuk-sok.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213507/1200x675yazilim-dunyasinda-buyuk-sok.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Alman yazılım devi SAP, iş süreçlerini yapay zekâya devretme kararı alarak 10 bin çalışanını işten çıkarıyor.",
+    "text": [
+     "Almanya merkezli yazılım devi SAP, iş yüklerini yapay zekâ teknolojileriyle yürütmek üzere kapsamlı bir yeniden yapılandırma sürecine girdiğini duyurdu. Bu hamle doğrultusunda, toplam iş gücünün yaklaşık yüzde dokuzuna denk gelen 10 bin çalışanın işine son verileceği açıklandı. Süreçle ilgili sendika temsilcileriyle yürütülen görüşmelerin devam ettiği ve bu sayının değişebileceği ifade edildi.",
+     "Şirket, yapay zekâ dönüşümünü hızlandırmak amacıyla son dönemde Prior Labs, Dremio ve TechWolf gibi farklı girişimleri bünyesine katmıştı. Yapılan bu işten çıkarma kararının, bu stratejik dönüşümün hemen ardından gelmesi dikkat çekti. Şirket yönetimi, bu adımla birlikte finansal yapının güçleneceğini ve bulut tabanlı işletme gelirlerinin artacağını öngörüyor.",
+     "Geçmişte şirketlerin finansal bileşenlerini, stok süreçlerini ve faturalandırma adımlarını yöneterek insan gücünden tasarruf edilmesini sağlayan yapı, şimdi benzer bir dönüşümü kendi bünyesinde yaşıyor. Üçüncü çeyrekte bulut gelirlerinde önemli bir büyüme kaydeden firmanın, yapay zekâ odaklı bu küçülme hamlesiyle finansal tablolarını daha da iyileştirmesi hedefleniyor."
+    ],
+    "points": [
+     "SAP, yapay zekâ odaklı yapılanma kapsamında 10 bin kişiyi işten çıkarıyor.",
+     "İşten çıkarmalar toplam iş gücünün yaklaşık yüzde dokuzunu etkiliyor.",
+     "Şirket, Prior Labs ve Dremio gibi girişimleri satın alarak dönüşümü hızlandırdı."
+    ],
+    "glossary": [
+     {
+      "term": "Bulut",
+      "explain": "Verilerin ve yazılımların kişisel bilgisayarlar yerine internet üzerindeki güçlü sunucularda depolanması ve çalıştırılması."
+     },
+     {
+      "term": "Otomasyon",
+      "explain": "İşlerin insan müdahalesine gerek kalmadan makineler veya yazılımlar tarafından otomatik olarak yürütülmesi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:13:57Z"
+   }
   },
   {
    "id": "0cbffbc8a48f",
@@ -789,7 +1050,38 @@
    "lang": "tr",
    "published": "2026-11-28T11:15:00Z",
    "summary": "Embo, robotlara fiziksel dünyayı videolardan öğretmek için 110 milyon dolar yatırım aldı. Şirketin dünya modeli yaklaşımı ve açıklamadığı ayrıntılar haberde.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Embo, internet videoları ve sanal ortamlar kullanarak robotların yabancı ortamlarda çalışmasını sağlayan yapay zekâ modeli için 110 milyon dolar tohum yatırımı aldı.",
+    "text": [
+     "Robotlar için yapay zekâ modelleri geliştiren Embo, Andreessen Horowitz liderliğinde gerçekleştirilen turda 110 milyon dolar tohum yatırımı topladı. Yatırım turuna Khosla Ventures, DST Global ve NVIDIA gibi önemli isimler de katıldı. Şirket bu finansmanı, robotların daha önce karşılaşmadıkları nesne ve ortamlarla başa çıkabilmesini sağlayacak teknolojileri geliştirmek amacıyla kullanacak.",
+     "Geliştirilen sistem, internet üzerindeki videoları inceleyerek fiziksel dünyanın işleyişini öğrenen bir yapay zekâ modeline dayanıyor. Bu ön eğitim süreci, modelin nesnelerin nasıl davrandığını kavramasını sağlıyor. Ardından bu altyapı, şirketin insansı robot filosundan gelen gerçek deneyimler ve sanal simülasyon ortamlarında yapılan alıştırmalarla destekleniyor. Böylece robotların gerçek dünyada harekete geçmeden önce becerilerini geliştirmesi hedefleniyor.",
+     "Şu aşamada yatırım duyurusu yapılmış olsa da modelin büyüklüğü, eğitim verilerinin detayları veya kullanılacak donanımlar paylaşılmadı. Ayrıca şirketin ürünleri için henüz bir fiyat, çıkış tarihi veya Türkiye'den erişim imkânı duyurulmuş değil. Uzmanlar, işletmelerin ve geliştiricilerin bu teknolojiyi kendi iş süreçlerine uyarlamadan önce modelin gerçek dünya test sonuçlarını ve erişim koşullarını beklemesi gerektiğini vurguluyor."
+    ],
+    "points": [
+     "Embo, robot yapay zekâsı için 110 milyon dolar tohum yatırımı aldı.",
+     "Model, internet videoları ve sanal senaryolar üzerinden eğitiliyor.",
+     "Şirketin Türkiye'den erişim tarihi veya fiyat bilgisi henüz açıklanmadı."
+    ],
+    "glossary": [
+     {
+      "term": "Dünya modeli",
+      "explain": "Çevrede olup biteni ve eylemlerin ardından gelebilecek durumları tahmin etmeye çalışan yapay zekâ sistemi."
+     },
+     {
+      "term": "Pekiştirmeli öğrenme",
+      "explain": "Yapay zekâ modelinin eylemlerinden aldığı geri bildirimle kendi davranışını zamanla geliştirmesini sağlayan yöntem."
+     },
+     {
+      "term": "Ön eğitim",
+      "explain": "Bir yapay zekâ modelinin belirli bir göreve uyarlanmadan önce geniş veri kümeleri üzerinden temel bilgileri öğrenmesi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:14:02Z"
+   }
   },
   {
    "id": "02fabcb3617a",
@@ -800,7 +1092,39 @@
    "lang": "tr",
    "published": "2026-11-28T10:35:00Z",
    "summary": "Bazuka adındaki zararlı yazılım birden fazla fonksiyon modülü ve yapay zekâ desteğiyle hazırlanmış gelişmiş admin paneli ile siber saldırıları daha da kolaylaştırıyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213506/1200x675yapay-zek-siber-saldiri-yapiyor.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213506/1200x675yapay-zek-siber-saldiri-yapiyor.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "ThreatFabric, yapay zekâ entegrasyonu barındıran ve banka bilgileri ile şifreleri çalabilen Bazuka adlı tehlikeli bir Android zararlı yazılımı keşfetti.",
+    "text": [
+     "Siber güvenlik alanında faaliyet gösteren ThreatFabric, telefonlardaki banka bilgilerini ve kişisel verileri hedef alan Bazuka isimli yeni bir Android zararlı yazılımı ortaya çıkardı. Bu tehlikeli yazılım, akıllı telefonları uzaktan kontrol edebilme yeteneğinin yanı sıra iki adımlı doğrulama kodlarını da ele geçirebiliyor.",
+     "Yazılımın yapısı incelendiğinde; indirici, merkezî yönetici ve farklı görevleri yürüten yirmi üç özel modülden oluştuğu görülüyor. Bu modüller arasında tuş vuruşlarını kaydetme, SMS toplama, rehbere erişme, kripto para adreslerini değiştirme, kamera ile mikrofonu yönetme ve cihaz kilit şifrelerini ele geçirme gibi işlevler yer alıyor.",
+     "Bazuka, kurbanın telefonundaki ekran görüntüsünü kopyalayarak sahte bir üst katman oluşturuyor ve böylece arka planda yürütülen zararlı faaliyetleri gizliyor. Ayrıca saldırganlar ile yazılım arasındaki veri alışverişi, Websocket denilen anlık iletişim kanalları üzerinden gerçekleştiriliyor.",
+     "Yazılımın yönetim panelinde yapay zekâ entegrasyonu bulunuyor; bu sayede büyük dil modelleri kullanılarak ele geçirilen cihazların analiz edilmesi ve değerli hedeflerin otomatik olarak sıralanması sağlanıyor. Şimdilik resmî uygulama mağazasında bulunmayan bu tehdit, çoğunlukla dışarıdan yüklenen harici uygulama dosyaları yoluyla bulaşıyor."
+    ],
+    "points": [
+     "Bazuka, banka bilgilerini çalan ve telefonları uzaktan kontrol eden yeni bir Android zararlısıdır.",
+     "Yazılım, ekranı kopyalayarak arka plandaki zararlı faaliyetleri kullanıcıdan gizleyebilmektedir.",
+     "Yönetim paneline entegre edilen yapay zekâ, ele geçirilen cihazların verilerini analiz ederek hedefleri sıralar."
+    ],
+    "glossary": [
+     {
+      "term": "Zararlı yazılım",
+      "explain": "Bilgisayarlara veya telefonlara gizlice sızarak veri çalan ya da cihaza zarar veren yazılımların genel adıdır."
+     },
+     {
+      "term": "Modül",
+      "explain": "Büyük bir sistemin belirli bir işlevi yerine getirmek için tasarlanmış bağımsız alt parçalarından her biridir."
+     },
+     {
+      "term": "Büyük dil modeli",
+      "explain": "İnsan dilini anlamak, analiz etmek ve metin üretmek için eğitilmiş gelişmiş bir yapay zekâ türüdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:14:06Z"
+   }
   },
   {
    "id": "5508330b1735",
@@ -811,7 +1135,31 @@
    "lang": "tr",
    "published": "2026-11-28T10:23:42Z",
    "summary": "Hacettepe Üniversitesi'nden Doç. Dr. Cem Şimşek, obezite yapay zeka destekli takip için MAYA adlı bir program geliştirdiklerini söyledi. Sistem e-Nabız verileriyle de çalışabilecek.",
-   "image": "https://www.techinside.com/static/dikey-haber/kapak-genis-1795861411713-ti.webp"
+   "image": "https://www.techinside.com/static/dikey-haber/kapak-genis-1795861411713-ti.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Hacettepe Üniversitesi'nde obezite tanı ve takip süreçlerinde kullanılan MAYA adlı yapay zekâ programı, kişiye özel kilo yönetimi sağlıyor.",
+    "text": [
+     "Hacettepe Üniversitesi'nde obezite hastalarının takibi için yapay zekâ destekli MAYA isimli bir program kullanılmaya başlandı. Konuyla ilgili açıklamalarda bulunan Doç. Dr. Cem Şimşek, her hastanın kilo alma nedeninin ve verme sürecinin birbirinden farklı olduğuna dikkat çekti. Bu durumun obezite tedavisinde kişiye özel yaklaşımları zorunlu kıldığını belirtti.",
+     "Geliştirilen yapay zekâ asistanı, hastaların sağlık verilerini kaydederek düzenli olarak güncelliyor. Uzmanlar, bu sistem sayesinde hastalarla sürekli iletişim kurulabildiğini ve olumlu sonuçlar alındığını ifade ediyor. Yapay zekâ desteği alan hastaların tedavi sürecindeki memnuniyetlerinin arttığı ve kilolarını korumada daha başarılı oldukları gözlemleniyor.",
+     "Sistemin hekimin yerini almadığını, aksine iletişimi güçlendirdiğini vurgulayan Şimşek, muayene sürelerinin kısıtlı olması dezavantajını yapay zekânın kapattığını belirtti. Teknoloji sayesinde hastanın günlük yaşam verileri önceden toplanıyor ve hekime aktarılıyor. Böylece doktor ile hasta arasındaki kısıtlı görüşme süresi çok daha verimli geçiyor.",
+     "Öte yandan, Türkiye'nin dijital sağlık altyapısının büyük bir avantaj olduğunu belirten ekip, Sağlık Bakanlığı ile ortak çalışmalar yürütüyor. e-Nabız verilerinden yararlanarak yeni yapay zekâ çözümleri geliştirmeyi hedefleyen uzmanlar; hastaları yakından izlemeyi, kilo yönetimi önerileri sunmayı ve sağlıklı yaşam bilincini artırmayı amaçlıyor."
+    ],
+    "points": [
+     "Hacettepe'de obezite takibi için MAYA adlı yapay zekâ programı geliştirildi.",
+     "Yapay zekâ, hastaların verilerini toplayarak hekim muayenelerini daha verimli hale getiriyor.",
+     "Sağlık Bakanlığı ile e-Nabız verilerini kullanacak yeni çözümler üzerinde çalışılıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Anamnez",
+      "explain": "Hekimin, hastanın rahatsızlığı ve geçmiş sağlık durumu hakkında bilgi toplamak için yaptığı hasta öyküsü görüşmesidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:14:10Z"
+   }
   },
   {
    "id": "82f3d1c1d2bd",
@@ -822,7 +1170,31 @@
    "lang": "tr",
    "published": "2026-11-28T08:21:58Z",
    "summary": "Doç. Dr. Cem Şimşek, yapay zeka destekli dijital sağlık uygulamalarının obeziteyle mücadelede kişiye özel tedavi planları oluşturulmasına ve hastaların uzun dönemli takibine katkı sağladığını bildirdi.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ destekli dijital sağlık uygulamaları, obezite tedavisinde kişiye özel kilo yönetimini destekleyerek hekim-hasta iletişimini ve süreç verimliliğini artırıyor.",
+    "text": [
+     "Yapay zekâ teknolojileri, dünya genelinde önemli bir sağlık sorunu olan obeziteyle mücadelede ve kişiye özel tedavi planlarının oluşturulmasında kritik bir rol üstleniyor. Her hastanın kilo alma nedeninin ve süreçlerinin farklı olduğu bilinirken, yapay zekâ çok sayıda veriyi aynı anda işleyerek hastalarla sürekli iletişim kurulmasına olanak tanıyor.",
+     "Türkiye'nin güçlü dijital sağlık altyapısının bu alanda önemli fırsatlar sunduğu belirtiliyor. e-Nabız sistemi üzerinden elde edilen verilerle entegre edilebilen yapay zekâ çözümleri sayesinde hastaların yakından takibi, sağlıklı yaşam bilincinin artırılması ve kilo yönetiminin desteklenmesi hedefleniyor.",
+     "Geliştirilen yapay zekâ sistemlerinin hekim ile hastanın yerini almadığı, aksine iletişimi güçlendirdiği vurgulanıyor. Muayene süresinin kısıtlı olduğu sağlık sistemlerinde bu teknolojiler, hastaların günlük yaşam verilerini hekimlere aktararak süreci daha verimli kılıyor.",
+     "Obezite hastalarının takibi amacıyla Metabolik Anamnez Yapay Zeka Asistanı (MAYA) adı verilen özel bir program da geliştirildi. Bu asistan sayesinde hastaların sağlık verileri düzenli olarak kaydedilip güncellenerek tedavi süreçlerinin bilimsel ve hızlı yürütülmesi amaçlanıyor."
+    ],
+    "points": [
+     "Yapay zekâ obezite tedavisinde kişiye özel kilo yönetimini destekliyor.",
+     "e-Nabız verileri obeziteyle mücadelede yapay zekâ uygulamalarına zemin hazırlıyor.",
+     "MAYA adlı asistan obezite hastalarının takibini ve tedavisini hızlandırıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Anamnez",
+      "explain": "Hekimin, hastanın geçmiş sağlık durumunu ve rahatsızlığının öyküsünü öğrenmek için yaptığı ayrıntılı görüşmedir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:14:15Z"
+   }
   },
   {
    "id": "f95b09b881e0",
@@ -833,7 +1205,34 @@
    "lang": "tr",
    "published": "2026-11-28T08:06:53Z",
    "summary": "Erzurum Teknik Üniversitesi'nde (ETÜ) geliştirilen, restoranlarda servis yapıp bulaşıkları taşıyan, müşterilerin doğum günlerini kutlayıp evlilik tekliflerine eşlik eden yapay zeka destekli robot, seri üretim aşamasına geldi.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Erzurum Teknik Üniversitesi'nde geliştirilen tamamen yerli yazılıma sahip yapay zekâ destekli servis robotu seri üretim aşamasına geldi.",
+    "text": [
+     "Erzurum Teknik Üniversitesi bünyesinde yer alan Yüksek Teknoloji Uygulama ve Araştırma Merkezi'ndeki akademisyen ve mühendisler, restoranlardaki servis süreçlerini kolaylaştırmak amacıyla yapay zekâ destekli bir robot geliştirdi. Yaklaşık bir yıllık çalışma sonucunda ortaya çıkan ve KOSGEB İleri Girişimci Destek Programı'ndan ödül alan bu projenin üçüncü prototipi tamamlandı.",
+     "Tamamen yerli bir yazılımla çalışan bu robot; restoranlarda çay, simit ve meşrubat servisi yapabiliyor, bulaşıkları mutfağa taşıyabiliyor ve doğum günü kutlamaları ile evlilik teklifleri gibi özel etkinliklere eşlik edebiliyor. Ekip lideri Dr. Öğr. Üyesi Emre Çintaş, robotun garsonların yerini almadığını, aksine onların yükünü hafifleten bir yardımcı olarak tasarlandığını belirtti.",
+     "Prototip aşamasını geçen ve farklı sektörlerden talep gören robotun yazılımı yüzde yüz yerli olarak hazırlandı. Üniversite kafesinde ilk mesaisine başlayan robot, öğrenciler tarafından şaşkınlık ve memnuniyetle karşılanırken kafe çalışanlarının da işini hızlandırıyor. Proje ekibi, yabancı dil desteğine de sahip olan bu teknolojiyi sağlık ve otelcilik gibi farklı alanlara uyarlayarak seri üretime geçmeye hazırlanıyor."
+    ],
+    "points": [
+     "Yapay zekâ destekli servis robotu seri üretim aşamasına ulaştı.",
+     "Robotun yazılımı tamamen yerli olup yüzde seksenin üzerinde yerlilik oranına sahip.",
+     "Sistem, garsonların yerine geçmeyip onlara yardımcı olması amacıyla tasarlandı."
+    ],
+    "glossary": [
+     {
+      "term": "Prototip",
+      "explain": "Bir ürünün seri üretim öncesinde yapılan ilk çalışan modeli veya taslağı."
+     },
+     {
+      "term": "Multidisipliner",
+      "explain": "Birden fazla farklı uzmanlık alanının ortak bir amaç için birlikte çalışması."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:14:19Z"
+   }
   },
   {
    "id": "5ac6c19b653c",
@@ -844,7 +1243,8 @@
    "lang": "tr",
    "published": "2026-11-28T07:30:51Z",
    "summary": "Google'da arayıp siteye tıklama dönemi kapanıyor. Müşteriler markanızı artık ChatGPT'de, TikTok'ta ve Google'ın yapay zeka özetlerinde tanıyor. Sitenize geldiklerinde ise kararlarını çoktan vermiş oluyorlar.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/musteri-yolculugu-yapay-zeka-kapak-2811.webp"
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/musteri-yolculugu-yapay-zeka-kapak-2811.webp",
+   "ai_tries": 1
   },
   {
    "id": "642328f269dd",
@@ -855,7 +1255,25 @@
    "lang": "tr",
    "published": "2026-11-28T07:20:22Z",
    "summary": "Washington eyaletindeki işletmelerin yüzde 79'u yeni işe aldıkları kişilerden yapay zeka becerisi bekliyor. Genç yetişkinlerin yarısından azı okulunda bu düzeye geldiğini söylüyor.",
-   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/7362c488a6fb2baf56267e03607a4dcd1aca9b6b.webp"
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/7362c488a6fb2baf56267e03607a4dcd1aca9b6b.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Washington'daki şirketlerin büyük çoğunluğu yeni mezunlardan yapay zekâ becerisi beklerken, gençlerin yarısından azı okullarının bu yeterliliği sağladığını düşünüyor.",
+    "text": [
+     "İş dünyası ile eğitim sistemi arasındaki yapay zekâ yetkinlik beklentisi uçurumu giderek derinleşiyor. Yapılan son araştırmalara göre, işletmelerin büyük bir kısmı giriş seviyesindeki yeni çalışanlardan orta düzeyde yapay zekâ becerisi talep ediyor. Buna karşın genç yetişkinlerin çoğunluğu, okullarının bu seviyede bir hazırlık imkânı sunmadığını ifade ediyor.",
+     "Eğitim kurumlarının yapay zekâ teknolojilerine yaklaşımı da belirsizliğini koruyor. Öğrencilerin önemli bir kısmı okullarının bu araçların kullanımını desteklemediğini belirtirken, diğer bir kesim ise kurumlarının öğrenme sürecine katkı sağladığını dile getiriyor. Uzmanlar, öğrencilerin eleştirel düşünceyi tamamen bu sistemlere devretmesinden endişe duyarken, teknik bilginin farklı disiplinlerle harmanlandığı uygulamalı bir eğitimin şart olduğunu vurguluyor.",
+     "Teknolojik dönüşümün yükünün sadece öğrencilere ve okullara yüklenemeyeceği belirtiliyor. Girişimciler, uyumlu bir iş gücü için iş yerlerinin de aynı uyumu göstermesi gerektiğini savunuyor. Şirketlerin eğitim süreçlerine doğrudan katılması ve gerçek iş deneyimleri sunması bekleniyor. Ayrıca yapay zekâ araçlarına erişimde dezavantajlı gruplar için yaşanan eşitsizliklerin büyüyen bir dijital uçuruma yol açtığı ifade ediliyor."
+    ],
+    "points": [
+     "İşletmelerin yüzde 79'u yeni mezunlardan yapay zekâ becerisi bekliyor.",
+     "Gençlerin yarısından azı okullarının yeterli yapay zekâ eğitimi verdiğini düşünüyor.",
+     "İşverenlerin yüzde 77'si staj programları için personel zamanı bulamıyor."
+    ],
+    "glossary": [],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:14:24Z"
+   }
   },
   {
    "id": "e273bff38609",
@@ -867,7 +1285,8 @@
    "published": "2026-11-28T07:10:55Z",
    "summary": "Apple, en son iOS 27.3, iPadOS 27.3 ve macOS 27.3 betalarıyla birlikte Apple Intelligence ve Siri AI altyapılarına yönelik kullanım sınırlarını test etmeye başladı. Şirket, bu sınırları sunucu erişimi gerektiren, yani cihaz üzerinde yerel olarak çalışmayan yapay zeka…",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/09/apple-onumuzdeki-ekim-ayinda-bu-yeni-urunleri-tanitabilir-660x371.jpg",
-   "excerpt": "Apple, en son iOS 27.3, iPadOS 27.3 ve macOS 27.3 betalarıyla birlikte Apple Intelligence ve Siri AI altyapılarına yönelik kullanım sınırlarını test etmeye başladı. Şirket, bu sınırları sunucu erişimi gerektiren, yani cihaz üzerinde yerel olarak çalışmayan yapay zeka özelliklerine uygulayacak. Her cihazın kendi sınırları olacağını, yani iCloud üzerinden ortak bir uygulama yapılmayacağını aktaran Apple, konuya ilişkin resmi paylaşımında, “Bazı Apple Intelligence özellikleri, güçlü sunucu taraflı modellerden yararlanır ve herkese yüksek kaliteli, güvenilir bir deneyim sunmak için kullanım sınırlarına tabidir.” ifadelerini kullanarak, sınırların temelde Siri AI, düzeltme, genişletme ve uzamsal…"
+   "excerpt": "Apple, en son iOS 27.3, iPadOS 27.3 ve macOS 27.3 betalarıyla birlikte Apple Intelligence ve Siri AI altyapılarına yönelik kullanım sınırlarını test etmeye başladı. Şirket, bu sınırları sunucu erişimi gerektiren, yani cihaz üzerinde yerel olarak çalışmayan yapay zeka özelliklerine uygulayacak. Her cihazın kendi sınırları olacağını, yani iCloud üzerinden ortak bir uygulama yapılmayacağını aktaran Apple, konuya ilişkin resmi paylaşımında, “Bazı Apple Intelligence özellikleri, güçlü sunucu taraflı modellerden yararlanır ve herkese yüksek kaliteli, güvenilir bir deneyim sunmak için kullanım sınırlarına tabidir.” ifadelerini kullanarak, sınırların temelde Siri AI, düzeltme, genişletme ve uzamsal…",
+   "ai_tries": 1
   },
   {
    "id": "9712653e3559",
@@ -878,7 +1297,8 @@
    "lang": "tr",
    "published": "2026-11-28T06:52:14Z",
    "summary": "OnePlus, ColorOS 17 soru-cevap etkinliğinde Google'ın Telefon ve Takvim uygulamalarının yerine kendi uygulamalarını getirmeyi araştırdığını açıkladı. Şirket yapay zeka özelliklerinde ücretsiz kullanım sınırı uygulanacağını da doğruladı.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/oneplus-15-coloros-17-kapak-2711.webp"
+   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/oneplus-15-coloros-17-kapak-2711.webp",
+   "ai_tries": 1
   },
   {
    "id": "8c6580b7f325",
@@ -889,7 +1309,30 @@
    "lang": "tr",
    "published": "2026-11-28T06:15:00Z",
    "summary": "OpenAI, Apple'ı ticari sırlarını almak ve ortak tedarikçilere baskı yapmakla suçladı. Apple yanıt verdi; anlaşmazlık yeni cihaz çalışmalarını kapsıyor.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, donanım tedarikçilerine baskı yapıldığı ve ticari sırların alındığı iddiasıyla Apple'a karşı dava açtı.",
+    "text": [
+     "Yapay zekâ alanında faaliyet gösteren OpenAI, Kaliforniya mahkemelerinde Apple aleyhine bir karşı dava başlattı. Bu hukuki adım, Apple'ın yaz aylarında OpenAI, io Products ve bazı eski çalışanlarına karşı açtığı gizli bilgi davasına bir yanıt niteliği taşıyor. İki teknoloji devi arasındaki anlaşmazlık, ChatGPT'nin geliştiricisinin kendi tüketici cihazlarını üretme çalışmaları etrafında şekilleniyor.",
+     "OpenAI tarafından yapılan başvuruda, Apple'ın ticari sırları ele geçirdiği ve ortak tedarikçilere baskı uygulayarak rekabeti engellemeye çalıştığı savunuluyor. Şirket, hem kendi hem de Apple ile çalışan donanım üreticilerinin bu baskıdan etkilendiğini ileri sürüyor. Ayrıca Apple'ın, çalışanların kişisel ve bulut hesaplarında kurumsal dosya saklama alışkanlıklarını teşvik ettiği ve sonradan bunları ayrılmak isteyen personele karşı kullandığı iddia ediliyor.",
+     "Apple ise bu suçlamaların kendi açtığı davanın amacını saptırmayı hedeflediğini belirtti. Şirket, henüz duyurulmamış ürünlerine ait gizli mühendislik bilgilerinin OpenAI çalışanları tarafından bilerek alındığını savunuyor. Temmuz ayında açılan ilk davanın duruşmasının 2027 yazında yapılması planlanırken, mevcut hukuki süreçlerin iPhone'daki ChatGPT entegrasyonunu etkileyeceğine dair resmi bir karar bulunmuyor."
+    ],
+    "points": [
+     "OpenAI, Apple'a karşı Kaliforniya'da yeni bir dava açtı.",
+     "Suçlamalar arasında ticari sırların alınması ve tedarikçilere baskı yer alıyor.",
+     "Anlaşmazlık, yazılım ortaklığını değil donanım ve gizli bilgileri ilgilendiriyor."
+    ],
+    "glossary": [
+     {
+      "term": "Ticari sır",
+      "explain": "Şirketlerin rakiplerine karşı avantaj sağlamasına yarayan ve gizli tutulan ekonomik veya teknik bilgilerdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:14:33Z"
+   }
   },
   {
    "id": "792fcf43282f",
@@ -900,7 +1343,8 @@
    "lang": "tr",
    "published": "2026-11-28T05:58:26Z",
    "summary": "ChatGPT Android uygulamasının yeni sürümünde telefon araması başlatma, SMS okuyup gönderme, müzik kontrolü ve ekranı görme özelliklerine dair izler bulundu. Bunlar bugüne kadar Gemini'nin Android'deki en büyük avantajıydı.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/chatgpt-ses-modu-kapak-1211.webp"
+   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/chatgpt-ses-modu-kapak-1211.webp",
+   "ai_tries": 1
   },
   {
    "id": "d2a4c4e0731c",
@@ -911,7 +1355,8 @@
    "lang": "tr",
    "published": "2026-11-28T05:31:09Z",
    "summary": "Samsung, Galeri uygulaması için Recompose adlı yeni bir yapay zeka aracı hazırlıyor. One UI 9.5 beta sürümünde çalıştırılan araç, çekilmiş bir fotoğrafın bakış açısını parmak kaydırarak değiştirebiliyor.",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/galaxy-ai-sahne-kapak-1611.webp"
+   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/galaxy-ai-sahne-kapak-1611.webp",
+   "ai_tries": 1
   },
   {
    "id": "1cf7078465c2",
@@ -922,7 +1367,35 @@
    "lang": "tr",
    "published": "2026-11-28T00:54:10Z",
    "summary": "OpenAI, ticari sırlarını ele geçirmekle suçlayarak Apple'ea karşı dava açtı.",
-   "image": "https://images.ntv.com.tr/images/thumbs_b_c_fe2bd2af4c776e1ab777cf12e764b654-581295.jpg"
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_fe2bd2af4c776e1ab777cf12e764b654-581295.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, ticari sırlarını ele geçirdiği ve tedarikçiler ile mühendislere erişimi kısıtladığı iddiasıyla Apple'a karşı dava açtı.",
+    "text": [
+     "Yapay zekâ şirketi OpenAI, teknoloji devi Apple'a karşı California Kuzey Bölge Mahkemesinde dava açtı. Karşı dava niteliğindeki bu hukuki adım, Apple'ın temmuz ayında OpenAI ve bazı eski çalışanlarına yönelttiği gizli bilgi hırsızlığı suçlamalarının ardından geldi.",
+     "OpenAI tarafından sunulan dava dilekçesinde, Apple'ın ortak tedarikçilere OpenAI ile çalışmamaları konusunda baskı yaptığı belirtildi. Ayrıca, geniş kapsamlı istihdam kısıtlamaları uygulanarak şirketin yetenekli mühendislere ulaşmasının engellenmeye çalışıldığı öne sürüldü.",
+     "Dilekçede, eski bir Apple çalışanının aralık ayında OpenAI'da çalışmaya başlamadan önce gizli belgeleri kişisel hesaplarına aktardığı iddia edildi. Bu kişinin haziranda Apple'a döndükten sonra OpenAI'ın henüz piyasaya sürülmemiş ürün planları hakkında üst düzey yetkililere sunum yaptığı savunuldu.",
+     "Dava dosyasında şu ifadeye yer verildi: \"Apple, tedarikçiler ve mühendisler üzerindeki gücünü, rakip alıcıları ve işverenleri piyasadan dışlamak amacıyla hukuka aykırı biçimde kullanamaz.\" Apple ise daha önceki davasında OpenAI'ın donanım stratejisinin çalıntı bilgilere dayandığını ileri sürmüştü."
+    ],
+    "points": [
+     "OpenAI, Apple'a karşı resmi olarak dava açtı.",
+     "Apple, tedarikçilere OpenAI ile çalışmamaları için baskı yapmakla suçlanıyor.",
+     "Dilekçede eski çalışanların gizli verileri sızdırdığı iddia edildi."
+    ],
+    "glossary": [
+     {
+      "term": "Ticari sır",
+      "explain": "Şirketlerin rekabet avantajı sağlamasına yarayan, gizli tutulan ve herkese açık olmayan ekonomik değer taşıyan bilgilerdir."
+     },
+     {
+      "term": "Donanım",
+      "explain": "Bilgisayar, telefon ve yapay zekâ cihazları gibi elektronik ürünlerin fiziksel parçalarının bütünüdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-29T11:14:37Z"
+   }
   },
   {
    "id": "14fef52b9a43",
@@ -933,7 +1406,8 @@
    "lang": "tr",
    "published": "2026-11-27T21:34:34Z",
    "summary": "Yapay zeka şirketi OpenAI, ticari sırlarını ele geçirmekle ve donanım tedarikçilerine erişimini kısıtlamakla suçladığı Apple'a karşı dava açtı.",
-   "image": "https://im.haberturk.com/l/2026/11/28/ver1795815154/3930740/jpg/200x113"
+   "image": "https://im.haberturk.com/l/2026/11/28/ver1795815154/3930740/jpg/200x113",
+   "ai_tries": 1
   },
   {
    "id": "f872fa9fa3fe",
