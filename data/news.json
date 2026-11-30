@@ -1,6 +1,285 @@
 {
  "items": [
   {
+   "id": "b4d7fc0abc0a",
+   "title": "Tidal, yapay zeka müziklerini yasakladı: 29 milyon şarkı silinecek",
+   "link": "https://www.milliyet.com.tr/teknoloji/tidal-yapay-zeka-muziklerini-yasakladi-29-milyon-sarki-silinecek-7710894",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-11-30T09:52:44Z",
+   "summary": "HABER MERKEZİ - Müzik sektöründe yapay zeka kullanımına yönelik tartışmalar devam ederken, bu konuda belki de en sert adımlardan biri atıldı. Dijital müzik platformu Tidal, tamamen yapay zeka tarafından üretilen şarkıları platformundan kaldıracağını duyurdu. Tidal yöneticisi…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aa7ef59fd15af693c1c08b4.jpg",
+   "excerpt": "HABER MERKEZİ - Müzik sektöründe yapay zeka kullanımına yönelik tartışmalar devam ederken, bu konuda belki de en sert adımlardan biri atıldı. Dijital müzik platformu Tidal, tamamen yapay zeka tarafından üretilen şarkıları platformundan kaldıracağını duyurdu.\n\nTidal yöneticisi Robert Andersen, yeni düzenlemeyle birlikte yaklaşık 29 milyon şarkının silineceğini ve platforma günlük 85 bine varan yapay zeka üretimi şarkının yüklenmesinin önüne geçileceğini açıkladı. Andersen ayrıca yapay zeka tarafından üretilen şarkıların yüzde 96'sının hiç dinlenmediğini belirtti.",
+   "ai": {
+    "relevant": true,
+    "summary": "Dijital müzik platformu Tidal, gerçek sanatçıları korumak ve telif gelirlerini güvenceye almak amacıyla tamamen yapay zeka tarafından üretilen 29 milyon şarkıyı silme kararı aldı.",
+    "text": [
+     "Dijital müzik dünyasında yapay zeka kullanımına karşı şimdiye kadarki en sert tedbirlerden biri hayata geçirildi. Müzik platformu Tidal, tamamen yapay zeka araçlarıyla oluşturulan tüm şarkıları sisteminden tamamen kaldıracağını duyurdu.",
+     "Şirket yetkilisi Robert Andersen, bu yeni kararla birlikte yaklaşık 29 milyon parçanın silineceğini ve günlük olarak sisteme girmeye çalışan 85 bine yakın yapay zeka yapımı şarkının engelleneceğini bildirdi. Ayrıca Andersen, bu tür müziklerin yüzde 96 oranında hiç dinlenmediğine dikkat çekti. Son üç ayda yüklenmek istenen parçaların yüzde 43'ünden fazlasının yapay zeka ürünü olduğu açıklandı.",
+     "Platform yöneticileri, bu tarz içeriklerin gerçek müzisyenlerin keşfedilmesini engellediğini ve telif kazançlarına zarar verdiğini vurguluyor. Sanatçıların taklit edilmesi ve kullanıcıların kandırılması da yasak kararının temel nedenleri arasında gösteriliyor. Tidal daha önce de yaz aylarında bu tarz şarkıları etiketleyip gelir elde etmelerini durdurmuştu.",
+     "Benzer şekilde Spotify ve YouTube gibi diğer büyük platformlar da yapay zeka spam içerikleriyle mücadele ediyor. Spotify geçen ay öneri sisteminden milyonlarca yapay zeka şarkısını çıkarsa da içerikleri tamamen silmemişti. Tidal ise bu adımla birlikte tamamen yapay zeka ürünü müzikleri bütünüyle yasaklayan ilk dev platform konumuna geldi."
+    ],
+    "points": [
+     "Tidal, tamamen yapay zeka tarafından üretilen 29 milyon şarkıyı platformundan siliyor.",
+     "Son üç ayda yüklenen şarkıların yüzde 43'ünden fazlası yapay zeka yapımı.",
+     "Şirket, kararın gerçek sanatçıları ve telif gelirlerini korumayı amaçladığını belirtti."
+    ],
+    "glossary": [
+     {
+      "term": "Algoritma",
+      "explain": "Bilgisayarların bir sorunu çözmek veya belirli bir görevi tamamlamak için izlediği adım adım mantıksal talimatlar dizisidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-30T09:59:47Z"
+   }
+  },
+  {
+   "id": "c9833ae81a6d",
+   "title": "Cursor editor dosyaları görmüyor: nasıl çözülür?",
+   "link": "https://yapaytu.com/cursor-editor-dosyalari-gormuyor/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-30T08:15:00Z",
+   "summary": "Cursor editor dosyaları görmüyorsa proje klasörünü ve dışlama kurallarını kontrol et. Dosyayı sohbete eklemeyi, arama sorununu ayırmayı ve güvenli testi öğren.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Cursor editöründe dosyaların görünmeme sorunu; yanlış proje klasörü seçimi, dışlama kuralları veya arama ayarlarından kaynaklanabilir.",
+    "text": [
+     "Cursor kod düzenleyicisinde dosyaların görünmediği durumlarda, ilk olarak doğru çalışma alanının ve proje klasörünün açılıp açılmadığı kontrol edilmelidir. Dosyanın bilgisayarda yer alması, o an açık olan projede bulunduğu anlamına gelmez. Aynı adı taşıyan birden fazla klasör varsa, sol menüdeki kök dizin incelenmeli ve dosya bu yoldan açılmalıdır.",
+     "Dosya erişimini test etmek için hassas bilgi barındırmayan örnek bir dosya sohbet penceresine eklenerek belirli bir işlev sorulabilir. Sohbet kutusuna et işareti yazıp dosya adını aratarak seçim yapılabilir. Ajanın verdiği dosya yolu ve parametreler mevcut kodla karşılaştırılarak editörün dosyayı gerçekten okuyup okumadığı anlaşılabilir. Gizli bilgileri içeren yapılandırma dosyaları doğrudan paylaşılmamalıdır.",
+     "Arama sorunlarında eski indeksleme menülerini aramak yerine, yerel metin arama yöntemi olan Instant Grep kullanılabilir. Belirli bir hata metni veya işlev adı aratılarak sonuçlar test edilebilir. Proje kök dizininde bulunan bazı kurallar, dosyaların yapay zekâ araçları tarafından erişilmesini engelleyebilir. Ancak bu dışlama kurallarının terminal araçlarını tamamen engellemediği unutulmamalıdır.",
+     "Teşhis sürecinde ayarları topluca değiştirmek yerine, klasör doğrulaması ve dosya dışlama durumu adım adım incelenmelidir. Destek talebi oluştururken gizli bilgilerin çıkarıldığı küçük bir örnek hazırlamak, gerçek projeyi güvende tutmak açısından faydalı bir yaklaşımdır."
+    ],
+    "points": [
+     "Doğru proje klasörünün ve çalışma alanının açık olduğundan emin olun.",
+     "Et işareti kullanarak dosyayı sohbete ekleyin ve erişimi test edin.",
+     "Eski indeksleme menüleri yerine Instant Grep ile metin araması yapın."
+    ],
+    "glossary": [
+     {
+      "term": "Instant Grep",
+      "explain": "Dosyalarda metin veya belirli desenleri hızlıca aramak için kullanılan yerel arama yöntemidir."
+     },
+     {
+      "term": ".cursorignore",
+      "explain": "Yapay zekâ araçlarının belirli dosyalara ve klasörlere erişmesini engelleyen kuralların tanımlandığı dosyadır."
+     },
+     {
+      "term": "MCP",
+      "explain": "Yapay zekâ ajanının dış araçlara ve sistemlere bağlanmasını sağlayan protokoldür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-30T09:59:52Z"
+   }
+  },
+  {
+   "id": "7706a2b7dbd8",
+   "title": "Bankalardan Devlet Sırlarına Kadar Büyük Tehlike: Yapay Zekâ 2048-Bit RSA Şifrelemesini Kırdı mı?",
+   "link": "https://www.webtekno.com/yapay-zeka-2048-bit-rsa-sifrelemesini-kirdi-mi-h229579.html",
+   "source": "Webtekno",
+   "source_id": "webtekno",
+   "lang": "tr",
+   "published": "2026-11-30T08:02:29Z",
+   "summary": "Yapay zekânın 2048-bit RSA şifrelemesini kırdığına dair iddialar sonrası dünya devleri kapalı kapılar ardında toplanmaya başladı.",
+   "image": "https://imgrosetta.webtekno.com/file/699028/699028-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Önde gelen bir yapay zekâ laboratuvarının temel internet güvenliği sistemi olan 2048-bit RSA şifrelemesini kırdığına dair iddialar siber güvenlik dünyasını hareketlendirdi.",
+    "text": [
+     "Siber güvenlik dünyasında, öncü bir yapay zekâ laboratuvarının modern internet güvenliğinin temelini oluşturan RSA-2048 şifrelemesini kırdığı yönünde iddialar hızla yayılıyor. Henüz ortada resmî ve somut bir kanıt olmasa da bu söylentiler akademik çevrelerde ve güvenlik sektöründe büyük bir endişe yaratmış durumda. İddiaların odağında ise yapay zekâ şirketi Anthropic yer alıyor.",
+     "Ortaya atılan iddialara göre, söz konusu yapay zekâ modeli devasa sayıları asal çarpanlarına ayırma konusundaki matematiksel zorluğu aşarak şifrelemeyi çözmeyi başardı. Bu durumun doğrulanması halinde bankacılık işlemlerinden devlet sırlarına ve dijital imzalara kadar pek çok kritik alanın ciddi güvenlik açıklarıyla karşı karşıya kalacağı belirtiliyor. Konunun ciddiyeti nedeniyle MIT'de kapalı kapılar ardında uzmanların katıldığı özel bir çalıştay düzenlendi.",
+     "Toplantıya katılan MIT Profesörü Vinod Vaikuntanathan, şifreleme sistemlerinin geleceğinin artık yapay zekâ karşısında güvende olmayabileceğini belirtti. Öte yandan, dünyaca tanınan 21 kriptograf bir araya gelerek Acil Durum İnceleme Grubu'nu kurdu. Bu grubun, olası bir şifreleme krizine karşı kurumların geçiş planları hazırlamasına yardımcı olmak amacıyla kurulduğu ifade edildi.",
+     "Uzmanlar, yaşanabilecek olası bir krizin her şifreleme yöntemini etkilemeyeceğini, özellikle Eliptik Eğri Kriptografisi ve AES kullanan sistemlerin güvenliğini koruduğunu vurguluyor. Ancak RSA tabanlı anahtarlar, eski tip SSL sertifikaları ve yazılım güncellemeleri doğrudan risk altında bulunuyor. Sektör temsilcileri panik yapılmaması gerektiğini, ancak yeni nesil şifreleme yöntemlerine geçiş takviminin öne çekilebileceğini aktarıyor."
+    ],
+    "points": [
+     "Yapay zekanın RSA-2048 şifrelemesini kırdığına dair iddialar siber güvenlik dünyasını endişelendirdi.",
+     "Dünyanın önde gelen 21 kriptografı olası bir kriz için Acil Durum İnceleme Grubu'nu kurdu.",
+     "AES ve Eliptik Eğri Kriptografisi gibi bazı modern sistemler bu tehlikeden etkilenmiyor."
+    ],
+    "glossary": [
+     {
+      "term": "RSA şifreleme",
+      "explain": "İnternet üzerindeki veri iletişimini ve gizliliği korumak için yaygın olarak kullanılan bir şifreleme yöntemidir."
+     },
+     {
+      "term": "Kriptografi",
+      "explain": "Bilgilerin güvenli bir şekilde iletilmesini ve saklanmasını sağlayan şifre bilimi dalıdır."
+     },
+     {
+      "term": "SSL sertifikası",
+      "explain": "Web siteleri ile kullanıcılar arasındaki veri alışverişini şifreleyerek güvenli hale getiren dijital bir sertifikadır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-30T09:59:57Z"
+   }
+  },
+  {
+   "id": "7b042ad2f353",
+   "title": "İnternetin kilidi kırıldı mı?",
+   "link": "https://www.haberturk.com/ekonomi/internetin-kilidi-kirildi-mi-rsa-2048-panigi-3931148",
+   "source": "Habertürk",
+   "source_id": "haberturk",
+   "lang": "tr",
+   "published": "2026-11-30T07:34:42Z",
+   "summary": "Elon Musk'ın, bir yapay zeka laboratuvarının 2048 bitlik RSA şifrelemesini kırdığı yönündeki söylentileri duyduğunu açıklaması dijital güvenlik tartışmalarını alevlendirdi. İddianın doğrulanması halinde internet bankacılığından özel yazışmalara, devlet sistemlerinden dijital…",
+   "image": "https://im.haberturk.com/l/2026/11/30/ver1796024082/3931148/jpg/200x113",
+   "excerpt": "Elon Musk'ın, bir yapay zeka laboratuvarının 2048 bitlik RSA şifrelemesini kırdığı yönündeki söylentileri duyduğunu açıklaması dijital güvenlik tartışmalarını alevlendirdi. İddianın doğrulanması halinde internet bankacılığından özel yazışmalara, devlet sistemlerinden dijital imzalara kadar pek çok alanda kullanılan güvenlik altyapısı tehlikeye girebilir",
+   "ai": {
+    "relevant": true,
+    "summary": "Bir yapay zekâ laboratuvarının 2048 bitlik RSA şifrelemesini kırdığına dair söylentiler dijital güvenlik tartışmalarını alevlendirdi ancak iddia henüz doğrulanmadı.",
+    "text": [
+     "Elon Musk'ın önde gelen bir yapay zekâ laboratuvarının RSA-2048 şifrelemesini aştığı yönündeki iddiaları duyduğunu açıklaması dijital dünyada endişe yarattı. İnternet üzerindeki güvenli iletişimin temelini oluşturan bu sistem; bankalar, kamu kurumları ve web siteleri tarafından verilerin gizliliğini korumak amacıyla kullanılıyor. İki dev asal sayının çarpımına dayanan bu şifrenin çözülmesi, açık anahtardan özel anahtara ulaşılmasının önünü açabilir.",
+     "İddianın gerçek çıkması durumunda bankacılık sistemleri, sahte internet siteleri ve yazılım güncellemeleri ciddi risklerle karşılaşabilir. Doğrudan şifreleri açmasa da saldırganların bankacılık altyapısına yönelik yeni hamleler yapabilmesine zemin hazırlayabilir. Ayrıca geçmişte kaydedilmiş şifreli verilerin gelecekte çözülmesi tehlikesini de beraberinde getiriyor.",
+     "Öte yandan Bitcoin gibi popüler kripto paralar farklı bir şifreleme yöntemi kullandığı için bu durumdan doğrudan etkilenmiyor. Uzmanlar ise ortada doğrulanmış bir kanıt bulunmadığını ve RSA-896 gibi daha küçük ölçekli denemeler dışında RSA-2048'in kırıldığına dair resmi bir veri olmadığını vurguluyor."
+    ],
+    "points": [
+     "RSA-2048 şifrelemesinin kırıldığına dair iddialar dijital güvenlikte endişe yarattı.",
+     "İddia doğrulanırsa bankacılık altyapısı, dijital imzalar ve geçmiş veriler risk altına girebilir.",
+     "Uzmanlar iddiaların abartılı olduğunu ve henüz doğrulanmış bir tehdit bulunmadığını belirtiyor."
+    ],
+    "glossary": [
+     {
+      "term": "RSA-2048",
+      "explain": "İnternet üzerindeki verilerin güvenle saklanmasını ve iletilmesini sağlayan yaygın bir şifreleme yöntemidir."
+     },
+     {
+      "term": "Dijital imza",
+      "explain": "Bir elektronik belgenin veya yazılımın güvenilir bir kaynağa ait olduğunu doğrulayan güvenlik aracıdır."
+     },
+     {
+      "term": "Kriptografi",
+      "explain": "Verilerin başkaları tarafından okunamayacak şekilde şifrelenmesi ve çözülmesiyle ilgilenen bilim dalıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-30T10:00:01Z"
+   }
+  },
+  {
+   "id": "f705164312e1",
+   "title": "Lovable ve Replit'in rakibi yapay zeka girişimi Rocket kapanıyor",
+   "link": "https://webrazzi.com/2026/11/30/lovable-ve-replit-in-rakibi-yapay-zeka-girisimi-rocket-kapaniyor/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-11-30T07:00:00Z",
+   "summary": "Yapay zeka destekli uygulama geliştirme araçları pazarında faaliyet gösteren girişimler arasındaki rekabet sürerken Hindistan merkezli Rocket faaliyetlerini sonlandırma kararı aldı. Lovable ve Replit'...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/11/rocket-kapak-yeni-712_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ destekli uygulama geliştirme platformu Rocket, CEO'nun sağlık sorunları ve başarısız yatırım turu nedeniyle kapanıyor.",
+    "text": [
+     "Yapay zekâ destekli uygulama geliştirme pazarında Lovable ve Replit gibi rakiplerine karşı konumlanan Hindistan merkezli Rocket, faaliyetlerini tamamen durdurma kararı aldı. Şirket, 31 Aralık 2026 tarihinde platformunu kapatacağını duyururken yeni abonelik satışlarına da son verdi.",
+     "Girişimin kapanmasında kurucu ortak ve CEO Vishal Virani'nin eylül ayında geçirdiği ciddi sağlık sorunu kilit rol oynadı. Bu durum, planlanan yeni yatırım turunun iptal edilmesine ve şirketin finansal kaynaklarının tükenmesine neden oldu.",
+     "DhiWise adıyla 2021 yılında kurulan ve haziran ayında yeni bir yapay zekâ odaklı platform çıkaran şirket, son dönemde mali incelemelerdeki bazı iddialarla da anılmıştı. Tasfiye sürecine giren girişim, kalan kaynaklarını çalışanlarına dağıtmayı planlıyor."
+    ],
+    "points": [
+     "Rocket platformu 31 Aralık 2026 itibarıyla kapatılacak.",
+     "CEO'nun sağlık sorunları yeni yatırım turunu iptal ettirdi.",
+     "Şirket bugüne kadar toplam 25,2 milyon dolar yatırım aldı."
+    ],
+    "glossary": [
+     {
+      "term": "Vibe coding",
+      "explain": "Kod yazma sürecini derinlemesine bilmeden, yalnızca yapay zekâya komut vererek uygulama geliştirme yaklaşımı."
+     },
+     {
+      "term": "Tohum yatırım turu",
+      "explain": "Yeni kurulan bir girişimin ürününü geliştirmesi ve büyümesi için dışarıdan aldığı ilk büyük finansman desteği."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-30T10:00:05Z"
+   }
+  },
+  {
+   "id": "d2dd05ab84ef",
+   "title": "Samsung Good Lock kodunda yapay zekâ komutları bulundu",
+   "link": "https://yapaytu.com/samsung-good-lock-yapay-zeka-quick-panel/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-11-30T06:10:00Z",
+   "summary": "Samsung'un QuickStar kodunda, hızlı ayarlar panelini yapay zekâyla düzenlemek için 21 işlev bulundu. Özelliğin çıkış tarihi ve Türkçe desteği açıklanmadı.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Samsung'un Good Lock yazılım kodlarında, hızlı ayarlar panelinin yapay zekâ komutlarıyla düzenlenmesini sağlayacak 21 yeni işlev tespit edildi.",
+    "text": [
+     "Samsung'un özelleştirme araçlarını barındıran Good Lock uygulamasının yazılım kodlarında yapay zekâ hazırlıkları olduğu ortaya çıktı. QuickStar uygulamasının kodlarını inceleyen uzmanlar, telefonun hızlı ayarlar panelini yazılı komutlarla değiştirmeye yönelik 21 farklı işlev belirledi. Bu yenilikler sayesinde kullanıcılar menüler arasında tek tek ayar aramak yerine, tema seçimi veya saat yerleşimi gibi değişiklikleri metin yazarak yapabilecek.",
+     "Tespit edilen işlevler arasında tema oluşturma, uygulama silme, düğme aralıklarını ayarlama ve ekran yerleşimini değiştirme gibi özellikler yer alıyor. Kodlarda ayrıca tema tasarlanırken okunabilirliği korumak için kontrast oranlarına dair sınırlamalar ve yedi hazır renk paleti bulunuyor. Bununla birlikte tema oluşturma sürecinde Samsung'un Theme Park uygulamasının gerekeceği ve yapay zekânın arka plan görsellerini değiştiremeyeceği belirtiliyor.",
+     "Kod incelemesinde bu özelliklerin Bixby veya Gemini ile çalışacağına dair bir bilgiye rastlanmazken, Good Lock içinde ayrı bir sohbet ekranı yer alabileceğine işaret eden hata mesajları dikkat çekti. Henüz geliştirme aşamasında olan bu işlevlerin ne zaman çıkacağı, hangi cihazları destekleyeceği veya Türkçe diline yer verilip verilmeyeceği ise bilinmiyor."
+    ],
+    "points": [
+     "QuickStar kodlarında hızlı ayarları düzenleyen 21 yapay zekâ işlevi bulundu.",
+     "Özellik sayesinde saati taşıma ve tema oluşturma gibi işlemler metinle yapılabilecek.",
+     "Özelliğin çıkış tarihi, cihaz desteği ve Türkçe dil seçeneği henüz açıklanmadı."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Kullanıcının yazdığı talepleri alıp ilgili yazılım işlevlerini yerine getiren akıllı sistem."
+     },
+     {
+      "term": "Kontrast oranı",
+      "explain": "Ekrandaki yazıların ve simgelerin arka plana göre ne kadar net ve okunabilir olduğunu gösteren ölçü."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-30T10:00:10Z"
+   }
+  },
+  {
+   "id": "a6327ae9ef10",
+   "title": "Kriptografi uzmanları CIRG'yi kurdu",
+   "link": "https://www.techinside.com/cryptography-incident-review-group-cirg",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-11-30T04:20:22Z",
+   "summary": "Cryptography Incident Review Group adlı yeni bir grup, dünyanın tanınmış kriptografi araştırmacılarını bir araya getirdi. Grup, yapay zekanın şifrelemeyi kırdığı söylentileri sürerken kuruldu.",
+   "image": "https://www.techinside.com/static/dikey-haber/kapak-genis-1796012405709-ti.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Dünyanın önde gelen kriptografi uzmanları, şifrelemenin yapay zekâ tarafından kırıldığı iddiaları üzerine CIRG adlı yeni bir danışmanlık grubu kurdu.",
+    "text": [
+     "Dünya genelinde tanınan kriptografi araştırmacıları, Cryptography Incident Review Group kısaca CIRG adı verilen yeni bir kuruluş oluşturdu. Bu grup, şifreleme alanındaki son gelişmeleri incelemek ve güvenlik açıklarının kamuoyuna nasıl duyurulacağı konusunda danışmanlık vermek amacıyla bir araya geldi. Kurumun arkasında Stanford, MIT ve Johns Hopkins gibi üniversitelerden önemli isimler bulunuyor.",
+     "Kuruluşun, yapay zekânın mevcut şifreleme yöntemlerini zayıflattığına dair son günlerde yayılan iddiaların ardından gelmesi dikkat çekti. Sosyal medyada, öncü yapay zekâ laboratuvarlarının şifreleri gizlice kırdığına yönelik doğrulanmamış söylentiler dolaşmıştı. Uzmanlar ise ortada kanıt olmadığını, Anthropic gibi yapay zekâ şirketlerinin matematik alanındaki son başarılarının da bilinen şifreleme sistemlerini tehdit etmediğini vurguladı.",
+     "Buna karşın uzmanlar, gelecekteki olası tehditlere karşı hazırlıklı olunması gerektiğini belirtiyor. Kriptografi uzmanı Vinod Vaikuntanathan, asılsız iddialara itibar edilmemesini isterken araştırmacılara, yeni modelleri sistemleri test etmek için kullanma çağrısı yaptı. Öte yandan uzmanlar, yapay zekâdan ziyade kuantum bilgisayarların gelecekte daha büyük bir risk olabileceğine dikkat çekiyor."
+    ],
+    "points": [
+     "Tanınmış kriptograflar, güvenlik açıklarının duyurulması için CIRG'yi kurdu.",
+     "Yapay zekânın şifrelemeyi kırdığına dair iddiaların kanıtı bulunmuyor.",
+     "Uzmanlar, kuantum bilgisayarları yapay zekâdan daha büyük bir risk görüyor."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptografi",
+      "explain": "Bilgilerin güvenli bir şekilde iletilmesini, saklanmasını ve başkaları tarafından okunmamasını sağlayan şifreleme bilimidir."
+     },
+     {
+      "term": "Kuantum bilgisayar",
+      "explain": "Geleneksel bilgisayarların aksine kuantum mekaniği ilkeleriyle çalışarak çok büyük problemleri saniyeler içinde çözebilen gelişmiş makinelerdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-30T10:00:14Z"
+   }
+  },
+  {
    "id": "1e6e9fb792b5",
    "title": "Yapay zeka hala neleri yapamıyor?",
    "link": "https://www.techinside.com/yapay-zeka-sinirlamalari-etzioni",
