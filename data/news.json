@@ -1,6 +1,118 @@
 {
  "items": [
   {
+   "id": "1e6e9fb792b5",
+   "title": "Yapay zeka hala neleri yapamıyor?",
+   "link": "https://www.techinside.com/yapay-zeka-sinirlamalari-etzioni",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-11-29T19:21:04Z",
+   "summary": "Oren Etzioni, GeekWire'daki yazısında yapay zeka sınırlamalarını sıraladı. Ödeme yapmaktan espriye, fiziksel işlerden güvenilirliğe kadar birçok alanda yazılımlar hala yetersiz.",
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/2a5822e808acaccd3b7ec2e4db230031f3950e5e.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekanın ödeme yapma, fiziksel beceri sergileme, mizah üretme ve güvenilirlik konularında hâlâ ciddi eksikleri bulunuyor.",
+    "text": [
+     "Yapay zekanın matematik alanında ilerleme kaydetmesine ve çeşitli beceriler sergilemesine rağmen, ödeme işlemleri ve fiziksel işlerde hâlâ insan desteğine ihtiyaç duyduğu belirtiliyor. Otel rezervasyonu gibi planlamaları yapabilen sistemler, ödeme aşamasında veya iptal koşullarının okunmasında yetersiz kalıyor. Alışveriş yapma iznine sahip bazı yapay zeka ajanlarının temel siparişleri vermekte zorlandığı görülürken, uzmanlar fiziksel el becerisinin insan seviyesine gelmesinin oldukça uzun süreceğini öngörüyor.",
+     "Sistemlerin zorlandığı diğer alanlar arasında tat, mizah ve güvenlik denetimleri yer alıyor. Yazılımlar binlerce şarap incelemesini okusa da tat alma yetisinden yoksun bulunuyor. Komedi alanında yapılan çalışmalar, yapay zekanın ürettiği esprilerin yetersiz kaldığını gösteriyor. Öte yandan, zararlı soruları engellemek için geliştirilen güvenlik filtreleri şiir biçimindeki isteklerle aşılabilirken, bazı zararsız talepler ise aşırı ahlakçı bir yaklaşımla reddedilebiliyor.",
+     "Güvenilirlik ve halüsinasyon yani gerçeğe dayanmayan bilgileri uydurma sorunu da önemini koruyor. Sistemlerin hata yaptıklarında durumu fark edememesi ve bilmedikleri konularda kesin tahminlerde bulunması mahkeme kararlarına ve hatalı raporlara yansıyor. Birden fazla aracın birlikte çalıştığı karmaşık görevlerde hata payı artarken, uzmanlar bu tür sistemlerin sınırları konusunda kullanıcıları uyarıyor."
+    ],
+    "points": [
+     "Yapay zekanın ödeme yapma ve fiziksel beceri gerektiren işlerde eksikleri var.",
+     "Sistemlerin ürettiği mizah ve tat değerlendirmeleri insanlar tarafından yetersiz bulunuyor.",
+     "Halüsinasyon sorunları ve güvenilirlik eksikliği hukuki ve pratik problemlere yol açıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Halüsinasyon",
+      "explain": "Yapay zeka modellerinin gerçeğe dayanmayan bilgileri, sanki kesin bir gerçektir gibi yanlış ve uydurma şekilde sunması durumudur."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-30T00:31:06Z"
+   }
+  },
+  {
+   "id": "7bcb78035372",
+   "title": "HMD'den yapay zekalı ucuz Android telefon",
+   "link": "https://www.donanimhaber.com/hmd-rise-tanitildi-iste-fiyati-ve-ozellikleri--213537",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-11-29T19:00:00Z",
+   "summary": "HMD, 6.52 inç ekran, 5000 mAh batarya ve Android 16 Go Edition ile gelen yeni telefonunu piyasaya sürdü. Ucuz 4G akıllı telefon, 22 dili destekleyen yapay zeka asistanı sunuyor.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213537/1200x675hmd-rise-tanitildi-iste-fiyati-ve-ozellikleri.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "HMD, 22 dili destekleyen yerleşik yapay zekâ asistanına sahip, yaklaşık 107 dolar fiyatlı uygun fiyatlı HMD Rise modelini duyurdu.",
+    "text": [
+     "HMD markası, bütçe dostu akıllı telefon pazarını genişletmek amacıyla geliştirdiği yeni modeli HMD Rise'ı kullanıcıların beğenisine sundu. Giriş seviyesine hitap eden bu yeni cihaz, fiyatına oranla sunduğu dikkat çekici teknik özelliklerle ön plana çıkıyor.",
+     "Akıllı telefon gücünü sekiz çekirdekli bir işlemci ve 4 GB RAM bellekten alıyor. Depolama tarafında 64 GB alan sunan cihaz, microSD hafıza kartı desteğiyle bu kapasitenin artırılmasına imkan tanıyor. Ön tarafta 5 megapiksel çözünürlüğünde kamera bulunurken, arka yüzde 13 megapiksel ana kamera yer alıyor.",
+     "Cihazın en dikkat çekici yönlerinden biri, 22 farklı dili destekleme yeteneğine sahip yerleşik yapay zekâ asistanı barındırması oluyor. Ayrıca 6,51 inç büyüklüğündeki damla çentikli ekran, 5000 mAh kapasiteli büyük batarya, kulaklık girişi ve kutudan çıkan şarj adaptörü kullanıcıları bekliyor.",
+     "Hindistan pazarında yaklaşık 107 dolarlık bir fiyat etiketiyle raflardaki yerini alacak olan telefon, hafifletilmiş bir işletim sistemi sürümüyle birlikte bütçe dostu alternatif arayanlara hitap ediyor."
+    ],
+    "points": [
+     "HMD Rise modeli yaklaşık 107 dolarlık fiyat etiketiyle satışa çıkıyor.",
+     "Cihaz, 22 farklı dili destekleyen yerleşik bir yapay zekâ asistanı barındırıyor.",
+     "Telefon 5000 mAh batarya ve 6,51 inç büyüklüğünde ekrana sahip."
+    ],
+    "glossary": [
+     {
+      "term": "RAM",
+      "explain": "Bilgisayar veya telefonların işlem yaparken verileri geçici olarak sakladığı hızlı bellek türüdür."
+     },
+     {
+      "term": "İşlemci",
+      "explain": "Cihazlardaki tüm komutları işleyen ve hesaplamaları yapan ana elektronik beyindir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-30T00:31:10Z"
+   }
+  },
+  {
+   "id": "9f4610ee903d",
+   "title": "Lenovo'dan 24 inç ekranlı dev taşınabilir monitör: 5 saat kullanım süresi sunuyor",
+   "link": "https://www.donanimhaber.com/lenovo-24-inc-ekranli-dev-tasinabilir-monitorunu-tanitti--213539",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-11-29T18:00:00Z",
+   "summary": "Lenovo, 24,5 inç taşınabilir akıllı monitörünü Çin'de satışa sundu. 96 Wh bataryasıyla 5 saate kadar video oynatabilen cihaz, yapay zeka özellikleri ve bağımsız işletim sistemiyle dikkat çekiyor.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213539/1200x675lenovo-24-inc-ekranli-dev-tasinabilir-monitorunu-tanitti.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Lenovo, dahili bataryası ve yapay zekâ özellikleriyle dikkat çeken 24,5 inç büyüklüğünde taşınabilir akıllı monitörünü Çin'de satışa çıkardı.",
+    "text": [
+     "Teknoloji şirketi Lenovo, priz bağlantısına gerek duyulmadan kullanılabilen büyük boyutlu yeni taşınabilir monitörünü duyurdu. Lecoo markasıyla üretilen cihaz, kendi işletim sistemi ve gelişmiş yapay zekâ yetenekleriyle standart ekranlardan ayrılıyor.",
+     "Yeni ürün, 1920 x 1080 piksel çözünürlük sunan 24,5 inçlik bir ekrana sahip. Cihazın içerisinde bulunan 96 watt-saat kapasiteli batarya, tek şarjla beş saate yakın video oynatımına imkan tanıyor. Ekran, üzerinde bulunan HDMI bağlantı noktası sayesinde dizüstü bilgisayarlar için ikinci bir ekran olarak da değerlendirilebiliyor.",
+     "Özelleştirilmiş bir işletim sistemiyle çalışan monitör; dijital asistan, içerik üretimi, sağlık desteği ve eğitim gibi pek çok farklı alanda yapay zekâ tabanlı çözümler sunuyor. Yapay zekâ destekli arama fonksiyonu sayesinde kullanıcılar içerikleri yalnızca isimleriyle değil, replikler veya karakter açıklamaları aracılığıyla da arayabiliyor.",
+     "Şimdilik sadece Çin pazarında raflardaki yerini alan akıllı monitör, indirimli kampanya dönemiyle birlikte 239 dolardan başlayan fiyatlarla alıcı buluyor."
+    ],
+    "points": [
+     "Dahili bataryası sayesinde beş saate kadar kablosuz kullanım sunuyor.",
+     "Yapay zekâ destekli arama özelliği detaylı içerik bulmayı sağlıyor.",
+     "Şimdilik sadece Çin pazarında satışa sunuldu."
+    ],
+    "glossary": [
+     {
+      "term": "HDMI",
+      "explain": "Görüntü ve ses sinyallerini cihazlar arasında dijital olarak aktarmaya yarayan bir kablo bağlantı standardıdır."
+     },
+     {
+      "term": "Batarya",
+      "explain": "Elektrik enerjisini kimyasal enerji olarak depolayan ve gerektiğinde tekrar elektrik enerjisine dönüştüren şarj edilebilir güç kaynağıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-11-30T00:31:14Z"
+   }
+  },
+  {
    "id": "8d9fea532413",
    "title": "Claude Code araştırması sabotaj iddiasını doğrulamadı",
    "link": "https://yapaytu.com/claude-code-sabotaj-iddiasi-on-arastirma/",
