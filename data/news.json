@@ -1,6 +1,1115 @@
 {
  "items": [
   {
+   "id": "304ebdd7a2f1",
+   "title": "Claude limitin bitince Amazon Ergo'ya geç: 4 kurulum tuzağı",
+   "link": "https://yapaytu.com/instagram/amazon-ergo-claude-code-limit-bitince/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-03T16:00:00Z",
+   "summary": "Claude limitin bitince Claude Code'u Amazon Ergo ile çalıştır. Model adı, LiteLLM köprüsü, boş cevap ve fiyat tuzakları, kopyalanabilir ayar dosyaları.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Claude günlük kullanım limiti dolduğunda Amazon Ergo modeline geçiş yapmak için gereken adımlar ve karşılaşılabilecek dört yaygın tuzak.",
+    "text": [
+     "Günlük Claude kullanım kotası tükendiğinde, geliştirme aracı Claude Code'u kapatmak yerine Amazon'un yapay zekâ modeli Ergo üzerinden çalışmaya devam etmek mümkündür. Bu geçiş için bir AWS hesabı, Bedrock konsolundan alınmış bir API anahtarı ve bilgisayarda kurulu bazı araçlar gereklidir.",
+     "İki farklı sistem arasındaki mesaj formatı uyumsuzluğunu gidermek için LiteLLM adlı bir köprü yazılımı kullanılır. Kurulum sırasında model adının başına doğru bölge veya global önekinin eklenmesi, aksi takdirde sistemin 400 hatası vereceği unutulmamalıdır. Ayrıca Ergo, yanıt üretmeden önce \"düşünme\" aşamasında token tükettiği için çıktı sınırının en az 8.192 olarak ayarlanması boş cevap alınmasını önler.",
+     "Ergo kullanımı ücretsiz olmayıp, kullanılan girdi ve çıktı token miktarına göre ücretlendirilir. Günlük mesaj sınırı olmasa da dakikalık istek kotasının aşılması durumunda geçici hata alınabilir. İsteklerin sorunsuz iletildiğini anlamak için köprü terminalindeki akışın takip edilmesi yeterlidir.",
+     "Amazon Ergo, Claude modellerinin tam yerini tutmasa da özellikle limit dolduğunda hayat kurtaran bir yedek model seçeneğidir. Kurulum tamamlandıktan sonra proje klasöründe özel bir betik çalıştırılarak kolayca bu modele geçiş yapılabilir."
+    ],
+    "points": [
+     "Model adında global veya bölge öneki kullanılmazsa 400 hatası alınır.",
+     "Sistem düşünme aşamasında token harcadığı için çıktı sınırı yüksek tutulmalıdır.",
+     "Ergo ücretsiz değildir; girdi ve çıktı token miktarına göre ücretlendirilir."
+    ],
+    "glossary": [
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modellerinin metinleri işlerken böldüğü kelime veya kelime parçacıkları."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılımların birbiriyle veri alışverişi yapmasını sağlayan arayüz."
+     },
+     {
+      "term": "Bedrock",
+      "explain": "Amazon'un farklı yapay zekâ modellerini barındıran bulut tabanlı servisi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:42:58Z"
+   }
+  },
+  {
+   "id": "bc812d4ae57e",
+   "title": "Ora, web'i yapay zeka ajanlarına hazırlıyor",
+   "link": "https://www.techinside.com/ora-yapay-zeka-ajanlari-75-milyon-dolar-yatirim",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-03T15:14:10Z",
+   "summary": "Yapay zeka ajanlarının web'de görev tamamlamasını kolaylaştıran Ora, Sequoia, Index Ventures ve Bessemer liderliğindeki turlarda yatırım aldı. Şirket, işletmelerin sitelerini ajanlara hazırlamasını hedefliyor.",
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/03a8285e13cb8b59fb73508ef7f56bf056ba9a33.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ ajanlarının web sitelerinde görevleri sorunsuz tamamlaması için altyapı geliştiren Ora, toplam 75 milyon dolar yatırım aldı.",
+    "text": [
+     "Yapay zekâ ajanlarının web üzerinde insanlara ait görevleri yerine getirebilmesi için altyapı hazırlayan Ora, tohum ve A serisi yatırımlarında toplam 75 milyon dolar topladı. Sequoia, Index Ventures ve Bessemer Venture Partners gibi önemli fonların öncülük ettiği bu turlara pek çok tanınmış bireysel yatırımcı da katıldı. Şirket, sağlanan yeni finansmanı araştırma ekibini ve mühendis kadrosunu genişletmek amacıyla kullanacak.",
+     "Günümüzde yapay zekâ asistanları kullanıcıların niyetini anlasa da internet sitelerindeki formlar, takvimler veya ödeme ekranları gibi insan odaklı tasarımlarda takılıp kalabiliyor. Bu durum hem kullanıcıların işlemlerini yarım bırakmasına hem de işletmelerin müşteri kaybetmesine yol açıyor. Bu sorunu çözmek isteyen Ora, asistanların deneyimini iyileştiren süreçleri bir bütün olarak ele alıyor.",
+     "Geliştirilen AgentReady adlı açık standart, web sitelerinin yapay zekâ ajanları için uygun hale getirilmesini amaçlıyor. Google ve MIT gibi yapılarla birlikte yürütülen bu standart sayesinde siteler puanlanıyor ve eksik yönler tespit edilerek çözümler sunuluyor. Şirket verilerine göre, uygun altyapıya sahip sistemleri kullanan ajanların görev tamamlama oranı yüzde 170 artarken maliyetler önemli ölçüde düşüyor."
+    ],
+    "points": [
+     "Ora, yapay zekâ ajanları için web altyapısı geliştirmek üzere 75 milyon dolar yatırım aldı.",
+     "AgentReady standardı, internet sitelerinin yapay zekâ asistanları tarafından kullanılmasını kolaylaştırıyor.",
+     "Uygun altyapıyı kullanan ajanların görev tamamlama oranlarında yüzde 170 artış görülüyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Verilen hedefleri gerçekleştirmek için kendi başına kararlar alıp dijital araçları kullanan gelişmiş yazılım."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:43:02Z"
+   }
+  },
+  {
+   "id": "f2925d2a1565",
+   "title": "Dünyanın önde gelen 8 teknoloji devinden ortak açıklama",
+   "link": "https://www.haberturk.com/ekonomi/dunyanin-onde-gelen-8-teknoloji-devinden-ortak-aciklama-3932140",
+   "source": "Habertürk",
+   "source_id": "haberturk",
+   "lang": "tr",
+   "published": "2026-12-03T14:48:22Z",
+   "summary": "Dünyanın önde gelen 8 teknoloji şirketi; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle ABD hükümetinin kuantum bilgisayarlara dayanıklı şifreleme sistemlerine geçişin hızlandırılması çağrısına destek verdi",
+   "image": "https://im.haberturk.com/l/2026/12/03/ver1796303221/3932140/jpg/200x113",
+   "ai": {
+    "relevant": true,
+    "summary": "Sekiz büyük teknoloji şirketi, ABD hükümetinin kuantum bilgisayarlara dayanıklı şifreleme sistemlerine geçiş çağrısına destek verdi.",
+    "text": [
+     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle gibi dünyanın önde gelen teknoloji şirketleri, güvenli veri iletişimi için ortak bir adım attı. Bu şirketler, Ulusal Standartlar ve Teknoloji Enstitüsünün belirlediği yeni şifreleme standartlarına geçişin hızlandırılması gerektiğini duyurdu.",
+     "Yayımlanan ortak açıklamada, ilgili kurumların ve hükümetlerin yeni nesil şifreleme yöntemlerine geçiş sürecine güçlü bir destek sunulduğu belirtildi. Şirketler, bu değişimin tüm internet genelinde uygulanabilmesi amacıyla ortak bir çalışma yürüttüklerini ifade etti.",
+     "Bu hamlenin arkasında, yapay zeka alanındaki son gelişmelerin ve gelecekte yaygınlaşması beklenen kuantum bilgisayarların yarattığı güvenlik endişeleri yer alıyor. Siber güvenlik kurumları, yapay zeka modellerinin bazı karmaşık matematik problemlerini çözebildiğine dikkat çekerek dijital altyapının modernize edilmesi gerektiğini vurguladı."
+    ],
+    "points": [
+     "Sekiz teknoloji devi güvenli şifreleme geçişine destek verdi.",
+     "ABD hükümetinin yeni standartlarına uyum çağrısı yapıldı.",
+     "Yapay zeka ve kuantum bilgisayarlar güvenlik tehditlerini artırdı."
+    ],
+    "glossary": [
+     {
+      "term": "Kuantum sonrası kriptografi",
+      "explain": "Gelecekte üretilecek güçlü kuantum bilgisayarların kırılamayacağı yeni nesil şifreleme sistemleridir."
+     },
+     {
+      "term": "Kriptografi",
+      "explain": "Bilgilerin başkaları tarafından okunamaması için şifrelenmesini ve güvenle iletilmesini sağlayan bilim dalıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:43:11Z"
+   }
+  },
+  {
+   "id": "2a3aec44f047",
+   "title": "Anthropic nedir? Claude kullanmaya nasıl başlanır?",
+   "link": "https://yapaytu.com/anthropic-nedir-claude-nasil-baslanir/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-03T14:45:00Z",
+   "summary": "Anthropic nedir, Claude ile ilişkisi ne? Türkiye'den giriş yolunu, ücretsiz kullanım ve API ayrımını öğren; Türkçe prompt ile ilk işini adım adım tamamla.",
+   "image": null,
+   "ai_tries": 1
+  },
+  {
+   "id": "bbc8acd8c5a5",
+   "title": "OpenAI, Anthropic ve altı teknoloji devinden kuantuma dayanıklı şifrelemeye geçiş çağrısı",
+   "link": "https://webrazzi.com/2026/12/03/openai-anthropic-ve-alti-teknoloji-devinden-kuantuma-dayanikli-sifrelemeye-gecis-cagrisi/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-03T14:30:00Z",
+   "summary": "Yapay zeka modellerinin karmaşık matematik problemlerini çözme konusunda kaydettiği ilerlemeler, dijital güvenlik sistemlerinin geleceğini yeniden gündeme taşıdı. Amazon, Anthropic, Apple, Cloudflare,...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/post-quantum-cryptografy-909_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, Anthropic ve diğer teknoloji devleri, yapay zekanın gelişimiyle birlikte kuantuma dayanıklı şifreleme standartlarına hızlı geçiş çağrısına destek verdi.",
+    "text": [
+     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle, ABD hükümetinin kuantum sonrası kriptografi standartlarına geçişin hızlandırılması yönündeki çağrısına ortak bir açıklamayla destek verdiler.",
+     "Şirketler, ABD Ulusal Standartlar ve Teknoloji Enstitüsü tarafından belirlenen standartların en kısa sürede benimsenmesini desteklediklerini ve bu dönüşüm için kurumlara yardım ettiklerini bildirdiler.",
+     "ABD kurumları, ileri seviye yapay zeka modellerinin karmaşık matematik problemlerini çözebildiğine dikkat çekerken, yapay zeka şirketlerinin bazı şifreleme sistemlerinin güvenliğini etkileyen yeni keşiflerini hükümetle paylaştığını açıkladılar.",
+     "Yapılan değerlendirmeler sonucunda bu gelişmenin şu an için acil bir tehdit oluşturmadığı belirtilse de, yapay zekanın hızı nedeniyle dijital altyapıların güçlendirilmesi gerektiği vurgulandı.",
+     "Ulusal Güvenlik Ajansı ise hassas bilgileri koruyan sistemler için ciddi bir tehlike oluştuğunu belirterek, kötü niyetli kişilerin şifrelenmiş verileri bugünden topladığını kaydetti ve kuantuma dayanıklı algoritmalara geçişin hızlandırılmasını istedi."
+    ],
+    "points": [
+     "Sekiz teknoloji devi kuantuma dayanıklı şifreleme çağrısına destek verdi.",
+     "Yapay zeka modellerinin matematiksel keşifleri dijital güvenliği gündeme taşıdı.",
+     "NSA, işletmecilere kuantuma dayanıklı algoritmalara geçişi hızlandırma çağrısı yaptı."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptografi",
+      "explain": "Bilgilerin güvenli bir şekilde iletilmesini veya saklanmasını sağlayan şifreleme bilimidir."
+     },
+     {
+      "term": "Kuantum Bilişim",
+      "explain": "Geleneksel bilgisayarların çok uzun sürede çözebileceği karmaşık problemleri çok daha hızlı çözebilen ileri düzey bir hesaplama teknolojisidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:43:34Z"
+   }
+  },
+  {
+   "id": "a4515941c09a",
+   "title": "Yapay zeka uygulamaları mobil internet trafiğini 5 kat artırdı: Ericsson 6G için tarih verdi",
+   "link": "https://www.donanimhaber.com/ericsson-yapay-zeka-mobil-internet-trafigini-5-kat-artirdi--213740",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-03T14:11:00Z",
+   "summary": "Ericsson'un Mobilite Raporu'na göre üretken yapay zekâ uygulamalarının mobil veri trafiğindeki payı 18 ayda 5 kat arttı. 5G abone sayısı 3,4 milyarı aşarken 6G için 2030 yılı işaret edildi.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213740/1200x675ericsson-yapay-zeka-mobil-internet-trafigini-5-kat-artirdi.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Ericsson raporuna göre üretken yapay zekâ mobil internet trafiğini beş kat artırırken, ilk ticari 6G ağlarının 2030'da devreye girmesi hedefleniyor.",
+    "text": [
+     "Teknoloji şirketi Ericsson tarafından yayımlanan yeni bir rapor, yapay zekanın mobil internet şebekeleri üzerindeki dönüştürücü etkisini gözler önüne serdi. Araştırmaya göre, üretken yapay zekâ uygulamalarının mobil veri trafiğindeki payı henüz küçük bir oranda kalsa da kullanım yoğunluğu beş katına çıktı. Uzmanlar, yapay zekanın yaygınlaşmasıyla birlikte mobil ağlarda sadece indirme hızlarının değil, aynı zamanda yükleme kapasitesi ile bağlantı kararlılığının da hayati önem kazanacağını belirtiyor.",
+     "Küresel alanda yeni nesil mobil iletişim teknolojileri hızla yayılmaya devam ediyor. Açıklanan verilere göre, dünya genelindeki 5G abone sayısı 3,4 milyar sınırını aştı. Mobil veri tüketiminin ezici bir çoğunluğunu oluşturan video içeriklerinin yanı sıra, 5G tabanlı ev interneti ve uydu bağlantıları da genişliyor. Öte yandan sektör temsilcileri, ilk ticari 6G ağlarının 2030 yılında hizmete girmesini ve on yılın sonunda yüz milyonlarca kullanıcıya ulaşmasını bekliyor.",
+     "Rapor, gelecekte akıllı telefon başına düşen aylık veri kullanımının da katlanarak artacağını öngörüyor. Buna göre, binlerce kullanıcıyı kapsayan yeni nesil kişiselleştirilmiş yapay zekâ ajanları ve fiziksel sistemler, şebekelerden çok daha yüksek bant genişliği talep edecek. Operatörler ise bu devasa talebi karşılamak için altyapılarını sürekli olarak güncelliyor."
+    ],
+    "points": [
+     "Üretken yapay zekâ kullanımı mobil veri trafiğini beş katına çıkardı.",
+     "Küresel 5G abone sayısı 3,4 milyar barajını geride bıraktı.",
+     "İlk ticari 6G ağlarının 2030 yılında hizmete girmesi planlanıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Üretken yapay zekâ",
+      "explain": "Kullanıcıların komutlarıyla metin, görsel, ses ve video gibi yepyeni içerikler üretebilen gelişmiş yapay zekâ sistemleridir."
+     },
+     {
+      "term": "Sabit kablosuz erişim",
+      "explain": "Kablolu altyapının bulunmadığı yerlerde mobil ağlar üzerinden evlere veya iş yerlerine kablosuz internet sağlayan teknolojidir."
+     },
+     {
+      "term": "Ağ dilimleme",
+      "explain": "Tek bir fiziksel altyapının farklı ihtiyaçlara göre sanal olarak bölünerek özelleştirilmiş bağlantı hizmetleri sunulmasını sağlar."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:43:52Z"
+   }
+  },
+  {
+   "id": "b9332aeb8611",
+   "title": "Dev şirketin CEO’sundan korkutan AI uyarısı: “Daha kötü şeyler var”",
+   "link": "https://www.donanimhaber.com/dev-sirketin-ceo-sundan-korkutan-ai-uyarisi-daha-kotusu-var--213706",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-03T14:00:00Z",
+   "summary": "Cloudflare CEO'su Matthew Prince, yapay zekanın mevcut şifreleme sistemlerine yönelik oluşturduğu tehdide dikkat çekti. Prince, RSA-2048'den daha kötü gelişmeler yaşandığını söyledi.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213706/1200x675dev-sirketin-ceo-sundan-korkutan-ai-uyarisi-daha-kotusu-var.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Teknoloji şirketleri ve uzmanlar, yapay zekanın mevcut şifreleme sistemlerine oluşturabileceği büyük risklere karşı acilen yeni güvenlik standartlarına geçilmesi çağrısı yapıyor.",
+    "text": [
+     "Bir teknoloji şirketinin üst düzey yöneticisi, yapay zekanın mevcut şifreleme altyapılarına yönelik oluşturabileceği büyük tehlikelere dikkat çekti. Sosyal medya üzerinden yapılan açıklamalarda, internet güvenliği ve kripto varlıklar için hayati önem taşıyan yöntemlerin risk altında olduğu vurgulandı.",
+     "Bir kullanıcının, internet güvenliğinde yaygın olarak kullanılan RSA-2048 şifrelemesinin kırılıp kırılmadığı yönündeki soruya yöneticinin \"Bundan daha kötü şeyler var\" şeklinde yanıt vermesi dikkat çekti. Uzmanlar, RSA veya eliptik eğri kriptografisi kullanan tüm sistemlerin potansiyel tehlike kapsamında değerlendirilmesi gerektiğini belirtiyor.",
+     "Söz konusu güvenlik endişeleri Bitcoin ve Ethereum gibi blokzincir ağlarını da kapsıyor. Bu ağlarda işlemlerin doğrulanması ve kullanıcı varlıklarının korunması için kullanılan yöntemlerin pratikte zarar görmesi halinde, yetkisiz işlemlerin önü açılabilir.",
+     "Yaşanan bu gelişmeler, aralarında dev teknoloji firmalarının da bulunduğu çok sayıda kuruluşun ortak bir adım atmasına yol açtı. Şirketler, mevcut risklere karşı yeni ve güvenli standartlara geçiş sürecinin en kısa sürede hızlandırılması gerektiğini savunuyor."
+    ],
+    "points": [
+     "Yapay zekanın şifreleme sistemleri üzerinde büyük tehditler oluşturabileceği belirtildi.",
+     "RSA ve eliptik eğri kriptografisi kullanan tüm sistemlerin risk altında olabileceği ifade edildi.",
+     "Önde gelen teknoloji şirketleri yeni güvenlik standartlarına geçiş çağrısı yaptı."
+    ],
+    "glossary": [
+     {
+      "term": "Şifreleme",
+      "explain": "Verilerin başkaları tarafından okunamaması için gizli bir koda dönüştürülmesi işlemidir."
+     },
+     {
+      "term": "Blokzincir",
+      "explain": "Dijital verilerin güvenli ve şeffaf bir şekilde kaydedildiği dağıtık bir veri tabanı sistemidir."
+     },
+     {
+      "term": "Kriptografi",
+      "explain": "Bilgilerin güvenli bir şekilde iletilmesini ve saklanmasını sağlayan matematiksel şifreleme bilimidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:44:05Z"
+   }
+  },
+  {
+   "id": "5f53c7aaf29d",
+   "title": "OpenAI'dan SpaceX konusunda geri adım: GPT-6 modelleri Grok Build'de kullanılabilecek",
+   "link": "https://webrazzi.com/2026/12/03/openai-dan-spacex-konusunda-geri-adim-gpt-6-modelleri-grok-build-de-kullanilabilecek/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-03T14:00:00Z",
+   "summary": "OpenAI, Elon Musk'ın sahibi olduğu SpaceX ile yapay zeka modellerinin kullanımına yönelik yeni bir anlaşmaya vardığını duyurdu. 2 Aralık'ta yapılan açıklamaya göre anlaşma kapsamında, daha önce Cursor...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/openai-spacex-grok-build-914_240x135.png",
+   "ai_tries": 1
+  },
+  {
+   "id": "a2d5870e0c84",
+   "title": "Dev Şirketlerin Ardından Elon Musk da Konuştu: Bitcoin Şifre Tehdidinden Etkilenecek mi?",
+   "link": "https://www.webtekno.com/bitcoin-sifre-tehdidinden-etkilenecek-mi-h229921.html",
+   "source": "Webtekno",
+   "source_id": "webtekno",
+   "lang": "tr",
+   "published": "2026-12-03T13:38:24Z",
+   "summary": "Elon Musk yapay zekâ gelişmelerinin Bitcoin şifrelemesini tehdit edebileceği konusunda uyarılarda bulundu.",
+   "image": "https://imgrosetta.webtekno.com/file/699877/699877-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Elon Musk ve sektör liderleri, hızla gelişen yapay zekâ ve kuantum teknolojilerinin mevcut kripto para şifrelemelerini tehdit edebileceği konusunda uyardı.",
+    "text": [
+     "Elon Musk, yapay zekâ teknolojilerindeki hızlı ilerlemenin dijital para birimlerinde kullanılan şifreleme sistemlerini tehlikeye atabileceğini belirtti. ABD Ulusal Güvenlik Ajansı'nın yapay zekâ ve kuantum bilgisayarların mevcut şifreleme yöntemleri için ciddi bir risk oluşturduğu yönündeki açıklamasına yanıt veren Musk, eski güvenlik protokollerinin artık yeterince koruma sağlamadığını ve güncellenmesi gerektiğini vurguladı.",
+     "Bitcoin gibi varlıkların temelinde yer alan eliptik eğri kriptografisinin kırılma ihtimali, sorunların sadece tek bir ağı aşabileceğini gösteriyor. Önde gelen şirketlerinde milyonlarca dolarlık dijital varlık bulunduran Musk, Bitcoin'in şimdilik güvenli olduğunu eklese de bu uyarılar uzun vadeli güvenlik stratejileri açısından önem taşıyor.",
+     "Bir teknoloji şirketinin CEO'su da Musk'ın endişelerine katılarak geleneksel şifreleme sistemlerinin büyük risk altında olduğunu savundu. Uzmanlar, mevcut durumun bir tatbikat olmadığını belirterek yeni nesil kuantum sonrası şifreleme algoritmalarına geçilmesini tavsiye ediyor."
+    ],
+    "points": [
+     "Yapay zekâ ve kuantum bilgisayarlar mevcut şifreleme sistemlerini tehdit ediyor.",
+     "Elon Musk, eski kriptografi protokollerinin artık güvenli olmadığını belirtti.",
+     "Uzmanlar, yeni nesil şifreleme algoritmalarına acilen geçilmesi gerektiğini savunuyor."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptografi",
+      "explain": "Verilerin güvenli bir şekilde iletilmesini ve saklanmasını sağlayan şifreleme bilimidir."
+     },
+     {
+      "term": "Kuantum bilgisayar",
+      "explain": "Geleneksel bilgisayarların çok uzun sürede çözebileceği karmaşık problemleri saniyeler içinde çözebilen çok güçlü bilgisayarlardır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:44:22Z"
+   }
+  },
+  {
+   "id": "0ba36c2f1117",
+   "title": "ABD'li Cloudflare şirketinin CEO'sundan şifreleme sistemlerine dair risklerin hafife alınmaması uyarısı",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abdli-cloudflare-sirketinin-ceosundan-sifreleme-sistemlerine-dair-risklerin-hafife-alinmamasi-uyarisi/4146820",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-03T13:24:33Z",
+   "summary": "ABD merkezli teknoloji ve siber güvenlik şirketi Cloudflare'in Üst Yöneticisi (CEO) Prince, yapay zeka alanındaki son gelişmelerin mevcut şifreleme sistemlerinin güvenliğine yönelik oluşturabileceği risklerin hafife alınmaması gerektiğini belirtti.",
+   "image": null,
+   "ai_tries": 1
+  },
+  {
+   "id": "441e3d5881db",
+   "title": "Nvidia için yeni kriz: Yapay zeka çipleri İran'ın ABD üslerine saldırılarda kullandığı iddia ediliyor",
+   "link": "https://www.milliyet.com.tr/teknoloji/nvidia-icin-yeni-kriz-yapay-zeka-cipleri-iranin-abd-uslerine-saldirilarda-kullandigi-iddia-ediliyor-7713561",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-03T13:19:18Z",
+   "summary": "Amerikan CNBC kanalının incelediği belgelere dayandırdığı haberine göre, Çinli Chang Guang Satellite Technology şirketinin, \"Jilin-1\" adlı uydu ağından elde edilen görüntüleri analiz eden yapay zeka modelini Nvidia çipleriyle eğitti. Şirket bünyesindeki araştırmacılar…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/695df96ea93cac106635f680.jpg",
+   "excerpt": "Amerikan CNBC kanalının incelediği belgelere dayandırdığı haberine göre, Çinli Chang Guang Satellite Technology şirketinin, \"Jilin-1\" adlı uydu ağından elde edilen görüntüleri analiz eden yapay zeka modelini Nvidia çipleriyle eğitti.\n\nŞirket bünyesindeki araştırmacılar, \"CGEarthEye\" adlı yapay zeka modelinin eğitiminde 16 Nvidia A800 çipini kullanırken İran'ın Orta Doğu'daki ABD askeri üslerine yönelik saldırılarında bu modelden faydalandığı iddia ediliyor.",
+   "ai_tries": 1
+  },
+  {
+   "id": "0103bef3ef23",
+   "title": "Nvidia çiplerinin İran'ın ABD üslerine saldırılarıyla ilişkilendirilen uydu sisteminde kullanıldığı iddiası",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nvidia-ciplerinin-iranin-abd-uslerine-saldirilariyla-iliskilendirilen-uydu-sisteminde-kullanildigi-iddiasi/4146795",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-03T13:03:41Z",
+   "summary": "ABD'li çip üreticisi Nvidia'nın çiplerinin, İran'ın Orta Doğu'daki ABD askeri üslerine yönelik saldırılarında yararlanıldığı düşünülen Çin yapımı uydu sisteminin yapay zeka modelinin eğitiminde kullanıldığı iddia edildi.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Çinli bir şirketin yapay zeka modelini eğitmek için Nvidia çiplerini kullandığı ve bu teknolojinin İran'ın ABD üslerini izlemesinde rol oynadığı iddia edildi.",
+    "text": [
+     "Çin merkezli Chang Guang Satellite Technology şirketinin geliştirdiği bir yapay zekâ modelinin eğitiminde Nvidia üretimi çiplerin kullanıldığı öne sürüldü. Söz konusu modelin, şirketin Jilin-1 uydu ağından elde ettiği görüntüleri analiz etmek amacıyla hazırlandığı belirtildi.",
+     "İddialara göre, CGEarthEye adı verilen bu yapay zekâ modelinin eğitilmesinde 16 adet Nvidia A800 çipi tercih edildi. İran Devrim Muhafızları Ordusunun 2024 yılında bu uydu ağından yararlanmak üzere milyonlarca dolarlık anlaşma yaptığı ve bu sistemi bölgedeki Amerikan askeri tesislerini izlemek için kullandığı iddia ediliyor.",
+     "Hakkında ortaya atılan iddialara yanıt veren Nvidia, A800 çiplerinin Çinli müşterilere gönderildiği dönemde ABD'nin ihracat kurallarına tam uyum sağlandığını bildirdi. Şirket, bu ürünlerin satışının 2023 yılında tamamen durdurulduğunu ve askeri kurumlara ihracatının yasak olduğunu vurgularken, Çinli araştırmacıların donanımları hangi tarihte temin ettiği bilinmiyor."
+    ],
+    "points": [
+     "Çinli araştırmacılar yapay zekâ modelini eğitmek için Nvidia A800 çipleri kullandı.",
+     "İran'ın Jilin-1 uydu ağını ABD üslerini izlemek için kullandığı iddia edildi.",
+     "Nvidia, çipleri ihraç ederken o dönemki kurallara uygun hareket edildiğini açıkladı."
+    ],
+    "glossary": [
+     {
+      "term": "Nvidia A800 çipi",
+      "explain": "Yapay zekâ modellerini eğitmek ve büyük veri setlerini işlemek için tasarlanmış yüksek performanslı bir bilgisayar donanımıdır."
+     },
+     {
+      "term": "Jilin-1",
+      "explain": "Yeryüzünü gözlemlemek ve yüksek çözünürlüklü uydu görüntüleri elde etmek için kullanılan Çin yapımı bir uydu ağıdır."
+     },
+     {
+      "term": "Yapay zekâ modeli",
+      "explain": "Bilgisayarların büyük verilerden örüntü öğrenerek karar almasını ve analiz yapmasını sağlayan bir algoritma sistemidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:44:39Z"
+   }
+  },
+  {
+   "id": "7249d5f106f1",
+   "title": "Instagram’da Yapay Zekâ İçerikleri İçin Yeni Bir Dönem Başlıyor",
+   "link": "https://www.webtekno.com/instagram-yapay-zeka-icerikleri-icin-yeni-donem-basliyor-h229897.html",
+   "source": "Webtekno",
+   "source_id": "webtekno",
+   "lang": "tr",
+   "published": "2026-12-03T13:01:10Z",
+   "summary": "Instagram, gerekli etiketi taşımayan gerçekçi yapay zekâ içeriklerini ve bu paylaşımları sürdüren hesapları öneri akışlarından çıkarıyor.",
+   "image": "https://imgrosetta.webtekno.com/file/699812/699812-640xauto.jpg",
+   "ai_tries": 1
+  },
+  {
+   "id": "7dfec619184e",
+   "title": "Nvidia’da Kriz Büyüyor: Jensen Huang’ın İfadesi Şirketin Hukuk Direktörü Tarafından Çürütüldü",
+   "link": "https://www.webtekno.com/nvidia-kriz-jensen-huang-ifadesi-hukuk-direktoru-curuttu-h229895.html",
+   "source": "Webtekno",
+   "source_id": "webtekno",
+   "lang": "tr",
+   "published": "2026-12-03T13:00:56Z",
+   "summary": "Yapay zekâ devi Nvidia’da kriz derinleşiyor. CEO Jensen Huang’ın ABD Kongresi’nde verdiği ifade, şirketin kendi Hukuk Direktörü Tim Teter’in açıklamalarıyla çelişti.",
+   "image": "https://imgrosetta.webtekno.com/file/699826/699826-640xauto.jpg",
+   "ai_tries": 1
+  },
+  {
+   "id": "29a296a1fc30",
+   "title": "Yapay zeka destekli web altyapısı geliştiren Ora, 75 milyon dolar yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/03/yapay-zeka-destekli-web-altyapisi-gelistiren-ora-75-milyon-dolar-yatirim-aldi/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-03T13:00:00Z",
+   "summary": "Yapay zeka destekli web altyapısı geliştiren Ora, toplam 75 milyon dolar yatırım aldı. Şirketin 75 milyon dolarlık yatırım turu iki aşamada gerçekleşti. İlk aşamada Sequoia Capital ve Index Ventures l...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/ora-kapak-782_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zeka ajanlarının web sitelerinde daha verimli çalışmasını sağlayan altyapı girişim Ora, toplam 75 milyon dolar yatırım aldı.",
+    "text": [
+     "Yapay zeka tabanlı web altyapıları geliştiren Ora, iki aşamada toplam 75 milyon dolar finansman elde etmeyi başardı. Sürecin ilk ayağında önemli fonların liderliğinde 25 milyon dolarlık bir tohum yatırım yapılırken, devamındaki A serisi turda ise 50 milyon dolarlık ek fon sağlandı. Çok sayıda tanınmış girişimci ve teknoloji lideri de bu finansman sürecine destek verdi.",
+     "Assaf Elovic ve Liad Yosef tarafından kurulan girişim, işletmelerin web sitelerini yapay zeka ajanlarının kullanımına uygun hale getiriyor. Bu teknoloji sayesinde, yapay zeka programları kullanıcılar adına ürün araştırması yapabiliyor ve çevrim içi işlemleri tamamlayabiliyor. Böylece ajanların insanlara benzer şekilde web sayfalarında gezinirken yaşadığı zaman ve maliyet kayıplarının önüne geçilmesi amaçlanıyor.",
+     "Geliştirilen sistem, kurumların mevcut web sitelerini baştan tasarlamasına gerek bırakmıyor. Platform, ajanların hangi noktalarda zorlandığını tespit ederek iyileştirme önerileri sunuyor ve yeni protokoller çıktıkça deneyimi otomatik olarak güncelliyor. Ayrıca şirket, platformların bu yapay zeka sistemleriyle ne kadar uyumlu olduğunu gösteren bir puanlama aracı da sunuyor.",
+     "Girişim, elde ettiği yeni finansmanı araştırma ve geliştirme kadrosunu genişletmek için harcayacak. Bunun yanı sıra yapay zekaya özel arayüzler tasarlamak ve iş ortaklarıyla yürütülen faaliyetleri büyütmek de şirketin öncelikli hedefleri arasında yer alıyor."
+    ],
+    "points": [
+     "Ora, iki aşamalı turda toplam 75 milyon dolar yatırım topladı.",
+     "Girişim, web sitelerini yapay zeka ajanlarının kullanımına uyumlu hale getiriyor.",
+     "Şirket, elde ettiği fonla araştırma ve geliştirme ekiplerini büyütecek."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Kullanıcıların verdiği görevleri kendi başına planlayıp internette veya uygulamalarda adımları takip ederek yerine getirebilen yazılım."
+     },
+     {
+      "term": "Tohum yatırım",
+      "explain": "Bir girişimin henüz başlangıç aşamasındayken fikirlerini hayata geçirmesi için aldığı ilk dış finansman desteği."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:45:21Z"
+   }
+  },
+  {
+   "id": "d368a9fe3ba4",
+   "title": "Instagram'dan gerçekçi yapay zeka içeriklere kısıtlama",
+   "link": "https://www.donanimhaber.com/instagram-dan-gercekci-yapay-zeka-iceriklere-kisitlama--213715",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-03T12:57:00Z",
+   "summary": "Instagram, gerçek gibi görünen yapay zeka içerikleri belirlemeye yardımcı olacak değişiklikler yapacağını duyurdu. Ayrıca etiketlenmeyen bu içerikler önerilerde gösterilmeyecek.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213715/1200x675instagram-dan-gercekci-yapay-zeka-iceriklere-kisitlama.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Instagram, yapay zekâ ile üretilen ve etiketlenmeyen gerçekçi içerikleri keşfet ve öneri akışlarından çıkararak kuralları sertleştiriyor.",
+    "text": [
+     "Popüler sosyal medya platformu Instagram, yapay zekâ teknolojisiyle üretilen gerçekçi görseller, videolar ve ses kayıtları için yeni bir dönem başlatıyor. Alınan karara göre, bu tür paylaşımların yapay zekâ ürünü olduklarını belirten etiketleri taşımaması durumunda, içerikler artık keşfet sekmesinde ve önerilen akışlarda gösterilmeyecek.",
+     "Şirket daha önce video ve sesler için etiket zorunluluğu uyguluyordu ancak bu kural artık fotoğrafları da kapsayacak şekilde genişletildi. Kullanıcılar bir paylaşım yapmadan hemen önce ekranda bir uyarı görecek. Kurallara uymayan içerik üreticilerine bildirim gönderilirken, ihlallerin tekrarlanması halinde hesapların erişimi tamamen kısıtlanabilecek.",
+     "Platform, etiketlenmemiş yapay zekâ içeriklerini tespit etmek için özel sistemler kullandığını belirtiyor. Bununla birlikte, ufak dijital düzenlemelerden geçen ya da çizgi film tarzı animasyon gibi belirgin şekilde stilize edilmiş paylaşımlar bu zorunluluğun dışında tutuluyor."
+    ],
+    "points": [
+     "Etiketlenmeyen yapay zekâ içerikleri keşfet ve önerilerde görünmeyecek.",
+     "Yapay zekâ ile üretilen fotoğraflar da zorunlu etiket kapsamına alındı.",
+     "Kuralları sürekli ihlal eden hesapların platforma erişimi kısıtlanacak."
+    ],
+    "glossary": [
+     {
+      "term": "Meta veri",
+      "explain": "Dijital bir dosyanın içeriği hakkında bilgi veren ve arkasında saklanan veri türüdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:45:42Z"
+   }
+  },
+  {
+   "id": "353eb9a92fae",
+   "title": "Laptopta VRAM nedir? Ekran kartı belleği kaç GB olmalı?",
+   "link": "https://www.donanimhaber.com/laptopta-vram-nedir-ekran-karti-bellegi-kac-gb-olmali--213589",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-03T12:45:08Z",
+   "summary": "Laptopta VRAM nedir ve ekran kartı belleği kaç GB olmalı? Oyun, profesyonel uygulamalar ve yapay zeka için VRAM kapasitesinin önemini ve ideal bellek miktarını inceliyoruz.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213589/1200x675laptopta-vram-nedir-ekran-karti-bellegi-kac-gb-olmali.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Laptop satın alırken oyun, grafik ve yapay zeka uygulamaları için büyük önem taşıyan VRAM kapasitesinin kullanım amacına göre nasıl seçilmesi gerektiği ele alınıyor.",
+    "text": [
+     "Dizüstü bilgisayar seçiminde işlemci ve RAM kadar ekran kartının video belleği olan VRAM kapasitesi de büyük önem taşır. Özellikle oyun oynayan, üç boyutlu modelleme yapan veya bilgisayarında yapay zeka uygulamaları çalıştıran kullanıcılar için bu donanım kritik bir kriterdir.",
+     "Ekran kartının grafik işlemcisinin ihtiyaç duyduğu görüntü verilerini geçici olarak sakladığı özel bir alan olan VRAM, standart RAM'den farklıdır ve doğrudan grafik performansını etkiler. Laptoplarda bu bellek türü harici ekran kartlarında özel yongalarla sunulurken, entegre grafik birimlerinde ise sistem belleğiyle paylaşımlı olarak kullanılır.",
+     "İhtiyaç duyulan VRAM miktarı kullanım senaryolarına göre değişiklik gösterir. Günümüzde 1080p çözünürlükte oyun oynamak için sekiz gigabayt bellek başlangıç seviyesi olarak kabul edilirken, 1440p için on iki gigabayt, 4K ve ağır grafik iş yükleri için ise on altı gigabayt veya üzeri kapasiteler önerilmektedir.",
+     "Video düzenleme, render alma ve yerel yapay zeka modellerini çalıştırma gibi profesyonel işlerde de VRAM kapasitesi belirleyici rol oynamaktadır. Özellikle bilgisayarda doğrudan yapay zeka modeli çalıştırmak isteyen kullanıcıların, model boyutuna ve parametre sayısına uygun bellek kapasitesine sahip cihazları tercih etmesi gerekmektedir."
+    ],
+    "points": [
+     "VRAM, ekran kartının grafik verilerini geçici olarak sakladığı özel bir bellektir.",
+     "Full HD oyunlar için sekiz gigabayt, daha yüksek çözünürlükler için on iki ile on altı gigabayt VRAM önerilir.",
+     "Bilgisayarında yapay zeka modeli çalıştıracaklar için yüksek VRAM kapasitesi büyük avantaj sağlar."
+    ],
+    "glossary": [
+     {
+      "term": "VRAM",
+      "explain": "Ekran kartının grafik verilerini geçici olarak sakladığı özel video belleğidir."
+     },
+     {
+      "term": "Işın izleme",
+      "explain": "Işıkların, gölgelerin ve yansımaların gerçeğe yakın hesaplanmasını sağlayan gelişmiş bir grafik teknolojisidir."
+     },
+     {
+      "term": "Kuantizasyon",
+      "explain": "Yapay zeka modellerinin daha az bellek tüketmesi için veri hassasiyetinin düşürülmesi işlemidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:45:54Z"
+   }
+  },
+  {
+   "id": "d92048454f17",
+   "title": "Yapay zeka şirketi Discovery Loop, 1,2 milyar dolar tohum yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/03/yapay-zeka-sirketi-discovery-loop-1-2-milyar-dolar-tohum-yatirim-aldi/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-03T12:00:00Z",
+   "summary": "Yapay zeka şirketi Discovery Loop, 1,2 milyar dolar yatırım aldı. Şirketin 1,2 milyar dolarlık tohum yatırımına Radical Ventures ve Khosla Ventures ortaklaşa liderlik etti. ABD merkezli Discovery Loop...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/discoveryloop-kapak-647_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zeka girişimi Discovery Loop, ünlü isimler ve büyük fonların katılımıyla 1,2 milyar dolar tohum yatırım elde etti.",
+    "text": [
+     "Yapay zeka odaklı çalışmalar yürüten ABD merkezli Discovery Loop, başlangıç aşamasında rekor sayılabilecek 1,2 milyar dolarlık tohum yatırım topladı. Radical Ventures ile Khosla Ventures ortaklığında yönetilen bu yatırım turuna Alphabet, Lightspeed, Kleiner Perkins ve Doerr Capital gibi önemli yapılar katıldı. Ayrıca Geoffrey Hinton, Yann LeCun ve Fei-Fei Li gibi alanında tanınan isimlerin de aralarında bulunduğu 200i aşkın melek yatırımcı finansman sürecinde yer aldı.",
+     "Jeff Dean, Sanjay Ghemawat, Quoc Le ve Oriol Vinyals tarafından kurulan girişim; yapay zeka ile bilimsel araştırmaları birleştirmeyi amaçlıyor. Elde edilen fonun, yapay zeka destekli bilimsel araştırmaların ilerletilmesi, donanım ve ekip kapasitesinin artırılması ile teknolojik altyapının güçlendirilmesi için harcanacağı belirtildi. Uzun vadede bilim ve teknolojinin sunduğu faydaları dünyaya daha hızlı ulaştırmayı hedefleyen şirket, ilk araştırma sonuçlarını bazı kurumlarla paylaşmaya başladı bile.",
+     "Araştırma ve geliştirme süreçlerini hızlandırmak adına sıfırdan özel bir teknoloji altyapısı kuran şirket; dağıtık dosya sistemi, ölçeklenebilir sürüm kontrolü ve küme zamanlama sistemi gibi çözümler üretti. Yapay zeka ajanlarıyla desteklenen bu altyapı sayesinde çalışan başına verimliliğin, benzer yapılara kıyasla en az 10 kat daha yüksek olduğu ifade ediliyor."
+    ],
+    "points": [
+     "Discovery Loop, 1,2 milyar dolar tohum yatırım topladı.",
+     "Yatırım turuna 200'den fazla melek yatırımcı katıldı.",
+     "Girişim, yapay zeka ile bilimsel araştırmaları birleştirmeyi hedefliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Tohum yatırım",
+      "explain": "Bir girişimin henüz en başında, fikir aşamasındayken veya ürünü geliştirirken aldığı ilk büyük finansal destek."
+     },
+     {
+      "term": "Melek yatırımcı",
+      "explain": "Yeni kurulan ve büyüme potansiyeli yüksek olan şirketlere kendi sermayesiyle finansal destek sağlayan bireysel yatırımcı."
+     },
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Belirli bir hedefi gerçekleştirmek için çevresini algılayıp kendi başına kararlar alabilen otonom yapay zeka yazılımı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:45:58Z"
+   }
+  },
+  {
+   "id": "3d84b625a23d",
+   "title": "Claude sohbetinde Anthropic'i tehdit eden Güney Korelinin evine polis baskını",
+   "link": "https://tr.euronews.com/2026/12/03/claude-sohbetinde-anthropici-tehdit-eden-guney-korelinin-evine-polis-baskini",
+   "source": "Euronews Türkçe",
+   "source_id": "euronews-turkce",
+   "lang": "tr",
+   "published": "2026-12-03T11:39:05Z",
+   "summary": "Operasyon, Claude ile yapılan ve adamın sohbet robotunun yanıtları yüzünden sinirlenip Anthropic'in Kaliforniya merkezini havaya uçurmakla tehdit ettiği görüşmenin ardından düzenlendi.",
+   "image": "https://images.euronews.com/articles/stories/09/90/84/22/696x392_cmsv2_9f36bdac-70e8-53f7-aaba-f8fd0841a2df-9908422.jpg",
+   "ai_tries": 1
+  },
+  {
+   "id": "7122db404392",
+   "title": "Amazon, bazı yapay zeka destekli oyuncakları satıştan kaldırırken kuralları da sıkılaştırdı",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/amazon-bazi-yapay-zeka-destekli-oyuncaklari-satistan-kaldirirken-kurallari-da-sikilastirdi/4146603",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-03T11:15:24Z",
+   "summary": "Amazon, NBC News ve bağımsız araştırmacıların yapay zeka özellikli oyuncakların \"uygunsuz sözler\" söylemeye yatkın olduğunu ortaya çıkarmasının ardından, bu ürünlerin listelenmesi için ön onay şartı getirdi ve bazı oyuncakları satıştan kaldırdı.",
+   "image": null,
+   "ai_tries": 1
+  },
+  {
+   "id": "124bf7c27685",
+   "title": "Teknoloji şirketlerinden yeni şifrelemeye geçiş çağrısı",
+   "link": "https://yapaytu.com/teknoloji-sirketleri-yapay-zeka-sifreleme-pqc-cagrisi/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-03T11:15:00Z",
+   "summary": "Anthropic, OpenAI ve altı şirket, kuantum sonrası şifrelemeye geçişi hızlandırma çağrısı yaptı. Yapay zekâ kaynaklı risklerin teknik ayrıntıları sınırlı.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Anthropic, OpenAI ve diğer teknoloji devleri, gelişen yapay zekâ yetenekleri sonrasında kuantum sonrası şifreleme standartlarına geçişin hızlandırılması için ortak çağrı yaptı.",
+    "text": [
+     "Anthropic, OpenAI, Google, Amazon, Apple, Cloudflare, Microsoft ve Oracle gibi önde gelen teknoloji şirketleri, ABD Ulusal Standartlar ve Teknoloji Enstitüsü NIST tarafından belirlenen kuantum sonrası kriptografi standartlarına geçişin hızlandırılmasını destekleyen ortak bir açıklama yayımladı. İnternet güvenliğini korumayı amaçlayan bu çağrı, gelişmiş yapay zekâ modellerinin matematik problemlerini çözme becerilerinin dijital güvenlik üzerindeki olası etkilerini gündeme taşıdı.",
+     "Yapılan resmi değerlendirmelere göre, yapay zekâ ilerlemelerinin günümüzdeki şifreleme yöntemleri için acil ve yaygın bir tehdit oluşturduğu henüz doğrulanmadı. Söz konusu uyarılar, Anthropic modellerinin şifrelemeyi kırdığına dair iddiaların ardından geldi. Yetkililer, elde edilen bulguların üretimdeki sistemleri etkilemediğini, yalnızca henüz kullanılmayan bir dijital imza adayındaki teorik zayıflıklarla ilgili olduğunu vurguladı.",
+     "Yayımlanan ortak metin, her şirketin hizmetlerini ne zaman güncelleyeceğine dair ürün bazlı tarihler veya somut uygulama takvimleri içermiyor. Kurumlar ve geliştiriciler için en doğru adım, kullandıkları hizmet sağlayıcılarından geçiş planlarını istemek ve ürün belgelerini takip etmek olarak gösteriliyor. Uzmanlar, donanım değişikliği yapmak yerine öncelikle mevcut sağlayıcıların uyumluluk duyurularının incelenmesini tavsiye ediyor."
+    ],
+    "points": [
+     "Teknoloji devleri kuantum sonrası şifrelemeye geçiş çağrısı yaptı.",
+     "Yapay zekânın mevcut şifrelemeyi kırdığı iddiaları doğrulanmadı.",
+     "Kurumlar kullandıkları hizmet sağlayıcılarından geçiş planı istemeli."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptografi",
+      "explain": "Veriyi ve iletişimi matematiksel yöntemlerle güvenli bir şekilde koruma bilimi ve alanı."
+     },
+     {
+      "term": "Kuantum sonrası kriptografi",
+      "explain": "Gelecekte kuantum bilgisayarların kırabileceği geleneksel şifrelemelere karşı geliştirilen yeni nesil güvenlik standartları."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:46:54Z"
+   }
+  },
+  {
+   "id": "b6822500d85b",
+   "title": "Bernie Sanders: Yapay zeka insanlık için felakete dönüşmeden durdurulmalı",
+   "link": "https://www.milliyet.com.tr/teknoloji/bernie-sanders-yapay-zeka-insanlik-icin-felakete-donusmeden-durdurulmali-7713456",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-03T11:13:38Z",
+   "summary": "HABER MERKEZİ - Yapay zeka teknolojilerinin insanlığın geleceği üzerindeki etkilerine ilişkin tartışmalar ABD Kongresi'nde de giderek büyüyor. ABD'li ünlü senatör Bernie Sanders, Senato'da yaptığı konuşmada yapay zekayı ulusal acil durum olarak nitelendirdi. Sanders, önde gelen…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aa161b460744e6561405da7.jpg",
+   "excerpt": "HABER MERKEZİ - Yapay zeka teknolojilerinin insanlığın geleceği üzerindeki etkilerine ilişkin tartışmalar ABD Kongresi'nde de giderek büyüyor. ABD'li ünlü senatör Bernie Sanders, Senato'da yaptığı konuşmada yapay zekayı ulusal acil durum olarak nitelendirdi.\n\nSanders, önde gelen bilim insanlarının yapay zekanın insanlığın varlığını tehdit edebileceği konusunda uyarılarda bulunduğunu ancak Kongre'nin temel güvenlik önlemleri dahi alınmadan bu teknolojinin geliştirilmesine izin verdiğini savundu. Kendisini teknolojiye ve ilerlemeye karşı olmakla suçlayanların bulunduğunu da belirten Sanders, sonradan pişman olmaktansa önceden tedbir almayı tercih ettiğini söyledi.",
+   "ai": {
+    "relevant": true,
+    "summary": "ABD'li Senatör Bernie Sanders, yapay zeka teknolojilerinin insanlık için büyük bir tehdit oluşturduğunu belirterek bu alandaki çalışmaların durdurulması çağrısında bulundu.",
+    "text": [
+     "Yapay zekanın geleceğimize etkileri ABD Kongresi'nde de yoğun şekilde tartışılmaya başlandı. Deneyimli siyasetçi Bernie Sanders, Senato kürsüsünden yaptığı açıklamada bu teknolojiyi ulusal bir acil durum olarak tanımladı.",
+     "Bircok uzman ve sektör liderinin potansiyel tehlikelere dikkat çektiğini hatırlatan siyasetçi, gerekli güvenlik önlemleri alınmadan ilerlenmesini eleştirdi. Sanders, süper zeka sistemlerinin insanlığın kontrolünü kaybetmesine yol açabileceği endişesini dile getiren sektör yöneticilerinin görüşlerine de yer verdi.",
+     "Toplumun veri merkezi yatırımlarına tepki gösterdiğini vurgulayan Sanders, halkın bu konuda mesafeli durduğunu belirtti. Önümüzdeki günlerde gelişmiş yapay zeka çalışmalarının askıya alınması ve yasaklanması için yasal girişimlerde bulunacağını duyurdu.",
+     "Söz konusu yasağın küresel çapta nasıl uygulanacağı ve diğer ülkelerin rekabeti karşısında ne kadar başarılı olacağı ise şimdilik belirsizliğini koruyor."
+    ],
+    "points": [
+     "Bernie Sanders yapay zekayı ulusal acil durum ilan etti.",
+     "Birçok uzman ve şirket yöneticisi benzer risklere dikkat çekti.",
+     "Gelişmiş yapay zeka çalışmalarının yasaklanması için yasal hazırlık yapılıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Veri merkezi",
+      "explain": "Büyük veri kümelerini depolamak, işlemek ve yönetmek için kullanılan güçlü bilgisayar sistemlerinin bulunduğu büyük tesis."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:46:58Z"
+   }
+  },
+  {
+   "id": "e138fa64032b",
+   "title": "Eczacıbaşı’nın Yapay Zeka Dönüşümü Peakup’a Emanet",
+   "link": "https://www.fortuneturkey.com/eczacibasinin-yapay-zeka-donusumu-peakupa-emanet",
+   "source": "Fortune Türkiye",
+   "source_id": "fortune-turkiye",
+   "lang": "tr",
+   "published": "2026-12-03T10:48:34Z",
+   "summary": "Kurumların teknoloji deneyimini yeniden tasarlayan PEAKUP, Eczacıbaşı Topluluğu’nun iş yapış biçimlerini uçtan uca yeniden tanımlamayı hedefleyen kapsamlı yapay zeka dönüşüm programında teknoloji ve eğitim partneri olarak yer aldı. Program kapsamında, Eczacıbaşı Bilgi…",
+   "image": null,
+   "excerpt": "Kurumların teknoloji deneyimini yeniden tasarlayan PEAKUP, Eczacıbaşı Topluluğu’nun iş yapış biçimlerini uçtan uca yeniden tanımlamayı hedefleyen kapsamlı yapay zeka dönüşüm programında teknoloji ve eğitim partneri olarak yer aldı. Program kapsamında, Eczacıbaşı Bilgi Teknolojileri çalışanlarının yapay zeka yetkinliklerinin geliştirilmesi, yapay zekanın iş süreçlerine entegrasyonunun hızlandırılması ve agent tabanlı otomasyonların yaygınlaştırılması hedeflendi. 45 oturumda 360 saatin üzerinde […]\n\nThe post Eczacıbaşı’nın Yapay Zeka Dönüşümü Peakup’a Emanet first appeared on Fortune Turkey .",
+   "ai": {
+    "relevant": true,
+    "summary": "Eczacıbaşı Topluluğu, çalışanlarının yapay zekayı etkin kullanması ve iş süreçlerine entegre etmesi için kapsamlı bir dönüşüm programı başlattı.",
+    "text": [
+     "Eczacıbaşı Topluluğu, iş yapış biçimlerini yenilemek amacıyla başlattığı kapsamlı yapay zekâ dönüşüm programında teknoloji ortağı olarak Peakup ile iş birliği yaptı. Bu ortaklık sayesinde Eczacıbaşı Bilgi Teknolojileri çalışanlarının yapay zekâ yetkinliklerinin artırılması ve otomasyon sistemlerinin yaygınlaştırılması amaçlandı.",
+     "Toplamda 45 oturum ve 360 saati aşan eğitimler düzenlenerek çalışanların yapay zekâyı stratejik bir iş ortağı olarak görmesi sağlandı. Eğitimlerde karar alma süreçlerini hızlandıran senaryolar ele alınırken, farklı iş kollarına özel yapay zekâ sistemlerinin tasarlanması ve entegre edilmesi üzerine çalışmalar gerçekleştirildi.",
+     "Yüz yirmiyi aşkın katılımcıyla başlayan süreç, kurumun sadece yapay zekâ araçlarını kullanan değil, aynı zamanda bu teknolojileri yöneten bir yapıya kavuşmasını hedefliyor. Kurulan güvenli ve sürdürülebilir yönetişim yapısıyla birlikte Eczacıbaşı, veri odaklı ve yeni nesil bir çalışma kültürüne geçiş yapma yolunda önemli bir adım attı."
+    ],
+    "points": [
+     "Eczacıbaşı ve Peakup yapay zekâ dönüşüm programı başlattı.",
+     "Çalışanlar için 360 saatin üzerinde eğitim verildi.",
+     "Süreçle birlikte yapay zekâ odaklı yeni bir çalışma kültürü hedefleniyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ agent",
+      "explain": "Belirli görevleri insan müdahalesine gerek kalmadan kendi başına yürütebilen otonom yazılım sistemidir."
+     },
+     {
+      "term": "Otomasyon",
+      "explain": "İş süreçlerinin insan gücüne ihtiyaç duyulmadan makineler veya yazılımlar tarafından otomatik olarak gerçekleştirilmesidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:47:11Z"
+   }
+  },
+  {
+   "id": "6b4e42e4c950",
+   "title": "OpenAI para yakmaya devam ediyor: Bir yılda 45 milyar dolar",
+   "link": "https://www.milliyet.com.tr/teknoloji/openai-para-yakmaya-devam-ediyor-bir-yilda-45-milyar-dolar-7713369",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-03T09:34:57Z",
+   "summary": "HABER MERKEZİ - Yapay zeka sektöründeki rekabet giderek kızışırken OpenAI'ın artan maliyetleri de dikkat çekiyor. Şirketin 2026 yılı için başlangıçta 25 milyar dolar olarak öngördüğü nakit tüketiminin yıl sonunda 45 milyar dolara ulaşması bekleniyor. 2025 yılında 8 milyar dolar…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/69a2d221c202702b6e28ffdf.jpg",
+   "excerpt": "HABER MERKEZİ - Yapay zeka sektöründeki rekabet giderek kızışırken OpenAI'ın artan maliyetleri de dikkat çekiyor. Şirketin 2026 yılı için başlangıçta 25 milyar dolar olarak öngördüğü nakit tüketiminin yıl sonunda 45 milyar dolara ulaşması bekleniyor.\n\n2025 yılında 8 milyar dolar nakit tüketen şirketin bu yılki rakamı, bir önceki yıla göre yüzde 462,5'lik artış gösterecek gibi duruyor. OpenAI'ın 2027 yılında ise 40 milyar dolar daha nakit tüketmesi öngörülüyor.\n\nÖzellikle yapay zeka donanımlarının artan maliyetleri ve altyapı yatırımları, şirketin finansal performansı üzerinde ciddi baskı oluşturuyor.",
+   "ai_tries": 1
+  },
+  {
+   "id": "04d87dcfff36",
+   "title": "Google, üç kat daha hızlı sesli yanıt veren Gemini 4 Live ve Gemini 4 Live Translate'i tanıttı",
+   "link": "https://webrazzi.com/2026/12/03/google-uc-kat-daha-hizli-sesli-yanit-veren-gemini-4-live-ve-gemini-4-live-translate-i-tanitti/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-03T09:00:00Z",
+   "summary": "Google, Gemini 4 model ailesine yeni sesli yapay zeka modelleri ekledi. Şirket, 2 Aralık'ta gerçek zamanlı sesli iletişime odaklanan Gemini 4 Live ve anlık sesli çeviri için geliştirilen Gemini 4 Live...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/gemini-4-live-79_240x135.png",
+   "ai_tries": 1
+  },
+  {
+   "id": "7c88085710f9",
+   "title": "Google, Gemini 4 Live ve Live Translate'i tanıttı: Sesli yapay zeka 3 kat hızlandı",
+   "link": "https://www.donanimhaber.com/google-gemini-4-live-i-tanitti-sesli-yapay-zeka-3-kat-hizlandi--213698",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-03T08:44:00Z",
+   "summary": "Google, Gemini 4 Live ve Gemini 4 Live Translate modellerini duyurdu. Yeni modeller, sesli yanıt süresini 3 kattan fazla azaltırken 70'ten fazla dilde daha hızlı gerçek zamanlı çeviri sunuyor.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213698/1200x675google-gemini-4-live-i-tanitti-sesli-yapay-zeka-3-kat-hizlandi.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, sesli yanıt süresini 0,39 saniyeye indiren ve 70'ten fazla dilde canlı çeviri sunan Gemini 4 Live ile Live Translate modellerini duyurdu.",
+    "text": [
+     "Google, ses tabanlı yapay zekâ teknolojilerinde önemli bir adım atarak Gemini 4 Live ve Live Translate modellerini tanıttı. Yeni sürümler, özellikle hız ve ses kalitesi odaklı geliştirmeleriyle dikkat çekiyor.",
+     "Gemini 4 Live modeli, ilk sesli yanıtı oluşturma süresini 0,39 saniyeye çekerek önceki sürüme göre üç kattan fazla hız kazandı. Canlı çeviri odaklı Live Translate ise yetmişten fazla dilde çeviri başlangıç süresini iki saniyenin altına düşürüyor.",
+     "Modeller hızın yanı sıra doğal ses üretimi, gerçek zamanlı görsel yanıtlar ve otomatik yankı azaltma gibi yeni özellikler sunuyor. Üç Aralık itibarıyla dağıtıma çıkan bu araçlar mobil uygulamalar, akıllı gözlükler ve geliştirici platformları üzerinden kullanıcılarla buluşuyor."
+    ],
+    "points": [
+     "Gemini 4 Live sesli yanıt süresini 0,39 saniyeye düşürdü.",
+     "Live Translate yetmişten fazla dilde iki saniyenin altında canlı çeviri yapıyor.",
+     "Modeller akıllı gözlükler, mobil uygulamalar ve geliştirici araçlarında kullanılmaya başlandı."
+    ],
+    "glossary": [
+     {
+      "term": "Gemini",
+      "explain": "Google tarafından geliştirilen gelişmiş yapay zekâ modelleri ailesidir."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılımların birbiriyle iletişim kurmasını ve veri paylaşmasını sağlayan arayüzdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:47:32Z"
+   }
+  },
+  {
+   "id": "cc3496a51a65",
+   "title": "8 teknoloji devinden kuantum tehdidine karşı ortak hamle",
+   "link": "https://www.milliyet.com.tr/teknoloji/8-teknoloji-devinden-kuantum-tehdidine-karsi-ortak-hamle-7713298",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-03T08:34:36Z",
+   "summary": "Dünyanın önde gelen 8 teknoloji şirketi, ABD hükümetinin kuantum bilgisayarlara dayanıklı şifreleme sistemlerine geçişin hızlandırılması çağrısına destek verdi. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle, kuantum sonrası kriptografiye (PQC) geçişe…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b11159f540fd9a7c6cc1540.jpg",
+   "excerpt": "Dünyanın önde gelen 8 teknoloji şirketi, ABD hükümetinin kuantum bilgisayarlara dayanıklı şifreleme sistemlerine geçişin hızlandırılması çağrısına destek verdi.\n\nAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle, kuantum sonrası kriptografiye (PQC) geçişe ilişkin ortak açıklama yayımladı.\n\nAçıklamada, \"ABD hükümetinin kuruluşları, Ulusal Standartlar ve Teknoloji Enstitüsünün (NIST) kuantum sonrası kriptografi standartlarında yer alan algoritmalara geçmeye ve bu geçişi mümkün olan en kısa sürede hızlandırmaya çağıran kılavuzunu güçlü biçimde destekliyoruz.\" ifadesi kullanıldı.",
+   "ai": {
+    "relevant": true,
+    "summary": "Sekiz teknoloji devi, kuantum bilgisayarların ve yeni yapay zeka modellerinin yarattığı güvenlik risklerine karşı dayanıklı şifreleme sistemlerine geçişi destekliyor.",
+    "text": [
+     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle ortak bir açıklama yaparak ABD hükümetinin güvenli şifreleme sistemlerine geçiş çağrısına destek verdiklerini duyurdu. Şirketler, Ulusal Standartlar ve Teknoloji Enstitüsünün belirlediği yeni algoritmalara geçişin hızlandırılması gerektiğini vurguladı.",
+     "ABD Ulusal Güvenlik Ajansı, yapay zeka alanındaki yeni keşiflerin mevcut şifreleme sistemlerinin güvenliğini etkileyebileceğini belirtti. Kurum, kötü niyetli kişilerin gelecekte şifreleri çözmek amacıyla şimdiden şifrelenmiş verileri topladığını ve dijital altyapının hızla modernize edilmesi gerektiğini kaydetti.",
+     "Siber güvenlik kurumları, yeni nesil yapay zeka modellerinin daha önce çözülemeyen karmaşık matematik problemlerini çözebildiğini bildirdi. Her ne kadar bu gelişmeler şu an için acil bir tehdit oluşturmasa da, gelişmiş kuantum bilgisayarların gelecekte yaygın şifreleme algoritmalarını kırabileceği öngörülüyor."
+    ],
+    "points": [
+     "Sekiz teknoloji devi kuantum tehdidine karşı ortak açıklama yaptı.",
+     "Yapay zeka modellerinin karmaşık matematik problemlerini çözebilmesi güvenlik endişelerini artırdı.",
+     "Şirketler ve kurumlar yeni nesil şifreleme standartlarına geçişi hızlandırmaya çalışıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Kuantum sonrası kriptografi",
+      "explain": "Gelecekte üretilecek güçlü kuantum bilgisayarların kıramayacağı şekilde tasarlanan yeni nesil şifreleme yöntemidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:47:59Z"
+   }
+  },
+  {
+   "id": "e05b9e693c37",
+   "title": "Suprema süperiletken bant için yatırım aldı",
+   "link": "https://www.techinside.com/suprema-superiletken-hts-bant-yatirim",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-03T08:27:14Z",
+   "summary": "ENEA'dan doğan İtalyan girişimi Suprema, füzyon reaktörleri, elektrik şebekeleri ve yapay zeka veri merkezlerinde kullanılan HTS bant üretimini büyütmek için yeni yatırım aldı.",
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/3f9a27eadf9b9d8868a4da84848b2a75a6fa8115.webp",
+   "ai_tries": 1
+  },
+  {
+   "id": "d818b11457e3",
+   "title": "Teknolojik atılımlar gelecek 10 yılda insan hayatını kökten değiştirecek",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/teknolojik-atilimlar-gelecek-10-yilda-insan-hayatini-kokten-degistirecek/4146294",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-03T08:23:10Z",
+   "summary": "Yapay zeka ajanları, kuantum teknolojileri, enerji dönüşümü ve yeni çalışma modellerini kapsayan teknolojik trendlerin gelecek 10 yılda insan hayatını kökten değiştireceği belirtiliyor.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Gelecek on yılda yapay zeka ajanları, kuantum teknolojileri ve yenilenebilir enerji sistemleri insan hayatını ve iş dünyasını kökten değiştirecek.",
+    "text": [
+     "Önümüzdeki on yıl içinde yapay zeka ajanları, kuantum teknolojileri ve yeni çalışma modelleri gibi yeniliklerin insan hayatını kökten dönüştürmesi bekleniyor. Kurumlar, yapay zekayı test etme aşamasını geride bırakarak otonom sistemleri güvenli şekilde ölçeklendirme sürecine geçiyor. Geleneksel yazılım eksikliğinin yerini otonom dijital çalışanlar alırken, yapay zeka artık sadece metin üretmekle kalmıyor; sayıları, sesleri ve fiziksel ortamları algılayarak stratejik tahminler yürütüyor.",
+     "Teknolojideki bu hızlı değişim güvenlik ve altyapı alanında da yeni önlemleri zorunlu kılıyor. Kuantum bilgisayarların mevcut şifreleme sistemlerini tehdit etmesi nedeniyle kuantum sonrası şifreleme standartlarına geçiş hızlanırken, ülkeler ve şirketler dijital egemenlik stratejilerini benimsiyor. Ayrıca fiziksel dünyayla bütünleşen insansı robotlar fabrikalarda ve depolarda ticari olarak yerini alıyor.",
+     "Enerji ve tıp alanlarında da önemli dönüşümler yaşanıyor. Binalar ve elektrikli araçlar depoladıkları elektriği şebekeye geri veren aktif enerji kaynaklarına dönüşürken, mini nükleer santral yatırımları artıyor. Tıp dünyasında ise yapay zeka destekli protein modelleme ve kişiselleştirilmiş kanser aşıları hastalıkların tedavisinde yeni bir çığır açıyor.",
+     "İş gücü piyasası ve çalışma kültürü de bu teknolojik dalgadan payını alıyor. İş ilanlarında diplomaların yerini somut mikro beceriler alırken, katı kurumsal hiyerarşiler esneyerek proje bazlı yapılara dönüyor. Küresel nüfusun yaşlanmasıyla birlikte bireyler emeklilik dönemleri için yapay zeka destekli finansal planlama araçlarına yöneliyor."
+    ],
+    "points": [
+     "Yapay zeka ajanları stratejik tahminleme görevlerinde daha fazla rol üstlenecek.",
+     "Kuantum saldırılarına dayanıklı yeni şifreleme standartlarına geçiş hızlanıyor.",
+     "Kişiselleştirilmiş kanser aşıları ve yapay zekalı tıp uygulamaları yaygınlaşıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Kendi başına karar alabilen, kod yazabilen ve iş süreçlerini yönetebilen otonom yazılım sistemleridir."
+     },
+     {
+      "term": "Dünya modeli",
+      "explain": "Fiziksel ortamları ve olayları dijital ortamda simüle ederek karar alma süreçlerini destekleyen yapay zeka sistemidir."
+     },
+     {
+      "term": "Küçük modüler reaktör",
+      "explain": "Geleneksel nükleer santrahlere göre çok daha küçük boyutlu ve taşınabilir olan mini nükleer enerji santralleridir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-03T16:48:18Z"
+   }
+  },
+  {
+   "id": "b1f5537472ab",
+   "title": "8 Teknoloji Devinden Gece Yarısı Ortak Açıklama: İnterneti Koruyan Şifreler Tehlikede mi?",
+   "link": "https://www.webtekno.com/sekiz-teknoloji-devi-ortak-aciklama-kuantum-sonrasi-sifreleme-h229871.html",
+   "source": "Webtekno",
+   "source_id": "webtekno",
+   "lang": "tr",
+   "published": "2026-12-03T08:19:58Z",
+   "summary": "Birbiriyle kıyasıya rekabet eden sekiz teknoloji devi, ABD Ulusal Güvenlik Ajansı’nın (NSA) uyarısından sonra aynı çağrıyı yaptı: Kurumlar kuantum sonrası şifrelemeye geçişi hızlandırsın. Uyarının arkasında yapay zekâyla ulaşılan yeni bulgular var. Peki kurumlara “beklemeyin”…",
+   "image": "https://imgrosetta.webtekno.com/file/699736/699736-640xauto.jpg",
+   "excerpt": "Birbiriyle kıyasıya rekabet eden sekiz teknoloji devi, ABD Ulusal Güvenlik Ajansı’nın (NSA) uyarısından sonra aynı çağrıyı yaptı: Kurumlar kuantum sonrası şifrelemeye geçişi hızlandırsın. Uyarının arkasında yapay zekâyla ulaşılan yeni bulgular var. Peki kurumlara “beklemeyin” denmesi, banka hesabımızı ve mesajlarımızı koruyan şifrelerin bugün tehlikede olduğu anlamına mı geliyor?"
+  },
+  {
+   "id": "f9bb99798b0c",
+   "title": "ChatGPT fotoğraf komutları: arka plan nasıl değiştirilir?",
+   "link": "https://yapaytu.com/chatgpt-fotograf-komutlari-arka-plan-degistirme/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-03T08:15:00Z",
+   "summary": "ChatGPT fotoğraf komutlarıyla arka planı değiştir, belirli alanları düzenle. Promptlarla başla; yüz, ürün ve yazılardaki istenmeyen değişimleri kontrol et.",
+   "image": null
+  },
+  {
+   "id": "5a95997dc4b6",
+   "title": "Yapay zeka destekli siber saldırılar 2026'da küresel çapta yüzde 56 arttı",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-destekli-siber-saldirilar-2026da-kuresel-capta-yuzde-56-artti/4146265",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-03T08:10:05Z",
+   "summary": "Yapay zeka destekli siber saldırılar 2026'da küresel çapta yüzde 56 oranında artış gösterirken veri ihlallerinin ortalama maliyeti 4,99 milyon dolarla rekor seviyeye ulaştı.",
+   "image": null
+  },
+  {
+   "id": "c14062e5c745",
+   "title": "8 teknoloji devinden tüm dünyaya acil uyarı: Kuantum sonrası şifreleme çağrısı",
+   "link": "https://www.donanimhaber.com/8-teknoloji-devi-uyardi-kuantum-sonrasi-guvenlige-hemen-gecin--213700",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-03T08:07:15Z",
+   "summary": "NSA, yapay zeka ve kuantum bilgisayarların mevcut şifreleme sistemlerine yönelik tehdidine karşı acil geçiş çağrısı yaptı. OpenAI ve Anthrpic dahil 8 teknoloji devi de uyarıya destek verdi.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213700/1200x6758-teknoloji-devi-uyardi-kuantum-sonrasi-guvenlige-hemen-gecin.jpg"
+  },
+  {
+   "id": "0c63a26b8146",
+   "title": "OpenAI, kişisel asistanı dots'u ChatGPT Plus kullanıcılarına açıyor",
+   "link": "https://webrazzi.com/2026/12/03/openai-kisisel-asistani-dotsu-chatgpt-plus-kullanicilarina-aciyor/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-03T08:00:00Z",
+   "summary": "OpenAI, kullanıcının verdiği görevleri sohbet kapandıktan sonra da sürdürebilen kişisel asistanı dots’un erişim kapsamını genişletti. İlk olarak eylülde ChatGPT Pro, Business Premium ve Enterprise kul...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/09/dots-1-723_240x135.jpg"
+  },
+  {
+   "id": "59f1e53f86a6",
+   "title": "OpenAI, kişisel yapay zeka ajanı Dots'u ChatGPT Plus kullanıcılarına açtı",
+   "link": "https://www.milliyet.com.tr/teknoloji/openai-kisisel-yapay-zeka-ajani-dotsu-chatgpt-plus-kullanicilarina-acti-7713197",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-03T07:32:04Z",
+   "summary": "HABER MERKEZİ - OpenAI, geçtiğimiz eylül ayında düzenlenen DevDay etkinliğinde tanıttığı kişisel yapay zeka ajanı Dots'un kullanım alanını genişletiyor. Sınırlı sayıda Plus kullanıcısıyla gerçekleştirilen test sürecinin ardından özellik, tüm ChatGPT Plus abonelerine kademeli…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b111abac00aca18cb4b3548.jpg",
+   "excerpt": "HABER MERKEZİ - OpenAI, geçtiğimiz eylül ayında düzenlenen DevDay etkinliğinde tanıttığı kişisel yapay zeka ajanı Dots'un kullanım alanını genişletiyor. Sınırlı sayıda Plus kullanıcısıyla gerçekleştirilen test sürecinin ardından özellik, tüm ChatGPT Plus abonelerine kademeli olarak sunulmaya başlandı.\n\nPlus aboneleri herhangi bir ek ücret ödemeden ilk kişisel yapay zeka ajanlarını oluşturabilecek. Dots ayrıca Avrupa Ekonomik Alanı, İsviçre ve Birleşik Krallık'taki uygun abonelik paketlerine de ilk kez sunuluyor."
+  },
+  {
+   "id": "871a9c726d21",
+   "title": "ABD'den kritik şifreleme uyarısı: Kuantum sonrası döneme geçiş hızlandırılmalı",
+   "link": "https://www.milliyet.com.tr/teknoloji/abdden-kritik-sifreleme-uyarisi-kuantum-sonrasi-doneme-gecis-hizlandirilmali-7713185",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-03T06:55:05Z",
+   "summary": "ABD Ulusal Güvenlik Ajansı (NSA), bazı yapay zeka şirketlerinin kullanımdaki bir kısım şifreleme sistemlerini etkileyebilecek güvenlik açıkları tespit etmesinin ardından, ulusal güvenlik sistemlerinin operatörleri ve tedarikçilerine kuantum sonrası kriptografiye geçişi…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aa7ef59fd15af693c1c08b4.jpg",
+   "excerpt": "ABD Ulusal Güvenlik Ajansı (NSA), bazı yapay zeka şirketlerinin kullanımdaki bir kısım şifreleme sistemlerini etkileyebilecek güvenlik açıkları tespit etmesinin ardından, ulusal güvenlik sistemlerinin operatörleri ve tedarikçilerine kuantum sonrası kriptografiye geçişi hızlandırma çağrısı yaptı.\n\nNSA'den yapılan yazılı açıklamada, \"NSA, Ulusal Güvenlik Sistemleri (NSS) sahiplerine, işletmecilerine ve tedarikçilerine, kuantum sonrası kriptografiye geçiş sürecini derhal hızlandırmalarını tavsiye etmektedir. Modernizasyonun ertelenmesi, hassas bilgilerin açığa çıkmasına neden olur, maliyetleri artırır ve kritik görev sistemlerinde aksaklıklara yol açar.\" ifadeleri kullanıldı."
+  },
+  {
+   "id": "2f982bacd189",
+   "title": "ABD'de, şifreleme sistemlerinde kuantum sonrası kriptografiye geçişi hızlandırma çağrısı yapıldı",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-sifreleme-sistemlerinde-kuantum-sonrasi-kriptografiye-gecisi-hizlandirma-cagrisi-yapildi/4146133",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-03T06:49:48Z",
+   "summary": "ABD Ulusal Güvenlik Ajansı (NSA), bazı yapay zeka şirketlerinin kullanımdaki bir kısım şifreleme sistemlerini etkileyebilecek güvenlik açıkları tespit etmesinin ardından, kuantum sonrası kriptografiye geçişi hızlandırma çağrısı yaptı.",
+   "image": null
+  },
+  {
+   "id": "fc05bba252fd",
+   "title": "Tether, telefonda çalışan VisionPsy2 modellerini yayımladı",
+   "link": "https://yapaytu.com/tether-visionpsy2-telefonda-gorsel-yapay-zeka/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-03T06:15:00Z",
+   "summary": "Tether AI Research, görselleri cihazda işleyen iki VisionPsy2 modeli yayımladı. Açık ağırlıklı modeller belge okuma ve yerel uygulama geliştirmeyi hedefliyor.",
+   "image": null
+  },
+  {
+   "id": "8e69260dbc6e",
+   "title": "Google, Gemini 4 Live ses ve çeviri modellerini duyurdu",
+   "link": "https://yapaytu.com/google-gemini-4-live-sesli-ceviri-modelleri/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-03T06:15:00Z",
+   "summary": "Google, Gemini 4 Live ve Live Translate modellerini duyurdu. Sesli yanıt ve çeviri başlangıcı hızlanıyor; dağıtım uygulamaya ve aboneliğe göre değişiyor.",
+   "image": null
+  },
+  {
+   "id": "21df20645e97",
+   "title": "Amazon, İsrail merkezli çip şirketiyle yapay zeka pazarında Nvidia'ya rakip oluyor",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/amazon-israil-merkezli-cip-sirketiyle-yapay-zeka-pazarinda-nvidiaya-rakip-oluyor/4146069",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-03T05:30:44Z",
+   "summary": "ABD'li e-ticaret devi Amazon'un duyurduğu yeni yapay zeka hamlesinin arkasında, İsrail merkezli çip üreticisi Annapurna Labs şirketinin bulunduğu belirtildi.",
+   "image": null
+  },
+  {
+   "id": "32a52cdce322",
+   "title": "Google DeepMind, kanser araştırmaları için geliştirdiği yeni yapay zekâsını kullanıma açtı",
+   "link": "https://www.donanimhaber.com/google-kanser-arastirmalari-icin-yeni-yapay-zeka-gelistirdi--213676",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-03T05:30:00Z",
+   "summary": "Google DeepMind, kanser araştırmalarında kullanılmak üzere geliştirdiği yeni yapay zeka modelini açık erişime açtı. Model, laboratuvar deneylerinde dirençli kanser hücrelerinin yok edilmesini sağladı.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213676/1200x675google-kanser-arastirmalari-icin-yeni-yapay-zeka-gelistirdi.jpg"
+  },
+  {
+   "id": "fec8bdcf56c5",
+   "title": "Küresel piyasalar 2027’ye belirsizlik ve yapay zeka riskiyle giriyor",
+   "link": "https://www.forbes.com.tr/dergi/kuresel-piyasalar-2027-ye-belirsizlik-ve-yapay-zeka-riskiyle-giriyor",
+   "source": "Forbes Türkiye",
+   "source_id": "forbes-turkiye",
+   "lang": "tr",
+   "published": "2026-12-03T05:00:00Z",
+   "summary": "2027’de küresel ekonomi yapay zeka yatırımlarıyla ayakta kalmaya çalışırken yapışkan enflasyon, sıkılaşan merkez bankaları ve teknoloji hisselerindeki sert düzeltme piyasaları test edecek.",
+   "image": "https://files.forbes.com.tr/host/Image/article/kuresel-piyasalar-2027-ye-belirsizlik-ve-yapay-zeka-riskiyle-giriyor-2026-12-01-12-58-13.jpeg"
+  },
+  {
+   "id": "31e22306af10",
+   "title": "Yapay zeka ajanları bankaların müşteri ilişkilerini nasıl değiştirecek?",
+   "link": "https://www.forbes.com.tr/dergi/yapay-zeka-ajanlari-bankalarin-musteri-iliskilerini-nasil-degistirecek",
+   "source": "Forbes Türkiye",
+   "source_id": "forbes-turkiye",
+   "lang": "tr",
+   "published": "2026-12-03T05:00:00Z",
+   "summary": "Yapay zeka ajanları müşteriler adına finansal kararlar almaya başladıkça bankaların geleneksel iş modeli değişiyor. Geleceğin kazananları, makinelerin tercih ettiği ve insanların güvendiği bankalar olacak.",
+   "image": "https://files.forbes.com.tr/host/Image/article/yapay-zeka-ajanlari-bankalarin-musteri-iliskilerini-nasil-degistirecek-2026-11-30-16-15-09.jpeg"
+  },
+  {
+   "id": "25b0b982aeea",
+   "title": "Amazon’dan yapay zekayı şaha kaldıracak yeni çip: Trainium3SR",
+   "link": "https://www.donanimhaber.com/amazon-dan-yapay-zekayi-saha-kaldiracak-yeni-cip-trainium3sr--213667",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-02T21:19:00Z",
+   "summary": "Amazon, yapay zeka yanıtlarını 5 kat hızlandırabilen özel Trainium3SR çipini tanıttı. Şirketin yeni nesil Trainium4 işlemcisi ise 10 kat daha fazla hesaplama gücü sunacak.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213667/1200x675amazon-dan-yapay-zekayi-saha-kaldiracak-yeni-cip-trainium3sr.jpg"
+  },
+  {
+   "id": "450778440d32",
+   "title": "Jensen Huang, Nvidia çiplerinin Çin'e gönderildiğini kabul etti",
+   "link": "https://www.donanimhaber.com/jensen-huang-nvidia-ciplerinin-cin-e-gonderildigini-kabul-etti--213679",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-02T20:06:00Z",
+   "summary": "Jensen Huang, daha önce reddettiği iddiaların aksine Nvidia yapay zeka çiplerinin Çin'e gönderildiğini kabul etti. Olay, ABD'de ulusal güvenlik tartışmalarını yeniden alevlendirdi.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213679/1200x675jensen-huang-nvidia-ciplerinin-cin-e-gonderildigini-kabul-etti.jpg"
+  },
+  {
+   "id": "67eec22938c4",
+   "title": "OpenAI'ın yapay zekası İngiltere’nin en zor siber güvenlik testini 5 saatte geçti",
+   "link": "https://www.donanimhaber.com/ingiltere-nin-en-zor-siber-guvenlik-testi-openai-a-5-saat-dayandi--213675",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-02T17:37:00Z",
+   "summary": "Yapay zekaların siber güvenlik alanındaki yetenekleri artıyor. OpenAI'ın GPT-6.2 Astra modeli, İngiltere'nin en zorlu siber güvenlik testini 5 saat 18 dakikada tamamladı.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213675/1200x675ingiltere-nin-en-zor-siber-guvenlik-testi-openai-a-5-saat-dayandi.jpg"
+  },
+  {
+   "id": "f0ac362cf1cd",
+   "title": "Mistral, yapay zekâ içeriği için doğrulama araçlarını açtı",
+   "link": "https://yapaytu.com/mistral-icerik-filigrani-dogrulama-araclari/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-02T17:15:00Z",
+   "summary": "Mistral, üretilen içeriklere filigran ve imzalı dosya bilgisi ekliyor. Yeni doğrulama araçları bu işaretleri arıyor; şirket hatalı sonuç olasılığını açıklıyor.",
+   "image": null
+  },
+  {
+   "id": "726833f54c94",
+   "title": "Ai2, MolmoWeb 2 web ajanlarının model ve verilerini açtı",
+   "link": "https://yapaytu.com/ai2-molmoweb-2-acik-web-ajanlari/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-02T17:15:00Z",
+   "summary": "Ai2, MolmoWeb 2 web ajanlarının ağırlıklarını, eğitim verilerini ve kodunu yayımladı. Geliştiriciler ajanları kendi sitelerine ve iş akışlarına uyarlayabilecek.",
+   "image": null
+  },
+  {
+   "id": "4f82a91a2f93",
+   "title": "OpenAI, Dots'u tüm dünyada ChatGPT Plus'a açtı",
+   "link": "https://yapaytu.com/openai-dots-chatgpt-plus-kuresel-erisim/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-02T17:15:00Z",
+   "summary": "OpenAI, Dots ajanlarını dünya genelinde ChatGPT Plus'a açtı. Duyuru, uygulama bağlantılarını, görev takibini ve planlara göre kullanım koşullarını açıklıyor.",
+   "image": null
+  },
+  {
+   "id": "799c80d65399",
+   "title": "Jensen Huang'in yeni dönemine manidar başlangıç: Nvidia, İsrail'e 200 bin AI çipi kuracak",
+   "link": "https://www.donanimhaber.com/nvidia-israil-e-200-binden-fazla-yapay-zeka-cipi-kuracak--213669",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-02T16:34:00Z",
+   "summary": "Nvidia, İsrail'in yapay zekâ altyapısını Blackwell ve Rubin GPU'larıyla genişletmek için harekete geçti. 200 bini aşacak çip hedefi, Jensen Huang'ın ikinci CEO döneminin ilk büyük adımı oldu.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213669/1200x675nvidia-israil-e-200-binden-fazla-yapay-zeka-cipi-kuracak.jpg"
+  },
+  {
+   "id": "fd145ad94201",
+   "title": "ABD Dışişleri Bakanı, yapay zeka destekli siber saldırıları \"21. yüzyılın gerçeği\" şeklinde niteledi",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-disisleri-bakani-yapay-zeka-destekli-siber-saldirilari-21-yuzyilin-gercegi-seklinde-niteledi/4145706",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-02T15:09:07Z",
+   "summary": "ABD Dışişleri Bakanı Marco Rubio, son dönemde sık görülen, resmi kurumlara yönelik yapay zeka destekli siber saldırıların \"21. yüzyılın gerçeği\" haline geldiğini söyledi.",
+   "image": null
+  },
+  {
+   "id": "3e48f7f217f0",
+   "title": "Apple, Siri AI İçin BBC ve CNN Gibi Küresel Medya Kuruluşlarıyla El Sıkıştı",
+   "link": "https://www.webtekno.com/apple-siri-ai-kuresel-haber-yayincilari-anlasmasi-h229843.html",
+   "source": "Webtekno",
+   "source_id": "webtekno",
+   "lang": "tr",
+   "published": "2026-12-02T14:24:49Z",
+   "summary": "Apple, yeni nesil yapay zekâ asistanı Siri AI'ı güvenilir gazetecilikle desteklemek için dünyanın önde gelen haber kuruluşlarıyla ticari ortaklık kurdu. Siri AI artık gündemle ilgili bir soruyu yanıtlarken dayandığı orijinal haber bağlantılarını da kullanıcının ekranına…",
+   "image": "https://imgrosetta.webtekno.com/file/699700/699700-640xauto.jpg",
+   "excerpt": "Apple, yeni nesil yapay zekâ asistanı Siri AI'ı güvenilir gazetecilikle desteklemek için dünyanın önde gelen haber kuruluşlarıyla ticari ortaklık kurdu. Siri AI artık gündemle ilgili bir soruyu yanıtlarken dayandığı orijinal haber bağlantılarını da kullanıcının ekranına getirecek."
+  },
+  {
+   "id": "51866e738f6d",
+   "title": "İflas eden Character.AI, 21 milyon kullanıcının verilerini 10 milyon dolara satabilir",
+   "link": "https://webrazzi.com/2026/12/02/iflas-eden-character-ai-21-milyon-kullanicinin-verilerini-10-milyon-dolara-satabilir/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-02T14:00:00Z",
+   "summary": "Bir dönem 1 milyar doların üzerinde değerlemeye ulaşan yapay zeka sohbet platformu Character.AI, iflas sürecinde kullanıcı verilerini satışa çıkardı. Şirket, ABD'deki 21 milyon kullanıcı hesabına ait ...",
+   "image": "https://cdn.webrazzi.com/uploads/2025/06/character-ai-475_240x135.png"
+  },
+  {
    "id": "298c23bb65bb",
    "title": "Veliler Google'a dava açtı: \"Gemini hızlı kopya çekme aracı\"",
    "link": "https://www.donanimhaber.com/veliler-google-a-dava-acti-gemini-hizli-kopya-cekme-araci--213680",
