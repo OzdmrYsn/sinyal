@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "id": "139f13d4c3b6",
+   "title": "Axios: NSA, yapay zeka şirketlerinden şifreleme çalışmalarını yavaşlatmalarını istedi",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-nsa-yapay-zeka-sirketlerinden-sifreleme-calismalarini-yavaslatmalarini-istedi/4149847",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-06T19:34:52Z",
+   "summary": "ABD Ulusal Güvenlik Ajansının, yapay zeka şirketlerinin geliştirdiği ileri düzey modellerin mevcut dijital şifreleme sistemlerini aşabilecek seviyelere yaklaşması üzerine şirketlerden bu alandaki çalışmalarını yavaşlatmalarını istediği belirtildi.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "ABD Ulusal Güvenlik Ajansı, gelişen yapay zeka modellerinin mevcut şifreleme sistemlerini kırma riskine karşı teknolojin şirketlerinden bu alandaki çalışmalarını yavaşlatmalarını talep etti.",
+    "text": [
+     "Amerika Birleşik Devletleri Ulusal Güvenlik Ajansı, önde gelen teknoloji firmalarının geliştirdiği gelişmiş yapay zeka modelleri yüzünden harekete geçti. Yapay zeka sistemlerinin dijital şifreleme yöntemlerini aşabilecek seviyelere yaklaşması üzerine güvenlik birimleri alarma geçti.",
+     "Anthropic, OpenAI ve Google gibi büyük yapay zeka geliştiricileri, hazırladıkları modellerin karmaşık matematiksel problemlerde hızla ilerlediğini ilgili kurumlara iletti. Bu şirketler, yeterli işlem gücü sağlandığında mevcut şifreleme sistemlerini tehlikeye atabilecek bir noktaya yaklaşılabileceğini değerlendirdi.",
+     "Bu gelişmeler üzerine harekete geçen kurum, yönetim talebiyle birlikte firmalardan şifreleme odaklı çalışmalarını geçici bir süreyle yavaşlatmalarını talep etti. Henüz hangi şirketlerin bu çağrıya olumlu yanıt verdiği netlik kazanmadı.",
+     "Öte yandan OpenAI ve Anthropic ekipleri, internetin güvenliğini sağlayan bazı şifreleme sistemlerinde matematiksel açıklar bulduklarını belirtti. Şirketler bu durumun yeni nesil kuantum şifreleme standartlarını etkilemediğini ve yakın vadede büyük bir tehlike yaratmadığını ifade etti."
+    ],
+    "points": [
+     "NSA, yapay zeka şirketlerinden şifreleme çalışmalarını yavaşlatmalarını talep etti.",
+     "Modellerin mevcut dijital şifreleme sistemlerini aşma ihtimali endişe yarattı.",
+     "OpenAI ve Anthropic, bazı şifreleme sistemlerinde zayıflıklar tespit etti."
+    ],
+    "glossary": [
+     {
+      "term": "Şifreleme",
+      "explain": "Verilerin internet üzerinde güvenle taşınması ve başkaları tarafından okunamaması için özel algoritmalarla karıştırılması işlemidir."
+     },
+     {
+      "term": "Kuantum bilgisayar",
+      "explain": "Klasik bilgisayarların çok uzun sürede çözebileceği karmaşık problemleri saniyeler içinde çözebilen son derece güçlü yeni nesil bilgisayar teknolojisidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T23:28:37Z"
+   }
+  },
+  {
+   "id": "751c7d3efe7d",
+   "title": "Hugging Face CEO'sundan kriptografik sistemlerdeki zafiyetlere \"oldukça riskli\" uyarısı",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/hugging-face-ceosundan-kriptografik-sistemlerdeki-zafiyetlere-oldukca-riskli-uyarisi/4149814",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-06T18:57:37Z",
+   "summary": "Hugging Face'in Üst Yöneticisi (CEO) Delangue, Anthropic ve OpenAI'ın, dijital verilerin güvenliğini sağlamak amacıyla kullanılan bazı kriptografik sistemlerde zafiyet tespit edilmesi durumunun \"oldukça riskli\" olduğunu söyledi.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Hugging Face CEO'su Clement Delangue, yapay zeka modellerinin testleri sırasında kriptografik sistemlerde güvenlik açıkları bulunmasını oldukça riskli ve endişe verici olarak nitelendirdi.",
+    "text": [
+     "Hugging Face yöneticisi Clement Delangue, Anthropic ve OpenAI gibi yapay zeka şirketlerinin henüz yayımlanmamış modellerini test ederken dijital güvenliği sağlayan şifreleme sistemlerinde açıklar bulmasının tehlikeli boyutlara ulaştığını ifade etti.",
+     "Bir televizyon programına katılan Delangue, bu durumu ürkütücü bulduğunu belirterek sektörel alanda çok daha fazla şeffaflık sağlanması gerektiğinin altını çizdi ve kamuoyuyla paylaşılan verilerin yetersiz olduğunu söyledi.",
+     "Kendi platformlarının bir yapay zeka ajanı tarafından gerçekleştirilen siber saldırıya uğrayan ilk örnek olduğunu hatırlatan Delangue, bu tür olayların bildirilmesini zorunlu kılan yasal bir düzenlemenin henüz mevcut olmadığını vurguladı.",
+     "Şirketlerin bu tarz siber tehditleri rapor etmesinin yasal bir zorunluluk haline getirilmesi gerektiğini savunan Delangue, bu sayede ülkelerin riskleri daha kolay azaltabileceğini ve ortak bir mücadele yürütülebileceğini kaydetti."
+    ],
+    "points": [
+     "Hugging Face CEO'su Delangue güvenlik açıklarını oldukça riskli buldu.",
+     "Yapay zeka sektöründe şeffaflık ihtiyacına dikkat çekildi.",
+     "Siber saldırıların bildirilmesi için yasal zorunluluk talep edildi."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptografi",
+      "explain": "Verilerin güvenli bir şekilde iletilmesini veya saklanmasını sağlayan şifreleme bilimi."
+     },
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Çevresini algılayıp belirli hedeflere ulaşmak için otonom olarak kararlar alabilen yapay zeka sistemi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T23:28:42Z"
+   }
+  },
+  {
    "id": "f2c84afb2894",
    "title": "Pangram CEO'su yapay zekâ dedektörünün hatalarını anlattı",
    "link": "https://yapaytu.com/pangram-ceo-yapay-zeka-dedektoru-hata-paylari/",
@@ -491,7 +569,7 @@
    "summary": "Kullanıcıların YouTube Music Premium ve YouTube Premium için ödediği abonelik ücretlerinden oluşan telif havuzundan artık yalnızca insan emeğiyle üretilen ya da kısmen yapay zeka desteğiyle hazırlanan parçalar pay alabilecek. Yeni dönemde tamamen (her unsuruyla) yapay zeka…",
    "image": "https://www.log.com.tr/wp-content/uploads/2025/08/youtube-un-shorts-videolarindaki-gizli-iyilestirme-denemesi-tepki-topladi-660x371.jpg",
    "excerpt": "Kullanıcıların YouTube Music Premium ve YouTube Premium için ödediği abonelik ücretlerinden oluşan telif havuzundan artık yalnızca insan emeğiyle üretilen ya da kısmen yapay zeka desteğiyle hazırlanan parçalar pay alabilecek. Yeni dönemde tamamen (her unsuruyla) yapay zeka tarafından oluşturulan şarkılara abonelik gelirlerinden ödeme yapılmayacak. Bu konuda yaptığı açıklamada, “Müzikseverler YouTube’da bir müzik aboneliği için ödeme yaptığında, bu paranın müziği üreten kişilere gitmesi gerekiyor. Bu nedenle tamamen yapay zekayla üretilen parçaları abonelik gelirleri dağıtımının dışında bırakan bir değişikliği hayata geçiriyoruz.",
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "cd801b3fc5eb",
@@ -8697,7 +8775,7 @@
    "summary": "Anthropic, ABD merkezli X şirketinin sosyal medya platformundan yaptığı açıklamada, verilerin korunmasında kullanılan kafes tabanlı kriptografiye ilişkin 4 bilimsel çalışma yayımladığını bildirdi. Açıklamada, şifreleme sistemlerinin dayandığı karmaşık matematik problemlerinin…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0e7bfa545758672f57ac2e.jpg",
    "excerpt": "Anthropic, ABD merkezli X şirketinin sosyal medya platformundan yaptığı açıklamada, verilerin korunmasında kullanılan kafes tabanlı kriptografiye ilişkin 4 bilimsel çalışma yayımladığını bildirdi. Açıklamada, şifreleme sistemlerinin dayandığı karmaşık matematik problemlerinin çözümüne yönelik yeni bir yöntem geliştirilerek bu sistemlerde teorik bir açık tespit edildiği belirtildi. Bulguların henüz kamuoyuna sunulmamış yapay zeka modelleri kullanılarak elde edildiği aktarılan açıklamada, araştırma sonuçlarının yayımlanmadan önce bağımsız kriptografi uzmanları ve ABD hükümetiyle paylaşıldığı kaydedildi.",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "45efca8a352b",
@@ -8968,7 +9046,8 @@
    "published": "2026-12-01T05:33:51Z",
    "summary": "Huang'ın Kongrede sorgulanması öncesinde Nvidia, pazartesi günü ihracat kontrollerine ilişkin politikasında kapsamlı değişiklikler açıkladı. Yeni politika, yurt dışındaki bazı bulut bilişim müşterilerine şirketin yüksek performanslı yapay zekâ çiplerinin konumunu takip etme…",
    "image": "https://images.euronews.com/articles/stories/10/01/47/25/696x392_cmsv2_3f83140a-c725-5337-ae22-654c5e4d2e74-10014725.jpg",
-   "excerpt": "Huang'ın Kongrede sorgulanması öncesinde Nvidia, pazartesi günü ihracat kontrollerine ilişkin politikasında kapsamlı değişiklikler açıkladı. Yeni politika, yurt dışındaki bazı bulut bilişim müşterilerine şirketin yüksek performanslı yapay zekâ çiplerinin konumunu takip etme zorunluluğu getiriyor."
+   "excerpt": "Huang'ın Kongrede sorgulanması öncesinde Nvidia, pazartesi günü ihracat kontrollerine ilişkin politikasında kapsamlı değişiklikler açıkladı. Yeni politika, yurt dışındaki bazı bulut bilişim müşterilerine şirketin yüksek performanslı yapay zekâ çiplerinin konumunu takip etme zorunluluğu getiriyor.",
+   "ai_tries": 1
   },
   {
    "id": "d22f4333005e",
@@ -8980,7 +9059,35 @@
    "published": "2026-12-01T05:20:15Z",
    "summary": "ShiftDelete.Net'te yer alan habere göre, Cerebrum Tech ile Güney Koreli WiTS stratejik yatırım ve teknoloji iş birliği için mutabakat zaptı imzaladı. Ancak bu iş birliğinin en dikkat çekici yanı imzadan çok, masada konuşulan somut proje: elektrikli araç şarjında enerjinin yapay…",
    "image": "https://www.techinside.com/static/img/content/26-12/01/1000386646.jpg",
-   "excerpt": "ShiftDelete.Net'te yer alan habere göre, Cerebrum Tech ile Güney Koreli WiTS stratejik yatırım ve teknoloji iş birliği için mutabakat zaptı imzaladı. Ancak bu iş birliğinin en dikkat çekici yanı imzadan çok, masada konuşulan somut proje: elektrikli araç şarjında enerjinin yapay zekayla daha verimli kullanılması."
+   "excerpt": "ShiftDelete.Net'te yer alan habere göre, Cerebrum Tech ile Güney Koreli WiTS stratejik yatırım ve teknoloji iş birliği için mutabakat zaptı imzaladı. Ancak bu iş birliğinin en dikkat çekici yanı imzadan çok, masada konuşulan somut proje: elektrikli araç şarjında enerjinin yapay zekayla daha verimli kullanılması.",
+   "ai": {
+    "relevant": true,
+    "summary": "Cerebrum Tech ve WiTS, elektrikli araç şarj süreçlerinde enerji verimliliğini artırmak ve şarj talebini öngörmek amacıyla yapay zekâ odaklı bir Ar-Ge iş birliğine imza attı.",
+    "text": [
+     "Cerebrum Tech ile Güney Kore merkezli WiTS, elektrikli araç şarj altyapısında enerjinin daha etkin kullanılması amacıyla stratejik bir yatırım ve teknoloji ortaklığına gitti. İki şirket, şarj istasyonlarındaki yoğunluk ve talep artışlarını önceden tahmin edebilen yapay zekâ sistemleri geliştirmek için ortak Ar-Ge çalışmaları yürütecek.",
+     "Yapılan bu iş birliği, elektrikli araçların yaygınlaşmasıyla birlikte ortaya çıkan şebeke yükü ve kapasite yönetimi gibi temel problemlere yazılım tabanlı çözümler sunmayı hedefliyor. Geliştirilecek yapay zekâ modelleri sayesinde şarj istasyonlarının elektrik gücü araçlara daha dengeli ve verimli bir şekilde dağıtılabilecek.",
+     "Ortaklığın teknik ayağında WiTS'in kablosuz güç aktarımı konusundaki tecrübesi öne çıkıyor. Daha önce Samsung Electro-Mechanics'in mobil cihaz kablosuz şarj birimini devralan şirket, bu birikimi elektrikli araç teknolojilerine uyarlıyor. Cerebrum Tech'in yapay zekâ ekibiyle güçlerini birleştiren taraflar, araçların güç ihtiyaçlarını önceden analiz eden uygulamalar üzerine çalışıyor.",
+     "Daha önce mart ve nisan aylarında karşılıklı ziyaretler gerçekleştiren ve mutabakatlar imzalayan iki kurum, yeni anlaşmayla ilişkilerini somut ürün geliştirme aşamasına taşıyor."
+    ],
+    "points": [
+     "Cerebrum Tech ve WiTS elektrikli araç şarjı için ortak Ar-Ge yapacak.",
+     "Yapay zekâ ile şarj talebi önceden tahmin edilerek enerji verimliliği sağlanacak.",
+     "WiTS, kablosuz güç aktarımı deneyimini otomotiv sektörüne taşıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Ar-Ge",
+      "explain": "Araştırma ve geliştirme kelimelerinin kısaltması olup yeni teknolojiler, ürünler veya bilgiler üretmek için yapılan sistematik çalışmalardır."
+     },
+     {
+      "term": "Mutabakat zaptı",
+      "explain": "İki tarafın ortak bir projede iş birliği yapma niyetini resmi olarak ortaya koydukları ön anlaşma belgesidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T23:29:14Z"
+   }
   },
   {
    "id": "7f10760b3c6e",
@@ -8991,7 +9098,8 @@
    "lang": "tr",
    "published": "2026-12-01T04:40:38Z",
    "summary": "Söz konusu saldırı, siber saldırganların güvenlik açıklarını daha hızlı tespit etmek ve istismar etmek için bu teknolojiden yararlanmasıyla kamu kurumlarına yönelik tehdidin giderek büyüdüğünü ortaya koydu.",
-   "image": "https://images.euronews.com/articles/stories/10/01/46/98/696x392_cmsv2_bc232d01-5d3e-52d9-aa98-aedfe9c0d010-10014698.jpg"
+   "image": "https://images.euronews.com/articles/stories/10/01/46/98/696x392_cmsv2_bc232d01-5d3e-52d9-aa98-aedfe9c0d010-10014698.jpg",
+   "ai_tries": 1
   },
   {
    "id": "5763f1bde02d",
@@ -9045,7 +9153,7 @@
    "published": "2026-11-30T20:12:39Z",
    "summary": "Yapay zeka şirketi OpenAI, süper zekanın insanlara kıyasla ne ölçüde akıllı hale gelebileceğine ilişkin sınırlar getirilmesini ve yeni yetenek eşiklerinin aşılmasından önce yeterli güvenlik önlemlerinin bulunduğunun kanıtlanmasını önerdi.",
    "image": null,
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "a7fc633bfc05",
@@ -9337,7 +9445,7 @@
    "summary": "Apple bugün, Siri AI yanıtlarında haber içerikleri sunmak amacıyla çeşitli haber yayıncılarıyla ticari iş birlikleri yaptığını duyurdu. Bu konuda şirketten yapılan resmi açıklama şöyle oldu: “Bu iş birlikleri sayesinde Siri AI, hem internette kullanıcılara doğru ve güncel…",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/03/apple-in-ios-27-ozelinde-siri-ve-klavye-icin-yeni-planlari-ortaya-cikti-660x371.jpg",
    "excerpt": "Apple bugün, Siri AI yanıtlarında haber içerikleri sunmak amacıyla çeşitli haber yayıncılarıyla ticari iş birlikleri yaptığını duyurdu. Bu konuda şirketten yapılan resmi açıklama şöyle oldu: “Bu iş birlikleri sayesinde Siri AI, hem internette kullanıcılara doğru ve güncel bilgiler sunma becerisini artırıyor hem de Apple’ın basın sektörüne uzun zamandır süregelen desteğini devam ettiriyor. Bu kapsamda dünyanın dört bir yanından belirli haber yayınlarının geçmişteki ve gerçek zamanlı haberleri, Siri AI’ın yanıtlarında kullandığı kapsamlı bilgi dağarcığına entegre edilecek.",
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "a80a1a5265eb",
@@ -9710,7 +9818,7 @@
    "summary": "Turkcell’in her yıl düzenlediği Tedarikçi Zirvesi, İstanbul’da gerçekleştirildi. Yapay zekâ, 5G, siber güvenlik, bulut ve veri merkezlerinin öne çıktığı zirvede, yeni nesil teknolojilerde iş birliği fırsatları ele alındı. Zirvenin sonunda inovasyon, sürdürülebilirlik ve kadın…",
    "image": "https://im.haberturk.com/l/2026/11/30/ver1796038963/3931233/jpg/200x113",
    "excerpt": "Turkcell’in her yıl düzenlediği Tedarikçi Zirvesi, İstanbul’da gerçekleştirildi. Yapay zekâ, 5G, siber güvenlik, bulut ve veri merkezlerinin öne çıktığı zirvede, yeni nesil teknolojilerde iş birliği fırsatları ele alındı. Zirvenin sonunda inovasyon, sürdürülebilirlik ve kadın girişimciliği alanlarında başarılı tedarikçiler ve çalışanlar ödüllendirildi",
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "dfa50d096866",
