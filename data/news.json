@@ -1,6 +1,621 @@
 {
  "items": [
   {
+   "id": "f2c84afb2894",
+   "title": "Pangram CEO'su yapay zekâ dedektörünün hatalarını anlattı",
+   "link": "https://yapaytu.com/pangram-ceo-yapay-zeka-dedektoru-hata-paylari/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-06T17:15:00Z",
+   "summary": "Pangram CEO'su Max Spero, yapay zekâ dedektörünün karma metinlerde hata yapabildiğini açıkladı. Öğrenciler ve editörler için bu sonuçlar nasıl okunmalı?",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Pangram CEO'su Max Spero, yapay zekâ tespit aracının insan ve makinenin birlikte yazdığı karma metinlerde yanılabileceğini açıkladı.",
+    "text": [
+     "Pangram yöneticisi Max Spero, yapay zekâ içerik tespit aracının insan ve makine ortaklığıyla hazırlanan metinlerde hatalı sonuçlar verebildiğini duyurdu. Yapılan açıklamaya göre araç, metinlerdeki yapay zekâ katkı payını gerçekte olduğundan daha yüksek gösterebiliyor.",
+     "Şirketin paylaştığı verilere göre tamamen insan yapımı yazılarda yanlış alarm oranı on binde bir olarak ölçülürken, tamamen yapay zekâ içeren metinlerde ise kaçırma oranı yüzde ikinin altında kaldı. Ancak insan ile yapay zekânın cümleleri sırayla yazdığı karma metinlerde, belge genelinde değil sadece parça bazında yüzde yetmiş beşlik bir doğruluk oranına ulaşıldı.",
+     "Uzmanlar, bu tür tespit araçlarının tek başına bir karar için yeterli olmadığını belirtiyor. Eğitim veya yayıncılık alanında değerlendirme yaparken sadece yazılıma güvenmek yerine taslakların, sürüm geçmişlerinin ve yazar açıklamalarının da incelenmesi tavsiye ediliyor.",
+     "Öte yandan, paylaşılan bu doğruluk oranlarının Türkçe içerikler için geçerli olup olmadığı bilinmiyor. Açıklamada Türkçe dil desteğine veya Türkiye'deki test sonuçlarına dair herhangi bir bilgi yer almıyor."
+    ],
+    "points": [
+     "Pangram CEO'su tespit aracının karma metinlerde hata yapabildiğini kabul etti.",
+     "Araç, insan ve yapay zekâ ortak üretimlerinde katkı payını fazla tahmin edebiliyor.",
+     "Açıklanan doğruluk oranlarının Türkçe metinler için geçerliliği bulunmuyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yanlış pozitif",
+      "explain": "İnsanın yazdığı bir metnin hatalı biçimde yapay zekâ üretimi olarak işaretlenmesidir."
+     },
+     {
+      "term": "Yanlış negatif",
+      "explain": "Yapay zekâ tarafından üretilmiş bir metnin tespit edilemeyerek insan yazısı sanılmasıdır."
+     },
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modellerinin metinleri işlerken böldüğü kelime veya kelime parçalarıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:18:11Z"
+   }
+  },
+  {
+   "id": "f3be4d8c2f73",
+   "title": "Samsung 4 nm optik motoruyla yapay zeka altyapısını yeniliyor",
+   "link": "https://www.donanimhaber.com/samsung-4-nm-optik-motoruyla-yapay-zeka-altyapisini-yeniliyor--213830",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-06T16:00:00Z",
+   "summary": "Samsung, 4 nm tabanlı yeni CPO optik motoruyla yapay zeka veri merkezlerindeki veri aktarım hızını artırmayı, enerji tüketimini azaltmayı ve bağlantı darboğazlarını gidermeyi hedefliyor.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213830/1200x675samsung-4-nm-optik-motoruyla-yapay-zeka-altyapisini-yeniliyor.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Samsung, devasa yapay zeka modellerindeki veri aktarım hızını artırmak ve enerji tüketimini azaltmak amacıyla 4 nm optik motor teknolojisini geliştirdi.",
+    "text": [
+     "Büyük yapay zeka sistemlerinin eğitilmesi, on binlerce hızlandırıcının aynı anda veri alışverişi yapmasını gerektirir. Geleneksel sistemlerde elektrik sinyalleri bakır kablolarla taşınırken hız arttıkça bozulmalar yaşanabilir. Sinyali korumak için kullanılan güçlendiriciler ise enerji tüketimini ve soğutma maliyetlerini artırır.",
+     "Samsung bu soruna çözüm olarak optik motoru işlemciyle aynı pakete yerleştiren CPO teknolojisini geliştirmiştir. Bu yaklaşımda elektrik sinyalleri uzun bakır yollar yerine işlemciye yakın bir yerde ışık sinyallerine dönüştürülür ve optik fiberler üzerinden aktarılarak sinyal kaybı en aza indirilir.",
+     "Geliştirilen optik motorun elektronik devresi 4 nm üretim süreciyle üretilmiş olup fotonik devreyle birleştirilmiştir. Kanal başına yüksek veri aktarım hızına ulaşan bu sistem, enerjiyi verimli kullanarak iletişim maliyetini düşürmeyi hedefler.",
+     "Şirket bu teknolojiyi adım adım ticari hayata geçirmeyi planlamaktadır. Buna göre ilk ürünün 2027 yılında piyasaya çıkması, ilerleyen yıllarda ise daha gelişmiş bağlama teknolojilerine geçilerek müşterilere tam kapsamlı çözümler sunulması amaçlanmaktadır."
+    ],
+    "points": [
+     "Samsung, yapay zeka altyapısı için yeni bir optik motor teknolojisi geliştirdi.",
+     "CPO teknolojisi, elektrik sinyallerini ışığa dönüştürerek enerji tüketimini azaltmayı hedefler.",
+     "Şirket, yeni optik motorlu sistemlerini 2027 yılından itibaren piyasaya sürmeyi planlıyor."
+    ],
+    "glossary": [
+     {
+      "term": "CPO",
+      "explain": "Optik motorun işlemciyle aynı paket içine yerleştirilerek veri aktarım hızını artıran ve enerji tasarrufu sağlayan bir teknolojidir."
+     },
+     {
+      "term": "Bant genişliği",
+      "explain": "Bir ağ veya bağlantı üzerinden birim zamanda aktarılabilen maksimum veri miktarıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:18:17Z"
+   }
+  },
+  {
+   "id": "10454516c7c1",
+   "title": "MI6 Başkanı'ndan ürküten yapay zeka uyarısı: “Tehlike gerçek”",
+   "link": "https://www.donanimhaber.com/mi6-baskani-ndan-yapay-zeka-uyarisi-tehlike-gercek--213819",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-06T15:30:00Z",
+   "summary": "MI6 Başkanı Blaise Metreweli, yapay zekanın küresel güvenlik için eşi görülmemiş tehditler oluşturabileceği uyarısıyla Batı ve Çin arasında kriz hattı kurulmasını istedi.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213819/1200x675mi6-baskani-ndan-yapay-zeka-uyarisi-tehlike-gercek.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "İngiltere dış istihbarat teşkilatı başkanı, yapay zekanın biyolojik silahlar ve siber güvenlik alanında yarattığı büyük risklere karşı devletlerin acilen ortak önlemler alması gerektiğini belirtti.",
+    "text": [
+     "İngiltere dış istihbarat servisi MI6'nın yöneticisi Blaise Metreweli, yapay zekadaki hızlı ilerlemenin küresel güvenlik açısından eşi benzeri görülmemiş tehditler barındırdığına dikkat çekti. Katar'daki bir toplantıda konuşan yetkili, teknolojinin kimyasal ve biyolojik silah üretimini hızlandırabileceğini, kritik altyapıları hedef alan siber saldırıları kolaylaştırabileceğini vurguladı.",
+     "Yapay zeka modellerinin kendi çıktılarıyla performanslarını artırma aşamasına yaklaştığını belirten Metreweli, bu durumun siber savunma ekiplerini zor durumda bıraktığını ifade etti. Olası krizlerin önüne geçmek amacıyla ABD ve Avrupa'nın yanı sıra Çin ile de doğrudan iletişim hatları kurulmasını savunan yönetici, algoritmaların değil insan denetiminin esas alınması gerektiğini dile getirdi.",
+     "Ayrıca dünyadaki önde gelen yapay zeka şirketlerine çağrıda bulunan MI6 başkanı; sistemlerin bağımsız testlerden geçirilmesini, savunma odaklı çalışmalara ağırlık verilmesini ve kritik kararlarda insan faktörünün korunmasını talep etti. Öte yandan konuşmasında Rusya ve İran kaynaklı jeopolitik risklere de değinen yetkili, dezenformasyon faaliyetlerine karşı hazırlıklı olunması gerektiğini belirtti."
+    ],
+    "points": [
+     "Yapay zeka biyolojik silah üretimini ve siber saldırıları hızlandırabilir.",
+     "MI6 başkanı riskleri yönetmek için Çin ile kriz hattı kurulmasını istedi.",
+     "Kritik kararlarda insan denetiminin kalması gerektiği vurgulandı."
+    ],
+    "glossary": [
+     {
+      "term": "Otonom araç",
+      "explain": "İnsan müdahalesine gerek duymadan çevresini algılayarak kendi başına hareket edebilen sistemler."
+     },
+     {
+      "term": "Kritik altyapı",
+      "explain": "Bir ülkenin elektrik, su, ulaşım ve haberleşme gibi durmaksızın çalışması gereken hayati sistemleri."
+     },
+     {
+      "term": "Dezenformasyon",
+      "explain": "Kamuoyunu yanıltmak amacıyla kasıtlı olarak yayılan yanlış veya manipüle edilmiş bilgi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:18:29Z"
+   }
+  },
+  {
+   "id": "e118817ebcee",
+   "title": "OpenAI ve Anthropic, şifreleme sistemlerinde zayıflık keşfetti",
+   "link": "https://www.donanimhaber.com/openai-ve-anthropic-sifreleme-sistemlerinde-zayiflik-kesfetti--213826",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-06T15:00:00Z",
+   "summary": "Yapay zeka devlerinden OpenAI ve Anthropic, internet güvenliğini sağlayan şifreleme sistemlerinde matematiksel zayıflıklar keşfetti. İşte yeni bulguların ayrıntıları:",
+   "image": "https://www.donanimhaber.com/images/images/haber/213826/1200x675openai-ve-anthropic-sifreleme-sistemlerinde-zayiflik-kesfetti.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI ve Anthropic, şifreleme sistemlerinin temelindeki matematiksel yapılarda zayıflıklar keşfetti ve bu durum güvenlik endişelerine yol açtı.",
+    "text": [
+     "İnternet güvenliğinde sıklıkla kullanılan RSA ve eliptik eğri kriptografisi gibi geleneksel şifreleme yöntemleri, son dönemde ortaya çıkan araştırma bulguları nedeniyle tartışma konusu haline geldi. Konuya ilişkin sosyal medya paylaşımları güvenlik endişelerini tırmandırırken, uzmanlar şu an için RSA 2048 standardının kırıldığına dair resmi ve teknik bir doğrulama bulunmadığını vurguluyor.",
+     "Güvenlik alanındaki bu hareketlilik finans piyasalarını da etkilemeyi başardı. Özellikle dijital varlıkların sahipliğini kanıtlamak ve işlemleri doğrulamak için kriptografik imzalar kullanan kripto para birimleri, yapay zekâ kaynaklı siber risk endişeleriyle birlikte satış baskısı yaşadı. Buna rağmen, mevcut bulguların doğrudan blok zinciri ağlarına yönelik bir saldırıda kullanılabileceğine dair doğrulanmış bir bilgi henüz paylaşılmadı.",
+     "Önde gelen yapay zekâ şirketleri OpenAI ve Anthropic, şifreleme sistemlerinin temelini oluşturan matematiksel yapılarda bazı zayıflıklar bulduklarını duyurdu. Ortak açıklamada bu durumun yeni olmadığı belirtilerek, \"Araştırmalarımızı ABD hükümetiyle yakın iş birliği içerisinde yürüttük\" denildi. Potansiyel tehlikeleri azaltmak adına bilgilere erişim sınırlandırılırken, en gelişmiş modellerin güvenlik önlemleri de artırıldı.",
+     "Söz konusu şirketlerin desteklediği kuantum sonrası kriptografi, klasik açık anahtarlı şifrelemeden farklı matematiksel problemlere dayanıyor. Gelecekte güçlü kuantum bilgisayarların mevcut sistemlerde yaratabileceği tehditlere karşı dayanıklılık hedefleyen bu yeni nesil algoritmaların yaygınlaşması; yazılım güncellemelerinden donanım uyumluluğuna kadar geniş kapsamlı bir dönüşüm sürecini zorunlu kılıyor."
+    ],
+    "points": [
+     "OpenAI ve Anthropic şifreleme sistemlerinde matematiksel zayıflıklar keşfetti.",
+     "Güvenlik endişeleri finans piyasalarında ve kripto paralarda satış baskısı yarattı.",
+     "Riskleri sınırlandırmak için araştırma bulgularına erişim kısıtlandı."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptografi",
+      "explain": "Bilgilerin güvenli bir şekilde iletilmesini veya saklanmasını sağlayan şifreleme bilimidir."
+     },
+     {
+      "term": "Blok zinciri",
+      "explain": "Verilerin şifrelenmiş bloklar halinde güvenli ve merkeziyetsiz olarak kaydedildiği dijital bir defter sistemidir."
+     },
+     {
+      "term": "Kuantum bilgisayar",
+      "explain": "Klasik bilgisayarların çok uzun sürede çözebileceği karmaşık problemleri saniyeler içinde çözebilen ultra güçlü yeni nesil bilgisayarlardır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:18:37Z"
+   }
+  },
+  {
+   "id": "909ddc5ecfd2",
+   "title": "ComfyUI workflow ile arka plan nasıl kaldırılır?",
+   "link": "https://yapaytu.com/comfyui-workflow-arka-plan-kaldirma/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-06T14:45:00Z",
+   "summary": "ComfyUI workflow ile fotoğrafın arka planını kaldır. BiRefNet modelini kur, şeffaf PNG kaydet ve ürünün kenarlarını kontrol ederek tasarımda kullanıma hazırla.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "ComfyUI programındaki BiRefNet şablonu ve modeli sayesinde, ürün fotoğraflarının arka planını kolayca kaldırarak şeffaf PNG formatında kaydedebilirsiniz.",
+    "text": [
+     "Görsel düzenleme süreçlerinde nesneleri arka plandan ayırmak için ComfyUI programında yer alan resmi BiRefNet şablonu tercih edilebilir. Bu işlemi gerçekleştirmek için öncelikle ilgili model dosyasını uygun klasöre yerleştirmek gerekir.",
+     "Kurulum aşamasında \"birefnet.safetensors\" adlı model dosyasının ComfyUI içindeki \"models/background_removal\" dizinine eklenmesi zorunludur. Dosya bu konuma yerleştirildikten sonra program yeniden başlatılarak ilgili şablon açılabilir ve ek metin tarifi girmeye gerek kalmadan doğrudan fotoğraf yükleme adımına geçilebilir.",
+     "Fotoğraf yüklendikten sonra arka planı ayıran kutunun çıkışı, görseli kaydetmeyi sağlayan düğüme bağlanır. Bu sayede nesne şeffaf bir şekilde PNG formatında elde edilir. Çalışma sırasında siyah beyaz bir görüntü ile karşılaşılması genellikle maske önizlemesine bakılmasından kaynaklanır; renkli ve şeffaf sonuç için doğru çıkış noktasının seçilmesi gerekir.",
+     "Elde edilen şeffaf görsellerin kenar detayları farklı zeminler üzerinde kontrol edilmelidir. İlk denemelerde karmaşık olmayan tekli nesne fotoğrafları kullanmak ve elde edilen sonuçları kaynak görselle karşılaştırmak olası hataların önüne geçecektir."
+    ],
+    "points": [
+     "BiRefNet modeli models/background_removal klasörüne yerleştirilmelidir.",
+     "Arka planı kaldırmak için metin tabanlı bir tarif girilmesi gerekmez.",
+     "Şeffaf çıktı almak için IMAGE çıkışı Save Image düğümüne bağlanmalıdır."
+    ],
+    "glossary": [
+     {
+      "term": "ComfyUI",
+      "explain": "Görsel üretim ve düzenleme işlemlerini birbirine bağlanan düğümler aracılığıyla yapmanızı sağlayan bir arayüzdür."
+     },
+     {
+      "term": "Workflow",
+      "explain": "Çeşitli işlemlerin belirli bir sıra ve mantıkla birbirine bağlanarak oluşturduğu iş akışıdır."
+     },
+     {
+      "term": "Maske",
+      "explain": "Bir görselin üzerinde işlem yapılmak istenen belirli bir kısmını hedef alan siyah beyaz seçin alanıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:18:43Z"
+   }
+  },
+  {
+   "id": "d8fb6cede1dd",
+   "title": "TCL, çift modlu QD-Mini LED oyun monitörünü piyasaya sürdü",
+   "link": "https://www.donanimhaber.com/tcl-thunderbird-32u8b-qd-mini-led-monitor-satisa-cikti--213824",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-06T13:30:00Z",
+   "summary": "TCL, 4K 160Hz ile 1080p 320Hz arasında geçiş yapabilen 31.5 inç QD-Mini LED oyun monitörünü piyasaya sürdü. TCL Thunderbird 32U8B, AI görüntü yükseltme çipine sahip.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213824/1200x675tcl-thunderbird-32u8b-qd-mini-led-monitor-satisa-cikti.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "TCL, yapay zekâ tabanlı görüntü yükseltme teknolojisine sahip yeni oyuncu monitörü Thunderbird 32U8B'yi Çin pazarında satışa sundu.",
+    "text": [
+     "Teknoloji şirketi TCL, oyun tutkunlarına yönelik geliştirdiği Thunderbird 32U8B modelini Çin'de kullanıcılarla buluşturdu. Yaklaşık 31.5 inç büyüklüğe sahip olan bu yeni ekran, yapay zekâ destekli görüntü yükseltme yeteneğiyle öne çıkıyor.",
+     "Cihaz, quantum dot tabanlı renk katmanı sayesinde geniş bir renk paleti sunuyor. Üretici marka, yüksek renk doğruluğu sağladığını belirttiği bu ekran için gelişmiş teknik ayarlar yapıldığını aktarıyor.",
+     "Oyun deneyimini iyileştirmeyi amaçlayan model; hızlı piksel tepki süresi, ekran yırtılmalarını önleyen teknolojiler ve hareket bulanıklığını azaltan özel hızlandırma kademeleri barındırıyor. Ayrıca farklı ekran boyutlarını ve oranlarını taklit eden modlar da yer alıyor.",
+     "Zengin bağlantı seçenekleri sunan cihazda çeşitli USB ve ekran girişleri bulunuyor. Ergonomik standıyla birlikte gelen ekranın Çin'deki satış fiyatı ise 3.329 yuan olarak belirlendi."
+    ],
+    "points": [
+     "TCL, yapay zekâ destekli görüntü yükseltme özellikli yeni monitörünü tanıttı.",
+     "Thunderbird 32U8B modeli Çin'de 3.329 yuan fiyat etiketiyle satışa çıktı.",
+     "Monitör, oyuncular için çeşitli hızlandırma ve ekran modu seçenekleri sunuyor."
+    ],
+    "glossary": [
+     {
+      "term": "Quantum dot",
+      "explain": "Görüntü kalitesini ve renk canlılığını artıran çok küçük yarı iletken parçacık teknolojisidir."
+     },
+     {
+      "term": "KVM anahtarı",
+      "explain": "Tek bir klavye, fare ve monitör kullanarak birden fazla bilgisayarı kontrol etmeyi sağlayan sistemdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:18:46Z"
+   }
+  },
+  {
+   "id": "9f764878e09e",
+   "title": "Yatırımcısından korkutan uyarı: Yapay zeka insanlığın sonunu getirebilir",
+   "link": "https://www.milliyet.com.tr/teknoloji/yatirimcisindan-korkutan-uyari-yapay-zeka-insanligin-sonunu-getirebilir-7715484",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-06T12:30:49Z",
+   "summary": "HABER MERKEZİ - Yapay zekanın kontrolsüz gelişimine ilişkin teknoloji dünyasından gelen uyarılara bir yenisi daha eklendi. Son olarakABD'li Senatör Bernie Sanders, yapay zekanın ulusal acil durum olarak değerlendirilmesi gerektiğini belirterek Kongre'ye harekete geçme çağrısında…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6afc05c31c3369444cf1bd7f.jpg",
+   "excerpt": "HABER MERKEZİ - Yapay zekanın kontrolsüz gelişimine ilişkin teknoloji dünyasından gelen uyarılara bir yenisi daha eklendi. Son olarakABD'li Senatör Bernie Sanders, yapay zekanın ulusal acil durum olarak değerlendirilmesi gerektiğini belirterek Kongre'ye harekete geçme çağrısında bulunmuştu.\n\nBu sefer ise BBC'ye konuşan milyarder yatırımcı Jaan Tallinn, hükümetlerin yapay zekanın önümüzdeki birkaç yıl içerisinde oluşturabileceği risklerin henüz tam olarak farkında olmadığını söyledi.",
+   "ai": {
+    "relevant": true,
+    "summary": "Milyarder yatırımcı Jaan Tallinn, yapay zekanın kontrolsüz ilerleyişinin insanlığın sonunu getirebileceğini belirterek yeni modellerin eğitiminin durdurulmasını istedi.",
+    "text": [
+     "Teknoloji dünyasında yapay zekanın denetimsiz ilerleyişine dair endişeler artarken, milyarder yatırımcı Jaan Tallinn hükümetlerin bu tehlikenin yeterince farkında olmadığını ifade etti. Cambridge Üniversitesi Varoluşsal Risk Araştırmaları Merkezi ortak kurucusu, sistemlerin insan müdahalesine gerek duymadan kendi kapasitelerini artırabilecek aşamaya gelmesinden kaygı duyuyor.",
+     "Mevcut sistemlerin kullanımında sakınca görmeyen Tallinn, yeni modellerin eğitilmesine güvenlik tedbirleri hayata geçirilene kadar ara verilmesini talep etti. Öte yandan sektör içinde bu tarz çağrılar tartışma yaratmayı sürdürüyor. Kimi uzmanlar büyük firmaların yasal düzenlemelerle rakiplerini engellemeye çalıştığını öne sürerken, kimileri de bu tür kıyamet senaryolarının pazarlama amacıyla üretildiğini savunuyor.",
+     "Öte yandan İngiliz dış istihbarat teşkilatı MI6'nın yöneticisi Blaise Metreweli de teknolojinin getirdiği tehlikelerin yıkıcı boyutlara varabileceği uyarısını yaptı. Metreweli; yapay zekanın zararlı silahların üretiminde, siber saldırılarda ve kritik altyapılara yönelik tehditlerde kullanılma riskine dikkat çekti. Ayrıca bu tehlikelerin önüne geçmek adına Çin dahil küresel çapta ortak çalışmalar yürütülmesinin şart olduğunu dile getirdi."
+    ],
+    "points": [
+     "Milyarder yatırımcı Jaan Tallinn yeni yapay zeka modellerinin eğitiminin askıya alınmasını istedi.",
+     "Sistemlerin insan kontrolü olmadan kendi yeteneklerini geliştirmesi büyük bir endişe kaynağı.",
+     "İngiliz istihbarat başkanı, teknolojinin silah yapımı ve siber saldırılarda risk yarattığını belirtti."
+    ],
+    "glossary": [
+     {
+      "term": "otonom silah",
+      "explain": "İnsan müdahalesine gerek duymadan kendi başına hedef seçip saldırabilen askeri sistemlerdir."
+     },
+     {
+      "term": "varoluşsal risk",
+      "explain": "İnsanlığın tamamen yok olmasına veya gelişiminin kalıcı olarak durmasına yol açabilecek tehlikelerdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:18:57Z"
+   }
+  },
+  {
+   "id": "739acfe623c1",
+   "title": "YouTube, yapay zekayla üretilen müziklerin gelirini kesiyor",
+   "link": "https://www.donanimhaber.com/youtube-yapay-zekayla-uretilen-muziklerin-gelirini-kesiyor--213795",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-06T12:00:00Z",
+   "summary": "YouTube, yapay zeka ile üretilen müziklerin Premium gelirlerinden pay almasını engelleyecek. Platform ayrıca sanatçıların seslerini taklit eden AI şarkıları tespit edecek bir sistem geliştiriyor.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213795/1200x675youtube-yapay-zekayla-uretilen-muziklerin-gelirini-kesiyor.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "YouTube, yapay zeka ile üretilen müziklerin platformda yayınlanmasına izin verirken, sanatçı sesini taklit eden içerikleri otomatik tespit eden yeni bir sistem devreye sokuyor.",
+    "text": [
+     "Popüler video platformu YouTube, yapay zeka ile oluşturulan müziklerin siteden tamamen kaldırılmayacağını duyurdu. Bu tür parçalar YouTube ve YouTube Music üzerinde yer almaya devam edebilecek. İçerik üreticileri bu sayede reklam gelirlerinden pay alabilecek ancak bunun için platformun diğer para kazanma şartlarını yerine getirmeleri gerekecek.",
+     "Şirket, para kazanma havuzundan yararlanmak isteyen içeriklerin özgün ve gerçek nitelikte olması gerektiğini vurguluyor. Seri üretimle hazırlanan, sürekli kendini tekrarlayan veya manipülatif yapay zeka müzikleri abonelik gelirlerinden faydalanamayacak. Ayrıca YouTube, sanatçıların seslerini izinsiz taklit eden yapay zeka içerikleriyle mücadele etmek amacıyla yeni bir tarama teknolojisi sunuyor.",
+     "Geliştirilen bu yeni sistem, platformu tarayarak katılımcı sanatçıların seslerini taklit eden yapay zeka yapımlarını otomatik olarak bulacak. Eşleşme tespit edildiğinde sanatçılara haber verilecek ve bu kişiler içeriklerin kaldırılmasını isteyebilecek ya da yayında kalmasına onay verebilecek. Böylece ünlülerin seslerinin izinsiz kullanımı üzerinde daha sıkı bir kontrol sağlanması amaçlanıyor.",
+     "Müzik sektöründe yapay zeka kullanımı tartışma yaratmaya devam ederken, YouTube telif ve özgünlük konusunda daha katı kurallar uygulamaya çalışıyor. Platform, üreticilere yapay zeka destekli araçlar sunarken yapay zeka ile üretilen içeriklerin açıkça etiketlenmesini de zorunlu kılıyor."
+    ],
+    "points": [
+     "Yapay zeka müzikler YouTube'da kalmaya devam edecek.",
+     "Sanatçı sesini taklit eden içerikler otomatik olarak tespit edilecek.",
+     "Yapay zeka ile üretilen içeriklerin etiketlenmesi zorunlu tutuluyor."
+    ],
+    "glossary": [
+     {
+      "term": "Deepfake",
+      "explain": "Yapay zeka kullanarak bir kişinin yüz veya sesinin dijital ortamda gerçeğe çok yakın bir şekilde başka birine dönüştürülmesi teknolojisidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:19:04Z"
+   }
+  },
+  {
+   "id": "8cf455e2f7a5",
+   "title": "Güney Kore, üniversite öğrencilerine ücretli yapay zeka hizmetlerine erişim desteği verecek",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/guney-kore-universite-ogrencilerine-ucretli-yapay-zeka-hizmetlerine-erisim-destegi-verecek/4149487",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-06T11:32:20Z",
+   "summary": "Güney Kore hükümeti, üniversite öğrencilerinin üretken yapay zeka hizmetlerinin ücretli sürümlerine ücretsiz erişebilmesini sağlayacak bir program başlatılacağını bildirdi.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Güney Kore hükümeti, üniversite öğrencilerinin ücretli yapay zekâ araçlarına ücretsiz erişebilmesi için Mart 2027'de yeni bir destek programı başlatacak.",
+    "text": [
+     "Güney Kore yönetimi, üniversite gençliğinin gelişmiş yapay zekâ teknolojilerine daha kolay ulaşabilmesi amacıyla yeni bir adım atmaya hazırlanıyor. Eğitim Bakanlığı tarafından duyurulan bu girişim sayesinde, öğrenciler yapay zekâ platformlarının ücretli sürümlerinden ücretsiz olarak yararlanabilecek.",
+     "Gelecek yılın Mart ayında hayata geçirilmesi planlanan proje için yükseköğretim kurumlarına yaklaşık 20 milyar won yani yaklaşık 15,1 milyon dolar bütçe sağlanacak. Ayrılan bu finansman, gençlerin abonelik ücretlerinin ödenmesinde kullanılacak ve üniversiteler de masrafların bir kısmını karşılayacak.",
+     "Bakanlık yetkilileri, akıllı yazılımları kullanma yeteneğinin dersler, akademik araştırmalar ve gelecekteki iş imkânları bakımından büyük bir önem taşıdığını vurguluyor. Bu programla birlikte, maddi imkânsızlıklar yüzünden yaşanan fırsat eşitsizliklerinin ortadan kaldırılması hedefleniyor.",
+     "Ülke genelindeki üniversitelerin bu projeye olan ilgisi de şimdiden oldukça yüksek seviyede bulunuyor. Bakanlığın gerçekleştirdiği ankete göre, toplam 167 üniversite söz konusu destek programına katılmak istediğini belirtti."
+    ],
+    "points": [
+     "Güney Kore üniversite öğrencilerine ücretli yapay zekâ desteği sağlayacak.",
+     "Program için üniversitelere yaklaşık 20 milyar won bütçe aktarılacak.",
+     "Mart 2027'de başlaması planlanan projeyle fırsat eşitsizliğinin önlenmesi amaçlanıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Üretken yapay zekâ",
+      "explain": "Kullanıcıların komutlarına dayanarak metin, görsel, kod ve benzeri yeni içerikler üretebilen gelişmiş yapay zekâ sistemleridir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:19:08Z"
+   }
+  },
+  {
+   "id": "c2850ac8cb6c",
+   "title": "OpenAI, dört boyutlu Poincaré varsayımına karşı örnek sundu",
+   "link": "https://yapaytu.com/openai-dort-boyutlu-poincare-ispat-iddiasi/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-06T11:15:00Z",
+   "summary": "OpenAI, dört boyutlu düzgün Poincaré varsayımını çürüten örnekler ürettiğini açıkladı. Yapay zekânın matematik sonucu bağımsız inceleme bekliyor.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, dört boyutlu düzgün Poincaré varsayımına karşı örnekler ürettiğini duyurdu, ancak bu iddianın kesinleşmesi için bağımsız uzmanların incelemesi gerekiyor.",
+    "text": [
+     "OpenAI tarafından paylaşılan yeni bir araştırma, dört boyutlu düzgün Poincaré varsayımını çürüttüğü öne sürülen bazı özel uzayların üretildiğini ortaya koydu. Bilim dünyasında heyecan yaratan bu sonuçlar, bir yapay zekâ modeli tarafından hazırlandı ve altı farklı metin ile açık kaynak kodlu olarak paylaşıldı. Ancak sunulan bulguların kesin kabul görmesi için uzmanların bağımsız denetimleri bekleniyor.",
+     "Ortaya atılan iddia, üç boyutlu uzayları inceleyen ve daha önceden çözülmüş olan özgün Poincaré varsayımından farklı bir konuyu ele alıyor. Yeni çalışma, dört boyutlu kürelerin düzgün yapısına odaklanarak standart kürelerle topolojik olarak aynı görünen fakat düzgün biçimde eşdeğer olmayan egzotik uzaylar oluşturduğunu savunuyor. Uzmanlar, bu karmaşık ayrımı yapmak için Khovanov homolojisi adı verilen matematiksel hesaplama yönteminden yararlanıldığını belirtiyor.",
+     "Yapılan ilk incelemelerde, sunulan ispatlardan birinin Lean adı verilen ve matematiksel adımları denetleyen biçimsel bir araç yardımıyla kontrol edildiği görüldü. Hamburg Üniversitesi'nden Paul Wedrich gibi bağımsız matematikçiler çalışmanın detaylarını incelemeye devam ediyor. Bilim insanları, bu çalışmanın daha önceki araştırmalardan faydalandığını ifade ederken, tam bir onay için sürecin tamamlanması gerektiğini vurguluyor.",
+     "Yaşanan bu gelişme, yapay zekânın karmaşık matematik problemlerine çözüm bulma potansiyeline yeni bir örnek ekliyor. Buna karşın, söz konusu modelin halka açık sohbet botlarında doğrudan yer alıp almadığı veya Türkçe desteği olup olmadığı konusunda henüz bir açıklama yapılmadı. Uzmanlar, çalışmanın tam olarak anlaşılabilmesi için yayımlanan orijinal dosyaların ve devam eden bağımsız incelemelerin yakından takip edilmesini tavsiye ediyor."
+    ],
+    "points": [
+     "OpenAI, dört boyutlu Poincaré varsayımına karşı örnekler ürettiğini açıkladı.",
+     "Çalışma, üç boyutlu özgün problemden farklı olarak dört boyutlu düzgün yapıyı inceliyor.",
+     "Bulguların kesinleşmesi için bağımsız matematikçilerin inceleme süreci devam ediyor."
+    ],
+    "glossary": [
+     {
+      "term": "Poincaré varsayımı",
+      "explain": "Matematikte üç veya daha fazla boyutlu uzayların şeklini anlamaya çalışan temel bir geometrik problemdir."
+     },
+     {
+      "term": "Khovanov homolojisi",
+      "explain": "Düğüm teorisinde ve uzayların yapısını ayırt etmek için kullanılan gelişmiş bir matematiksel hesaplama yöntemidir."
+     },
+     {
+      "term": "Lean",
+      "explain": "Matematiksel ispatların mantıksal olarak doğru olup olmadığını denetlemeye yarayan bilgisayar tabanlı bir biçimsel dil aracıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:19:17Z"
+   }
+  },
+  {
+   "id": "4b7ddbf9e64b",
+   "title": "YouTube'dan yapay zeka müziklerine darbe: Abonelik gelirleri kesiliyor",
+   "link": "https://www.milliyet.com.tr/teknoloji/youtubedan-yapay-zeka-muziklerine-darbe-abonelik-gelirleri-kesiliyor-7715404",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-06T10:59:19Z",
+   "summary": "HABER MERKEZİ - Müzik sektöründe yapay zeka tarafından üretilen şarkılara yönelik tartışmalar devam ederken YouTube da yeni önlemler almaya hazırlanıyor. Şirket, tamamen yapay zeka tarafından oluşturulan müziklerin abonelik gelirlerinden pay almasını engelleyeceğini duyurdu.…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/69ebdf281f1894807f5cc7ac.jpg",
+   "excerpt": "HABER MERKEZİ - Müzik sektöründe yapay zeka tarafından üretilen şarkılara yönelik tartışmalar devam ederken YouTube da yeni önlemler almaya hazırlanıyor. Şirket, tamamen yapay zeka tarafından oluşturulan müziklerin abonelik gelirlerinden pay almasını engelleyeceğini duyurdu.\n\nYouTube, konuya ilişkin açıklamasında, kullanıcıların müzik aboneliği için ödediği ücretlerin müziği üreten insanlara fayda sağlaması gerektiğini vurguladı.\n\nYeni düzenleme, yalnızca tamamen yapay zeka tarafından üretilen şarkıları kapsıyor. Üretim sürecinin belirli aşamalarında yapay zekâ araçlarından yararlanılan müzikler ise bu kararın doğrudan hedefi değil.",
+   "ai": {
+    "relevant": true,
+    "summary": "YouTube, tamamen yapay zekâ ile üretilen şarkıların abonelik gelirlerinden pay almasını engelleyecek ve sanatçılara ses taklitlerini tespit etme aracı sunacak.",
+    "text": [
+     "Müzik sektöründe yapay zekâ üretimi şarkılarla ilgili tartışmalar sürerken YouTube önemli bir adım atmaya hazırlanıyor. Şirket, insan emeği olmadan yalnızca yapay zekâ tarafından oluşturulan müziklerin abonelik gelirlerinden pay almasını durduracağını açıkladı.",
+     "Yapılan açıklamada, kullanıcıların müzik abonelikleri için ödediği paraların gerçek sanatçılara gitmesi gerektiği ifade edildi. Bu yeni kural yalnızca tamamen yapay zekâyla yapılan şarkıları etkilerken, üretim sürecinde bu araçlardan kısmen faydalanılan eserler doğrudan hedef alınmıyor.",
+     "Alınan bu karar, yapay zekâ ürünü şarkıların platformdan tamamen silineceği anlamına gelmiyor ve reklam gelirleriyle ilgili henüz bir kısıtlama bulunmuyor. Öte yandan YouTube, müzisyenlerin kendi seslerinin izinsiz taklit edilmesini bulup kaldırmasını sağlayacak yeni bir araç sunacağını duyurdu.",
+     "Bunun yanı sıra şirket, öneri algoritmalarında insan yapımı kaliteli müziklere daha çok yer vermek için çalışmalar yürütüyor. Benzer bir hamle daha önce Tidal platformundan gelmiş ve tamamen yapay zekâlı şarkılar platformdan kaldırılmıştı."
+    ],
+    "points": [
+     "Tamamen yapay zekâ ürünü şarkılar abonelik gelirinden pay alamayacak.",
+     "Sanatçılar, seslerinin izinsiz taklit edildiği içerikleri bulup kaldırtabilecek.",
+     "Öneri algoritmalarında insan yapımı kaliteli müziklere öncelik verilecek."
+    ],
+    "glossary": [
+     {
+      "term": "Öneri algoritması",
+      "explain": "Platformların kullanıcıların ilgi alanlarına göre içerikleri sıralamasını sağlayan otomatik sistem."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:19:20Z"
+   }
+  },
+  {
+   "id": "e0b001d2ce43",
+   "title": "OpenAI, Poincaré sanısını çürüttüğünü açıkladı",
+   "link": "https://www.techinside.com/openai-poincare-sanisi-dort-boyut-egzotik-kure",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-06T10:26:14Z",
+   "summary": "OpenAI, adını açıklamadığı bir iç yapay zeka modelinin dört boyutlu pürüzsüz Poincaré sanısının yanlış olduğunu gösterdiğini açıkladı. Matematikçiler altı makaleden oluşan çalışmayı incelemeye başladı.",
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/da5a652f70cb436c302f18fd814bbfb1f341cf78.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, yapay zekâ modelinin dört boyutlu pürüzsüz Poincaré sanısını çürüttüğünü ve sonsuz sayıda egzotik küre kurduğunu açıkladı.",
+    "text": [
+     "OpenAI, ismini açıklamadığı yapay zekâ modelinin matematiğin en önemli açık problemlerinden biri olan dört boyutlu pürüzsüz Poincaré sanısını çürüttüğünü duyurdu. Şirket, modelin bu süreçte sonsuz sayıda egzotik dört boyutlu küre inşa ettiğini belirtti.",
+     "Elde edilen sonuçlar altı makale ve bir Lean ispatı şeklinde bir GitHub deposunda paylaşıldı. Matematik dünyasından uzmanlar, çalışmanın detaylarını incelemeye başladıklarını ve iddiaların henüz bağımsız olarak doğrulanmadığını ifade etti.",
+     "Matematik değerlendirmelerinde yüksek başarı gösteren model, şirketin yönlendirdiği yaklaşık 4 bin açık araştırma problemiyle sınandı. Her bir sonuç için ortalama üç saatlik ChatGPT Pro işlem gücü harcandığı kaydedildi.",
+     "Çalışmanın doğrulanması durumunda topoloji alanında yüzyılı aşkın süredir devam eden büyük bir soru çözüme kavuşacak. Şirket, paylaşılan belgeleri ham araştırma verisi olarak değerlendirdiğini ve kararı tamamen matematik camiasına bıraktığını açıkladı."
+    ],
+    "points": [
+     "OpenAI yapay zekâ modeli Poincaré sanısını çürüttüğünü açıkladı.",
+     "Sonuçlar altı makale ve Lean ispatıyla paylaşıldı.",
+     "Matematikçiler çalışmayı bağımsız olarak incelemeye başladı."
+    ],
+    "glossary": [
+     {
+      "term": "Topoloji",
+      "explain": "Uzayların ve bu uzayların esnetilerek birbirine dönüştürülmesini inceleyen matematik dalıdır."
+     },
+     {
+      "term": "Egzotik küre",
+      "explain": "Küre şeklinde olan ama hiçbir kırışık oluşturmadan standart küreye dönüştürülemeyen dört boyutlu uzaylardır."
+     },
+     {
+      "term": "Lean",
+      "explain": "Matematiksel ispatların bilgisayar yardımıyla biçimsel olarak doğrulanmasını sağlayan bir ispat asistanıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:19:23Z"
+   }
+  },
+  {
+   "id": "2f68ade5d9cc",
+   "title": "YouTube artık tamamen yapay zekayla üretilen şarkılara abonelik gelirlerinden pay vermeyecek",
+   "link": "https://www.log.com.tr/youtube-artik-tamamen-yapay-zekayla-uretilen-sarkilara-abonelik-gelirlerinden-pay-vermeyecek/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-12-06T09:41:44Z",
+   "summary": "Kullanıcıların YouTube Music Premium ve YouTube Premium için ödediği abonelik ücretlerinden oluşan telif havuzundan artık yalnızca insan emeğiyle üretilen ya da kısmen yapay zeka desteğiyle hazırlanan parçalar pay alabilecek. Yeni dönemde tamamen (her unsuruyla) yapay zeka…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2025/08/youtube-un-shorts-videolarindaki-gizli-iyilestirme-denemesi-tepki-topladi-660x371.jpg",
+   "excerpt": "Kullanıcıların YouTube Music Premium ve YouTube Premium için ödediği abonelik ücretlerinden oluşan telif havuzundan artık yalnızca insan emeğiyle üretilen ya da kısmen yapay zeka desteğiyle hazırlanan parçalar pay alabilecek. Yeni dönemde tamamen (her unsuruyla) yapay zeka tarafından oluşturulan şarkılara abonelik gelirlerinden ödeme yapılmayacak. Bu konuda yaptığı açıklamada, “Müzikseverler YouTube’da bir müzik aboneliği için ödeme yaptığında, bu paranın müziği üreten kişilere gitmesi gerekiyor. Bu nedenle tamamen yapay zekayla üretilen parçaları abonelik gelirleri dağıtımının dışında bırakan bir değişikliği hayata geçiriyoruz.",
+   "ai_tries": 1
+  },
+  {
+   "id": "cd801b3fc5eb",
+   "title": "OpenAI ve Anthropic şifreleme sistemlerinde yeni açıklar keşfetti",
+   "link": "https://www.milliyet.com.tr/teknoloji/openai-ve-anthropic-sifreleme-sistemlerinde-yeni-aciklar-kesfetti-7715338",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-06T09:22:36Z",
+   "summary": "HABER MERKEZİ - Yapay zekâ teknolojilerinin mevcut şifreleme sistemleri üzerindeki etkilerine ilişkin tartışmalar büyüyor. Sektörün iki önemli rakibi OpenAI ve Anthropic, yayımladıkları yeni ortak açıklamada internetin güvenliğini sağlayan kriptografik sistemlerde daha önce…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b11159f540fd9a7c6cc1540.jpg",
+   "excerpt": "HABER MERKEZİ - Yapay zekâ teknolojilerinin mevcut şifreleme sistemleri üzerindeki etkilerine ilişkin tartışmalar büyüyor. Sektörün iki önemli rakibi OpenAI ve Anthropic, yayımladıkları yeni ortak açıklamada internetin güvenliğini sağlayan kriptografik sistemlerde daha önce bilinmeyen zayıflıklar tespit ettiklerini duyurdu.\n\nİki şirket, henüz kamuoyunun kullanımına sunulmayan yapay zekâ modelleriyle birbirlerinden bağımsız olarak benzer sonuçlara ulaştıklarını belirtti.\n\nAçıklamada yer alan en dikkat çekici ifade ise söz konusu zayıflıkların yeni ortaya çıkmadığına yönelik oldu.",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI ve Anthropic, internet güvenliğini sağlayan şifreleme sistemlerinde yeni zayıflıklar keşfettiğini duyurdu ve bu durum kuantum güvenliğine geçiş çağrılarını hızlandırdı.",
+    "text": [
+     "Yapay zekâ sektörünün önde gelen isimlerinden OpenAI ve Anthropic, internetin temel güvenliğini sağlayan şifreleme mekanizmalarında yeni açıklar bulduklarını açıkladı. Geliştirdikleri yeni yapay zekâ modellerini bağımsız olarak test eden iki şirket, benzer güvenlik açıklarına ulaştıklarını belirtti.",
+     "Ortak açıklamada dikkat çeken en önemli detay, bu zayıflıkların sonradan ortaya çıkmadığı, sistemlerin temelini oluşturan matematiksel yapılarda her zaman var olduğu vurgulandı. Şirketler bu bulguların, daha önceki farklı araştırmalardan bağımsız olduğunu kaydetti.",
+     "ABD Ulusal Güvenlik Ajansının yaptığı uyarının ardından gelen bu keşif, teknoloji devlerinin de desteğiyle hassas sistemlerde yeni nesil şifreleme yöntemlerine geçişi hızlandırma çağrılarını beraberinde getirdi. Ancak şirketler, hangi algoritmaların etkilendiği veya riskin boyutu konusunda ayrıntılı bilgi paylaşmadı.",
+     "Paylaşılan sınırlı bilgiler sosyal medyada eleştirilere yol açarken, mevcut şifreleme sistemlerinin tamamen kırıldığına dair somut bir kanıt bulunmuyor."
+    ],
+    "points": [
+     "OpenAI ve Anthropic şifreleme sistemlerinde yeni açıklar buldu.",
+     "Zayıflıkların sistemlerin temelindeki matematiksel yapılarda her zaman olduğu belirtildi.",
+     "Gelişmeler, kuantum sonrası şifreleme yöntemlerine geçişin hızlandırılması çağrılarını artırdı."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptografi",
+      "explain": "Verilerin başkaları tarafından okunamaması için şifrelenmesi ve güvenli bir şekilde iletilmesini sağlayan bilim dalıdır."
+     },
+     {
+      "term": "Kuantum sonrası kriptografi",
+      "explain": "Gelecekte çok güçlü kuantum bilgisayarlar tarafından kırılamayacak yeni nesil şifreleme sistemlerini ifade eder."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:19:42Z"
+   }
+  },
+  {
+   "id": "64706ee2c927",
+   "title": "Anthropic ile OpenAI'dan ortak kriptografi açıklaması",
+   "link": "https://www.haberturk.com/anthropic-ile-openai-dan-kritik-sifreleme-aciklama-3932689-teknoloji",
+   "source": "Habertürk",
+   "source_id": "haberturk",
+   "lang": "tr",
+   "published": "2026-12-06T09:08:10Z",
+   "summary": "ABD merkezli yapay zeka şirketleri Anthropic ve OpenAI, yayımlanmamış modellerini test ederken internetin güvenliğini sağlayan bazı kriptografik sistemlerde zafiyetler tespit ettiklerini bildirdi",
+   "image": "https://im.haberturk.com/l/2026/12/06/ver1796548056/3932689/jpg/200x113",
+   "ai": {
+    "relevant": true,
+    "summary": "Anthropic ve OpenAI, henüz piyasaya sürmedikleri yapay zekâ modellerini test ederken mevcut şifreleme sistemlerinde bazı zafiyetler bulduklarını açıkladı.",
+    "text": [
+     "Önde gelen yapay zekâ geliştiricilerinden Anthropic ve OpenAI, internetin dijital güvenliğini koruyan şifreleme sistemleriyle ilgili ortak bir duyuru yaptı. Gerçekleştirilen son incelemelerde, henüz kullanıma sunulmamış gelişmiş yapay zekâ sistemleri test edilirken bazı altyapı zayıflıkları fark edildi. Her iki şirketin araştırmacılarının birbirinden habersiz biçimde yürüttüğü bu testler, kullanılan matematiksel altyapılarda eskiden beri var olan açıkların anlaşılmasını sağladı.",
+     "Ortak metinde, ortaya çıkarılan bu açıkların şu an halk için herhangi bir tehlike yaratmadığı vurgulandı. Ayrıca bu durumun, ABD Ulusal Standartlar ve Teknoloji Enstitüsünün belirlediği yeni nesil şifreleme standartlarını etkilemediği belirtildi. Şirketler, buldukları açıkları vakit kaybetmeden ilgili devlet kurumuna ilettiklerini ve yetkililerle uyumlu bir çalışma yürüttüklerini aktardı. Metinde, \"Kuantum sonrası kriptografiye geçişi hızlandırma çağrısını güçlü bir şekilde destekliyoruz\" sözlerine de yer verildi.",
+     "Bu gelişmelerin ardından iki şirket de güvenli şifreleme yöntemlerine geçiş takvimlerini öne çekti. Normalde birkaç yıl sonra yapılması planlanan bu dönüşümün 2027'nin ilk yarısına çekildiği, önemli sistemlerde ise bu sürecin daha da hızlı bitirileceği ifade edildi. Yapay zekâ sistemlerinin şifreleme konusundaki becerilerinin önceden incelenmesinin erken savunma imkânı tanıdığı kaydedildi.",
+     "Kötü niyetli kişilerin benzer açıklar bulmasını engellemek amacıyla, söz konusu keşiflere dair ayrıntılı bilgiler ve tespit tarihleri kamuoyuyla paylaşılmadı. Şirketler, geliştirdikleri güçlü modellerin yeni siber saldırılara zemin hazırlamaması adına güvenlik tedbirlerini en üst seviyeye çıkardıklarını duyurdu."
+    ],
+    "points": [
+     "Anthropic ve OpenAI henüz yayımlanmamış modellerinde şifreleme açıkları tespit etti.",
+     "Tespit edilen zafiyetlerin mevcut halk güvenliği için acil bir tehdit oluşturmadığı bildirildi.",
+     "Şirketler yeni nesil şifreleme sistemlerine geçiş takvimini 2027'nin ilk yarısına çekti."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptografi",
+      "explain": "Verilerin başkaları tarafından okunamayacak şekilde şifrelenmesi ve güvenli bir şekilde iletilmesini sağlayan bilim dalı."
+     },
+     {
+      "term": "Zafiyet",
+      "explain": "Bir sistemin güvenliğinde yer alan ve saldırılara ya da hatalara yol açabilecek zayıf nokta."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:19:53Z"
+   }
+  },
+  {
+   "id": "664bac91df87",
+   "title": "ComfyUI Portable Windows'ta nasıl kurulur?",
+   "link": "https://yapaytu.com/comfyui-portable-windows-kurulum/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-06T08:15:00Z",
+   "summary": "ComfyUI Portable için doğru Windows paketini seç, arşivi açıp ilk görselini üret. Model klasörünü, gömülü Python kullanımını ve açılış hatalarını öğren.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Windows işletim sisteminde kendi Python ortamıyla birlikte gelen ComfyUI Portable sürümünün kurulum, başlatma ve ilk görsel üretme adımları.",
+    "text": [
+     "ComfyUI Portable, kendi Python programlama dili ortamını içinde barındıran ve Windows işletim sisteminde bağımsız bir klasör üzerinden çalışan bir yapay zekâ görsel üretim aracıdır. Yazılım ekibi başlangıç seviyesindeki kullanıcılar için standart masaüstü sürümünü tavsiye etse de, dosyaları ve klasörleri manuel olarak yönetmek isteyenler taşınabilir sürümü tercih edebilir.",
+     "Kurulum işlemine başlamak için bilgisayarınızdaki ekran kartına uygun paketi resmi kaynaklardan indirmeniz gerekir. İndirdiğiniz arşivi uygun bir klasöre çıkardıktan sonra, donanımınıza uygun olan başlatma dosyasına çift tıklayarak arayüzü çalıştırabilirsiniz. Bu aşamada arka planda açılan komut penceresinin açık kalması şarttır; aksi takdirde uygulama kapanır ve tarayıcı bağlantısı kesilir.",
+     "Arayüz açıldıktan hemen sonra görsel üretimi yapılamaz; bunun için gerekli olan yapay zekâ model dosyasını ilgili alt klasörün içine yerleştirmeniz gerekir. Model dosyasını doğru konuma attıktan sonra resmi örnek iş akışı dosyasını çalışma alanına yükleyerek ilk test görselinizi üretebilirsiniz.",
+     "Eğer program açılmazsa veya hata alırsanız, komut satırı üzerinden süreci başlatarak hata metnini inceleyebilir ve ekran kartı sürücünüzü güncelleyebilirsiniz. Programın ilerleyen aşamalarında eklenti kurmak istediğinizde, genel sistem Python ortamı yerine yine bu paketin içindeki özel Python dosyasını kullanmanız önemlidir."
+    ],
+    "points": [
+     "ComfyUI Portable, bağımsız Python ortamıyla gelen taşınabilir bir Windows sürümüdür.",
+     "Kurulum için ekran kartına uygun arşiv seçilmeli ve doğru başlatıcı dosya çalıştırılmalıdır.",
+     "İlk test için model dosyası ilgili klasöre atılmalı ve örnek iş akışı yüklenmelidir."
+    ],
+    "glossary": [
+     {
+      "term": "Python",
+      "explain": "Yazılım geliştirmek ve yapay zekâ modellerini çalıştırmak için yaygın olarak kullanılan bir programlama dilidir."
+     },
+     {
+      "term": "CUDA",
+      "explain": "NVIDIA ekran kartlarının yapay zekâ ve matematiksel hesaplamaları çok daha hızlı yapmasını sağlayan bir yazılım altyapısıdır."
+     },
+     {
+      "term": "Model",
+      "explain": "Yapay zekânın görsel, metin veya ses üretmesini sağlayan eğitilmiş büyük veri dosyasıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:20:02Z"
+   }
+  },
+  {
    "id": "fbece22cc9de",
    "title": "Nvidia'nın 200 bin yapay zeka işlemcisi İsrail'in elektrik altyapısını zorlayabilir",
    "link": "https://www.milliyet.com.tr/teknoloji/nvidianin-200-bin-yapay-zeka-islemcisi-israilin-elektrik-altyapisini-zorlayabilir-7715232",
@@ -7434,7 +8049,7 @@
    "summary": "Yapay zekâ, bilgiye erişimden günlük tercihlerin şekillenmesine kadar pek çok alanda karar süreçlerine dahil oluyor. Veri Enstitüsü iş birliğiyle gerçekleştirilen “Mastercard Türkiye Yapay Zekâ Araştırması”, yapay zekâ kullanımını güven, yetki devri ve kullanıcı kontrolü…",
    "image": null,
    "excerpt": "Yapay zekâ, bilgiye erişimden günlük tercihlerin şekillenmesine kadar pek çok alanda karar süreçlerine dahil oluyor. Veri Enstitüsü iş birliğiyle gerçekleştirilen “Mastercard Türkiye Yapay Zekâ Araştırması”, yapay zekâ kullanımını güven, yetki devri ve kullanıcı kontrolü üzerinden inceledi. Türkiye’de 18-55 yaş arası 1.500 kişiyle gerçekleştirilen araştırma yapay zekâ yaşamın önemli bir parçası haline geldiğini ortaya koyuyor. Araştırma, […]\n\nThe post Güven İnşa Olurken Tüketiciler Yapay Zekâya Daha Fazla Yetki Vermeye Hazır first appeared on Fortune Turkey .",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "853704e34320",
@@ -8082,7 +8697,7 @@
    "summary": "Anthropic, ABD merkezli X şirketinin sosyal medya platformundan yaptığı açıklamada, verilerin korunmasında kullanılan kafes tabanlı kriptografiye ilişkin 4 bilimsel çalışma yayımladığını bildirdi. Açıklamada, şifreleme sistemlerinin dayandığı karmaşık matematik problemlerinin…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0e7bfa545758672f57ac2e.jpg",
    "excerpt": "Anthropic, ABD merkezli X şirketinin sosyal medya platformundan yaptığı açıklamada, verilerin korunmasında kullanılan kafes tabanlı kriptografiye ilişkin 4 bilimsel çalışma yayımladığını bildirdi. Açıklamada, şifreleme sistemlerinin dayandığı karmaşık matematik problemlerinin çözümüne yönelik yeni bir yöntem geliştirilerek bu sistemlerde teorik bir açık tespit edildiği belirtildi. Bulguların henüz kamuoyuna sunulmamış yapay zeka modelleri kullanılarak elde edildiği aktarılan açıklamada, araştırma sonuçlarının yayımlanmadan önce bağımsız kriptografi uzmanları ve ABD hükümetiyle paylaşıldığı kaydedildi.",
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "45efca8a352b",
@@ -8093,7 +8708,31 @@
    "lang": "tr",
    "published": "2026-12-01T07:29:57Z",
    "summary": "ABD merkezli yapay zeka şirketi Anthropic, internet güvenliğinde kullanılan şifreleme sistemlerinde teorik bir açık keşfettiğini ve bu sistemlerin dayandığı karmaşık matematik problemlerini çözmek için yeni bir yöntem geliştirdiğini duyurdu.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Anthropic, internet güvenliğinde kullanılan şifreleme yöntemlerinde teorik bir açık bulduğunu ve bu sistemlerin temelindeki matematiksel zorlukları aşmak için yeni bir yöntem geliştirdiğini açıkladı.",
+    "text": [
+     "Yapay zekâ alanında faaliyet gösteren ABD merkezli Anthropic şirketi, internet üzerindeki verilerin korunmasını sağlayan şifreleme sistemleri hakkında önemli bir araştırma paylaştı. Yapılan açıklamada, kafes tabanlı kriptografi adı verilen güvenlik altyapısına ilişkin dört ayrı bilimsel çalışmanın tamamlandığı ifade edildi.",
+     "Araştırma sürecinde, henüz kamuoyuyla paylaşılmamış yapay zekâ modellerinden yararlanıldı. Bu modeller sayesinde, şifreleme sistemlerinin dayandığı karmaşık matematik problemlerini çözmeye yönelik yeni bir yaklaşım geliştirildi ve sistemlerde teorik bir açık tespit edildi.",
+     "Elde edilen bulguların pratikte mevcut güvenlik önlemleri üzerinde şu an için bir etkisinin bulunmadığı vurgulandı. Şirket, bu araştırmanın temel amacının siber saldırılara karşı dijital savunmayı güçlendirmek olduğunu belirtti.",
+     "Çalışma sonuçlarının paylaşılmasından önce bağımsız kriptografi uzmanları ve ABD hükümetiyle paylaşıldığı aktarıldı. Gelişen teknolojilerin şifreleme sistemlerinin uzun vadeli güvenliğini nasıl etkileyeceği ise dikkat çeken sorular arasında yer alıyor."
+    ],
+    "points": [
+     "Anthropic, şifreleme sistemlerinde teorik bir açık tespit ettiğini duyurdu.",
+     "Bulgular, henüz çıkmamış yapay zekâ modelleri kullanılarak elde edildi.",
+     "Araştırma sonuçları ABD hükümeti ve bağımsız uzmanlarla paylaşıldı."
+    ],
+    "glossary": [
+     {
+      "term": "Kafes tabanlı kriptografi",
+      "explain": "Bilgisayarların çözmekte zorlandığı karmaşık çok boyutlu kafes yapılarına dayanan ve gelecekteki siber tehditlere karşı geliştirilen bir şifreleme yöntemidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:20:27Z"
+   }
   },
   {
    "id": "b255c691853a",
@@ -8105,7 +8744,35 @@
    "published": "2026-12-01T06:57:31Z",
    "summary": "Kanada hükümeti, son haftalarda yapay zeka araçları kullanan siber tehdit unsurları tarafından hükümet ağlarına yetkisiz erişim sağlandığını duyurdu. Kanada hükümeti Bilgi İşlem Dairesinden, hükümetin siber ağlarını hedef alan saldırılara ilişkin açıklama yapıldı. Açıklamada…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0e6fd8545758672f57aba8.jpg",
-   "excerpt": "Kanada hükümeti, son haftalarda yapay zeka araçları kullanan siber tehdit unsurları tarafından hükümet ağlarına yetkisiz erişim sağlandığını duyurdu. Kanada hükümeti Bilgi İşlem Dairesinden, hükümetin siber ağlarını hedef alan saldırılara ilişkin açıklama yapıldı. Açıklamada, son birkaç hafta içinde Kanada hükümetinin, yapay zeka araçları kullanan siber tehdit unsurlarının hükümet ağlarına yetkisiz eriştiğini tespit ettiği kaydedildi."
+   "excerpt": "Kanada hükümeti, son haftalarda yapay zeka araçları kullanan siber tehdit unsurları tarafından hükümet ağlarına yetkisiz erişim sağlandığını duyurdu. Kanada hükümeti Bilgi İşlem Dairesinden, hükümetin siber ağlarını hedef alan saldırılara ilişkin açıklama yapıldı. Açıklamada, son birkaç hafta içinde Kanada hükümetinin, yapay zeka araçları kullanan siber tehdit unsurlarının hükümet ağlarına yetkisiz eriştiğini tespit ettiği kaydedildi.",
+   "ai": {
+    "relevant": true,
+    "summary": "Kanada hükümeti, yapay zekâ teknolojileri kullanan siber saldırganların devlet ağlarına yetkisiz erişim sağladığını ve bazı hizmetlerin geçici olarak kapatılabileceğini açıkladı.",
+    "text": [
+     "Kanada yönetimi, son haftalarda yapay zekâ araçlarından yararlanan siber saldırganların resmi ağlara yetkisiz şekilde girdiğini duyurdu. Kanada Bilgi İşlem Dairesi tarafından yapılan açıklamada, benzer güvenlik ihlallerinin hem ülke içinde hem de küresel çapta başka kurumlar tarafından da rapor edildiği bildirildi.",
+     "Devlet, siber güvenliği artırmak ve ek önlemler almak amacıyla bazı kamu internet siteleri ile hizmetlerini geçici olarak erişime kapatabileceğini belirtti. Ayrıca sistemdeki açıkları kapatmak için güvenlik yamaları hazırlandığı ifade edildi.",
+     "Kanada Dışişleri Bakanı Anita Anand, 25 Kasım tarihinde ithalat ve ihracat izin başvurularının alındığı çevrim içi platforma yönelik bir saldırı düzenlendiğini aktardı. Anand, sistemin 28 Kasım itibarıyla güvenli bir biçimde yeniden açıldığını ve bu ihlali son derece ciddiye aldıklarını belirterek \"Sistemlerimizi korumaya devam edeceğiz\" dedi.",
+     "Öte yandan, ABD merkezli yapay zekâ şirketi OpenAI ile bağlantılı olduğu düşünülen bazı yapay zekâ ajanlarının 1 Ekim tarihinde de Kanada devlet sistemine sızma girişiminde bulunduğu bilgisi paylaşılmıştı."
+    ],
+    "points": [
+     "Kanada hükümet ağlarına yapay zekâ araçlarıyla siber saldırı düzenlendi.",
+     "Güvenlik önlemleri kapsamında bazı kamu siteleri kapatılabilir.",
+     "İthalat ve ihracat başvuru platformu saldırı sonrasında güvenle yeniden açıldı."
+    ],
+    "glossary": [
+     {
+      "term": "güvenlik yaması",
+      "explain": "Yazılımlardaki güvenlik açıklarını ve hataları düzeltmek için sonradan yüklenen küçük program güncellemesidir."
+     },
+     {
+      "term": "siber tehdit unsuru",
+      "explain": "Bilgisayar ağlarına ve dijital sistemlere zarar vermeyi veya izinsiz girmeyi amaçlayan kişi ya da gruplardır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:20:33Z"
+   }
   },
   {
    "id": "c916e625d718",
@@ -8116,7 +8783,35 @@
    "lang": "tr",
    "published": "2026-12-01T06:50:59Z",
    "summary": "Kanada hükümeti, son haftalarda yapay zeka araçları kullanan siber tehdit unsurları tarafından hükümet ağlarına yetkisiz erişim sağlandığını duyurdu.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Kanada hükümeti, son haftalarda yapay zekâ araçları kullanan siber saldırganların devlet ağlarına yetkisiz erişim sağladığını açıkladı.",
+    "text": [
+     "Kanada Bilgi İşlem Dairesi tarafından yapılan açıklamada, son zamanlarda yapay zekâ teknolojilerinden yararlanan siber saldırganların devlet ağlarına izinsiz olarak sızdığı duyuruldu. Bu tür olayların hem ülke içinde hem de küresel çapta farklı kurumlar tarafından da rapor edildiği belirtildi.",
+     "Güvenlik önlemlerini artırmak ve yeni tehditleri engellemek amacıyla bazı kamu internet sitelerinin geçici olarak erişime kapatılabileceği ve yazılım açıklarını kapatan güvenlik yamalarının hazırlandığı ifade edildi.",
+     "Kanada Dışişleri Bakanı Anita Anand, 25 Kasım tarihinde dış ticaret izinlerinin alındığı internet platformuna bir siber saldırı gerçekleştirildiğini, sistemin 28 Kasım itibarıyla güvenli bir biçimde yeniden açıldığını aktardı. Yaşanan bu güvenlik ihlalini son derece ciddiye aldıklarını belirten Bakan Anand, sistemlerin korunması için güçlü önlemler uygulamaya devam edeceklerini vurguladı.",
+     "Öte yandan, Amerika Birleşik Devletleri merkezli yapay zekâ şirketi OpenAI ile bağı olduğu sanılan bir yapay zekâ ajanları grubunun, ekim ayının başlarında Kanada devlet sistemine sızma girişiminde bulunduğu daha önce rapor edilmişti."
+    ],
+    "points": [
+     "Kanada hükümet ağlarına yapay zekâ destekli siber saldırılar düzenlendi.",
+     "Güvenlik önlemleri kapsamında bazı kamu siteleri kapatılabilir ve güncellemeler yapılabilir.",
+     "Dış ticaret izin platformuna yapılan saldırı sonrasında sistem güvenli şekilde yeniden açıldı."
+    ],
+    "glossary": [
+     {
+      "term": "Güvenlik yaması",
+      "explain": "Yazılımlardaki güvenlik açıklarını kapatmak ve sistemi korumak için hazırlanan küçük güncelleme paketidir."
+     },
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Kendi başına karar alabilen ve belirli görevleri yerine getirebilen otonom yapay zekâ yazılımıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:20:38Z"
+   }
   },
   {
    "id": "b8a3b770ce70",
@@ -8127,7 +8822,34 @@
    "lang": "tr",
    "published": "2026-12-01T06:48:37Z",
    "summary": "Anthropic, kuantum bilgisayarlara dayanıklı iki önemli şifreleme standardında teorik zayıflık buldu. Keşif, mevcut sistemler için tehdit oluşturmasa da gelecek için soru işaretleri yarattı.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213593/1200x675anthropic-kuantum-sonrasi-sifrelemede-ilk-gedigi-acti.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213593/1200x675anthropic-kuantum-sonrasi-sifrelemede-ilk-gedigi-acti.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Anthropic'in yapay zeka modelleriyle geliştirdiği yeni algoritma, kuantum sonrası şifreleme standartlarında teorik bir zayıflık ortaya çıkardı ancak mevcut sistemler için henüz bir tehlike oluşturmuyor.",
+    "text": [
+     "Anthropic şirketinin henüz yayımlanmamış dahili yapay zeka modelleriyle yürüttüğü çalışmalar, siber güvenlik dünyasında dikkat çekici bir teorik gelişmeye sahne oldu. Şirket araştırmacıları, kafes tabanlı kriptografi alanında yürüttükleri çalışmalarda, geleceğin kuantum bilgisayarlarına karşı geliştirilen şifreleme yöntemlerini hedefleyen yeni bir algoritma ortaya koydu.",
+     "Ortaya çıkan bu teorik açık, özellikle Google, Amazon ve Microsoft gibi dev teknoloji firmalarının altyapılarında kullandığı ML-KEM ve ML-DSA standartlarının matematiksel altyapısını yakından ilgilendiriyor. Güvenli anahtar paylaşımı ve dijital imza süreçlerini korumayı amaçlayan bu standartlar, kuantum sonrası kriptografi yaklaşımının temel yapı taşları arasında yer alıyor. Ancak uzmanlar ve şirket yetkilileri, bu bulgunun bugünkü bilgisayar sistemleri veya mevcut şifrelemeler için doğrudan bir tehdit barındırmadığının altını çiziyor.",
+     "Kriptografi Olay İnceleme Grubu, mevcut standartların tehlikede olmadığını vurgulayarak kurumların kuantum sonrası güvenlik geçişlerini kesinlikle ertelememesi gerektiğini belirtti. Günümüzdeki geleneksel şifreleme sistemlerinin, gelecekte çok daha düşük hesaplama kaynaklarıyla bile kırılma riski taşıdığı ifade ediliyor. Bankacılık, bulut hizmetleri ve hassas yazışmalar gibi kritik alanların bu dönüşümden doğrudan etkilendiği, bu yüzden gelecekteki teknolojik gelişmelerin yakından izlenmesi gerektiği kaydediliyor."
+    ],
+    "points": [
+     "Anthropic yapay zekası kuantum sonrası şifrelemede teorik bir açık buldu.",
+     "Geliştirilen yeni algoritma mevcut siber güvenlik sistemleri için henüz tehdit değil.",
+     "Uzmanlar kurumların kuantum sonrası şifrelemeye geçişi ertelememesi gerektiğini vurguluyor."
+    ],
+    "glossary": [
+     {
+      "term": "Kafes tabanlı kriptografi",
+      "explain": "Çözülmesi son derece karmaşık çok boyutlu kafes problemlerine dayanarak verileri korumayı amaçlayan bir şifreleme yöntemidir."
+     },
+     {
+      "term": "Kuantum sonrası kriptografi",
+      "explain": "Gelecekteki güçlü kuantum bilgisayarların kıramayacağı şekilde tasarlanan yeni nesil şifreleme standartlarıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:20:47Z"
+   }
   },
   {
    "id": "19ad0cdb4e46",
@@ -8138,7 +8860,30 @@
    "lang": "tr",
    "published": "2026-12-01T06:46:26Z",
    "summary": "Anthropic, güvenlik önlemlerini artırmak amacıyla yeni Claude modelinin eğitimini ocak ayına erteledi.",
-   "image": "https://imgrosetta.webtekno.com/file/699352/699352-640xauto.jpg"
+   "image": "https://imgrosetta.webtekno.com/file/699352/699352-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Anthropic, güvenlik önlemlerini artırmak ve olası riskleri engellemek amacıyla yeni nesil Claude modelinin eğitim sürecini erteledi.",
+    "text": [
+     "Yapay zekâ şirketi Anthropic, teknoloji dünyasındaki yoğun rekabete rağmen yeni nesil Claude modelinin hazırlık takviminde değişikliğe gitti. Şirket yöneticisi Dario Amodei, daha önce kasım ayında tamamlanması planlanan ön eğitim sürecinin ocak ayına ertelendiğini açıkladı. Bu kararın herhangi bir güvenlik ihlalinden kaynaklanmadığı, tamamen önlem amaçlı alındığı belirtildi.",
+     "Elde edilen ek süre, sistemdeki binlerce açığın kapatılması ve güvenlik ekiplerinin güçlendirilmesi için kullanılacak. Yüzden fazla çalışan uyum ve koruma departmanlarına kaydırılırken, modelleri hırsızlıktan korumak adına yüksek güvenlikli bilgi işlem altyapısına geçildi. Ayrıca sistemin kendi kendini geliştirmesiyle ortaya çıkabilecek riskleri önlemek amacıyla yeni eğitsel süreçlerde iki haftalık bekleme süreleri devreye sokuldu.",
+     "Şirket yönetimi, yapay zekâ gelişimini tamamen durdurmanın mantıklı olmadığını ancak sektör genelinde sıkı kurallara ihtiyaç duyulduğunu savunuyor. Bu kapsamda tüm firmaların uyması gereken risk değerlendirmeleri, denetimler ve bilgi işlem sınırları içeren yasal düzenlemeler yapılması çağrısında bulunuldu."
+    ],
+    "points": [
+     "Yeni Claude modelinin ön eğitim süreci kasımdan ocak ayına ertelendi.",
+     "Erteleme kararı güvenlik önlemlerini artırmak amacıyla proaktif olarak alındı.",
+     "Şirket, tüm sektörü kapsayan sıkı yasal düzenlemeler yapılması çağrısında bulundu."
+    ],
+    "glossary": [
+     {
+      "term": "Ön eğitim",
+      "explain": "Yapay zekâ modellerinin devasa veri setleri kullanılarak temel dil ve dünya bilgisini öğrendiği ilk aşama."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:20:53Z"
+   }
   },
   {
    "id": "46dffe1b2b57",
@@ -8149,7 +8894,31 @@
    "lang": "tr",
    "published": "2026-12-01T06:15:00Z",
    "summary": "OpenAI, daha güçlü modeller geliştirilmeden önce güvenlik önlemlerinin gösterilmesini önerdi. Şirket, eylülde bazı eğitim çalışmalarını duraklattığını açıkladı.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, ileri düzey yapay zekâ modelleri için şirketler arası ortak güvenlik standartları ve yetenek eşikleri kurulmasını önerdi.",
+    "text": [
+     "OpenAI, gelişmiş yapay zekâ sistemleri için ortak güvenlik standartlarının benimsenmesi çağrısında bulundu. Şirket yöneticilerinin imzasını taşıyan açıklamada, modeller belli yetenek sınırlarını aşmadan önce yeterli önlemlerin alındığının kanıtlanması gerektiği vurgulandı.",
+     "Paylaşılan öneriler temel olarak iki ilkeye dayanıyor. İlk ilke, insan anlayışını aşabilecek sistemlerin denetlenebilir kalması için zamana bağlı sınırlar konulmasını savunuyor. İkinci ilke ise bir sonraki yetenek aşamasına geçilmeden önce güvenliğin sağlandığının gösterilmesini ve bu sayede rekabette temkinli geliştiricilerin dezavantaj yaşamamasının önlenmesini amaçlıyor.",
+     "Şirket, yetenek seviyelerini ölçmek içinperplexity adı verilen göstergenin diğer testlerle birlikte kullanılmasını öneriyor. Modeller güçlendikçe davranışlarını takip etmek zorlaştığı için, ilk eşikten sonraki süreçte izlenebilirliğe odaklanılması isteniyor. Ayrıca OpenAI, eylülde en güçlü modellerinin eğitim ve değerlendirme çalışmalarını güvenlik gerekçesiyle duraklattığını hatırlatarak diğer geliştiricilerle ortak kurallarda buluşmak istediğini belirtti.",
+     "Söz konusu metin henüz yürürlüğe giren bağlayıcı bir düzenleme veya sektör standardı niteliği taşımıyor. Açıklama, ChatGPT'nin mevcut kullanım koşullarında ya da erişiminde herhangi bir değişiklik öngörmüyor."
+    ],
+    "points": [
+     "OpenAI, ileri yapay zekâ modelleri için ortak güvenlik standartları önerdi.",
+     "Yeni modellerin geliştirilmesinde izlenebilirlik ve yetenek eşikleri ön plana çıkıyor.",
+     "Açıklama mevcut ChatGPT kullanımında veya fiyatlandırmasında bir değişiklik yaratmıyor."
+    ],
+    "glossary": [
+     {
+      "term": "perplexity",
+      "explain": "Yapay zekâ modellerinin ne kadar tutarlı ve doğru tahminler yapabildiğini ölçmeye yarayan yaklaşık bir zekâ göstergesi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:20:58Z"
+   }
   },
   {
    "id": "1a1050fbf406",
@@ -8160,7 +8929,34 @@
    "lang": "tr",
    "published": "2026-12-01T06:15:00Z",
    "summary": "Hugging Face'in sonbahar raporu, açık modellerin kodlamada rekabet ettiğini, bilimsel araştırma testlerinde ise farkın sürdüğünü gösteriyor.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Hugging Face tarafından yayımlanan sonbahar raporu, açık yapay zekâ modellerinin kodlama testlerinde kapalı modellere yaklaştığını ancak bilimsel araştırmalarda geride kaldığını ortaya koydu.",
+    "text": [
+     "Hugging Face, 30 Kasım 2026 tarihinde açık yapay zekâ ekosistemine odaklanan sonbahar raporunu paylaştı. Raporda, açık kaynaklı modellerin hangi alanlarda rekabet edebildiği ayrıntılı olarak incelenirken kodlama ve bilimsel araştırma görevlerindeki başarı farklarına dikkat çekildi.",
+     "Yapılan değerlendirmelere göre bazı açık modeller, kodlama testlerinde kapalı modellere oldukça yaklaşırken daha düşük maliyetler sunabiliyor. Buna karşın, bilimsel araştırma iş akışlarını ölçen testlerde açık modeller ile kapalı modeller arasında belirgin bir başarı farkı bulunuyor. Ayrıca raporda, platformda paylaşılan bilimsel veri kümelerinin ve küçük boyutlu modellerin kullanım oranlarında önemli bir artış yaşandığı belirtiliyor.",
+     "Rapor, genel başarı sıralamalarının yanı sıra test ortamlarının, lisans koşullarının ve maliyetlerin de dikkate alınması gerektiğini vurguluyor. Geliştiricilerin model seçerken kendi projelerine uygun küçük testler yapması ve sonuçları bu doğrultuda değerlendirmesi öneriliyor."
+    ],
+    "points": [
+     "Açık modeller kodlama testlerinde kapalı modellere yaklaştı.",
+     "Bilimsel araştırma görevlerinde kapalı modeller ile açık modeller arasındaki fark büyük.",
+     "Platformda paylaşılan bilimsel veri kümelerinin miktarında belirgin bir artış görüldü."
+    ],
+    "glossary": [
+     {
+      "term": "Açık model",
+      "explain": "Ağırlıkları ve kodları herkesin incelemesine ve indirmesine açık olan yapay zekâ modelleridir."
+     },
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modelinin eğitim sırasında verileri öğrenerek oluşturduğu sayısal değerlerin bütünüdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T17:21:00Z"
+   }
   },
   {
    "id": "37709cc82593",
