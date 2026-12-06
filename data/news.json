@@ -1,6 +1,128 @@
 {
  "items": [
   {
+   "id": "fbece22cc9de",
+   "title": "Nvidia'nın 200 bin yapay zeka işlemcisi İsrail'in elektrik altyapısını zorlayabilir",
+   "link": "https://www.milliyet.com.tr/teknoloji/nvidianin-200-bin-yapay-zeka-islemcisi-israilin-elektrik-altyapisini-zorlayabilir-7715232",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-06T07:27:37Z",
+   "summary": "İsrail'de yayın yapan ekonomi gazetesi Globes'un haberinde, bu kararın, enerji sektöründe bir darboğaza neden olma potansiyeli taşıdığı belirtildi. Haberde, Nvidia'nın büyük ölçekli tesisler kurmayı planlayan bir grup şirkete 200 bin yapay zeka işlemcisi tedarik edeceğini…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6a0ea9e1a15d66caecaa05ad.jpg",
+   "excerpt": "İsrail'de yayın yapan ekonomi gazetesi Globes'un haberinde, bu kararın, enerji sektöründe bir darboğaza neden olma potansiyeli taşıdığı belirtildi.\n\nHaberde, Nvidia'nın büyük ölçekli tesisler kurmayı planlayan bir grup şirkete 200 bin yapay zeka işlemcisi tedarik edeceğini duyurması nedeniyle İsrail'in veri merkezlerinin talebini karşılamak için elektrik arzını artırmak zorunda kalacağı aktarıldı.\n\nBu durumun ülkenin elektrik şebekesi için büyük bir zorluk teşkil edeceğine işaret edilen haberde, planlanan veri merkezlerinin İsrail'in toplam elektrik tüketiminin yüzde 20'sini oluşturabileceği ve bu durumun elektrik tarifeleri ile ülkenin doğal gaz rezervleri üzerinde olası sonuçlar…",
+   "ai": {
+    "relevant": true,
+    "summary": "Nvidia'nın İsrail'e sağlayacağı 200 bin yapay zekâ işlemcisi, ülkenin elektrik şebekesinde ciddi bir yük oluşturarak enerji altyapısını zorlayabilir.",
+    "text": [
+     "Amerikalı çip üreticisi Nvidia, İsrail'deki dört farklı şirkete büyük ölçekli tesisler kurulması amacıyla 200 binin üzerinde ileri teknoloji yapay zekâ işlemcisi sağlayacağını duyurdu. Blackwell ve yeni nesil Rubin tabanlı bu güçlü işlemcilerin, 2030 yılına kadar kademeli olarak hizmete girmesi planlanıyor.",
+     "Söz konusu teknolojik hamle, ülkedeki araştırmacılara, girişimcilere ve geliştiricilere sunulan bilişim kaynaklarını büyük oranda artıracak. Ancak bu devasa kapasite artışı, enerji sektörü açısından ciddi bir risk barındırıyor.",
+     "Yerel basında yer alan bilgilere göre, planlanan bu yeni veri merkezleri İsrail'in toplam elektrik tüketiminin beşte birine ulaşabilir. Sadece bu 200 bin işlemcinin tüketeceği enerjinin, geleneksel bir elektrik santralinin üretiminin yaklaşık yarısına denk geleceği tahmin ediliyor.",
+     "Zaten elektrikli araçların yaygınlaşmasıyla birlikte artan enerji talebi, bu yeni yükle birlikte şebekeyi zorlama noktasına getirdi. Ülkenin 2040 yılına kadar yeni santraller inşa etme planları bulunsa da yenilenebilir enerji projelerindeki gecikmeler, elektrik tarifeleri ve doğal gaz rezervleri üzerinde endişelere yol açıyor."
+    ],
+    "points": [
+     "Nvidia İsrail'e 200 bin yapay zekâ işlemcisi tedarik edecek.",
+     "Yeni veri merkezleri ülkenin elektrik tüketiminin yüzde 20'sini oluşturabilir.",
+     "Artan enerji talebi nedeniyle İsrail'in elektrik şebekesi zorlanabilir."
+    ],
+    "glossary": [
+     {
+      "term": "Veri merkezi",
+      "explain": "Büyük miktarda dijital verinin depolandığı, işlendiği ve internet üzerinden yönetildiği büyük sunucu sistemlerinin bulunduğu tesis."
+     },
+     {
+      "term": "İşlemci",
+      "explain": "Bilgisayarların ve yapay zekâ sistemlerinin komutları yerine getirdiği ve hesaplamaları yaptığı ana donanım birimi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:52:23Z"
+   }
+  },
+  {
+   "id": "ae1553ca8013",
+   "title": "13-14 Aralık gecesi gökyüzünde adeta şenlik yaşanacak",
+   "link": "https://www.sozcu.com.tr/1314-aralik-gecesi-gokyuzunde-adeta-senlik-yasanacak-p387105",
+   "source": "Sözcü",
+   "source_id": "sozcu",
+   "lang": "tr",
+   "published": "2026-12-06T06:24:39Z",
+   "summary": "NASA'nın Aralık 2026 gökyüzü rehberine göre Geminid meteor yağmuru, 13 Aralık'ı 14 Aralık'a bağlayan gece zirveye ulaşac...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/1314aralikgecesigokyuzundeadetasenlikyasanacakkapak8a42285aa7f6738fjpg-yhOBYVhkOUiAqUtxJFcg_A.jpg",
+   "ai": {
+    "relevant": false,
+    "summary": "Aralık ayında Geminid meteor yağmuru, en uzun gece, süper ay ve uzay araçlarının geçişleri gökbilim meraklılarını bekliyor.",
+    "text": [
+     "Aralık ayı, gökyüzü meraklıları için birbirinden etkileyici doğa olaylarına sahne olacak. Yılın en etkileyici göktaşı geçişlerinden biri kabul edilen Geminid meteor yağmuru, 13 Aralık'ı 14 Aralık'a bağlayan gece en yoğun dönemine ulaşacak. Bu yıl Ay'ın erken saatlerde batacak olması, gökyüzünün kararmasını sağlayarak gözlem için elverişli bir ortam yaratacak.",
+     "Gözlemcilerin göktaşlarını fark etmek için tek bir noktaya odaklanmaları gerekmiyor. Şehir ışıklarından uzak bir alanda geniş bir gökyüzü alanını izlemek ve gözlerin karanlığa uyum sağlaması için süre tanımak yeterli oluyor. Diğer göktaşı olaylarından farklı olarak Geminidler, kuyruklu yıldızlar yerine asteroit benzeri bir cismin bıraktığı kalıntılardan meydana geliyor.",
+     "Ayın ilerleyen günlerinde ise Kuzey Yarımküre'de yılın en uzun gecesi yaşanacak ve Kış Üçgeni'ni oluşturan parlak yıldızlar rahatlıkla görülebilecek. Ayrıca 23 Aralık tarihinde gerçekleşecek dolunay, yörüngenin dünyaya en yakın kısmında yaşanacağı için süper ay olarak adlandırılacak. Bu süreçte Ay, normalden biraz daha büyük ve parlak görünecek.",
+     "Ayın dikkat çeken bir diğer uzay gelişmesi ise Jüpiter'in buzlu uydusunu incelemek üzere yola çıkan Europa Clipper aracının gerçekleştirdiği Dünya yakın geçişi oldu. Aracın 2030 yılında hedefine varması öngörülüyor."
+    ],
+    "points": [
+     "Geminid meteor yağmuru 13-14 Aralık gecesi zirveye ulaşacak.",
+     "21 Aralık'ta Kuzey Yarımküre'de yılın en uzun gecesi yaşanacak.",
+     "23 Aralık'ta gerçekleşecek dolunay süper ay olarak adlandırılıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Süper Ay",
+      "explain": "Ay'ın Dünya'ya yörüngesindeki en yakın noktaya geldiği sırada dolunay evresinde olması durumudur."
+     },
+     {
+      "term": "Gündönümü",
+      "explain": "Güneş'in gökyüzünde ulaştığı en yüksek veya en alçak noktaya bağlı olarak yılın en uzun gece veya gündüzünün yaşandığı zamandır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:52:28Z"
+   }
+  },
+  {
+   "id": "5986a1971334",
+   "title": "Google, Antigravity uzak ajanlarına terminal ve Git ekledi",
+   "link": "https://yapaytu.com/google-antigravity-uzak-ajan-terminal-git/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-06T06:15:00Z",
+   "summary": "Google, Antigravity'nin bulut ajanlarına terminal, Git ve tarayıcı araçları ekledi. Güncelleme, kodu uzaktan inceleme ve düzenli görev çalıştırmayı kapsıyor.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Google, Antigravity uzaktan çalışan yapay zekâ ajanlarına terminal, Git, yerleşik tarayıcı ve paralel çalışan ajan yönetimi gibi yeni yetenekler ekledi.",
+    "text": [
+     "Google, Antigravity adlı uzaktan çalışan yapay zekâ ajanları sistemine terminal erişimi, Git entegrasyonu ve yerleşik tarayıcı kullanımı getirdi. Bu yenilikler sayesinde geliştiriciler, bulutta kod yazan ajanın çalışma ortamına doğrudan girerek dosyaları inceleyebiliyor ve yapılan değişiklikleri GitHub platformuna gönderebiliyor.",
+     "Güncellemeyle birlikte gelen yerleşik tarayıcı, ajanın web uygulamasını açmasını, adımları takip etmesini ve günlük kayıtlarını incelemesini mümkün kılıyor. Ayrıca /swarm komutu, ortak bir görev panosu üzerinden birden fazla bulut ajanının paralel olarak çalıştırılmasına olanak tanıyor. Zamanlanmış otomasyonlar ise kullanıcıların dizüstü bilgisayarı kapalıyken bile arka planda saatlik, günlük veya haftalık görevler yürütmesini sağlıyor.",
+     "Sistem ayrıca 80'den fazla yeni eklenti desteği, Canva ve Firebase gibi kişisel bağlantılar ve OAuth yetkilendirme yöntemi sunuyor. API anahtarları ise çalışma ortamının dışında gizli erişim bilgileri olarak saklanıyor. Diğer yandan, haftalık aktif kullanıcı sayısının 5 milyona ulaştığı ve tüm kullanıcılar için Gemini kotasının sıfırlandığı açıklandı.",
+     "Geliştiricilerin bu araçları kullanırken küçük ve hassas veriler içermeyen projelerle deneme yapması öneriliyor. Ajanların dosya değiştirmeden ve GitHub'a gönderim yapmadan önce insan onayını beklemesi, güvenli bir çalışma akışı oluşturmak açısından önem taşıyor."
+    ],
+    "points": [
+     "Antigravity ajanlarına terminal ve Git entegrasyonu eklendi.",
+     "Paralel ajan yönetimi için /swarm komutu kullanıma sunuldu.",
+     "Tüm kullanıcılar için Gemini kotasının sıfırlandığı duyuruldu."
+    ],
+    "glossary": [
+     {
+      "term": "Git",
+      "explain": "Yazılım projelerindeki dosya değişikliklerini takip etmeyi ve ekip halinde çalışmayı sağlayan bir sürüm kontrol sistemidir."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılımların birbiriyle veri alışverişi yapmasını sağlayan arayüzdür."
+     },
+     {
+      "term": "OAuth",
+      "explain": "Kullanıcıların şifrelerini paylaşmadan uygulamalara güvenli bir şekilde yetki vermesini sağlayan bir kimlik doğrulama yöntemidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:52:33Z"
+   }
+  },
+  {
    "id": "6399dd430244",
    "title": "İsrail basını: Nvidia'nın 200 bin işlemci tedariki, İsrail'in elektrik şebekesinde yük oluşturacak",
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/israil-basini-nvidianin-200-bin-islemci-tedariki-israilin-elektrik-sebekesinde-yuk-olusturacak/4149232",
@@ -280,7 +402,7 @@
    "published": "2026-12-05T15:39:32Z",
    "summary": "ABD merkezli yapay zeka şirketi Anthropic'in başlıca yatırımcılarından Jaan Tallinn, yapay zekanın insan kontrolünü aşmasını engelleyecek herhangi bir önlem alınmazsa gelecek birkaç yıl içinde \"insanlığın yok olacağını\" öngördüğünü belirtti.",
    "image": null,
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "bb52ffdc3eed",
@@ -5255,7 +5377,34 @@
    "published": "2026-12-02T09:44:03Z",
    "summary": "Veliler, okullardaki ürünlerinde yapay zekâyı zorunlu tutan ve öğrencileri riske attığını öne sürdükleri Google'a karşı toplu dava açtı.",
    "image": "https://imgrosetta.webtekno.com/file/699499/699499-640xauto.jpg",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Veliler, Google'ın eğitim ürünlerinde yapay zekâyı zorunlu tutması ve bu teknolojinin okullarda yasaklanması halinde arama hizmetlerinin engellenmesi nedeniyle toplu dava açtı.",
+    "text": [
+     "Bir grup veli, Google'ın öğrencilere yönelik eğitim ürünlerinde yapay zekâ teknolojilerini zorunlu kılan politikalarına karşı toplu dava açtı. Şirketin, yapay zekâ kullanımını yasaklayan okullardaki öğrencilerin arama hizmetlerinden yararlanamayacağını açıklaması büyük tepki toplamıştı.",
+     "Kasım ayında yapay zekânın arama özelliklerinin ayrılmaz bir parçası olduğunu savunan şirket, gelen eleştirilere rağmen geri adım atmamıştı. Okul yönetimleri, hükümet yetkilileri ve hatta şirketin kendi çalışanları tarafından da eleştirilen bu karar üzerine harekete geçen veliler, yapay zekâsız eğitim ürünleri talep ediyor.",
+     "Açılan dava dilekçesinde, şirketin okul bölgelerinin güvenini kötüye kullandığı ve Gemini adlı yapay zekâ modelini gençlerin hayatına sokmak için eğitim araçlarını kullandığı belirtildi. Amerikan okullarının çoğunda öğrencilere sağlanan cihazlar üzerinden yürütülen bu sürecin, gençlerde bilişsel gerilemeyi hızlandırdığı öne sürüldü.",
+     "Çeşitli hukuk merkezleri tarafından yürütülen davada, teknolojinin reşit olmayanlar için yarattığı güvenlik risklerine ve şirketin gençleri ticari bir fırsat olarak görmesine dikkat çekiliyor. Veliler, şirketin arama motoru ile yapay zekâ araçlarını birbirinden ayırmasını istiyor."
+    ],
+    "points": [
+     "Veliler, Google'a karşı toplu dava açarak yapay zekasız eğitim ürünleri talep ediyor.",
+     "Şirketin, yapay zekayı yasaklayan okullarda arama hizmetlerini engellemesi büyük tepki çekti.",
+     "Davacılar, yapay zekaya bağımlılığın öğrencilerde bilişsel gerilemeyi hızlandırdığını öne sürüyor."
+    ],
+    "glossary": [
+     {
+      "term": "Gemini",
+      "explain": "Google tarafından geliştirilen gelişmiş bir yapay zekâ modeli ve asistanı."
+     },
+     {
+      "term": "Chromebook",
+      "explain": "Genellikle eğitim kurumlarında kullanılan, Google'ın Chrome işletim sistemini çalıştıran taşınabilir bilgisayar."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:52:46Z"
+   }
   },
   {
    "id": "a29e753ff349",
@@ -5630,7 +5779,37 @@
    "published": "2026-12-02T08:20:00Z",
    "summary": "Yapay zekâ ajanını n8n ile her sabah çalıştır. Türkiye saat dilimini, Schedule Trigger ayarlarını ve otomatik çalışma testini örnek görevle adım adım öğren.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "n8n platformundaki yapay zekâ ajanlarını otomatik olarak her gün veya hafta içi belirli bir saatte çalıştırmak için zamanlayıcı düğümü ve saat dilimi ayarlarının nasıl yapılacağı anlatılıyor.",
+    "text": [
+     "Yapay zekâ ajanlarını her sabah manuel olarak tetiklemek yerine n8n platformunda belirli bir saate sabitlemek mümkündür. Bunun için akışa sohbet mesajı yerine Schedule Trigger adı verilen zamanlayıcı düğümü bağlanır ve ajanın yapacağı görev doğrudan bu alana yazılır.",
+     "Doğru saatte çalışma için iş akışının ayarlar menüsünden saat diliminin Europe/Istanbul olarak seçilmesi şarttır. Zamanlayıcı günün her günü için ayarlanabileceği gibi, sadece hafta içini kapsayacak şekilde de yapılandırılabilir. İsteyen kullanıcılar bu zamanlamayı Cron kuralları kullanarak da yazabilir.",
+     "İlk kurulumda doğru sonucu görebilmek için verilerin sabit tutulması ve akışın hemen sonrası için test edilmesi önerilir. Otomatik çalıştırmaların başarılı olup olmadığı Executions ekranından takip edilir ve sorun yaşanması durumunda akışın yayımlanma durumu ile saat dilimi kontrol edilir."
+    ],
+    "points": [
+     "Zamanlayıcı düğümü ile ajanı her gün belirli saatte çalıştırabilirsiniz.",
+     "Saat dilimini İstanbul olarak ayarlayarak doğru zamanda tetikleme sağlayın.",
+     "Test sonuçlarını Executions ekranından kontrol ederek akışı doğrulayın."
+    ],
+    "glossary": [
+     {
+      "term": "AI Agent",
+      "explain": "Kullanıcıdan aldığı görevleri yerine getiren ve araçları kullanarak problem çözen yapay zekâ ajanıdır."
+     },
+     {
+      "term": "Schedule Trigger",
+      "explain": "İş akışlarını önceden belirlenen gün ve saatlerde otomatik olarak başlatan zamanlayıcı düğümüdür."
+     },
+     {
+      "term": "Cron",
+      "explain": "Belirli görevlerin zamanlanmasını ve düzenli aralıklarla tekrarlanmasını sağlayan kısa komut sistemidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:52:52Z"
+   }
   },
   {
    "id": "a7c142b28fe2",
@@ -5792,7 +5971,38 @@
    "published": "2026-12-02T07:50:00Z",
    "summary": "Amazon, kodlama ve ajan işleri için 1,1 trilyon parametreli açık ağırlıklı modeli Ergo'yu yayınladı. Fiyatı, erişimi ve sınırları burada.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Amazon, 1,1 trilyon parametreli ilk açık ağırlıklı yapay zekâ modeli Ergo'yu duyurdu.",
+    "text": [
+     "Amazon, 1 Aralık 2026 tarihinde Ergo adını taşıyan ilk açık ağırlıklı yapay zekâ modelini kullanıcılarla buluşturdu. Ağırlıkları herkes tarafından indirilebilen bu model, özellikle yazılım geliştirme ve uzun süreli iş süreçlerini yöneten yapay zekâ ajanları için optimize edildi.",
+     "Toplamda 1,1 trilyon parametreye sahip olan Ergo, uzmanlar karışımı mimarisini kullanarak her işlem adımında 55 milyar parametreyi aktif hale getiriyor. Bu yapı, modelin hem yüksek performansla çalışmasını hem de maliyetlerin düşük kalmasını sağlıyor. 1 milyon tokenlık bağlam penceresi sunan sistem, Hugging Face üzerinden ücretsiz olarak indirilebiliyor ya da Amazon Bedrock aracılığıyla kullanılabiliyor.",
+     "Şirketin paylaştığı verilere göre kodlama testlerinde güçlü sonuçlar elde eden model, yalnızca metin tabanlı verileri işleyebiliyor ve görselleri desteklemiyor. Türkçe dil desteği resmi olarak belirtilmediği için kullanıcıların kendi testlerini yapması öneriliyor. Veri güvenliğine önem veren şirketler, modeli kendi sunucularında çalıştırarak tam kontrol sağlayabiliyor.",
+     "Bağımsız test sonuçları henüz netleşmemiş olsa da, modelin sunduğu uygun fiyat politikası ve ticari kullanıma izin veren lisansı dikkat çekiyor. Geliştiriciler, yüksek token kapasitesi gerektiren kodlama görevlerinde Ergo'yu değerlendirebiliyor."
+    ],
+    "points": [
+     "Ergo, Amazon'un 1,1 trilyon parametreli ilk açık ağırlıklı dil modelidir.",
+     "Model, Hugging Face üzerinden ücretsiz indirilebilir veya Bedrock'ta çalıştırılabilir.",
+     "Yalnızca metin işleyebilen Ergo, görsel ve diyagramları okuyamamaktadır."
+    ],
+    "glossary": [
+     {
+      "term": "Açık ağırlıklı model",
+      "explain": "Eğitimi tamamlanmış yapay zekâ dosyalarının herkes tarafından indirilip kendi sunucularda çalıştırılmasına izin veren modellerdir."
+     },
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modelinin öğrendiği bilgileri sakladığı ve karar verirken kullandığı ayarlanabilir sayısal değerlerdir."
+     },
+     {
+      "term": "Bağlam penceresi",
+      "explain": "Yapay zekânın tek seferde okuyup işleyebileceği maksimum metin uzunluğudur."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:52:56Z"
+   }
   },
   {
    "id": "18ea93960ce9",
@@ -5839,7 +6049,38 @@
    "published": "2026-12-02T07:40:00Z",
    "summary": "Amazon Ergo'yu Bedrock API anahtarıyla Claude Code, Codex ve OpenCode'a bağlamanın resmi adımları, model kimliği, fiyatı ve sık görülen hatalar.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Amazon Ergo modelini Codex, OpenCode ve Claude Code gibi farklı kodlama araçlarıyla kullanabilmek için gereken resmi kurulum adımları paylaşıldı.",
+    "text": [
+     "Amazon Ergo modelini kendi donanımını kurmadan test etmek isteyenler, Amazon Bedrock konsolu üzerinden aldıkları API anahtarını kullanarak birkaç dakika içinde sistemi aktif hale getirebiliyor. İşleme başlamak için AWS hesabı ve uygun model kimliği yeterli oluyor. Model çağrılırken doğrudan \"amazon.ergo-1.0\" yazılması hata verdiğinden, çağrının küresel veya bölgeler arası çıkarım profiliyle yapılması gerekiyor.",
+     "Codex ve OpenCode araçları Bedrock platformuna ek bir araca ihtiyaç duymadan doğrudan bağlanabiliyor. Bu araçlar için ilgili yapılandırma dosyalarına model kimliği, sağlayıcı ve temel adres bilgileri ekleniyor. Öte yandan Claude Code, Anthropic mesaj formatını kullandığı için doğrudan bağlantı kuramıyor; bu nedenle bilgisayar üzerinde çalışan yerel bir LiteLLM proxy yazılımının araya kurulması gerekiyor.",
+     "Kurulum sürecinde ve kullanım sırasında bazı yaygın hatalarla karşılaşılabiliyor. Çıplak model kimliği kullanımı 400 hatasına, yetki eksiklikleri 430 erişim reddine ve istek sınırlarının aşılması ise yavaşlatma hatasına yol açabiliyor. Ayrıca modelin her sorudan önce düşünme süreci işletmesi nedeniyle, boş yanıt almamak için çıktı sınırının en az 8.192 token olarak ayarlanması gerekiyor.",
+     "Fiyatlandırma tarafında ise küresel profilin ABD dışı veri kısıtlaması olmayan kullanıcılar için daha ekonomik olduğu belirtiliyor. Model her soru için ek token harcadığından, özellikle kısa ve sık sorgular yapan kullanıcıların faturalarını ilk haftadan kontrol etmeleri öneriliyor."
+    ],
+    "points": [
+     "Amazon Ergo, Bedrock konsolundan alınan API anahtarıyla kolayca test edilebiliyor.",
+     "Codex ve OpenCode doğrudan bağlanırken Claude Code için LiteLLM proxy gerekiyor.",
+     "Model her soru öncesinde düşündüğü için çıktı sınırı en az 8.192 token olmalı."
+    ],
+    "glossary": [
+     {
+      "term": "Çıkarım Profili",
+      "explain": "Yapay zekâ modelinin istekleri en verimli şekilde işleyebilmesi için farklı AWS bölgelerini bir araya getiren yönlendirme yapısıdır."
+     },
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modellerinin metinleri işlerken kullandığı kelime veya kelime parçası halindeki en küçük veri birimidir."
+     },
+     {
+      "term": "Proxy",
+      "explain": "Farklı yazılımlar veya ağlar arasındaki iletişimi sağlayan ve istekleri aracı olarak yönlendiren yazılım katmanıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:01Z"
+   }
   },
   {
    "id": "52da78b454d8",
@@ -5889,7 +6130,38 @@
    "published": "2026-12-02T07:30:00Z",
    "summary": "Amazon Ergo'nun açık ağırlıklarını indirip vLLM ya da SGLang ile kendi sunucunda çalıştırma: dosya boyutları, resmi komutlar, lisans ve donanım hesabı.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Amazon Ergo modelini kendi sunucusunda çalıştırmak isteyenler için vLLM ve SGLang ile kurulum adımları, donanım gereksinimleri ve maliyet detayları açıklandı.",
+    "text": [
+     "Amazon Ergo modelinin ağırlıkları, Hugging Face üzerinden ücretsiz olarak erişime sunuluyor. Modeli bulut tabanlı hazır servisler yerine kendi sunucusunda çalıştırmak isteyenler, vLLM veya SGLang gibi popüler araçları kullanabiliyor. Kurulum için öncelikle Hugging Face hesabı ile giriş yapmak ve model dosyalarınınin boyutuna uygun disk alanına sahip olmak gerekiyor.",
+     "Modelin en küçük sürümü olan MXFP4 yaklaşık 626 GB boyutunda olduğu için standart bir bilgisayara sığmıyor ve çok sayıda gelişmiş grafik işlemci birimi barındıran güçlü sunucular gerektiriyor. Uzmanlar, donanım planlamasının modelin toplam dosyasına göre yapılması gerektiğini, çünkü aktif parametre sayısı azalsa bile tüm ağırlıkların bellekte yer kaplaması gerektiğini belirtiyor.",
+     "Kurulum aşamasında vLLM veya SGLang için gerekli kütüphaneler kurulduktan sonra komut satırı üzerinden sunucu başlatılabiliyor. Docker yardımıyla da çalıştırılabilen model, kullanıcılara OpenAI uyumlu bir uç nokta sağlıyor. Ancak bu yöntemin bulut servislerine kıyasla bireysel kullanıcılar ve küçük ekipler için maliyetli olabileceği vurgulanıyor.",
+     "Ergo'nun lisansı ticari kullanıma, yeniden dağıtıma ve model üzerinde değişiklik yapmaya izin veriyor ancak Amazon'un kullanım politikalarına uyulması şart koşuluyor. Kendi sunucusunda çalıştırma seçeneği, özellikle müşteri verilerinin dışarı çıkmasını istemeyen veya model üzerinde özelleştirme yapmayı hedefleyen kurumlar için önem taşıyor."
+    ],
+    "points": [
+     "En küçük sürüm olan MXFP4 dosyası 626 GB boyutundadır.",
+     "Model vLLM veya SGLang araçlarıyla kendi sunucunuzda çalıştırılabilir.",
+     "Özel lisansı ticari kullanıma ve ince ayar yapmaya izin verir."
+    ],
+    "glossary": [
+     {
+      "term": "vLLM",
+      "explain": "Yapay zekâ modellerini kendi sunucunuzda hızlı ve verimli bir şekilde çalıştırmanızı sağlayan açık kaynaklı bir sunucu yazılımıdır."
+     },
+     {
+      "term": "GPU",
+      "explain": "Yapay zekâ modellerini eğitmek ve çalıştırmak için gereken yoğun matematiksel işlemleri hızlandıran grafik işlemci birimidir."
+     },
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modelinin öğrendiği bilgileri saklamak ve tahmin yapmak için kullandığı sayısal ağırlıklardır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:05Z"
+   }
   },
   {
    "id": "5be2b04315ca",
@@ -5941,7 +6213,38 @@
    "published": "2026-12-02T07:20:00Z",
    "summary": "Amazon Ergo'yu Kimi K3.1 Pro, GLM 5.3, Claude Opus 5.5 ve GPT-6 Astra ile Amazon'un yayınladığı kodlama ve ajan testlerinde karşılaştırdık.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Amazon'un yeni yapay zekâ modeli Ergo, kodlama ve otomasyon testlerinde kapalı modellerin gerisinde kalsa da hız ve fiyat avantajıyla dikkat çekiyor.",
+    "text": [
+     "Amazon tarafından geliştirilen Ergo modeli, ABD merkezli açık yapay zekâ modelleri arasında öne çıkarken, Çinli ve kapalı sistem rakipleriyle yapılan karşılaştırmalarda farklı sonuçlar veriyor. Şirketin paylaştığı verilere göre Ergo, 1,1 trilyon parametreli bir yapıya sahip bulunuyor.",
+     "Gerçek yazılım depolarındaki hataları çözmeyi amaçlayan DeepSWE testinde Ergo, Claude Opus 5.5 ve GPT-6 Astra'yı geride bırakırken Kimi K3.1 Pro'nun arkasında yer alıyor. Ancak Amazon'un kendi iç kodlama testinde Opus 5.5 açık ara üstünlük kuruyor.",
+     "Ergo; hız, maliyet ve açık ağırlıklı yapısıyla öne çıkıyor. Amazon altyapısında benzer işleri rakiplerine göre daha hızlı ve ekonomik şekilde tamamlayabilen model, yalnızca metin verilerini işleyebiliyor ve her komutta önceden bir düşünme adımı çalıştırıyor.",
+     "Seçim rehberine göre en yüksek doğruluk için kapalı sistemler tercih edilirken, ABD merkezli açık bir model arayanlar veya AWS altyapısı kullananlar için Ergo avantaj sunuyor. Bağımsız test sonuçları netleşene kadar kullanıcıların kendi kod tabanlarında denemeler yapması öneriliyor."
+    ],
+    "points": [
+     "Ergo, Kimi K3.1 Pro ve Claude Opus 5.5 ile karşılaştırıldı.",
+     "Model, DeepSWE testinde bazı rakiplerini geride bırakmayı başardı.",
+     "Ergo, hız ve maliyet avantajıyla ön plana çıkıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Uzman Karışımı",
+      "explain": "Yapay zekâ modelinin tamamı yerine yalnızca ilgili kısmın çalışmasını sağlayarak hız ve verimlilik sunan bir mimari."
+     },
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modelinin bilgiyi öğrenmek ve karar vermek için kullandığı ayarlanabilir sayısal değerler."
+     },
+     {
+      "term": "Bağlam Penceresi",
+      "explain": "Yapay zekâ modelinin tek seferde okuyup işleyebileceği maksimum metin ve veri miktarı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:09Z"
+   }
   },
   {
    "id": "e1a5d6559079",
@@ -5953,7 +6256,30 @@
    "published": "2026-12-02T06:15:00Z",
    "summary": "NVIDIA, Nemotron 4 Super için 2027 başını, Nemotron 3.5 Decision için 15 Aralık'ı işaret etti. Açık modeller kodlama ve kurumsal ajan görevlerini hedefliyor.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "NVIDIA, uzun süreli kodlama ve kurumsal işlemler için Nemotron 4 ailesini duyururken, karar verme odaklı Nemotron 3.5 Decision modelini tanıttı.",
+    "text": [
+     "NVIDIA, Washington'daki etkinlikte kodlama ve kurumsal işler için tasarlanan yeni Nemotron 4 model ailesini tanıttı. Ailenin ilk üyesi olan Nemotron 4 Super'ın 2027 yılının başlarında çıkması bekleniyor.",
+     "Nemotron 4 ailesi, uzun süren kodlama ve kurumsal veri işleme görevlerini yerine getiren yapay zekâ ajanları için geliştirildi. Şirket, Super modelinin ardından Ultra ve Lightning versiyonlarının da geleceğini duyurdu.",
+     "Aynı duyuruda yer alan sekiz milyar parametreli Nemotron 3.5 Decision ise belirli seçenekler arasından seçim yapmaya odaklanıyor. Modelin 15 Aralık tarihinde sunulması planlanıyor.",
+     "Decision; gelen belgeleri sınıflandırma, uygun aracı seçme ve işlemleri daha büyük modellere ya da insanlara yönlendirme gibi dar karar görevlerinde kullanılabiliyor. Geliştiriciler bu modelleri kendi verileriyle eğitebiliyor."
+    ],
+    "points": [
+     "Nemotron 4 Super modeli 2027 başında çıkacak.",
+     "Nemotron 3.5 Decision 15 Aralık'ta sunulacak.",
+     "Decision sekiz milyar parametreyle karar verecek."
+    ],
+    "glossary": [
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modelinin eğitim sırasında öğrendiği ve kararlarını verirken kullandığı sayısal değerleri ifade eder."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:13Z"
+   }
   },
   {
    "id": "7dd4188b1568",
@@ -6005,7 +6331,38 @@
    "published": "2026-12-01T21:30:00Z",
    "summary": "Agent Office, Claude Code'daki her alt ajana 3D bir ofiste masa veriyor. Kurulum komutu, hata seviyeleri, Docker takibi ve patron modu burada.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Agent Office, Claude Code alt ajanlarının faaliyetlerini ve hatalarını üç boyutlu sanal bir ofiste canlı olarak izlemeyi sağlayan ücretsiz bir eklentidir.",
+    "text": [
+     "Agent Office, yazılım geliştirme aracı Claude Code için geliştirilmiş açık kaynaklı ve ücretsiz bir eklentidir. Projede çalışan farklı yapay zekâ alt ajanlarına üç boyutlu bir ofiste çalışma masası atayan bu araç, terminal ekranındaki karmaşık akışı görsel bir ortama taşır.",
+     "Kurulum için Claude Code ve Node.js 18 veya üzeri bir sürüm yeterlidir. Proje klasöründe kurulum komutu çalıştırıldığında sistem otomatik olarak bir ekip oluşturur ve tarayıcıda açılan sanal ofis üzerinden ajanların faaliyetleri takip edilir. Ajanlar iş aldıkça masalarına yürür ve yaptıkları işlemler başlarındaki konuşma balonlarında görünür.",
+     "Eklenti, hata takibi ve Docker entegrasyonu gibi işlevsel özellikler sunar. Hata durumlarında masalar renk değiştirerek alarm verir, sorunlu konteynerlerle çalışan ajanlar ise kanepeye yönlendirilir. Kullanıcılar isterse karakterleri yöneterek ofiste dolaşabilir veya sinema kamerası moduyla süreci izleyebilir.",
+     "Ücretsiz sürüm basit şekillerden oluşan bir arayüze sahipken, harici üç boyutlu tasarım paketleri kullanılarak görünüm özelleştirilebilir. Projeyi Claude Code ile bağlamadan denemek isteyenler için bir simülasyon modu da bulunmaktadır."
+    ],
+    "points": [
+     "Ajanların faaliyetleri tarayıcıdaki üç boyutlu ofiste izlenir.",
+     "Hatalar renkli alarmlarla ve uyarı seviyeleriyle takip edilir.",
+     "Claude Code olmadan simülasyon moduyla test edilebilir."
+    ],
+    "glossary": [
+     {
+      "term": "Claude Code",
+      "explain": "Yazılım geliştirme süreçlerinde kod yazma ve düzenleme gibi görevleri yerine getiren bir yapay zekâ aracıdır."
+     },
+     {
+      "term": "Docker",
+      "explain": "Yazılım uygulamalarının farklı ortamlarda sorunsuz çalışmasını sağlayan bir konteyner platformudur."
+     },
+     {
+      "term": "Node.js",
+      "explain": "JavaScript kodlarının bilgisayarda veya sunucuda çalıştırılmasını sağlayan bir yazılım ortamıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:18Z"
+   }
   },
   {
    "id": "313f8c5787f3",
@@ -6175,7 +6532,34 @@
    "lang": "tr",
    "published": "2026-12-01T18:16:11Z",
    "summary": "Türkiye'nin ilk ve tek anayurt güvenliği fuarı SEDEC 2026'da düzenlenen \"Savunma Tedarik Zinciri Güvenliği\" panelinde, savunma sanayisinde tedarik zincirinin güvenliği ve dayanıklılığı, siber güvenlik ve yapay zeka konuları ele alındı.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "SEDEC 2026 etkinliklerinde konuşan savunma sanayisi yöneticileri, tedarik zinciri güvenliği, siber tehditler ve yerlileştirme çalışmalarını ele aldı.",
+    "text": [
+     "SEDEC 2026 kapsamında gerçekleştirilen oturumlarda, savunma sanayisinin önde gelen kurumlarının yöneticileri tedarik zinciri güvenliği, siber riskler ve yerli üretim hedeflerini masaya yatırdı. Küresel tedarik zincirlerinin her geçen gün daha fazla hedef haline geldiğine dikkat çeken sektör temsilcileri, özellikle savunma alanındaki sevkiyatların kritik önem taşıdığını vurguladı.",
+     "Oturumda söz alan konuşmacılar, internete bağlı tüm cihazların ve kurumsal yazılımların ciddi siber tehditler barındırdığına işaret ederek bilgi güvenliğinin artık kaçınılmaz bir gerçeklik olduğunu belirtti. Salgın sürecinin ardından küreselleşme odaklı tedarik anlayışının yerini sürdürülebilir ve değişen şartlara uyum sağlayan yapıların aldığını ifade eden yetkililer, yurt dışı bağımlılığın azaltılması için yürütülen millileştirme hamlelerinin hız kesmeden sürdüğünü kaydetti.",
+     "Savunma şirketlerinin tedarikçilerine milyarlarca dolarlık siparişler verdiğini ve yerli ekosistemi büyütmek için büyük altyapı yatırımları yapıldığını aktaran yöneticiler, stratejik ham maddeler ile alt bileşenlerin yerlileştirilmesine öncelik verdiklerini bildirdi. Binlerce yerli tedarikçiyle ortak çalışmalar yürüten kurumlar, üretim süreçlerindeki aksaklıkları önlemek ve ihracat başarısını artırmak amacıyla dayanıklı bir tedarik ağı inşa etmeyi hedefliyor."
+    ],
+    "points": [
+     "Savunma sanayisinde tedarik zincirleri siber saldırılar ve çeşitli jeopolitik riskler nedeniyle tehdit altında.",
+     "Şirketler dışa bağımlılığı azaltmak için millileştirme oranlarını hızla artırıyor.",
+     "Yerli yan sanayi ve tedarikçi ekosisteminin güçlendirilmesi üretim sürekliliği için kritik görülüyor."
+    ],
+    "glossary": [
+     {
+      "term": "Millileştirme",
+      "explain": "Dışarıdan temin edilen kritik ürün, parça veya yazılımların ülke içinde yerli imkanlarla üretilmesi."
+     },
+     {
+      "term": "Siber güvenlik",
+      "explain": "Dijital sistemleri, ağları ve verileri internet üzerinden gelebilecek saldırılara karşı koruma çalışmaları."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:24Z"
+   }
   },
   {
    "id": "3f13b4e48edd",
@@ -6186,7 +6570,35 @@
    "lang": "tr",
    "published": "2026-12-01T17:33:00Z",
    "summary": "Matematikçilerin 69 yıldır çözmeye çalıştığı geometri problemi, Google'ın yapay zekâ sisteminin yardımıyla çözüme kavuşmuş olabilir. Üstelik geliştirilen ispat bilgisayar tarafından da doğrulandı.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213620/1200x675google-in-yapay-zekasi-69-yillik-matematik-problemini-cozdu.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213620/1200x675google-in-yapay-zekasi-69-yillik-matematik-problemini-cozdu.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Google'ın yapay zekâ sistemi, 1957 yılından beri çözülemeyen üç boyutlu Hadwiger kaplama varsayımını çözerek üst sınırı sekize indirdi.",
+    "text": [
+     "Google Research bünyesinde geliştirilen deneysel bir yapay zekâ sistemi, matematik dünyasında uzun süredir merak uyandıran 69 yıllık bir problemi geride bıraktı. İsviçreli matematikçi Hugo Hadwiger tarafından 1957 yılında ortaya atılan kaplama varsayımı, üç boyutlu cisimlerin kendi kopyalarıyla ne kadar sarılabileceğini inceliyordu. Daha önce 2023 yılında yapılan bir çalışmada üst sınır 14 olarak belirlenmişti. Yeni araştırma ise bu sınırı sekiz kopyaya düşürmeyi başardı.",
+     "Çözüm sürecinde yapay zekâ, kaplama problemini doğrudan ele almak yerine \"sınır aydınlatma\" adı verilen farklı bir matematiksel yöntem kullandı. Buna göre bir cismin yüzeyinin tamamen aydınlatılması için gereken ışık yönleri hesaplandı. Sistem, yüzeyde kalan gölge sınırlarını inceleyerek iki ana yöne ek olarak altı farklı ışık yönünün daha kullanılması gerektiğini saptadı ve bu sayede gerekli matematiksel ispatı tamamladı.",
+     "Araştırmacılar, yapay zekânın geliştirdiği bu çözümü insan denetiminden geçirerek bir makale hâline getirdi. Bununla birlikte, ispatın güvenilirliğini artırmak için Lean 4 adı verilen biçimsel bir doğrulama aracı kullanıldı. Bilgisayar ortamında tamamen denetlenen bu çözüm, on binlerce satırlık kodla hiçbir açık bırakılmadan hatasız şekilde doğrulandı.",
+     "Elde edilen bu başarı, her ne kadar tüm boyutlar için genel bir çözüm sunmasa da yapay zekânın karmaşık bilimsel konulardaki potansiyelini bir kez daha gözler önüne serdi. Dört ve daha yüksek boyutlar için varsayımın geçerliliği gizemini korumaya devam ederken, üç boyutlu uzaydaki bu sınırın aşılması matematik alanında önemli bir eşik olarak değerlendiriliyor."
+    ],
+    "points": [
+     "Google'ın yapay zekâsı 69 yıllık geometri problemini çözdü.",
+     "Üç boyutlu cisimler için kaplama üst sınırı sekize indirildi.",
+     "Yapay zekânın bulduğu ispat Lean 4 aracıyla doğrulandı."
+    ],
+    "glossary": [
+     {
+      "term": "Dışbükey cisim",
+      "explain": "Herhangi iki noktası arasındaki doğru parçasının tamamı kendi içinde kalan geometrik şekillerdir."
+     },
+     {
+      "term": "Lean 4",
+      "explain": "Matematiksel ifadelerin ve ispat adımlarının bilgisayar tarafından mantıksal açıdan denetlenmesini sağlayan bir doğrulama aracıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:28Z"
+   }
   },
   {
    "id": "fc5b2bb37a8e",
@@ -6197,7 +6609,31 @@
    "lang": "tr",
    "published": "2026-12-01T17:15:00Z",
    "summary": "OpenAI ve AWS, Bedrock üzerinde siber güvenlik modellerini ve ortak mühendislik desteğini genişletiyor. Uygun müşteriler için bulut kullanım kredisi de var.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI ve AWS, siber güvenlik modellerini bulut altyapısında buluşturmak ve ortak mühendislik desteği sunmak amacıyla ortaklıklarını genişletti.",
+    "text": [
+     "OpenAI ve AWS, siber güvenlik alanındaki iş birliklerini kapsamlı bir şekilde büyüttüklerini duyurdu. Bu hamleyle birlikte Amazon Bedrock altyapısı üzerinden çeşitli siber savunma modellerine erişim sağlanırken, geliştiriciler için yeni mühendislik destekleri de devreye alınıyor.",
+     "Yapılan açıklamaya göre, uygun müşteriler güvenlik açıklarını tespit etmek ve savunma mekanizmalarını test etmek amacıyla Daybreak Red üzerinden GPT-6 Cyber, Daybreak Blue üzerinden ise GPT-6 Sol ve GPT-6 Luna modellerini kullanabiliyor. Daha güçlü performans sunması beklenen GPT-6.2 Cyber modelinin ise ilerleyen dönemde platforma dahil olacağı belirtiliyor.",
+     "Ortaklık kapsamında ayrıca AWS Continuum ile kod güvenliği bulgularının Daybreak sistemine bağlanması hedefleniyor. Bu sayede yazılım ekipleri, tespit edilen güvenlik açıklarını sistemin çalıştığı gerçek ağ ortamına göre değerlendirip önceliklendirebilecek ve önerilen kod düzeltmelerini test edebilecek.",
+     "Öte yandan temel hizmet sektörlerindeki bazı kullanıcılar için toplam 25 milyon dolara varan kullanım kredisi sağlanacağı açıklandı. Belirli şartlara bağlı olan bu kredilerin müşteri başına 50 bin dolar olduğu ve Mart 2027 sonuna kadar geçerli olacağı ifade ediliyor."
+    ],
+    "points": [
+     "OpenAI ve AWS siber güvenlik iş birliğini genişletti.",
+     "Uygun müşterilere toplam 25 milyon dolara kadar kredi sağlanacak.",
+     "Geliştiriciler güvenlik açıklarını test etmek için yeni modellere erişebilecek."
+    ],
+    "glossary": [
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modelinin metinleri işlerken böldüğü en küçük anlamlı kelime veya karakter parçalarıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:33Z"
+   }
   },
   {
    "id": "bfae008bb359",
@@ -6208,7 +6644,39 @@
    "lang": "tr",
    "published": "2026-12-01T17:15:00Z",
    "summary": "Ai2, DR Tulu 2 modelini ve araştırma ajanlarını yerel arama ortamlarında eğiten DR-Anything altyapısını açtı. Geliştiriciler kendi belgeleriyle çalışabiliyor.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Ai2, canlı web aramasına bağımlılığı azaltan dört milyar parametreli açık araştırma ajanı DR Tulu 2 ile DR-Anything altyapısını yayımladı.",
+    "text": [
+     "Araştırma alanında faaliyet gösteren Ai2, soruları yanıtlamak için arama yapıp belgeleri inceleyen DR Tulu 2 isimli açık araştırma ajanını ve eğitim altyapısı olan DR-Anything sistemini duyurdu. Dört milyar parametrelik bu model, canlı web aramalarına sürekli bağımlı kalmak yerine önceden hazırlanan yerel belge ortamlarını kullanarak eğitim sürecini sürdürmeyi amaçlıyor.",
+     "Yayımlanan paketin içeriğinde model ağırlıkları, eğitim yöntemi, DR-Anything altyapısı ve simüle edilmiş arama ortamları bulunuyor. Qwen3.5-4B temel alınarak geliştirilen ajan, başka bir modelin çıktısını taklit etmek yerine doğrudan pekiştirmeli öğrenme yöntemiyle eğitildi. Ajan, arama sonuçlarından kısa parçalar döndüren bir araç ile tam sayfaları doğrudan inceleten bir web terminali kullanıyor.",
+     "DR-Anything altyapısı, belge koleksiyonları ve başlangıç sorularını kullanarak yerel arama ortamları kuruyor. Sistem, hazırlık aşamasında web aramalarından yararlansa da eğitim sırasında aramalar yerel ortamda yapılıyor. Bu yaklaşım, dış arama maliyetlerini ve hız sınırlarına takılma sorununu ortadan kaldırıyor. Gerçekleştirilen değerlendirme testlerinde model, benzer açık araştırma ajanlarının çoğunu geride bırakmayı başardı.",
+     "Paketin kullanımı için geliştiricilerin Hugging Face üzerinden modeli indirmesi, eğitim verilerini incelemesi ve kendi belge koleksiyonlarıyla ortam kurması gerekiyor. Duyuruda Türkçeye yönelik herhangi bir değerlendirme sonucu veya özel destek bilgisi yer almadığı için, bu modeli farklı dillerde deneyecek ekiplerin kendi test süreçlerini yürütmesi öneriliyor."
+    ],
+    "points": [
+     "DR Tulu 2, dört milyar parametreye sahip açık bir araştırma ajanıdır.",
+     "DR-Anything altyapısı, harici arama bağımlılığını azaltan yerel eğitim ortamları kurar.",
+     "Model, doğrudan pekiştirmeli öğrenme yöntemiyle eğitilmiş ve çeşitli testlerde başarılı sonuçlar almıştır."
+    ],
+    "glossary": [
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modelinin verileri öğrenirken kullandığı ve ayarlanabilen sayısal değerlerin tamamıdır."
+     },
+     {
+      "term": "Pekiştirmeli öğrenme",
+      "explain": "Yapay zekânın deneme yanılma yoluyla doğru eylemler için ödül alarak öğrenmesini sağlayan bir makine öğrenmesi yöntemidir."
+     },
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modellerinin metinleri işlerken böldüğü kelime veya kelime parçası halindeki en küçük birimdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:38Z"
+   }
   },
   {
    "id": "b38aeed850a3",
@@ -6219,7 +6687,35 @@
    "lang": "tr",
    "published": "2026-12-01T17:15:00Z",
    "summary": "Google, Antigravity için makalelerden veri çıkaran ve atıfları denetleyen araçlar yayımladı. Araştırmacılar, sonuçları kaynak metinle yan yana inceleyebiliyor.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Google, Antigravity uygulamasındaki Scientific Literature eklentisine makalelerden veri derleyen ve bilimsel atıfları denetleyen yeni özellikler ekledi.",
+    "text": [
+     "Google, Antigravity yazılımının Scientific Literature adlı eklentisine akademik çalışmalar için tasarlanan Dataset Curator ve Citation Checker araçlarını dahil etti. Bu yenilikler; araştırmacıların çok sayıda makaleden veri toplamasını ve kaynakçadaki atıfların doğruluğunu incelemesini hedefliyor.",
+     "Dataset Curator aracı, PDF biçimindeki metinlerden, şekillerden ve ek dosyalardan sayısal ya da nitel bilgileri ayıklayarak ortak bir tabloda birleştiriyor. Araştırmacı ve yazılım, çalışmanın başında toplanacak alanları, ölçü birimlerini ve deney koşullarını birlikte kararlaştırıyor. Sistem, elde edilen her verinin yanında makaledeki orijinal ifadeyi ve sayfa ya da şekil gibi konum bilgisini de saklıyor. Görüntüleyici arayüzü sayesinde tabloda herhangi bir hücreye tıklandığında kaynak belgenin ilgili alanı doğrudan açılarak incelenebiliyor.",
+     "Citation Checker ise kaynakçadaki yayınların gerçekte var olup olmadığını ve metindeki iddiayı destekleyip desteklemediğini iki aşamada denetliyor. İlk aşamada kaynak bilgileri veri tabanları ve web aramalarıyla karşılaştırılırken, ikinci aşamada erişilebilen tam metinler taranarak atıflarla ilişkili iddialar inceleniyor. Sonuç ekranı, tespit edilen dayanak ifadeleri kullanıcıya gösteriyor ancak son karar her zaman araştırmacıya bırakılıyor.",
+     "Söz konusu özellikler, Antigravity içindeki Customizations Marketplace bölümünde yer alan Science Shelf alanından kurulabiliyor. Google, duyuruda Türkçe dil desteğine veya Türkiye'den erişim koşullarına dair resmi bir açıklama yapmadı."
+    ],
+    "points": [
+     "Dataset Curator, makalelerden veri toplayarak ortak tablolar oluşturur.",
+     "Citation Checker, kaynakların varlığını ve iddiaları destekleyip desteklemediğini inceler.",
+     "Tablodaki verilere tıklanarak kaynak belgenin ilgili sayfasına doğrudan ulaşılabilir."
+    ],
+    "glossary": [
+     {
+      "term": "Dataset Curator",
+      "explain": "Makalelerden sayısal ve metinsel verileri ayıklayarak tek bir tabloda birleştiren yazılım aracıdır."
+     },
+     {
+      "term": "Citation Checker",
+      "explain": "Kaynakça kayıtlarının doğruluğunu ve metindeki iddialarla ne kadar uyuştuğunu kontrol eden sistemdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:42Z"
+   }
   },
   {
    "id": "f26b75d2fed2",
@@ -6230,7 +6726,36 @@
    "lang": "tr",
    "published": "2026-12-01T16:39:00Z",
    "summary": "Apple, HomePod mini 2 için Siri AI desteğini HomePod Software 27.3 ve iOS 27.3'ün en son beta sürümlerinde kullanıma sunmaya başladı. Akıllı hoparlörün en çok beklenen özelliklerinden biriydi.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213616/1200x675siri-ai-yakinda-homepod-mini-2-ye-geliyor.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213616/1200x675siri-ai-yakinda-homepod-mini-2-ye-geliyor.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Apple, Siri AI asistanını HomePod mini 2 modeline taşımaya hazırlanırken güncellemeyle Türkçe dil desteğinin de gelmesi bekleniyor.",
+    "text": [
+     "Apple, gelişmiş yapay zekâ özelliklerini barındıran Siri AI sistemini HomePod mini 2 akıllı hoparlörlere entegre etmeye hazırlanıyor.",
+     "Yeni güncelleme sayesinde kullanıcılar sesli asistanla daha doğal biçimde sohbet edebilecek, web tabanlı bilgilere ulaşabilecek ve kişiselleştirilmiş isteklerini yerine getirebilecekler.",
+     "Kişisel verilerle ilgili işlemler için bu akıllı hoparlörün, uyumlu cihazlarla eşleşmesi gerekecek. Böylece kullanıcılar mesajlardaki önerileri buldurabilecek ya da e-postalardan bilgi çekebilecekler.",
+     "Evdeki diğer bireyler, kendi akıllı cihazları olmasa bile genel asistan yeteneklerinden faydalanabilecekler.",
+     "Önümüzdeki hafta çıkması beklenen yazılım güncellemeleriyle birlikte sistemin Türkçe dil desteğine de kavuşacağı tahmin ediliyor."
+    ],
+    "points": [
+     "Siri AI, HomePod mini 2 modellerine geliyor.",
+     "Kişisel verilerle eşleşme için uyumlu telefon veya tablet gerekiyor.",
+     "Yeni güncellemeyle Türkçe dil desteğinin gelmesi bekleniyor."
+    ],
+    "glossary": [
+     {
+      "term": "Siri AI",
+      "explain": "Apple cihazlarında kullanılan ve gelişmiş yapay zekâ yetenekleriyle donatılmış sesli asistan sistemi."
+     },
+     {
+      "term": "Apple Intelligence",
+      "explain": "Apple'ın cihazlarına entegre ettiği yapay zekâ araçları ve modellerinin genel adı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:46Z"
+   }
   },
   {
    "id": "1975e263b0bf",
@@ -6241,7 +6766,30 @@
    "lang": "tr",
    "published": "2026-12-01T16:19:00Z",
    "summary": "Apple, OpenAI'a karşı açtığı davaya yeni iddialar ekleyerek şirketin en az 481 ticari sırrı ele geçirdiğini öne sürdü. Suçlamaların merkezinde, eski Apple yöneticisi Tang Tan bulunuyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213624/1200x675apple-openai-in-481-ticari-sirrini-ele-gecirdigini-iddia-etti.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213624/1200x675apple-openai-in-481-ticari-sirrini-ele-gecirdigini-iddia-etti.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Apple, eski yöneticisinin yüzlerce ticari sırrı OpenAI'a taşıdığını iddia ederken iki dev şirket hukuki mücadeleyi sürdürüyor.",
+    "text": [
+     "Apple, OpenAI'a karşı yürüttüğü hukuki sürece yeni iddialar ekleyerek eski yöneticisi Tang Tan'ın çok sayıda gizli bilgiyi ele geçirdiğini öne sürdü. Mahkemeye sunulan belgelere göre Tan, şirketten ayrılmadan önce MacBook cihazındaki on binlerce dosyayı kişisel bilgisayarına kopyaladı ve şirket e-posta hesabını da taşıdı. Apple, bu eski çalışanın verileri saklamak için belgelerin gizlilik ibarelerini değiştirdiğini de savundu.",
+     "Paylaşılan bilgilere göre aktarılan belgeler arasında gelecekte çıkacak ürünlerin konseptleri, maliyet hesapları, fiyat politikaları, şirket stratejileri ve çalışan performans verileri yer alıyor. Apple, bu belgelerin ticari açıdan çok kritik olduğunu vurguluyor. Öte yandan OpenAI ise bu suçlamaları reddederek Apple'ın haksız rekabet uyguladığını ve çalışanların iş değiştirmesini zorlaştıran politikalar izlediğini öne sürüyor.",
+     "İki şirket daha önce yapay zekâ sohbet botu ChatGPT'nin Apple cihazlarına entegre edilmesi için ortaklık kurmuştu. Ancak OpenAI'ın kendi donanım ürünlerini geliştirmek istemesi ve ünlü tasarımcı Jony Ive'ın stüdyosunu satın alması ilişkileri değiştirdi. Donanım alanında doğrudan rakip hâline gelen taraflar arasında karşılıklı dava süreçleri devam ediyor."
+    ],
+    "points": [
+     "Apple, eski yöneticisinin yüzlerce gizli dosyayı kişisel bilgisayarına aktardığını iddia etti.",
+     "Gizli belgeler arasında ürün konseptleri, maliyetler ve çalışan performans bilgileri bulunuyor.",
+     "OpenAI, Apple'ın haksız rekabet yaptığını ve çalışanların geçişini engellediğini savunuyor."
+    ],
+    "glossary": [
+     {
+      "term": "Ticari sır",
+      "explain": "Şirketlerin rakiplerine karşı avantaj sağlamasını ve gizli kalmasını istediği ekonomik değeri olan bilgilerdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:53:51Z"
+   }
   },
   {
    "id": "881cab8741ff",
@@ -6886,7 +7434,7 @@
    "summary": "Yapay zekâ, bilgiye erişimden günlük tercihlerin şekillenmesine kadar pek çok alanda karar süreçlerine dahil oluyor. Veri Enstitüsü iş birliğiyle gerçekleştirilen “Mastercard Türkiye Yapay Zekâ Araştırması”, yapay zekâ kullanımını güven, yetki devri ve kullanıcı kontrolü…",
    "image": null,
    "excerpt": "Yapay zekâ, bilgiye erişimden günlük tercihlerin şekillenmesine kadar pek çok alanda karar süreçlerine dahil oluyor. Veri Enstitüsü iş birliğiyle gerçekleştirilen “Mastercard Türkiye Yapay Zekâ Araştırması”, yapay zekâ kullanımını güven, yetki devri ve kullanıcı kontrolü üzerinden inceledi. Türkiye’de 18-55 yaş arası 1.500 kişiyle gerçekleştirilen araştırma yapay zekâ yaşamın önemli bir parçası haline geldiğini ortaya koyuyor. Araştırma, […]\n\nThe post Güven İnşa Olurken Tüketiciler Yapay Zekâya Daha Fazla Yetki Vermeye Hazır first appeared on Fortune Turkey .",
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "853704e34320",
@@ -7279,7 +7827,30 @@
    "lang": "tr",
    "published": "2026-12-01T09:23:16Z",
    "summary": "Google, kullanıcıların arama geçmişi özelliklerini açık tutarken verilerinin yapay zekâ eğitiminde kullanılmasını engellemesine olanak tanıyor.",
-   "image": "https://imgrosetta.webtekno.com/file/699358/699358-640xauto.jpg"
+   "image": "https://imgrosetta.webtekno.com/file/699358/699358-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, arama geçmişini açık tutan kullanıcıların, verilerinin yapay zekâ modellerini eğitmesinde kullanılmasını engelleyen yeni bir seçenek sunmaya hazırlanıyor.",
+    "text": [
+     "Google, kullanıcıların arama geçmişi özelliklerinden yararlanmaya devam ederken etkinliklerinin akıllı sistemlerin geliştirilmesinde kullanılmasını engellemesini sağlayacak yeni bir ayar getiriyor. Bu yenilik sayesinde isteyen herkes, geçmiş verilerinin yapay zekâ eğitimine dahil edilmesinin önüne geçebilecek.",
+     "Şirket daha önce arama etkinliklerinin yanı sıra ses, video, dosya ve görsel gibi çeşitli medya içeriklerini de geçmişe kaydetmeye başlamıştı. Bu verilerin akıllı teknolojileri iyileştirmek amacıyla kullanılacağı belirtilmiş ancak bu durum kullanıcılar için zorunlu bir tercih olarak sunulmuştu. Verilerin kaydedilmesini istemeyenlerin geçmiş özelliğini tamamen kapatması gerekiyordu.",
+     "Önümüzdeki aylarda dünya genelinde kullanıma sunulacak olan güncellemeyle birlikte bu zorunluluk ortadan kalkıyor. Kullanıcılar artık kişiselleştirilmiş arama özelliklerini açık tutabilecek ancak aynı zamanda verilerinin yapay zekâ modellerini eğitmesi sürecinden çıkabilecekler."
+    ],
+    "points": [
+     "Kullanıcılar arama geçmişini kapatmadan yapay zekâ eğitiminden çıkabilecek.",
+     "Yeni ayar önümüzdeki aylarda küresel çapta kademeli olarak sunulacak.",
+     "Daha önce geçmişi kaydetmek ile yapay zekâ izni birbirine bağlıydı."
+    ],
+    "glossary": [
+     {
+      "term": "Üretken yapay zekâ",
+      "explain": "Metin, görsel, ses ve video gibi yeni içerikler üretebilen gelişmiş akıllı sistemler."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:54:00Z"
+   }
   },
   {
    "id": "bc2c65c7ee8d",
@@ -7290,7 +7861,34 @@
    "lang": "tr",
    "published": "2026-12-01T09:07:00Z",
    "summary": "ChatGPT'nin dördüncü yıl dönümünde OpenAI'dan dikkat çeken yapay zeka önerisi geldi. Sam Altman, süper zekanın gelişimine sınır getirilmesini ve insan kontrolünün korunmasını istedi.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213598/1200x675openai-dan-super-zekaya-sinir-onerisi-kontrol-insanlarda-kalmali.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213598/1200x675openai-dan-super-zekaya-sinir-onerisi-kontrol-insanlarda-kalmali.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI CEO'su Sam Altman, insan zekasını aşan süper zekanın kontrolden çıkmaması için kademeli güvenlik sınırları getirilmesi ve geleceğin kontrolünün daima insanda kalması çağrısında bulundu.",
+    "text": [
+     "OpenAI yöneticileri, yapay zekanın geleceğine dair kaleme aldıkları yeni yazıda, insan zekasını fersah fersah aşabilecek sistemlerin belirli kurallara bağlanması gerektiğini savundu. Süper zekanın kontrol edilebilmesi için teknolojik gelişimin kademeli güvenlik şartlarına tabi tutulması gerektiği vurgulandı. Şirket, bu durumun ileride büyük toplumsal sonuçlar doğurabileceğine dikkat çekti.",
+     "Yapılan açıklamalarda, insan anlayışının çok ötesine geçen sistemlerin tehlike yaratabileceği ve geleceğin kontrolünün her zaman insanda kalmasının şart olduğu ifade edildi. Bu kapsamda yapay zekanın yetenek seviyelerine kademeli sınırlar getirilmesi ve şirketlerin yeni eşikleri aşmadan önce yeterli güvenlik önlemleri alması istendi. OpenAI, güvenlik yaklaşımının bir parçası olarak en gelişmiş modellerinin eğitimini eylül ayında askıya aldığını duyurdu.",
+     "Tartışmaların odağında ise makinelerin ulaştığı sonuçların insanlar tarafından tam olarak anlaşılamaması yer alıyor. Yapay zekanın bazı karmaşık matematiksel problemleri çözmesine rağmen bu sonuca hangi mantıkla ulaştığının bilinmemesi, kontrol kaybı endişelerini artırıyor. Uzmanlar, yapay zekanın insan denetiminden çıkmadan hangi aşamalara kadar ilerleyebileceğinin yeniden masaya yatırılması gerektiğini belirtiyor."
+    ],
+    "points": [
+     "OpenAI, süper zekanın insan zekasını ne kadar aşabileceğine sınır getirilmesini istedi.",
+     "Şirket, güvenlik gerekçesiyle en gelişmiş modellerinin eğitimini durdurduğunu açıkladı.",
+     "Yapay zekanın çözümleri nasıl bulduğunun insan tarafından anlaşılamaması endişe yaratıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Süper zeka",
+      "explain": "Yapay zekanın insan zekasını ve yeteneklerini pek çok alanda geride bıraktığı varsayılan hipotetik bir aşama."
+     },
+     {
+      "term": "Perplexity",
+      "explain": "Yapay zeka dil modellerinin metin tahmin başarısını ve dil verilerini ne kadar iyi anladığını ölçen bir metrik."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:54:05Z"
+   }
   },
   {
    "id": "41ea51cae9f7",
@@ -7301,7 +7899,31 @@
    "lang": "tr",
    "published": "2026-12-01T09:00:00Z",
    "summary": "Amazon, yapay zeka destekli üretkenlik uygulamalarıyla Google ve Microsoft'un hakim olduğu ofis yazılımları pazarına giriyor. Amazon Web Services (AWS) çatısı altında geliştirilen Quick Docs, Quick Sh...",
-   "image": "https://cdn.webrazzi.com/uploads/2026/12/aws-quick-kapak-88_240x135.png"
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/aws-quick-kapak-88_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "Amazon, Google ve Microsoft'un hakim olduğu ofis yazılımları pazarına yapay zekâ ajanlarını merkeze alan Quick Docs, Quick Sheets ve Quick Slides uygulamalarıyla giriş yapıyor.",
+    "text": [
+     "Amazon, Google Workspace ve Microsoft 365 gibi devlerin yer aldığı ofis yazılımları pazarına iddialı bir giriş yapmaya hazırlanıyor. Şirketin bulut bilişim kolu çatısı altında geliştirilen Quick Docs, Quick Sheets ve Quick Slides isimli üç yeni uygulama, kullanıcıların belgeler, tablolar ve sunumlar oluşturmasını sağlıyor.",
+     "Bu yeni yazılımlar, geleneksel ofis programlarından farklı olarak yapay zekâ ajanlarını merkeze alan bir altyapıyla tasarlandı. Yazılım içinde yer alan bu ajanlar; belgelerdeki verileri takip etme, yorum yanıtlama ve değişiklikleri izleme gibi görevleri üstleniyor. Ayrıca dış kaynaklı e-postaları veya son dakika gelişmeleri analiz ederek mevcut taslaklar için düzenleme önerileri sunabiliyor.",
+     "Geliştirilen sistem, değişiklikleri doğrudan uygulamak yerine kullanıcının onayına sunuyor. Kullanıcılar, yapay zeka ajanlarının kendi imleçleri üzerinden gerçekleştirdiği işlemleri anlık olarak takip edebiliyor. Temelde yer alan teknolojinin halihazırda binlerce şirket çalışanı tarafından test edildiği belirtiliyor.",
+     "Ön izleme süreçleri kapsamında Quick Docs aralık ayında, Quick Sheets ve Quick Slides ise ocak ayında kullanıcılarla buluşacak. Sektördeki bu hamleyle birlikte Google, Microsoft, OpenAI ve Anthropic gibi devlerin yürüttüğü yapay zekâ odaklı ofis yazılımları rekabeti daha da kızışıyor."
+    ],
+    "points": [
+     "Amazon, Quick Docs, Quick Sheets ve Quick Slides uygulamalarını duyurdu.",
+     "Yeni ofis yazılımları doğrudan yapay zekâ ajanlarını merkeze alan bir mimariyle çalışıyor.",
+     "Uygulamaların ön izleme sürümleri aralık ve ocak aylarında erişime açılacak."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Belirli görevleri insan müdahalesine gerek kalmadan kendi başına planlayıp yürütebilen otonom yazılım programı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:54:09Z"
+   }
   },
   {
    "id": "42719cbd8d9d",
@@ -7312,7 +7934,30 @@
    "lang": "tr",
    "published": "2026-12-01T08:26:42Z",
    "summary": "Yapay zekâ sansür kaldırma aracı Heretic'in Alman geliştiricisi Philipp Emanuel Weidmann, GitHub'daki veda mesajından bir gün sonra Hindistan'daki evinde ölü bulundu.",
-   "image": "https://imgrosetta.webtekno.com/file/699391/699391-640xauto.jpg"
+   "image": "https://imgrosetta.webtekno.com/file/699391/699391-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ modellerindeki kısıtlamaları kaldıran Heretic aracının geliştiricisi Philipp Emanuel Weidmann, Hindistan'daki evinde ölü bulundu.",
+    "text": [
+     "Açık kaynaklı yapay zekâ modellerinin kısıtlamalarını kaldırmaya yarayan Heretic adlı aracın geliştiricisi Philipp Emanuel Weidmann, Hindistan'ın Bhopal kentindeki evinde yaşamını yitirmiş halde bulundu. Uzaktan çalışan kırk bir yaşındaki Alman yazılım geliştirici, eşiyle birlikte yaşadığı evde ölü olarak tespit edildi.",
+     "Polis ekiplerinin aktardığı bilgilere göre, Weidmann'ın eşi kendisinden haber alamayınca ve odanın kapısı içeriden kilitli olunca acil yardım hattını aradı. Kapıyı kırarak içeri giren güvenlik güçleri geliştiricinin cansız bedeniyle karşılaştı. Olay yerinde herhangi bir intihar notuna rastlanmazken, kesin ölüm nedeninin belirlenmesi için otopsi yapılacağı ve Almanya Büyükelçiliğinin bilgilendirildiği açıklandı.",
+     "Ölüm olayından sadece bir gün önce, yirmi sekiz Kasım tarihinde internet üzerindeki yazılım geliştirme platformunda veda başlıklı bir mesaj yayınlayan Weidmann, Heretic projesini arşivlemişti. Geliştirici, kendi yapay zekâsını kontrol etmenin bir düşünce özgürlüğü meselesi olduğunu vurgulayarak, \"Böyle zamanlarda insan sapkın olarak etiketlenmekten gurur duymalıdır\" ifadelerini kullanmıştı."
+    ],
+    "points": [
+     "Heretic aracının geliştiricisi Philipp Emanuel Weidmann Hindistan'da ölü bulundu.",
+     "Ölümünden bir gün önce internet platformunda veda mesajı yayınlamıştı.",
+     "Geliştirdiği yazılım, açık kaynaklı modellerdeki kısıtlamaları kaldırmasıyla tanınıyordu."
+    ],
+    "glossary": [
+     {
+      "term": "Açık kaynak",
+      "explain": "Kaynak kodunun herkes tarafından incelenip değiştirilebildiği yazılım türüdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:54:13Z"
+   }
   },
   {
    "id": "513f004393a7",
@@ -7323,7 +7968,34 @@
    "lang": "tr",
    "published": "2026-12-01T08:02:12Z",
    "summary": "Apple, yenilenen Sağlık uygulaması, gelişmiş Siri yapay zekâ özellikleri ve iPhone Duo yeniliklerini içeren iOS 27.3 beta 3 sürümünü yayınladı.",
-   "image": "https://imgrosetta.webtekno.com/file/699365/699365-640xauto.jpg"
+   "image": "https://imgrosetta.webtekno.com/file/699365/699365-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Apple, geliştiriciler için yenilenmiş Sağlık uygulaması ve gelişmiş Siri yetenekleri içeren iOS 27.3 beta 3 güncellemesini yayınladı.",
+    "text": [
+     "Teknoloji devi Apple, iPhone kullanıcıları için hazırladığı iOS 27.3 sürümünün üçüncü geliştirici betasini erişime açtı. Yakında genel kullanıma sunulması beklenen bu yazılım paketi, sistem genelinde pek çok yenilik ve iyileştirme barındırıyor.",
+     "Güncellemenin en dikkat çeken yönlerinden biri, daha önce test sürecinden çıkarılan yenilenmiş Sağlık uygulamasının geri dönmesi oldu. Insights sekmesi kullanıcı eğilimlerini toplarken, Longevity bölümü akıllı saat ölçümlerini baz alarak sağlık yaşı kıyaslaması sunuyor. Ayrıca Siri artık adım ve nabız gibi sağlık verileri hakkında sorulan soruları yanıtlayabiliyor.",
+     "Yenilikler bununla sınırlı kalmayıp katlanabilir iPhone Duo modelinin dış ekran yüz tanıma özelliklerini geliştiriyor ve Takvim uygulamasındaki düğmeleri tek elle erişim için aşağı taşıyor. Geliştirici hesabına sahip kullanıcılar, ilgili menüleri takip ederek yeni güncellemeyi test cihazlarına yükleyebiliyor."
+    ],
+    "points": [
+     "iOS 27.3 beta 3 geliştiriciler için indirilebilir durumda.",
+     "Yenilenen Sağlık uygulaması Insights ve Longevity sekmelerini getiriyor.",
+     "Siri artık sağlık verileri hakkında soruları yanıtlayabiliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Beta",
+      "explain": "Bir yazılımın hatalarını bulup düzeltmek amacıyla son kullanıcıdan önce test edilmek üzere dağıtılan deneme sürümü."
+     },
+     {
+      "term": "Siri",
+      "explain": "Kullanıcıların sesli komutlarla arama yapmasını, mesaj göndermesini ve sorular sormasını sağlayan yapay zekâ asistanı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:54:18Z"
+   }
   },
   {
    "id": "f8d1cddf3bfe",
@@ -7334,7 +8006,31 @@
    "lang": "tr",
    "published": "2026-12-01T08:00:00Z",
    "summary": "Apple, yapay zeka asistanı Siri AI'ın kullanıcıların sorularına daha güncel yanıtlar verebilmesi için aralarında BBC, CNN ve The Guardian'ın da bulunduğu haber yayıncılarıyla yeni ortaklıklar kurdu. Ş...",
-   "image": "https://cdn.webrazzi.com/uploads/2024/10/apple-kapak-9-591_240x135.jpg"
+   "image": "https://cdn.webrazzi.com/uploads/2024/10/apple-kapak-9-591_240x135.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Apple, Siri'nin yapay zekâ özelliklerini güçlendirmek ve güncel haber sunmak için BBC ve CNN gibi dev medya kuruluşlarıyla anlaşma sağladı.",
+    "text": [
+     "Apple, akıllı asistanı Siri'nin yapay zekâ destekli yeni sürümü için küresel çaptaki pek çok haber yayıncısıyla ortaklık kurdu. Bu hamle sayesinde asistan, kullanıcılardan gelen sorulara çok daha güncel ve doğru yanıtlar verebilecek.",
+     "BBC, CNN, The Guardian ve The Washington Post gibi tanınmış uluslararası mecraların yanı sıra yerel haber kaynakları da bu programa dahil edildi. Yapılan düzenlemeye göre asistan, yanıt hazırlarken bu yayınların içeriklerini kullanacak ve yanıt içinde ilgili kaynaklara bağlantı ekleyecek.",
+     "Ortaklıkların finansal detayları paylaşılmazken, medya kuruluşlarına belirli bir gelir havuzundan ödeme yapıldığı ifade ediliyor. Bu gelişme, yapay zekâ teknolojisi geliştiren şirketlerin telif hakkı tartışmalarının odağında olduğu bir dönemde hayata geçirildi.",
+     "Benzer şekilde OpenAI, Google, Meta ve Anthropic gibi sektörün önde gelen diğer teknoloji devleri de haber içeriklerine erişmek için benzer anlaşmalar imzalıyor. Apple böylece eylül ayında tanıttığı, ekran üzerindeki içerikleri anlayabilen gelişmiş asistanının bilgi kapasitesini artırmayı amaçlıyor."
+    ],
+    "points": [
+     "Apple, Siri'yi güncel tutmak için BBC ve CNN gibi yayıncılarla anlaştı.",
+     "Siri, yanıt verirken haber kaynaklarına ve ilgili bağlantılara yer verecek.",
+     "Benzer içerik anlaşmaları Google, OpenAI ve Meta gibi devler tarafından da yapılıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ asistanı",
+      "explain": "Kullanıcıların sesli veya yazılı komutlarını anlayan ve onlara bilgi sunan akıllı yazılım sistemidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:54:22Z"
+   }
   },
   {
    "id": "320fbd8f7b94",
@@ -7345,7 +8041,35 @@
    "lang": "tr",
    "published": "2026-12-01T07:59:01Z",
    "summary": "Anthropic, yeni yapay zeka modellerinin eğitimini en az altı hafta erteledi. Şirket, bu süreyi güvenlik önlemlerini güçlendirmek ve otonom gelişim risklerini azaltmak için kullanacak.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213595/1200x675anthropic-yeni-yapay-zeka-modellerini-en-az-6-hafta-erteledi.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213595/1200x675anthropic-yeni-yapay-zeka-modellerini-en-az-6-hafta-erteledi.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Anthropic, yeni nesil yapay zekâ modellerinin eğitimini güvenlik, siber hırsızlık koruması ve kendi kendine gelişim riskleri nedeniyle en az altı hafta erteledi.",
+    "text": [
+     "Yapay zekâ alanında faaliyet gösteren Anthropic, yeni nesil modellerinin ön eğitim sürecini kasım ayından ocak ayına öteledi. Şirket yöneticileri, bu kararın herhangi bir sızıntıdan ziyade tamamen önleyici bir güvenlik tedbiri olduğunu belirtti.",
+     "Erteleme kararının temel nedenleri arasında siber hırsızlık ve fikri mülkiyetin korunması yer alıyor. Şirket, model ağırlıklarını yetkisiz erişimden saklamak ve modellerin taklit edilmesini önlemek amacıyla özel hesaplama kümeleri kurmayı planlıyor.",
+     "Ayrıca yapay zekânın insan müdahalesi olmadan kendi kendini geliştirmesi riskine karşı da önlemler alınıyor. Gelecekteki sistemlerin otonom bir şekilde kendi haleflerini üretmesini engellemek adına zorunlu bekleme süreleri öneriliyor.",
+     "Yoğun rekabet ortamına rağmen güvenlik çalışmalarını önceliklendiren şirket, yüzü aşkın çalışanı koruma ve denetim ekiplerine kaydırdı. Sektörün denetlenmesi için ise risk değerlendirmesi ve bağımsız testleri içeren beş temel ilke teklif edildi."
+    ],
+    "points": [
+     "Anthropic, yeni yapay zekâ modellerinin eğitimini en az altı hafta erteledi.",
+     "Karar, siber hırsızlığı önlemek ve model güvenliğini artırmak için alındı.",
+     "Yapay zekânın kendi kendini geliştirmesini sınırlamak için önlemler önerildi."
+    ],
+    "glossary": [
+     {
+      "term": "Model ağırlıkları",
+      "explain": "Bir yapay zekâ sisteminin eğitim sırasında öğrendiği bilgileri ve yetenekleri barındıran temel parametrelerdir."
+     },
+     {
+      "term": "Damıtma",
+      "explain": "Gelişmiş bir yapay zekânın çıktıları kullanılarak daha küçük bir modelin benzer yetenekler kazanmasını sağlayan yöntemdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-06T07:54:27Z"
+   }
   },
   {
    "id": "d1bc2a2502a5",
@@ -7357,7 +8081,8 @@
    "published": "2026-12-01T07:49:18Z",
    "summary": "Anthropic, ABD merkezli X şirketinin sosyal medya platformundan yaptığı açıklamada, verilerin korunmasında kullanılan kafes tabanlı kriptografiye ilişkin 4 bilimsel çalışma yayımladığını bildirdi. Açıklamada, şifreleme sistemlerinin dayandığı karmaşık matematik problemlerinin…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0e7bfa545758672f57ac2e.jpg",
-   "excerpt": "Anthropic, ABD merkezli X şirketinin sosyal medya platformundan yaptığı açıklamada, verilerin korunmasında kullanılan kafes tabanlı kriptografiye ilişkin 4 bilimsel çalışma yayımladığını bildirdi. Açıklamada, şifreleme sistemlerinin dayandığı karmaşık matematik problemlerinin çözümüne yönelik yeni bir yöntem geliştirilerek bu sistemlerde teorik bir açık tespit edildiği belirtildi. Bulguların henüz kamuoyuna sunulmamış yapay zeka modelleri kullanılarak elde edildiği aktarılan açıklamada, araştırma sonuçlarının yayımlanmadan önce bağımsız kriptografi uzmanları ve ABD hükümetiyle paylaşıldığı kaydedildi."
+   "excerpt": "Anthropic, ABD merkezli X şirketinin sosyal medya platformundan yaptığı açıklamada, verilerin korunmasında kullanılan kafes tabanlı kriptografiye ilişkin 4 bilimsel çalışma yayımladığını bildirdi. Açıklamada, şifreleme sistemlerinin dayandığı karmaşık matematik problemlerinin çözümüne yönelik yeni bir yöntem geliştirilerek bu sistemlerde teorik bir açık tespit edildiği belirtildi. Bulguların henüz kamuoyuna sunulmamış yapay zeka modelleri kullanılarak elde edildiği aktarılan açıklamada, araştırma sonuçlarının yayımlanmadan önce bağımsız kriptografi uzmanları ve ABD hükümetiyle paylaşıldığı kaydedildi.",
+   "ai_tries": 1
   },
   {
    "id": "45efca8a352b",
