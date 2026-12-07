@@ -1,6 +1,360 @@
 {
  "items": [
   {
+   "id": "c08f899c59ab",
+   "title": "OpenAI'dan matematik dünyasını sarsacak iddia: Dört boyutlu Poincare varsayımı çürütüldü",
+   "link": "https://www.milliyet.com.tr/teknoloji/openaidan-matematik-dunyasini-sarsacak-iddia-dort-boyutlu-poincare-varsayimi-curutuldu-7716047",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-07T08:24:29Z",
+   "summary": "ABD merkezli yapay zeka şirketi OpenAI, matematiğin uzun yıllardır çözülemeyen problemlerinden dört boyutlu Poincare varsayımını çürüten kanıt geliştirdiğini iddia etti. OpenAI'nin 5 Aralık'ta 6 makale halinde yayımladığı çalışmalarda, standart dört boyutlu kürelerin birbirinden…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/69a2d221c202702b6e28ffdf.jpg",
+   "excerpt": "ABD merkezli yapay zeka şirketi OpenAI, matematiğin uzun yıllardır çözülemeyen problemlerinden dört boyutlu Poincare varsayımını çürüten kanıt geliştirdiğini iddia etti.\n\nOpenAI'nin 5 Aralık'ta 6 makale halinde yayımladığı çalışmalarda, standart dört boyutlu kürelerin birbirinden farklı sonsuz sayıda biçimde var olabileceğinin gösterildiği savunuldu.\n\nÇalışmalarda küresel biçime sahip olmalarına rağmen birbirlerine pürüzsüz biçimde dönüştürülemeyen, \"egzotik küreler\" olarak adlandırılan sonsuz sayıda dört boyutlu uzay inşa edildiği belirtildi.",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, matematiğin çözülemeyen problemlerinden dört boyutlu Poincare varsayımını çürüttüğünü duyururken bulguların bağımsız uzmanlarca incelenmesi bekleniyor.",
+    "text": [
+     "Amerika Birleşik Devletleri merkezli yapay zekâ girişimi OpenAI, matematik dünyasında uzun zamandır gizemini koruyan dört boyutlu Poincare varsayımını çürüttüğünü iddia etti. Beş Aralık tarihinde altı farklı makale ile duyurulan çalışmalarda, standart dört boyutlu kürelerin birbirinden farklı sonsuz sayıda biçimde bulunabileceği savunuldu.",
+     "Araştırmada, küresel yapıda olmalarına rağmen birbirine pürüzsüz şekilde dönüştürülemeyen egzotik küreler adında sonsuz sayıda dört boyutlu uzay kurulduğu ifade edildi. Bin dokuz yüz dörttür Fransız matematikçi Henri Poincare tarafından öne sürülen bu varsayım, belirli niteliklere sahip uzayların küreyle aynı değerde olup olmadığını araştırıyor.",
+     "Matematiğin bir alt dalı olan topoloji, geometrik şekillerin yırtılmadan esnetilmesi durumunda bile değişmeyen özelliklerini inceler. Poincare'in üç boyutlu uzaylar için yazdığı varsayım iki binli yılların başında çözülürken, dört boyutlu versiyonunda standart küreye pürüzsüz dönüşüm yapılamıyordu.",
+     "Yapay zekâ teknolojisiyle elde edilen bu yeni sonuçlar bir doğrulama yöntemi olan Lean ile teyit edildi. Ancak söz konusu bulguların henüz bağımsız matematikçiler tarafından onaylanmadığı bildirildi."
+    ],
+    "points": [
+     "OpenAI dört boyutlu Poincare varsayımını çürüttüğünü iddia etti.",
+     "Egzotik küreler adı verilen sonsuz sayıda dört boyutlu uzay inşa edildi.",
+     "Elde edilen sonuçlar henüz bağımsız matematikçiler tarafından doğrulanmadı."
+    ],
+    "glossary": [
+     {
+      "term": "Topoloji",
+      "explain": "Geometrik şekillerin esnetilme veya bükülme sırasında değişmeyen özelliklerini inceleyen matematik dalıdır."
+     },
+     {
+      "term": "Varsayım",
+      "explain": "Doğruluğu henüz kanıtlanmamış ancak mantıksal temellere dayanan öne sürülmüş teoridir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:39:02Z"
+   }
+  },
+  {
+   "id": "1c1e6008dfb9",
+   "title": "OpenAI, matematiğin önemli problemlerinden dört boyutlu Poincare varsayımını çürüttüğünü öne sürdü",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-matematigin-onemli-problemlerinden-dort-boyutlu-poincare-varsayimini-curuttugunu-one-surdu/4150158",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-07T08:16:36Z",
+   "summary": "ABD merkezli yapay zeka şirketi OpenAI, matematiğin uzun yıllardır çözülemeyen problemlerinden dört boyutlu Poincare varsayımını çürüten kanıt geliştirdiğini iddia etti.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, yapay zekâ kullanarak matematiğin uzun süredir çözülemeyen dört boyutlu Poincare varsayımını çürüttüğünü iddia etti.",
+    "text": [
+     "ABD merkezli yapay zekâ şirketi OpenAI, matematiğin çözülemeyen köklü problemlerinden biri olan dört boyutlu Poincare varsayımını çürüten bir kanıt geliştirdiğini duyurdu. Şirket tarafından aralık ayında yayımlanan altı makalede, standart dört boyutlu kürelerin sonsuz sayıda farklı biçimde var olabileceği savunuldu.",
+     "Paylaşılan çalışmalarda, küresel yapıya sahip olmalarına karşın birbirlerine pürüzsüz biçimde dönüştürülemeyen ve egzotik küreler olarak adlandırılan sonsuz sayıda dört boyutlu uzay kurulduğu ifade edildi. Fransız matematikçi Henri Poincare'nin 1904 yılında ortaya attığı bu varsayım, belirli özelliklere sahip uzayların küreyle eşdeğer olup olmadığını araştırıyor.",
+     "Geometrik şekillerin bükülme ve esneme sırasında değişmeyen özelliklerini inceleyen topoloji dalında, dört boyutlu versiyonun çözümü uzun süredir bekleniyordu. Yapay zekanın ulaştığı sonuçlar Lean adlı doğrulama yöntemiyle teyit edilse de, elde edilen bulgular henüz bağımsız matematikçiler tarafından incelenip onaylanmadı.",
+     "Öte yandan OpenAI ekylülde de Navier-Stokes denklemleriyle ilgili bir matematik problemini çözdüğünü açıklamıştı. Ayrıca bir başka yapay zeka şirketinde görev yapan bir Türk matematikçi de Riemann Hipotezi'ni yapay zekâ yardımıyla çözdüğünü öne sürmüştü."
+    ],
+    "points": [
+     "OpenAI, dört boyutlu Poincare varsayımını çürüttüğünü iddia etti.",
+     "Elde edilen sonuçlar Lean adı verilen doğrulama metoduyla teyit edildi.",
+     "Bulgular henüz bağımsız matematikçiler tarafından resmi olarak doğrulanmadı."
+    ],
+    "glossary": [
+     {
+      "term": "Topoloji",
+      "explain": "Geometrik şekillerin yırtılmadan ve yapıştırılmadan esnetildiğinde değişmeyen özelliklerini inceleyen matematik dalıdır."
+     },
+     {
+      "term": "Lean",
+      "explain": "Matematiksel kanıtların bilgisayar ortamında hatasız olduğunu doğrulamak için kullanılan bir yöntemdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:39:06Z"
+   }
+  },
+  {
+   "id": "173213455e66",
+   "title": "YouTube, Yapay Zekâyla Üretilen Müziklere Para Ödemeyi Bırakıyor",
+   "link": "https://www.webtekno.com/youtube-yapay-zekayla-uretilen-muziklere-para-odemeyi-birakiyor-h230056.html",
+   "source": "Webtekno",
+   "source_id": "webtekno",
+   "lang": "tr",
+   "published": "2026-12-07T08:00:41Z",
+   "summary": "YouTube, tamamen yapay zekâ ile üretilen müziklerin gelir elde etmesini durduruyor.",
+   "image": "https://imgrosetta.webtekno.com/file/700147/700147-640xauto.jpg",
+   "ai_tries": 1
+  },
+  {
+   "id": "f805827ecef8",
+   "title": "TSMC, Arizona'daki üretim kampüsüne 100 milyar dolar daha yatırım yapacak",
+   "link": "https://webrazzi.com/2026/12/07/tsmc-arizona-daki-uretim-kampusune-100-milyar-dolar-daha-yatirim-yapacak/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-07T07:00:00Z",
+   "summary": "Dünyanın en büyük gelişmiş çip üreticisi TSMC, ABD'deki üretim kapasitesini genişletmek için Arizona'ya 100 milyar dolar daha yatırım yapacağını açıkladı. Yeni yatırımla birlikte şirketin Arizona'daki...",
+   "image": "https://cdn.webrazzi.com/uploads/2024/10/tsmc-kapak-212_240x135.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Dünyanın en büyük çip üreticisi TSMC, Arizona'daki üretim kampüsüne 100 milyar dolar daha yatırım yaparak toplam tutarı 265 milyar dolara çıkaracak.",
+    "text": [
+     "Küresel çip üretim devi TSMC, Amerika Birleşik Devletleri'ndeki üretim kapasitesini artırmak amacıyla Arizona'daki kampüsüne 100 milyar dolarlık ek bir yatırım yapacağını duyurdu. Bu devasa hamleyle birlikte şirketin bölgeye yaptığı toplam yatırım miktarı 265 milyar dolara yükselmiş oldu.",
+     "Şirketin üst yöneticisi C.C. Wei, beşinci çip üretim tesisinin temel atma töreninde bu yeni bütçeyi açıkladı. Törende, ABD'de en gelişmiş çip üretim ekosistemini kurma kararlılıklarını vurgulayan Wei, destekçilerin alkışları üzerine esprili bir dille \"her buluşmada 100 milyar dolar daha yatırım yapması gerektiği\" yönünde espri yaptı.",
+     "Phoenix şehrinde 2020 yılında ilk tesisini kuran şirket, artan talepler doğrultusunda yatırım miktarını zaman içinde katladı. Gerçekleştirilen törene Apple, AMD, Broadcom ve Qualcomm gibi dev teknoloji firmalarının yöneticileri de katılarak konuşmalar yaptı.",
+     "Özellikle yapay zekâ teknolojilerindeki hızlı büyümenin çip gereksinimini tırmandırdığı bu dönemde, şirket üretim gücünü genişleterek ülkedeki konumunu sağlamlaştırmayı amaçlıyor."
+    ],
+    "points": [
+     "TSMC Arizona kampüsüne 100 milyar dolar daha yatırım yapacak.",
+     "Toplam yatırım miktarı 265 milyar dolara ulaştı.",
+     "Törene Apple, AMD ve Qualcomm yöneticileri katıldı."
+    ],
+    "glossary": [
+     {
+      "term": "Wafer",
+      "explain": "Üzerine mikroçiplerin inşa edildiği ince silikon disk."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:39:20Z"
+   }
+  },
+  {
+   "id": "a10246a0cc94",
+   "title": "OpenAI hatırlattı: “ChatGPT’deki GPT’ler 11 Aralık’tan sonra kullanılamayacak”",
+   "link": "https://www.log.com.tr/openai-hatirlatti-chatgptdeki-gptler-11-araliktan-sonra-kullanilamayacak/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-12-07T06:42:42Z",
+   "summary": "OpenAI, 28 Eylül’deki duyurusunda ChatGPT’deki GPT’lerin sohbetlere “@” işareti üzerinden çağrılabilen birer eklenti haline getirileceğini duyurmuştu. Bu konuda OpenAI’dan yapılan resmi açıklamada, “Taşınmayan GPT’ler 11 Aralık’tan sonra kullanılamayacak. GPT’lerinizi eklenti…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/03/openai-sora-2yi-yakinda-chatgptye-de-entegre-edebilir-660x371.jpg",
+   "excerpt": "OpenAI, 28 Eylül’deki duyurusunda ChatGPT’deki GPT’lerin sohbetlere “@” işareti üzerinden çağrılabilen birer eklenti haline getirileceğini duyurmuştu. Bu konuda OpenAI’dan yapılan resmi açıklamada, “Taşınmayan GPT’ler 11 Aralık’tan sonra kullanılamayacak. GPT’lerinizi eklenti olarak kullanmaya devam edebilmek için onları taşıyın.” ifadelerine yer verilmişti. 28 Eylül’de Google da kendi yapay zeka sistemi Gemini’daki Gem’lerin “beceri (Skills)” olarak güncelleneceğini duyurmuştu. Bu dönüşüme geçtiğimiz ay içerisinde resmen başlayan şirket, gelişme hakkındaki ilk açıklamasında, “Gem’ler 17 Kasım 2026’dan itibaren Skills’e dönüşecek.",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, ChatGPT içerisindeki GPT'lerin 11 Aralık sonrasında doğrudan kullanılamayacağını ve sohbetlere eklenti olarak taşınması gerektiğini hatırlattı.",
+    "text": [
+     "Teknoloji dünyasında yapay zekâ araçlarının kullanım biçimleri evrilmeye devam ediyor. OpenAI daha önce yaptığı duyuruda, ChatGPT platformunda bulunan özel GPT'lerin '@' işaretiyle çağrılan birer eklentiye dönüştürüleceğini bildirmişti. Yapılan son hatırlatmada ise bu değişimin detayları netleşti.",
+     "Şirket tarafından yapılan resmi açıklamada, gerekli taşıma işleminin yapılmaması durumunda söz konusu araçların 11 Aralık tarihinden sonra erişime kapanacağı vurgulandı. Kullanıcıların mevcut sistemlerini kaybetmemek ve sohbetlerinde bu özellikleri eklenti halinde kullanmayı sürdürmek için gerekli güncellemeleri yapması gerekiyor.",
+     "Öte yandan sektördeki diğer oyuncular da benzer altyapı dönüşümleri gerçekleştiriyor. Google da yapay zekâ sistemindeki benzer özellikleri farklı bir yapıya uyarlayarak süreçleri otomatik olarak güncelleyeceğini açıklamıştı."
+    ],
+    "points": [
+     "Özel GPT'ler eklenti haline getiriliyor.",
+     "Taşınmayan GPT'ler 11 Aralık'tan sonra kapanacak.",
+     "Kullanıcıların eklenti geçişini manuel yapması gerekiyor."
+    ],
+    "glossary": [
+     {
+      "term": "GPT",
+      "explain": "Kullanıcıların belirli görevler için özelleştirebildiği yapay zekâ tabanlı sohbet asistanları."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:39:24Z"
+   }
+  },
+  {
+   "id": "430165541e43",
+   "title": "Yapay zeka şirketlerine kritik çağrı: Şifreleme çalışmalarını yavaşlatın",
+   "link": "https://www.milliyet.com.tr/teknoloji/yapay-zeka-sirketlerine-kritik-cagri-sifreleme-calismalarini-yavaslatin-7715908",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-07T06:39:04Z",
+   "summary": "Axios’un özel haberine göre, Anthropic, OpenAI ve Google ile NSA arasındaki yapay zekanın gelişimi ile ilgili görüşmeler çarpıcı bir noktaya ulaştı. Yapay zeka alanında üst düzey modeller geliştiren üç şirket, NSA ve Yapay Zeka Standartları ve İnovasyon Merkezine (CAISI)…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1654855b0d8f2b272454dc.jpg",
+   "excerpt": "Axios’un özel haberine göre, Anthropic, OpenAI ve Google ile NSA arasındaki yapay zekanın gelişimi ile ilgili görüşmeler çarpıcı bir noktaya ulaştı.\n\nYapay zeka alanında üst düzey modeller geliştiren üç şirket, NSA ve Yapay Zeka Standartları ve İnovasyon Merkezine (CAISI), geliştirdikleri modellerin şifreleme sistemlerini tehdit edebilecek karmaşık matematiksel problemlerde beklenenden çok daha hızlı ilerleme kaydettiğini bildirdi.\n\nSöz konusu şirketler, henüz mevcut şifreleme sistemlerini kıramadıklarını ancak yeterli işlem gücü kullanılması halinde bunu gerçekleştirebilecek noktaya yaklaşmış olabileceklerini değerlendirdi.",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, Anthropic ve Google, yapay zekanın şifreleme sistemlerini tehdit edebilecek hızda gelişmesi üzerine NSA tarafından uyarıldı.",
+    "text": [
+     "OpenAI, Anthropic ve Google gibi öncü yapay zekâ şirketleri ile Ulusal Güvenlik Ajansı (NSA) arasında yürütülen görüşmelerde kritik bir eşiğe ulaşıldı. Geliştirilen ileri düzey yapay zekâ modellerinin, dijital güvenliği sağlayan şifreleme sistemlerinin dayandığı karmaşık matematiksel problemleri çözmede beklenenden çok daha hızlı yol kat ettiği ortaya çıktı.",
+     "Şirketler henüz mevcut şifreleme sistemlerini tamamen kırmış değil; ancak yeterli işlem gücü sağlandığında bu noktaya yaklaşabileceklerini yetkililere bildirdi. Bu gelişme üzerine harekete geçen NSA, yönetimden gelen talep doğrultusunda bu alandaki çalışmaların geçici olarak yavaşlatılmasını istedi.",
+     "Yapılan açıklamalarda, tespit edilen bazı matematiksel zafiyetlerin henüz yakın bir tehdit oluşturmadığı vurgulandı. Öte yandan NSA, henüz halka açıklanmamış yapay zekâ modellerini de denetleyerek sürecin güvenli ilerlemesini koordine ediyor.",
+     "ABD yönetimi ve teknoloji devleri, dijital altyapının korunması ve ulusal güvenliğin sağlanması amacıyla iş birliğini sürdürme kararı aldı."
+    ],
+    "points": [
+     "Yapay zekâ modelleri şifreleme sistemlerini tehdit edebilecek hızda ilerliyor.",
+     "NSA, şirketlerden şifreleme çalışmalarını geçici olarak yavaşlatmalarını istedi.",
+     "Yetkililer tespit edilen zafiyetlerin mevcut sistemler için anlık tehdit oluşturmadığını belirtti."
+    ],
+    "glossary": [
+     {
+      "term": "Şifreleme",
+      "explain": "Verilerin internet üzerinde güvenle taşınması ve başkaları tarafından okunamaması için özel algoritmalarla gizlenmesi sürecidir."
+     },
+     {
+      "term": "İşlem gücü",
+      "explain": "Bilgisayarların ve yapay zekâ sistemlerinin veri işleme ve hesaplama kapasitesini ifade eder."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:39:29Z"
+   }
+  },
+  {
+   "id": "d3c90852e54e",
+   "title": "SPK'dan sermaye piyasalarında kapsamlı reform: Yapay zeka destekli denetim geliyor",
+   "link": "https://www.forbes.com.tr/ekonomi/spk-dan-sermaye-piyasalarinda-kapsamli-reform-yapay-zeka-destekli-denetim-geliyor",
+   "source": "Forbes Türkiye",
+   "source_id": "forbes-turkiye",
+   "lang": "tr",
+   "published": "2026-12-07T06:36:00Z",
+   "summary": "Sermaye Piyasası Kurulu (SPK), açığa satış yasağının kaldırılmasından nitelikli yatırımcı sınırının 50 milyon TL'ye çıkarılmasına kadar hayata geçirilen düzenlemeleri ve gelecek döneme ilişkin yapay zeka destekli denetim hedeflerini kamuoyuyla paylaştı.",
+   "image": "https://files.forbes.com.tr/host/Image/article/spk-dan-sermaye-piyasalarinda-kapsamli-reform-yapay-zeka-destekli-denetim-geliyor-2026-12-07-09-39-31.jpeg",
+   "ai": {
+    "relevant": true,
+    "summary": "Sermaye Piyasası Kurulu sermaye piyasalarında şeffaflığı artırmak ve suçları önlemek amacıyla yeni düzenlemeler duyururken, yapay zekâ destekli denetim sistemlerinin kurulacağını açıkladı.",
+    "text": [
+     "Sermaye Piyasası Kurulu, piyasaları uluslararası standartlara taşımak ve yatırımcıları korumak amacıyla geniş kapsamlı yeni kararlar aldı. Şeffaflığı artırmak için borsadaki şirketlerde doğrudan pay sahipliği açıklama sınırı yüzde beşten yüzde üçe düşürüldü. Ayrıca halka açık şirketlerin kamuyu aydınlatma açıklamalarını İngilizce yapması zorunlu kılındı.",
+     "Nihai sahipliğin gizlenmesini engellemek adına fiili dolaşım oranı hesaplama yöntemi değiştirildi ve ilişkili kişilerin payları bu hesaplamanın dışında tutuldu. Borsa İstanbul Pay Piyasası'nda açığa satış yasağı kaldırılırken, nitelikli yatırımcı sayılabilmek için gereken asgari finansal varlık tutarı elli milyon liraya çıkarıldı. BIST Yıldız Pazar ve Ana Pazar için asgari halka arz piyasa değerleri de yükseltildi.",
+     "Piyasa suçlarıyla mücadele kapsamında fon işlemlerindeki riskleri sınırlamak için yeni adımlar atıldı ve takas güvenliği artırıldı. Kurul, suçlara verilen cezaların ağırlaştırılacağını ve piyasa bozucu eylemleri erken aşamada tespit etmek amacıyla \"yapay zeka destekli erken uyarı sistemlerini içeren kapsamlı bir gözetim altyapısı kurulacağını\" bildirdi."
+    ],
+    "points": [
+     "Doğrudan pay sahipliği açıklama sınırı yüzde üçe indirildi.",
+     "Açığa satış yasağı kaldırıldı ve nitelikli yatırımcı sınırı elli milyon lira oldu.",
+     "Piyasa denetimleri için yapay zekâ destekli erken uyarı sistemleri kurulacak."
+    ],
+    "glossary": [
+     {
+      "term": "Açığa satış",
+      "explain": "Yatırımcının elinde olmayan bir hisseyi ödünç alarak satması ve fiyatı düştüğünde alttan geri alarak kâr etmeyi amaçlaması işlemidir."
+     },
+     {
+      "term": "Volatilite",
+      "explain": "Piyasalardaki hisse senedi veya varlık fiyatlarının ne kadar hızlı ve sert dalgalandığını gösteren ölçüttür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:39:33Z"
+   }
+  },
+  {
+   "id": "de2403b81520",
+   "title": "Apple, yapay zeka ajanlarına özel bir App Store oluşturmayı değerlendiriyor",
+   "link": "https://www.log.com.tr/apple-yapay-zeka-ajanlarina-ozel-bir-app-store-olusturmayi-degerlendiriyor/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-12-07T06:28:53Z",
+   "summary": "Bloomberg’den Mark Gurman’a göre Apple, yapay zeka ajanlarına özel bir “App Store” oluşturmayı değerlendiriyor. Bu konuda yaptığı açıklamada, “Süreçle alakalı ele alınan senaryolardan birine göre kullanıcılar, iPhone’larına bir uygulama indirdiklerinde o uygulamaya ait yapay…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/03/apple-in-ios-27-ozelinde-siri-ve-klavye-icin-yeni-planlari-ortaya-cikti-660x371.jpg",
+   "excerpt": "Bloomberg’den Mark Gurman’a göre Apple, yapay zeka ajanlarına özel bir “App Store” oluşturmayı değerlendiriyor. Bu konuda yaptığı açıklamada, “Süreçle alakalı ele alınan senaryolardan birine göre kullanıcılar, iPhone’larına bir uygulama indirdiklerinde o uygulamaya ait yapay zeka ajanı da otomatik olarak yüklenecek. Bu sistem, günümüzde bir uygulama indirildiğinde beraberindeki iMessage uzantısının da yüklenebilmesine benzer şekilde çalışacak.",
+   "ai": {
+    "relevant": true,
+    "summary": "Apple, akıllı telefonlarda görevleri kendi başına yerine getiren yapay zeka ajanlarına özel bir uygulama mağazası kurmayı değerlendiriyor.",
+    "text": [
+     "Teknoloji devi Apple, yapay zeka alanındaki gelişmelere ayak uydurmak amacıyla yeni stratejiler üzerinde çalışıyor. Şirket içinde değerlendirilen fikirlerden biri, kullanıcıların telefonlarına indirdiği standart programlarla birlikte bu sistemlerin de otomatik olarak kurulmasını sağlayacak özel bir mağazanın hayata geçirilmesi.",
+     "Mevcut uygulama pazarının işleyiş biçimini korumayı hedefleyen bu yeni model, geçmişteki bazı eklentilerin yüklenme mantığına benzerlik gösteriyor. Öte yandan şirket yöneticilerinden Craig Federighi'nin, işletim sisteminin tamamen bu akıllı sistemleri merkeze alacak şekilde baştan tasarlanması fikrine sıcak bakmadığı biliniyor.",
+     "Bununla birlikte sektörün genelinde de önemli değişimler yaşanıyor. Birçok uzman, kullanıcıların işlerini otomatik olarak halleden bu akıllı yazılımların yaygınlaşmasıyla birlikte geleneksel uygulama döneminin kapanabileceğini ve şirketlerin sistemlerini bu yeni döneme uyarlaması gerektiğini vurguluyor."
+    ],
+    "points": [
+     "Apple, akıllı asistanlar için özel bir uygulama mağazası kurmayı düşünüyor.",
+     "Yeni sistem, telefonlara indirilen yazılımlarla birlikte otomatik olarak kurulabilecek.",
+     "Uzmanlar, gelecekte geleneksel uygulamaların yerini akıllı ajanların alacağını belirtiyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Kullanıcının verdiği komutları anlamak ve çeşitli görevleri kendi başına yerine getirmek için tasarlanmış akıllı yazılım sistemidir."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılım sistemlerinin birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüzdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:39:38Z"
+   }
+  },
+  {
+   "id": "7659e8f6bc3c",
+   "title": "Apex Compute, ANR kare üretme betasını indirmeye açtı",
+   "link": "https://yapaytu.com/apex-compute-anr-kare-uretme-beta/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-07T06:15:00Z",
+   "summary": "Apex Compute'un ANR betası, farklı markaların ekran kartlarında yapay zekâyla kare üretiyor. Projenin kaynak kodu ve görüntü büyütme betası henüz bekleniyor.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Apex Compute, farklı markaların ekran kartlarını destekleyen ANR kare üretme betasını GitHub üzerinden erişime açtı.",
+    "text": [
+     "Apex Compute tarafından geliştirilen ve yapay zekâ yardımıyla oyunlarda ek kareler oluşturmayı hedefleyen Apex Neural Rendering yani ANR projesinin ilk betası GitHub üzerinde yayımlandı. Yalnızca kare üretme bileşenini içeren bu ilk sürüm, aralarında NVIDIA, AMD ve Intel markalarının çeşitli ekran kartı modellerinin bulunduğu geniş bir donanım yelpazesini destekliyor.",
+     "Yayımlanan beta paketi, oyunların farklı görüntü işleme teknolojilerinden yararlanmasını sağlayan OptiScaler altyapısı üzerinden çalışıyor. Şirketin paylaştığı ilk karşılaştırma ölçümleri, belirli koşullar altında bazı rakip teknolojilere kıyasla daha kısa işlem süresi ve yüksek görüntü kalitesi sunduğunu iddia ediyor. Buna karşılık bağımsız incelemelerde bazı oyun sahnelerinde görüntü bozulmaları ve hareketli nesnelerin arkasında izler görülebildiği aktarılıyor.",
+     "Şu an için indirilebilen sürüm sadece kare üretme işlevini yerine getiriyor. Çözünürlük yükseltme ve ışın izleme gürültüsünü gidermeye yönelik diğer bileşenlerin betaları için ilerleyen tarihler işaret ediliyor. Ayrıca projenin kaynak kodlarının henüz paylaşılmadığı, pakette yer alan nr-record aracının ise yalnızca farklı yazılımların aynı kayıtlar üzerinden karşılaştırılmasına yaradığı belirtiliyor."
+    ],
+    "points": [
+     "ANR kare üretme betası GitHub üzerinden indirilebilir durumda.",
+     "Proje NVIDIA, AMD ve Intel markalarının birçok ekran kartını destekliyor.",
+     "Kaynak kodunun ve diğer bileşenlerin ilerleyen tarihlerde yayımlanması bekleniyor."
+    ],
+    "glossary": [
+     {
+      "term": "Kare üretme",
+      "explain": "Yapay zekâ kullanarak oyun görüntülerinin arasına yeni kareler ekleyip hareketlerin daha akıcı görünmesini sağlayan işlem."
+     },
+     {
+      "term": "Işın izleme",
+      "explain": "Işığın sahnedeki nesnelerle etkileşimini gerçeğe yakın bir şekilde simüle ederek oyunlarda yüksek görsel gerçekçilik sunan bir render teknolojisi."
+     },
+     {
+      "term": "Açık kaynak",
+      "explain": "Yazılımın kaynak kodunun herkes tarafından incelenebilir, kopyalanabilir ve geliştirilebilir olması durumu."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:39:42Z"
+   }
+  },
+  {
+   "id": "ba797cc91079",
+   "title": "ABD Ulusal Güvenlik Ajansı'ndan yapay zeka şirketlerine uyarı",
+   "link": "https://www.haberturk.com/ekonomi/abd-ulusal-guvenlik-ajansi-ndan-yapay-zeka-sirketlerine-uyari-sifreleme-calismalarini-yavaslatin-3932849",
+   "source": "Habertürk",
+   "source_id": "haberturk",
+   "lang": "tr",
+   "published": "2026-12-07T04:46:47Z",
+   "summary": "ABD Ulusal Güvenlik Ajansı'nın (NSA), yapay zeka şirketlerinin geliştirdiği ileri düzey modellerin mevcut dijital şifreleme sistemlerini aşabilecek seviyelere yaklaşması üzerine şirketlerden bu alandaki çalışmalarını yavaşlatmalarını istediği belirtildi",
+   "image": "https://im.haberturk.com/l/2026/12/07/ver1796618761/3932849/jpg/200x113",
+   "ai": {
+    "relevant": true,
+    "summary": "ABD Ulusal Güvenlik Ajansı, gelişmiş yapay zekâ modellerinin mevcut şifreleme sistemlerini tehdit edebileceği endişesiyle şirketlerden bu alandaki çalışmaları yavaşlatmalarını istedi.",
+    "text": [
+     "ABD Ulusal Güvenlik Ajansı ile Anthropic, OpenAI ve Google gibi önde gelen yapay zekâ şirketleri arasında yürütülen görüşmelerde kritik bir eşiğe ulaşıldı. Şirketler, geliştirdikleri gelişmiş modellerin internet güvenliğini sağlayan mevcut dijital şifreleme sistemlerini tehlikeye atabilecek karmaşık matematiksel problemlerde beklenenden çok daha hızlı bir ilerleme kaydettiğini yetkililere bildirdi.",
+     "Mevcut sistemleri henüz kırmadıklarını belirten şirketler, yeterli işlem gücüne ulaşıldığında bu aşamaya gelebileceklerini ifade etti. Bu durum üzerine harekete geçen kurum, şirketlerden şifreleme sistemlerini tehdit edebilecek çalışmalarını geçici olarak yavaşlatmalarını talep etti. Ancak bu çağrıya hangi şirketlerin olumlu yanıt verdiği henüz netlik kazanmadı.",
+     "Yapılan incelemelerde, bazı şirketlerin internet güvenliğini koruyan şifreleme altyapılarında matematiksel zayıflıklar bulduğu açıklandı. Öte yandan bu bulguların, yeni nesil şifreleme standartlarını etkilemediği ve yakın vadede bir tehlike yaratmadığı vurgulandı. Beyaz Saray da devlet ile özel sektör arasındaki iş birliğinin ülkenin ulusal güvenliği ve teknolojik liderliği için büyük önem taşıdığını belirtti."
+    ],
+    "points": [
+     "NSA, yapay zekâ şirketlerinden şifreleme çalışmalarını yavaşlatmalarını talep etti.",
+     "Gelişmiş modellerin mevcut dijital şifreleme sistemlerini aşabileceği endişesi duyuluyor.",
+     "OpenAI ve Anthropic, interneti koruyan bazı şifrelemelerde zayıflıklar tespit etti."
+    ],
+    "glossary": [
+     {
+      "term": "Şifreleme",
+      "explain": "Verilerin internet üzerinde güvenle taşınması ve başkaları tarafından okunamaması için özel kodlarla gizlenmesi süreci."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:39:47Z"
+   }
+  },
+  {
    "id": "139f13d4c3b6",
    "title": "Axios: NSA, yapay zeka şirketlerinden şifreleme çalışmalarını yavaşlatmalarını istedi",
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-nsa-yapay-zeka-sirketlerinden-sifreleme-calismalarini-yavaslatmalarini-istedi/4149847",
@@ -569,7 +923,29 @@
    "summary": "Kullanıcıların YouTube Music Premium ve YouTube Premium için ödediği abonelik ücretlerinden oluşan telif havuzundan artık yalnızca insan emeğiyle üretilen ya da kısmen yapay zeka desteğiyle hazırlanan parçalar pay alabilecek. Yeni dönemde tamamen (her unsuruyla) yapay zeka…",
    "image": "https://www.log.com.tr/wp-content/uploads/2025/08/youtube-un-shorts-videolarindaki-gizli-iyilestirme-denemesi-tepki-topladi-660x371.jpg",
    "excerpt": "Kullanıcıların YouTube Music Premium ve YouTube Premium için ödediği abonelik ücretlerinden oluşan telif havuzundan artık yalnızca insan emeğiyle üretilen ya da kısmen yapay zeka desteğiyle hazırlanan parçalar pay alabilecek. Yeni dönemde tamamen (her unsuruyla) yapay zeka tarafından oluşturulan şarkılara abonelik gelirlerinden ödeme yapılmayacak. Bu konuda yaptığı açıklamada, “Müzikseverler YouTube’da bir müzik aboneliği için ödeme yaptığında, bu paranın müziği üreten kişilere gitmesi gerekiyor. Bu nedenle tamamen yapay zekayla üretilen parçaları abonelik gelirleri dağıtımının dışında bırakan bir değişikliği hayata geçiriyoruz.",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "YouTube, dinleyicilerin ödediği abonelik ücretlerinden yalnızca gerçek insan emeği içeren veya kısmen yapay zekâ destekli müziklerin pay alacağını açıkladı.",
+    "text": [
+     "Popüler video platformu YouTube, müzik telif gelirlerinin dağıtım politikasında önemli bir değişikliğe gitti. Alınan karar doğrultusunda, kullanıcıların Premium üyelikler için ödediği paralardan oluşan ortak havuzdan artık sadece insan yaratıcılığı barındıran veya yapay zekâdan yalnızca kısmen yararlanılan eserler pay alabilecek.",
+     "Tamamen yapay zekâ sistemleri tarafından sıfırdan üretilen şarkılar ise bu gelir dağıtımının tamamen dışında tutulacak. Platform konuya ilişkin olarak, müzikseverlerin yaptığı ödemelerin doğrudan eser sahiplerine ulaşması gerektiğini vurguladı.",
+     "Ayrıca şirket, sanatçıların seslerini izinsiz taklit eden yapay zekâ içeriklerini engellemek amacıyla otomatik tarama yapan yeni bir teknolojik altyapıyı kullanıma sunmaya başladığını duyurdu."
+    ],
+    "points": [
+     "Tamamen yapay zekâyla yapılan şarkılar abonelik gelirlerinden pay alamayacak.",
+     "Ücretler sadece insan emeği içeren veya kısmen desteklenen eserlere gidecek.",
+     "Sanatçıların sesini taklit eden içerikler için otomatik tarama sistemi kuruluyor."
+    ],
+    "glossary": [
+     {
+      "term": "Telif havuzu",
+      "explain": "Dinlenme oranlarına göre sanatçılara dağıtılmak üzere toplanan abonelik gelirlerinin bir arada tutulduğu finansal kaynak."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:39:56Z"
+   }
   },
   {
    "id": "cd801b3fc5eb",
@@ -9047,7 +9423,34 @@
    "summary": "Huang'ın Kongrede sorgulanması öncesinde Nvidia, pazartesi günü ihracat kontrollerine ilişkin politikasında kapsamlı değişiklikler açıkladı. Yeni politika, yurt dışındaki bazı bulut bilişim müşterilerine şirketin yüksek performanslı yapay zekâ çiplerinin konumunu takip etme…",
    "image": "https://images.euronews.com/articles/stories/10/01/47/25/696x392_cmsv2_3f83140a-c725-5337-ae22-654c5e4d2e74-10014725.jpg",
    "excerpt": "Huang'ın Kongrede sorgulanması öncesinde Nvidia, pazartesi günü ihracat kontrollerine ilişkin politikasında kapsamlı değişiklikler açıkladı. Yeni politika, yurt dışındaki bazı bulut bilişim müşterilerine şirketin yüksek performanslı yapay zekâ çiplerinin konumunu takip etme zorunluluğu getiriyor.",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Nvidia CEO'su Jensen Huang, Çin bağlantılı casusluk iddiaları ve özel hayatına yönelik suçlamalar nedeniyle ABD Kongresinde ifade veriyor.",
+    "text": [
+     "Dünyanın en büyük teknoloji firmalarından birinin yöneticisi olan Jensen Huang, salı ve perşembe günleri gerçekleştirilecek oturumlarda milletvekillerinin sorularını yanıtlayacak. Yaşanan gelişmelerin ardından küresel piyasalarda dalgalanmalar görülürken, ülkenin ulusal güvenliği konusundaki endişeler de tırmanışa geçti.",
+     "Ortaya atılan iddialar arasında, şirketin güçlü işlemcilerinin Singapur merkezli bir firma aracılığıyla Çin'e aktarıldığı kuşkuları yer alıyor. Ayrıca yöneticinin, Pekin adına çalıştığı değerlendirilen bir kişiyle geçmişteki temasları da soruşturmanın odak noktasını oluşturuyor.",
+     "Kongredeki kritik süreç öncesinde firma, uluslararası satış kurallarına yönelik yeni adımlar attığını duyurdu. Buna göre, ülke dışındaki bazı sunucu sağlayıcıların, yüksek kapasiteli işlemcilerin nerelerde kullanıldığını izlemesi zorunlu kılındı. Bu hamle, geçmişte ticari kısıtlamaların esnetilmesi için çaba harcayan yönetim için belirgin bir tutum değişimi olarak değerlendiriliyor.",
+     "Süreç siyasi alanda da tartışma yaratırken, iktidar ve muhalefet kanatlarından gelen baskılar artmış durumda. Beyaz Saray yönetiminin yöneticinin görevine dönmesi için çaba sarf ettiği bilinirken, bazı milletvekilleri bu durumu eleştiriyor. Konuyla ilgili açıklamalarda bulunan liderler, ülkenin teknolojik üstünlüğünü korumaya kararlı olduklarını vurguluyor."
+    ],
+    "points": [
+     "Jensen Huang, Kongre oturumlarında casusluk ve özel yaşamıyla ilgili soruları yanıtlayacak.",
+     "Yüksek kapasiteli işlemcilerin Çin'e yönlendirildiği iddiaları ulusal güvenlik tartışmalarını tetikledi.",
+     "Nvidia, denetimleri artırmak amacıyla bulut müşterilerine konum takip zorunluluğu getirdi."
+    ],
+    "glossary": [
+     {
+      "term": "bulut bilişim",
+      "explain": "Verilerin ve yazılımların kişisel bilgisayarlar yerine internet üzerindeki büyük sunucu merkezlerinde depolanması ve çalıştırılması hizmetidir."
+     },
+     {
+      "term": "ihracat kontrolü",
+      "explain": "Devletlerin teknoloji ve stratejik ürünlerin başka ülkelere satışını güvenlik amacıyla sınırlandırmasıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:40:05Z"
+   }
   },
   {
    "id": "d22f4333005e",
@@ -9099,7 +9502,34 @@
    "published": "2026-12-01T04:40:38Z",
    "summary": "Söz konusu saldırı, siber saldırganların güvenlik açıklarını daha hızlı tespit etmek ve istismar etmek için bu teknolojiden yararlanmasıyla kamu kurumlarına yönelik tehdidin giderek büyüdüğünü ortaya koydu.",
    "image": "https://images.euronews.com/articles/stories/10/01/46/98/696x392_cmsv2_bc232d01-5d3e-52d9-aa98-aedfe9c0d010-10014698.jpg",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Kanada hükümeti, kamu ağlarında yapay zekâ destekli araçlar kullanan kişilerin gerçekleştirdiği yetkisiz siber faaliyetler tespit edildiğini duyurdu.",
+    "text": [
+     "Kanada makamları tarafından yapılan açıklamada, son haftalarda devlet ağlarında bazı olağan dışı ve izinsiz hareketlilikler saptandığı bildirildi. Bu durumun, akıllı teknolojiler yardımıyla gerçekleştirilen siber saldırılardan kaynaklandığı tahmin ediliyor.",
+     "Yaşanan bu olay sebebiyle bazı resmi internet sitelerinin ve dijital hizmetlerin geçici bir süreyle erişime kapanabileceği belirtildi. Yetkililer, veri hırsızlığı olup olmadığına ya da hangi kurumların etkilendiğine dair henüz net bir bilgi paylaşmazken, bir veri sızıntısı saptanması durumunda ilgili kişilerin derhal bilgilendirileceğini kaydetti.",
+     "Benzer bir tehdit dalgası kısa süre önce İngiltere ve Avrupa Komisyonu'nu da hedef almıştı. Uzmanlar, saldırganların güvenlik açıklarını çok daha seri bir şekilde bulmak için bu ileri yazılımları kullandığına dikkat çekiyor.",
+     "Kanada Siber Güvenlik Merkezi, kötü niyetli kişilerin süreçleri otomatikleştirerek hedefteki sistemlere karşı çok daha hızlı hareket ettiğini vurguladı. Uzun süredir bilinen dijital zayıflıkların bu akıllı araçlar sayesinde anında tespit edildiği ve kurumların savunma yapmak için çok daha az zamanı kaldığı ifade edildi."
+    ],
+    "points": [
+     "Kanada devlet ağlarında yapay zekâ destekli izinsiz faaliyetler saptandı.",
+     "Resmi internet siteleri ve bazı hizmetler geçici olarak kesintiye uğrayabilir.",
+     "Akıllı araçlar, saldırganların güvenlik açıklarını çok daha hızlı bulmasını sağlıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Siber saldırı",
+      "explain": "Bilgisayar ağlarına veya dijital sistemlere internet üzerinden yapılan izinsiz ve zarar verme amaçlı müdahalelerdir."
+     },
+     {
+      "term": "Güvenlik açığı",
+      "explain": "Yazılımlarda veya ağ sistemlerinde siber saldırganların sızmasına imkan tanıyan zayıf noktalar demektir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:40:14Z"
+   }
   },
   {
    "id": "5763f1bde02d",
@@ -9153,7 +9583,30 @@
    "published": "2026-11-30T20:12:39Z",
    "summary": "Yapay zeka şirketi OpenAI, süper zekanın insanlara kıyasla ne ölçüde akıllı hale gelebileceğine ilişkin sınırlar getirilmesini ve yeni yetenek eşiklerinin aşılmasından önce yeterli güvenlik önlemlerinin bulunduğunun kanıtlanmasını önerdi.",
    "image": null,
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, gelecekte ortaya çıkabilecek süper zekâ sistemleri için zamanla güncellenecek akıl sınırları getirilmesini ve yeni yetenek eşikleri aşılmadan önce yeterli güvenlik önlemlerinin kanıtlanmasını önerdi.",
+    "text": [
+     "Amerikalı teknoloji girişimi OpenAI, insanlığın gelecekteki kontrolü elden bırakmaması gerektiğine dikkat çeken yeni bir duyuru paylaştı. Kurum yöneticileri Sam Altman ile Greg Brockman imzası taşıyan metinde, yapay zekânın insanları güçlendirmesi ve insan iradesinin korunmasının temel amaç olduğu vurgulandı.",
+     "Açıklamada, teknolojinin bilimsel araştırmaları hızlandırdığı, yeni girişimlere zemin hazırladığı, sağlık alanında çareler sunduğu ve güvenlik kapasitesini artırdığı ifade edildi. Sürece ticari, ulusal ve insani açıdan yaklaşıldığı belirtilerek, sektördeki farklı ekiplerin rekabeti sürdürürken ortak kurallar için birlikte hareket etmesi gerektiği savunuldu.",
+     "Güvenlik tedbirlerinin ortaklaşa belirlenmesinin, tedbirli davranan firmaların geride kalmasını engellemek adına elzem olduğu aktarıldı. Bu ortak standartların esnek olması, kötü niyetli kullanımları engellemesi ve dengeli uygulanması gerektiğinin altı çizildi.",
+     "Gelişmiş modellerin izlenmesinin giderek zorlaştığına işaret edilen duyuruda, iki temel ilke öne sürüldü. İlk kural, sistemlerin zekâ düzeyine zamanla uyarlanan sınırlamalar getirilmesidir. İkinci kural ise yeni yetenek aşamalarına geçilmeden önce gerekli koruma tedbirlerinin sağlandığının ispatlanmasıdır."
+    ],
+    "points": [
+     "İnsanlığın kendi geleceği üzerindeki kontrolünü koruması hedefleniyor.",
+     "Zekâ düzeyine zamanla güncellenebilen sınırlar getirilmesi öneriliyor.",
+     "Yeni eşikler aşılmadan önce güvenlik önlemlerinin kanıtlanması isteniyor."
+    ],
+    "glossary": [
+     {
+      "term": "Süper zekâ",
+      "explain": "İnsanların tüm alanlardaki bilişsel yeteneklerini ve becerilerini fersah fersah geride bırakan gelişmiş yapay zekâ kurgusu."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-07T08:40:23Z"
+   }
   },
   {
    "id": "a7fc633bfc05",
@@ -9445,7 +9898,7 @@
    "summary": "Apple bugün, Siri AI yanıtlarında haber içerikleri sunmak amacıyla çeşitli haber yayıncılarıyla ticari iş birlikleri yaptığını duyurdu. Bu konuda şirketten yapılan resmi açıklama şöyle oldu: “Bu iş birlikleri sayesinde Siri AI, hem internette kullanıcılara doğru ve güncel…",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/03/apple-in-ios-27-ozelinde-siri-ve-klavye-icin-yeni-planlari-ortaya-cikti-660x371.jpg",
    "excerpt": "Apple bugün, Siri AI yanıtlarında haber içerikleri sunmak amacıyla çeşitli haber yayıncılarıyla ticari iş birlikleri yaptığını duyurdu. Bu konuda şirketten yapılan resmi açıklama şöyle oldu: “Bu iş birlikleri sayesinde Siri AI, hem internette kullanıcılara doğru ve güncel bilgiler sunma becerisini artırıyor hem de Apple’ın basın sektörüne uzun zamandır süregelen desteğini devam ettiriyor. Bu kapsamda dünyanın dört bir yanından belirli haber yayınlarının geçmişteki ve gerçek zamanlı haberleri, Siri AI’ın yanıtlarında kullandığı kapsamlı bilgi dağarcığına entegre edilecek.",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "a80a1a5265eb",
@@ -9818,7 +10271,7 @@
    "summary": "Turkcell’in her yıl düzenlediği Tedarikçi Zirvesi, İstanbul’da gerçekleştirildi. Yapay zekâ, 5G, siber güvenlik, bulut ve veri merkezlerinin öne çıktığı zirvede, yeni nesil teknolojilerde iş birliği fırsatları ele alındı. Zirvenin sonunda inovasyon, sürdürülebilirlik ve kadın…",
    "image": "https://im.haberturk.com/l/2026/11/30/ver1796038963/3931233/jpg/200x113",
    "excerpt": "Turkcell’in her yıl düzenlediği Tedarikçi Zirvesi, İstanbul’da gerçekleştirildi. Yapay zekâ, 5G, siber güvenlik, bulut ve veri merkezlerinin öne çıktığı zirvede, yeni nesil teknolojilerde iş birliği fırsatları ele alındı. Zirvenin sonunda inovasyon, sürdürülebilirlik ve kadın girişimciliği alanlarında başarılı tedarikçiler ve çalışanlar ödüllendirildi",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "dfa50d096866",
