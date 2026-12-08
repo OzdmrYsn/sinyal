@@ -1,6 +1,483 @@
 {
  "items": [
   {
+   "id": "fa8f72fe5711",
+   "title": "ComfyUI prompt ağırlığı nasıl ayarlanır?",
+   "link": "https://yapaytu.com/comfyui-prompt-agirligi-nasil-ayarlanir/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-08T08:15:00Z",
+   "summary": "ComfyUI prompt ağırlığını parantezle ayarla; negatif prompt ve CFG farkını öğren. Kopyalanabilir örneklerle aynı sahnede tek bir ifadenin etkisini karşılaştır.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "ComfyUI programında metin tabanlı görsel üretiminde belirli bir ifadenin ağırlığını artırmak veya azaltmak için özel parantez sözdizimi kullanılır.",
+    "text": [
+     "Görsel üretim süreçlerinde belirli bir detay yeterince belirgin olmadığında prompt ağırlığı ayarlanabilir. Temel akışta bu işlem, metni görsel modelinin anlayacağı sayısal verilere dönüştüren kodlayıcı düğümünün metin kutusu üzerinden gerçekleştirilir. Ağırlığı belirlemek için ifade, parantez içinde ve iki nokta üst üste kullanılarak sayısal değerle birlikte yazılır.",
+     "Ağırlık değişiminin etkisini net bir şekilde görmek için test aşamasında üretim rastgeleliğini belirleyen seed ve diğer ayarlar sabit tutulmalıdır. Örneğin, normal bir görsel üretildikten sonra yalnızca seçilen ifadenin katsayısı değiştirilerek yeni bir çıktı alınır ve sonuçlar karşılaştırılır. Ondalık sayı yazarken virgül yerine nokta kullanılmalı ve parantezin kapatılmasına dikkat edilmelidir, aksi takdirde sistem komutu doğru algılamayabilir.",
+     "Prompt ağırlığı doğrudan belirli bir kelimeyi etkilerken, modelin yönlendirme katsayısı olan CFG tüm sahneyi genel olarak etkiler. İstenmeyen unsurlardan kaçınmak için ise negatif girişin yapıldığı ayrı bir düğüm kullanılır. Deneme yaparken dosyaları anlaşılır isimlerle kaydetmek ve kullanılan ayarları not etmek, istenen sonuca ulaşmayı kolaylaştırır."
+    ],
+    "points": [
+     "Prompt ağırlığı, ifadelerin yanına parantez ve sayı eklenerek ayarlanır.",
+     "Karşılaştırma yaparken seed ve diğer üretim ayarları sabit tutulmalıdır.",
+     "Ondalık sayılarda virgül yerine nokta kullanılmalı ve parantez kapatılmalıdır."
+    ],
+    "glossary": [
+     {
+      "term": "Prompt",
+      "explain": "Yapay zekâ modellerine ne üretmesi gerektiğini söylemek için yazılan metinsel komuttur."
+     },
+     {
+      "term": "Seed",
+      "explain": "Görsel üretimindeki rastgeleliği sabitlemek ve aynı sonucu tekrar alabilmek için kullanılan başlangıç sayısıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:20:52Z"
+   }
+  },
+  {
+   "id": "919aada8d00a",
+   "title": "Fransız Dotfile ABD açılımı için yatırım aldı",
+   "link": "https://www.techinside.com/dotfile-seri-a-yatirim-yapay-zeka-uyum-ajani",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-08T07:51:07Z",
+   "summary": "Paris merkezli uyum teknolojisi şirketi Dotfile, A serisi yatırım turunda 11 milyon euro topladı. Şirket, yapay zeka ajanı Dotfile Autonomy ile bankaların müşteri doğrulama süreçlerini otomatikleştiriyor.",
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/89cfe7170bfb8ad8d9a240903cd58af52205f84b.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Fransız uyum teknolojisi girişimi Dotfile, bankaların müşteri doğrulama süreçlerini otomatikleştiren yapay zekâ ajanı için 11 milyon eurodan fazla yatırım aldı.",
+    "text": [
+     "Fransa'da kurulan ve finansal kurumlar için denetim teknolojileri geliştiren Dotfile, yeni finansman turunda yaklaşık 11 milyon euro topladı. Bu sermaye desteği, ABD pazarına açılma planlarını hızlandırmak amacıyla kullanılacak ve şirket 2027 yılının başlarında New York şubesini faaliyete geçirmeyi hedefliyor.",
+     "Girişimin geliştirdiği Dotfile Autonomy adındaki yapay zekâ tabanlı sistem, bankacılık sektöründeki müşteri doğrulama ve kara para aklamayı önleme incelemelerini otomatik olarak gerçekleştiriyor. Bu teknoloji, sıradan dosyaları çok kısa sürede onaylarken, detaylı inceleme gerektiren karmaşık durumları ise insan uzmanlara aktarıyor.",
+     "Paylaşılan verilere göre bu sistem, dosya inceleme sürelerini ciddi oranda düşürüyor ve hatalı uyarıların büyük bir kısmını ortadan kaldırıyor. Şirketin kurucusu Vasco Alexandre, \"Yapay zekâ çevrim içi kimliğin anlamını değiştiriyor\" diyerek gelecekte yapay zekâ ajanlarının banka hesabı açma gibi işlemleri kullanıcılar adına yapabileceğini vurguluyor."
+    ],
+    "points": [
+     "Dotfile, A serisi yatırım turunda 11 milyon eurodan fazla kaynak sağladı.",
+     "Şirket, ilk ABD ofisini 2027 başında New York'ta açmayı planlıyor.",
+     "Geliştirilen yapay zekâ ajanı vaka inceleme sürelerini yüzde 95 oranında kısaltıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Belirli görevleri insan müdahalesine gerek duymadan kendi başına yürütebilen otonom yazılım sistemidir."
+     },
+     {
+      "term": "KYB",
+      "explain": "Finans kuruluşlarının ticari müşterilerinin kimliğini ve yasal durumunu doğrulamak için uyguladığı süreçtir."
+     },
+     {
+      "term": "AML",
+      "explain": "Yasa dışı yollardan elde edilen paraların aklanmasını engellemek amacıyla yürütülen yasal ve teknik önlemler bütünüdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:21:03Z"
+   }
+  },
+  {
+   "id": "a52054f0f55c",
+   "title": "Yapay zekada bir sonraki adım atıldı: Ajanlar birbirine bağlanacak",
+   "link": "https://www.donanimhaber.com/yapay-zekada-yeni-asamaya-gecildi-ajanlar-birbirine-baglanacak--213883",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-08T07:30:00Z",
+   "summary": "Nvidia, Microsoft, OpenAI ve Notion, farklı platformlarda çalışan yapay zeka ajanlarının birbiriyle iletişim kurup ortak görevleri yerine getirebilmesi için yeni standartlar geliştirecek.",
+   "image": "https://www.donanimhaber.com/images/images/haber/213883/1200x675yapay-zekada-yeni-asamaya-gecildi-ajanlar-birbirine-baglanacak.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Nvidia, Microsoft, OpenAI ve Notion, farklı yapay zeka ajanlarının birbiriyle iletişim kurmasını sağlayacak yeni bir standart geliştiriyor.",
+    "text": [
+     "Teknoloji dünyasının önemli isimleri Nvidia, Microsoft, OpenAI ve Notion, farklı platformlarda görev yapan yapay zeka ajanlarının birbiriyle iletişim kurabilmesi için güçlerini birleştirdi. Interoperable Context adıyla başlatılan bu yeni girişim, kullanıcılar adına otonom işlemler gerçekleştirebilen bu akıllı sistemlerin ortak bir standart etrafında buluşmasını hedefliyor.",
+     "Günümüzde gelişmiş yapay zeka ajanları kullanıcılar adına karmaşık işleri yerine getirebiliyor ve büyük veriler işleyebiliyor. Ancak bu sistemler genellikle rakip platformlarla veri paylaşamıyordu. Yeni girişim sayesinde ajanlar becerilerini, hafızalarını, eklentilerini ve talimatlarını diğer sistemlerle paylaşabilecek.",
+     "Bu entegrasyon sayesinde kullanıcılar farklı yapay zeka araçları arasında geçiş yaparken aynı bilgileri ve belgeleri her defasında yeniden girmek zorunda kalmayacak. Notion kurucusu Ivan Zhao, ajanların ürettiği veri miktarının artık insanların oluşturduğu veriyi aştığını belirterek bu ortak çalışmanın kaçınılmaz hale geldiğini vurguladı.",
+     "Projede yer alan şirketler, standartların tek bir yapay zekâ şirketinin kontrolünde olmaması gerektiğini savunuyor. Açık ve ortaklaşa geliştirilen bu yapı sayesinde, konsorsiyuma doğrudan dahil olmasa bile diğer yazılımcılar uygulama programlama arayüzleri aracılığıyla bu uyumluluktan faydalanabilecek."
+    ],
+    "points": [
+     "Nvidia, Microsoft, OpenAI ve Notion ortak standart için birleşti.",
+     "Ajanlar beceri, hafıza ve talimatlarını sistemler arasında paylaşabilecek.",
+     "Ajanların ürettiği veri miktarı insan verisini geride bıraktı."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Kullanıcı adına otonom kararlar alabilen ve karmaşık görevleri kendi başına yerine getirebilen yazılım sistemidir."
+     },
+     {
+      "term": "Uygulama programlama arayüzü (API)",
+      "explain": "Farklı yazılım sistemlerinin birbiriyle veri alışverişi yapmasını ve iletişim kurmasını sağlayan köprüdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:21:06Z"
+   }
+  },
+  {
+   "id": "95d5d579251b",
+   "title": "OpenAI, Nvidia, Microsoft ve Notion, yapay zeka ajanları arasında geçişi kolaylaştırmak için bir araya geldi",
+   "link": "https://www.log.com.tr/openai-nvidia-microsoft-ve-notion-yapay-zeka-ajanlari-arasinda-gecisi-kolaylastirmak-icin-bir-araya-geldi/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-12-08T07:28:42Z",
+   "summary": "OpenAI, Nvidia, Microsoft ve Notion, yapay zeka ajanları arasında geçişi kolaylaştırmak için bir araya geldiklerini duyurdu. Şirketler kişisel tercihler, belgeler, talimatlar ve beceriler gibi verilerin kullanıcının seçtiği yapay zeka araçları arasında kolaylıkla…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-08_10-15-55_VqzwX-660x371.jpg",
+   "excerpt": "OpenAI, Nvidia, Microsoft ve Notion, yapay zeka ajanları arasında geçişi kolaylaştırmak için bir araya geldiklerini duyurdu. Şirketler kişisel tercihler, belgeler, talimatlar ve beceriler gibi verilerin kullanıcının seçtiği yapay zeka araçları arasında kolaylıkla aktarılabilmesini istiyor ve bu amaçla ortak formatlar ile protokoller öneriyor. Dört şirket bu süreçte MCP, AGENTS.md, Agent Skills ve Agent Plugins gibi mevcut standartları kullanıp geliştireceklerini, gerektiğinde yenilerini de oluşturacaklarını belirtiyor.",
+   "ai_tries": 1
+  },
+  {
+   "id": "c5852f14b2a2",
+   "title": "Nvidia hakkında yeni iddia: Çin'e GPU tedarik etme sözü verdi",
+   "link": "https://www.milliyet.com.tr/teknoloji/nvidia-hakkinda-yeni-iddia-cine-gpu-tedarik-etme-sozu-verdi-7716838",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-08T07:12:00Z",
+   "summary": "ABD'li çip üreticisi Nvidia'nın, 2020'de yapılan antitröst anlaşması kapsamında Çin'e yapay zeka alanında da kullanılan grafik işlemci üniteleri (GPU) sağlama sözü verdiği iddia edildi. ABD merkezli CBS News'ün Çinli şirketlerin ve devlet kurumlarının sunduğu belgelere…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6a0ea9e1a15d66caecaa05ad.jpg",
+   "excerpt": "ABD'li çip üreticisi Nvidia'nın, 2020'de yapılan antitröst anlaşması kapsamında Çin'e yapay zeka alanında da kullanılan grafik işlemci üniteleri (GPU) sağlama sözü verdiği iddia edildi.\n\nABD merkezli CBS News'ün Çinli şirketlerin ve devlet kurumlarının sunduğu belgelere dayandırdığı haberinde, Nvidia'nın Çin hükümetiyle 2020'de \"gizli bir anlaşma\" yaptığı ileri sürüldü.\n\nHaberde, anlaşmanın Çin'de devlet kontrolündeki şirketlerin ABD ihracat kontrollerini atlatmasına ve binlerce Nvidia çipi satın almasına yardımcı olduğu belirtildi.",
+   "ai": {
+    "relevant": true,
+    "summary": "Nvidia'nın 2020 yılında Çin'e GPU tedarik etmek ve kritik teknolojileri ABD'ye taşımamak amacıyla Çin hükümetiyle gizli bir anlaşma yaptığı öne sürüldü.",
+    "text": [
+     "ABD merkezli çip üreticisi Nvidia'nın, 2020 yılında Çin makamlarıyla gizli bir mutabakata vardığı iddia edildi. Çinli kurumların sunduğu belgelere dayandırılan iddialara göre şirket, Çin pazarına yapay zekâ çalışmalarında kullanılan grafik işlemci üniteleri sağlama taahhüdünde bulundu.",
+     "Söz konusu sürecin, Nvidia'nın İsrail merkezli Mellanox firmasını 6,9 milyar dolara satın alma hamlesiyle başladığı belirtiliyor. Bu satın almanın Çin Devlet Piyasa Düzenleme Kurumu tarafından onaylanabilmesi için Pekin yönetimiyle masaya oturulduğu ve bazı maddelerin gizli tutulduğu ifade ediliyor.",
+     "Ortaya atılan iddialar arasında, Nvidia'nın satın alınan şirkete ait kritik teknolojileri ABD'ye taşımama sözü verdiği de yer alıyor. Ayrıca şirket yönetiminin bu anlaşmanın detaylarını üç yıldan uzun bir süre yatırımcılarıyla paylaşmadığı öne sürülüyor.",
+     "Yaşanan gelişmelerin ardından Temsilciler Meclisi üyesi John Moolenaar, Nvidia Hukuk Müşaviri Tim Teter'in ABD Kongresindeki ifadesinde Çin ile gizli bir anlaşma yapıldığını kabul ettiğini açıkladı."
+    ],
+    "points": [
+     "Nvidia'nın 2020'de Çin ile gizli bir anlaşma yaptığı iddia edildi.",
+     "Anlaşmanın Mellanox alımının onaylanması için yapıldığı öne sürüldü.",
+     "Şirket hukuk müşavirinin Kongrede anlaşmayı kabul ettiği belirtildi."
+    ],
+    "glossary": [
+     {
+      "term": "GPU",
+      "explain": "Bilgisayarlarda grafik işlemlerini hızlandıran ve günümüzde yapay zekâ modellerinin eğitilmesinde yoğun olarak kullanılan özel işlemci."
+     },
+     {
+      "term": "Antitröst",
+      "explain": "Piyasada tekelleşmeyi önlemek ve rekabeti korumak amacıyla uygulanan yasal düzenlemeler."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:21:20Z"
+   }
+  },
+  {
+   "id": "b79d75ec158d",
+   "title": "“Zihin, okunabilir hale geliyor”",
+   "link": "https://www.haberturk.com/ekonomi/amazon-ctosu-vogels-ongorulerini-paylasti-3933193",
+   "source": "Habertürk",
+   "source_id": "haberturk",
+   "lang": "tr",
+   "published": "2026-12-08T07:10:12Z",
+   "summary": "Amazon CTO’su Dr. Werner Vogels, 2027 ve sonrasına yön verecek teknoloji öngörülerini paylaştı. Yapay zekâ, nörobilim, siber güvenlik ve jeopolitik eksenindeki dönüşümlere odaklanan öngörüler, bilişimin biyolojiden ilham alarak enerji verimliliğini artırmasından kendi kendini…",
+   "image": "https://im.haberturk.com/l/2026/12/08/ver1796713805/3933193/jpg/200x113",
+   "excerpt": "Amazon CTO’su Dr. Werner Vogels, 2027 ve sonrasına yön verecek teknoloji öngörülerini paylaştı. Yapay zekâ, nörobilim, siber güvenlik ve jeopolitik eksenindeki dönüşümlere odaklanan öngörüler, bilişimin biyolojiden ilham alarak enerji verimliliğini artırmasından kendi kendini savunan otonom sistemlere, dijital egemenlikten beyin-bilgisayar arayüzlerine kadar uzanan konuları kapsıyor",
+   "ai": {
+    "relevant": true,
+    "summary": "Amazon CTO'su Dr. Werner Vogels, 2027 yılına yönelik teknoloji öngörülerinde yapay zekâ, nörobilim ve siber güvenlik alanlarındaki büyük dönüşümlere dikkat çekti.",
+    "text": [
+     "Amazon yöneticisi Dr. Werner Vogels, 2027 ve sonrasına şekil verecek teknoloji tahminlerini paylaştı. Yapay zekâ, nörobilim, siber güvenlik ile jeopolitik unsurların kesişiminde yer alan bu öngörüler, bilişim dünyasının biyolojiden ilham alarak enerji tasarrufu sağlamasını ve kendi kendini koruyan sistemlerin yaygınlaşmasını hedefliyor.",
+     "Biyolojik ve nöromorfik bilişim alanındaki gelişmeler, bilgisayar bilimcilerin insan beyninin düşük enerji tüketimini örnek almasını sağlıyor. Canlı nöronların silikon çiplerde kullanılması ve beyin esintili bellek yöntemleri, yapay zekâ ajanlarının kısıtlı kaynaklarla sürekli öğrenmesine imkân tanıyor. Ayrıca otonom yapay zekâ ajanlarının yazılım açıklarını hızla bulması nedeniyle, güvenlik testlerinin geliştirme süreçlerinin her aşamasında standart hâle geleceği öngörülüyor.",
+     "Jeopolitik belirsizliklerin artmasıyla birlikte dijital egemenlik ve şifreleme anahtarlarının kontrolü sistemlerin temel bir parçası hâline geliyor. Sağlık ve yaşam bilimlerinde ise uzmanlaşmış yapay zekâ ajanları ile insan araştırmacıların iş birliği sayesinde keşif süreçleri hızlanıyor ve yeni tıbbi tedavilerin önü açılıyor.",
+     "On yılın sonuna yaklaşırken klavye ve dokunmatik ekran gibi fiziksel araçları ortadan kaldıran cerrahi müdahale gerektirmeyen beyin-bilgisayar arayüzlerinin günlük hayata gireceği tahmin ediliyor. Bu teknolojiler ilk olarak iletişim kısıtlılığı yaşayan bireylere destek sağlarken, insan muhakemesini güçlendiren kişisel nöral arayüzlere de dönüşebilir. Vogels, \"Geliştirebileceğimiz en başarılı teknolojiler, benzersiz insani becerilerimizi güçlendiren teknolojiler olacaktır\" diyerek bilişimdeki yeni dönemin ipuçlarını veriyor."
+    ],
+    "points": [
+     "Bilişim sistemleri, düşük enerji tüketimiyle çalışan insan beyninden ilham alıyor.",
+     "Yapay zekâ ajanları yazılım açıklarını bulduğu için güvenlik testleri standartlaşıyor.",
+     "Cerrahi müdahale gerektirmeyen beyin-bilgisayar arayüzleri günlük yaşama giriyor."
+    ],
+    "glossary": [
+     {
+      "term": "Nöromorfik bilişim",
+      "explain": "Bilgisayar sistemlerinin insan beyin yapısı ve işleyişinden ilham alarak tasarlanması."
+     },
+     {
+      "term": "Beyin-bilgisayar arayüzü",
+      "explain": "İnsan beyin sinyalleri ile dış cihazlar arasında doğrudan iletişim kuran sistem."
+     },
+     {
+      "term": "Otonom yapay zekâ",
+      "explain": "İnsan müdahalesi olmadan kendi kararlarını alabilen ve eylem gerçekleştirebilen yapay zekâ."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:21:25Z"
+   }
+  },
+  {
+   "id": "2d700707821a",
+   "title": "Nvidia'nın 2020'de yapılan anlaşma kapsamında Çin'e GPU tedarikini taahhüt ettiği iddiası",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nvidianin-2020de-yapilan-anlasma-kapsaminda-cine-gpu-tedarikini-taahhut-ettigi-iddiasi/4151348",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-08T07:09:14Z",
+   "summary": "ABD'li çip üreticisi Nvidia'nın, 2020'de yapılan antitröst anlaşması kapsamında Çin'e yapay zeka alanında da kullanılan grafik işlemci üniteleri (GPU) sağlama sözü verdiği iddia edildi.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Nvidia'nın 2020 yılında Çin ile gizli bir anlaşma yaparak yapay zekâ çipi tedarikini taahhüt ettiği iddia edildi.",
+    "text": [
+     "Amerika Birleşik Devletleri merkezli teknoloji şirketi Nvidia hakkında, 2020 yılında Çin makamlarıyla gizli bir anlaşma imzaladığına yönelik iddialar gündeme geldi. Ortaya atılan bu iddialara göre şirket, yapay zekâ teknolojilerinin geliştirilmesinde kritik rol oynamakla beraber grafik işlemci üniteleri olarak bilinen donanımların Çin pazarına ulaştırılmasını taahhüt etti.",
+     "Söz konusu gelişmenin arkasında, Nvidia'nın o dönem gerçekleştirmek istediği büyük bir satın alma hamlesi yer alıyor. Şirket, İsrail merkezli Mellanox firmasını bünyesine katmayı hedeflemiş, bu durum Çin'in rekabet ve piyasa düzenleyici kurumlarının incelemesine takılmıştı. İddialara göre Pekin yönetiminin onayını almak isteyen teknoloji devi, Çinli devlet kurumları ve şirketlerinin ihracat kontrollerini aşarak binlerce çip alabilmesinin önünü açan bu gizli uzlaşıya vardı.",
+     "Ayrıca yapılan anlaşmanın, İsrail'de satın alınan şirkete ait bazı kritik teknolojilerin ABD'ye taşınmayacağına dair maddeler içerdiği de öne sürüldü. Nvidia'nın bu anlaşmaya dair detayları uzun süre yatırımcılarıyla paylaşmadığı belirtilirken, ABD Temsilciler Meclisi üyesi John Moolenaar, şirket yönetiminin Kongre'deki ifadelerinde Çin ile böyle bir anlaşmaya varıldığını kabul ettiğini duyurdu."
+    ],
+    "points": [
+     "Nvidia'nın 2020'de Çin ile gizli bir anlaşma yaptığı öne sürüldü.",
+     "Anlaşmanın şirketin Mellanox satın alımına onay verilmesi için yapıldığı iddia edildi.",
+     "Amerikalı bir milletvekili, şirket yetkililerinin bu anlaşmayı kabul ettiğini belirtti."
+    ],
+    "glossary": [
+     {
+      "term": "GPU",
+      "explain": "Bilgisayarlarda grafik ve görüntü işlemlerini hızlandıran, günümüzde ise yapay zekâ modellerini eğitmek için kullanılan özel işlemci."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:21:30Z"
+   }
+  },
+  {
+   "id": "71da380687d0",
+   "title": "Nvidia, Microsoft ve OpenAI, yapay zeka ajanlarının birlikte çalışabilmesi için güçlerini birleştirdi",
+   "link": "https://webrazzi.com/2026/12/08/nvidia-microsoft-ve-openai-yapay-zeka-ajanlarinin-birlikte-calisabilmesi-icin-guclerini-birlestirdi/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-08T07:00:00Z",
+   "summary": "Nvidia, Microsoft, OpenAI ve üretkenlik platformu Notion, yapay zeka ajanlarının farklı platformlar arasında veri paylaşabilmesini ve birbiriyle uyumlu çalışabilmesini sağlamak amacıyla yeni bir konso...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/nvidia-notion-759_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "Nvidia, Microsoft, OpenAI ve Notion, yapay zeka ajanlarının farklı platformlar arasında veri paylaşabilmesi ve uyumlu çalışabilmesi için bir araya geldi.",
+    "text": [
+     "Nvidia, Microsoft, OpenAI ve Notion, yapay zeka ajanlarının farklı platformlar arasında veri paylaşabilmesini ve uyumlu çalışabilmesini sağlamak amacıyla yeni bir girişim başlattı. Interoperable Context adı verilen bu konsorsiyum, kullanıcıların tek bir yapay zekaya bağımlı kalmadan farklı araçlardan faydalanmasını amaçlıyor.",
+     "Şirketler, yapay zeka ajanları arasında bilgi, beceri ve talimat paylaşımına imkan tanıyan mevcut standartları geliştirmek için ortak çalışma taahhüdünde bulundu. Bu sayede kullanıcılar başka bir yapay zeka aracına geçtiğinde, geçmiş alışkanlıklarını ve tercihlerini sıfırdan tanımlamak zorunda kalmayacak.",
+     "Yeni sistem sayesinde, bir yapay zeka ajanının ürettiği belgeler ve çıktılar başka bir ajan tarafından da rahatça kullanılabilecek. Örneğin yazılım veya pazarlama ekipleri, çalışma kurallarını tekrarlamadan farklı yapay zeka kodlama ajanlarına geçiş yapabilecek.",
+     "Ancak bu girişim, tüm kullanıcı verilerinin açıkça paylaşılacağı anlamına gelmiyor. Sohbet geçmişi ve kişiselleştirme bilgileri ilgili platformda gizli kalırken, şirketler model bilgilerini de koruyabilecek. Bloomberg'ün aktardıklarına göre konsorsiyum, diğer teknoloji devlerini de bu ortaklığa davet ediyor."
+    ],
+    "points": [
+     "Nvidia, Microsoft, OpenAI ve Notion güçlerini birleştirdi.",
+     "Yapay zeka ajanları farklı platformlar arasında veri paylaşabilecek.",
+     "Kullanıcıların tek bir yapay zeka sistemine bağımlılığı azalacak."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Kullanıcının tercihlerini öğrenerek belirli görevleri otomatik olarak yerine getirebilen yazılım programıdır."
+     },
+     {
+      "term": "Konsorsiyum",
+      "explain": "Birden fazla şirketin ortak bir amaç doğrultusunda güçlerini birleştirmesiyle oluşan birliktir."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılımların birbiriyle veri alışverişi yapmasını ve iletişim kurmasını sağlayan arayüzdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:21:35Z"
+   }
+  },
+  {
+   "id": "528a591fd93b",
+   "title": "Yaptırımlar işe yaramadı: 108 milyon dolarlık Nvidia donanımı Rusya'ya ulaştı",
+   "link": "https://www.milliyet.com.tr/teknoloji/yaptirimlar-ise-yaramadi-108-milyon-dolarlik-nvidia-donanimi-rusyaya-ulasti-7716815",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-08T06:45:29Z",
+   "summary": "HABER MERKEZİ - Nvidia'nın ihracat kısıtlamalarına rağmen Çin'e ulaşan yapay zeka çipleriyle ilgili tartışmalar devam ederken benzer bir durumun Rusya'da da yaşandığı ortaya çıktı. Finlandiya kamu yayıncısı Yle, Rusya'nın Şubat 2022'de Ukrayna'yı işgal etmesinden sonraki döneme…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/68c65dcb9d6a4a425549c5e9.jpg",
+   "excerpt": "HABER MERKEZİ - Nvidia'nın ihracat kısıtlamalarına rağmen Çin'e ulaşan yapay zeka çipleriyle ilgili tartışmalar devam ederken benzer bir durumun Rusya'da da yaşandığı ortaya çıktı.\n\nFinlandiya kamu yayıncısı Yle, Rusya'nın Şubat 2022'de Ukrayna'yı işgal etmesinden sonraki döneme ait gümrük kayıtlarını inceledi. Araştırmada 300'den fazla şirketin Rusya'daki alıcılara en az 108 milyon dolar değerinde Nvidia donanımı sattığı belirlendi.\n\nSöz konusu donanımların büyük bölümünün sevkiyat sırasında ABD veya Avrupa Birliği yaptırımları kapsamında olduğu, Rusya'daki bazı alıcıların ise doğrudan ülkenin savunma sanayisine tedarik sağladığı belirtildi.",
+   "ai": {
+    "relevant": true,
+    "summary": "Uluslararası yaptırımlara rağmen 108 milyon dolar değerindeki Nvidia donanımlarının Rusya'ya ulaştığı ve bu çiplerin silah sistemlerinde kullanıldığı ortaya çıktı.",
+    "text": [
+     "Batılı ülkelerin uygulamaya koyduğu ihracat yasaklarına karşın, Rusya'nın kritik teknoloji ürünlerine erişmeye devam ettiği belirlendi. Gerçekleştirilen son gümrük kaydı incelemeleri, savaşın başlamasından bu yana yüzlerce şirketin Rus alıcılara en az 108 milyon dolar tutarında Nvidia donanımı sevk ettiğini gözler önüne serdi.",
+     "Sevkiyatı yapılan bu ileri düzey donanımların önemli bir kısmının ABD ve Avrupa Birliği yaptırım listelerinde yer aldığı, bazı alıcıların ise doğrudan Rus savunma sanayisine çalıştığı tespit edildi. Ukrayna istihbaratının veri tabanına göre, söz konusu Nvidia bileşenleri Rus ordusunun kullandığı seyir füzelerinde ve yapay zekâlı insansız hava araçlarında yer alıyor.",
+     "Teknoloji devi Nvidia daha önce yaptığı açıklamalarda ürünlerinin öğrenciler ile geliştiriciler için olduğunu ve kural ihlali yapan distribütörlerle ilişkilerin kesileceğini duyurmuştu. Ancak şirket, son ortaya çıkan sevkiyat bulgularıyla ilgili yöneltilen soruları yanıtsız bıraktı.",
+     "Batılı şirketlerin çip sevkiyatındaki delinmeler sadece Nvidia ile sınırlı kalmıyor; 2023 yılında da benzer yollarla milyarlarca dolarlık çip ithal edildiği biliniyor. Öte yandan alternatif yollarla temin edilen bu parçaların kalitesinde büyük düşüş yaşandığı ve arıza oranlarının ciddi biçimde arttığı ifade ediliyor."
+    ],
+    "points": [
+     "Yüzden fazla şirket Rusya'ya 108 milyon dolarlık Nvidia donanımı sattı.",
+     "Nvidia çipleri Rus füzelerinde ve yapay zekâlı dronlarda tespit edildi.",
+     "İthal edilen alternatif çip bileşenlerindeki arıza oranları yüzde 40'a çıktı."
+    ],
+    "glossary": [
+     {
+      "term": "Seyir füzesi",
+      "explain": "Genellikle alçaktan uçarak hedefini hassasiyetle bulabilen, güdümlü bir askeri mühimmat türüdür."
+     },
+     {
+      "term": "İhracat kısıtlaması",
+      "explain": "Ülkelerin belirli ürünlerin veya teknolojilerin başka ülkelere satışını yasal olarak sınırlandırmasıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:21:43Z"
+   }
+  },
+  {
+   "id": "0ed1acb252a5",
+   "title": "Yapay zeka ajanları arasındaki duvarlar kalkıyor: Teknoloji devlerinden ortak hamle",
+   "link": "https://www.milliyet.com.tr/teknoloji/yapay-zeka-ajanlari-arasindaki-duvarlar-kalkiyor-teknoloji-devlerinden-ortak-hamle-7716804",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-08T06:28:11Z",
+   "summary": "Konuya ilişkin oluşturulan internet sitesinde yayımlanan açıklamada, yapay zekanın hızla değiştiği, gelecekte kullanılacak araç ve ürünlerin birçoğunun henüz icat edilmediği ve yapay zeka sistemleri geliştirilirken bu durumun göz önünde bulundurulması gerektiği belirtildi.…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aa7ef59fd15af693c1c08b4.jpg",
+   "excerpt": "Konuya ilişkin oluşturulan internet sitesinde yayımlanan açıklamada, yapay zekanın hızla değiştiği, gelecekte kullanılacak araç ve ürünlerin birçoğunun henüz icat edilmediği ve yapay zeka sistemleri geliştirilirken bu durumun göz önünde bulundurulması gerektiği belirtildi.\n\nAçıklamada, yapay zeka ajanları kullanıcıların düşünme ve çalışma biçimlerini öğrendikçe, kullanıcıların oluşturdukları bağlamı kaybetmeden yeni araçları seçebilme özgürlüğüne sahip olması gerektiği kaydedildi.",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ ekosistemindeki farklı ajanların ve araçların birbirleriyle veri paylaşabilmesi için ortak standartlar geliştiriliyor.",
+    "text": [
+     "Yapay zekâ alanındaki hızlı değişimle birlikte, henüz icat edilmemiş gelecekteki araçların da dikkate alınması gerektiği vurgulandı. Kurulan yeni internet sitesindeki açıklamalara göre, sistemler gelişirken kullanıcı alışkanlıklarının ve oluşturulan bilgi altyapısının korunması önem taşıyor.",
+     "Açıklamada, yazılımların kullanıcıların çalışma biçimlerini öğrendiği ve bu süreçteki bağlamın, yani arka plandaki bilgi bütünlüğünün, verimlilik için kilit rol oynadığı belirtildi. Bağlam olmadan en kabiliyetli sistemlerin bile tam performans gösteremeyeceği ifade edildi.",
+     "Bu doğrultuda, farklı yapay zeka araçlarının ortak formatlar ve protokoller aracılığıyla veri paylaşabilmesini sağlayan birlikte çalışabilir bağlam yaklaşımı öne çıkıyor. Bu sayede kullanıcılar, verilerini kaybetmeden istedikleri farklı araçları bir arada kullanma özgürlüğüne kavuşuyor.",
+     "Yeni yaklaşım, işletmelere de mevcut talimat ve belgelerini baştan oluşturma zorunluluğu olmaksızın yeni sistemlere geçiş yapma imkânı tanıyor. Sektördeki şirketler mevcut standartları desteklemeyi ve eksik alanlarda yenilerini ortaklaşa geliştirmeyi taahhüt ederek diğer paydaşları da bu sürece davet etti."
+    ],
+    "points": [
+     "Yapay zekâ ajanları arasında veri paylaşımını sağlayacak ortak standartlar kuruluyor.",
+     "Birlikte çalışabilir bağlam yaklaşımı kullanıcılara araç değiştirme özgürlüğü sunuyor.",
+     "İşletmeler mevcut verilerini yeniden oluşturmadan yeni sistemlere geçebilecek."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Kullanıcı adına belirli görevleri otonom olarak yerine getirebilen gelişmiş yapay zekâ yazılımı."
+     },
+     {
+      "term": "Bağlam",
+      "explain": "Yapay zekânın doğru ve tutarlı yanıtlar üretebilmesi için ihtiyaç duyduğu geçmiş etkileşimler ve bilgi bütünü."
+     },
+     {
+      "term": "Protokol",
+      "explain": "Farklı yazılım ve donanımların birbirleriyle sorunsuz iletişim kurmasını sağlayan kurallar bütünü."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:21:46Z"
+   }
+  },
+  {
+   "id": "a3583ec65875",
+   "title": "Cohere, Transcribe 2 ve Nano ses modellerini yayımladı",
+   "link": "https://yapaytu.com/cohere-transcribe-2-nano-ses-modelleri/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-08T06:15:00Z",
+   "summary": "Cohere, ses kayıtlarını metne çeviren Transcribe 2 ve Nano'yu açık ağırlıklarla yayımladı. Kelime zamanları eklenen modellerin dil listesinde Türkçe bulunmuyor.",
+   "image": null,
+   "ai_tries": 1
+  },
+  {
+   "id": "38bf6b516ce1",
+   "title": "Anything, yapay zekâlı uygulama aracını kapatıyor",
+   "link": "https://yapaytu.com/anything-yapay-zeka-uygulama-araci-kapaniyor/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-08T06:15:00Z",
+   "summary": "Anything, yapay zekâyla uygulama geliştirme ve barındırma hizmetini kapatıyor. Editör 11 Aralık'ta kapanacak; kullanıcılar projelerini dışarı aktarabiliyor.",
+   "image": null,
+   "ai_tries": 1
+  },
+  {
+   "id": "f6cd5178936a",
+   "title": "Kaliforniya yapay zeka devlerine denetçi istiyor",
+   "link": "https://www.techinside.com/kaliforniya-assure-act-ab-1-yapay-zeka-denetci",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-08T06:08:30Z",
+   "summary": "Kaliforniya'da sunulan AB 1 tasarısı, büyük yapay zeka geliştiricilerine devletin atadığı bağımsız denetçileri yerleştirmeyi öngörüyor. Tasarı, tehlikeli modeller için acil durdurma yetkisi de getiriyor.",
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/7b9e1652d690d65314f1d8424f43a4e034f659be.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Kaliforniya'da sunulan yeni bir yasa tasarısı, büyük yapay zekâ geliştiricilerine bağımsız denetçi yerleştirilmesini ve devlete acil durdurma yetkisi verilmesini öngörüyor.",
+    "text": [
+     "Kaliforniya Eyalet Meclisi'nde, büyük yapay zekâ geliştiricilerinin güvenlik süreçlerini sıkılaştırmayı amaçlayan AB 1 numaralı ASSURE Act tasarısı sunuldu. Sivil toplum kuruluşları ve eyalet yetkililerinin ortaklaşa hazırladığı bu düzenleme, ABD genelindeki en katı kuralları hayata geçirmeyi hedefliyor.",
+     "Tasarı kapsamında, devlete bağlı bağımsız güvenlik değerlendiricileri doğrudan büyük yapay zekâ şirketlerinin içine yerleştirilecek. Geliştiriciler, tehlikeli yetenekler barındıran öncü modellerini piyasaya sürmeden önce felaket riskine karşı test etmek ve sonrasında sürekli olarak izlemek zorunda kalacak.",
+     "Kritik güvenlik olaylarının devlete bildirilme süresi ciddi biçimde kısaltılırken, riskin yakın olduğu durumlarda bu süre bir saate kadar inecek. Ayrıca Kaliforniya Acil Durum Hizmetleri Ofisi, gerektiğinde yapay zekâ modellerinin eğitimini veya yayınlanmasını askıya alma yetkisine sahip olacak."
+    ],
+    "points": [
+     "Büyük yapay zekâ şirketlerine bağımsız devlet denetçileri yerleştirilecek.",
+     "Modeller piyasaya sürülmeden önce felaket riskine karşı test edilecek.",
+     "Devlet, riskli yapay zekâ modellerinin eğitimini veya yayınını askıya alabilecek."
+    ],
+    "glossary": [
+     {
+      "term": "Öncü model",
+      "explain": "Tehlikeli yeteneklere sahip olabilen ve sıkı güvenlik değerlendirmelerinden geçmesi gereken en gelişmiş yapay zekâ modelleridir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:21:59Z"
+   }
+  },
+  {
+   "id": "75766ec8e5d8",
+   "title": "GitHub'da sahte Windows uygulamaları yayılıyor",
+   "link": "https://www.techinside.com/github-sahte-windows-uygulamalari-clickfix",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-08T04:25:29Z",
+   "summary": "GitHub sahte Windows uygulamaları kampanyasında yüzlerce hesap açıldı. Saldırganlar ChatGPT, Zoom ve antivirüs programlarını taklit edip kullanıcıya zararlı PowerShell komutu çalıştırtıyor.",
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/a93e4acfa18286217709dbe0de9482fbdbaf1c8d.webp",
+   "ai": {
+    "relevant": false,
+    "summary": "GitHub üzerinde popüler Windows programlarını taklit eden yüzlerce sahte depo açılarak kullanıcıların bilgileri çalınıyor.",
+    "text": [
+     "Yazılım geliştirme platformu GitHub'da popüler Windows uygulamalarını taklit eden yüzlerce sahte depo tespit edildi. Hiçbir gerçek yazılım kodu içermeyen bu hesaplar, yapay yollarla şişirilmiş yıldız sayıları sayesinde arama sonuçlarında üst sıralara çıkarılıyor.",
+     "Saldırganlar, ziyaretçileri harici indirme sayfalarına yönlendirerek ClickFix adı verilen bir yöntem kullanıyor. Bu yöntemde kullanıcılar, Windows komut satırı aracına özel bir komut yapıştırmaya ikna ediliyor ve bu sayede bilgisayarlarına bilgi toplayan zararlı yazılımlar sızdırılıyor.",
+     "ChatGPT, Zoom, WhatsApp ve çeşitli güvenlik yazılımları gibi tanınmış programların adını kullanan bu zararlı araçlar, çalıştığı bilgisayarda güvenlik duvarlarını devre dışı bırakabiliyor. Uzmanlar, bu komutları yanlışlıkla çalıştıran kişilerin cihazlarını taratması, tüm şifrelerini güvenli bir cihazdan değiştirmesi ve aktif oturumları kapatması gerektiğini vurguluyor."
+    ],
+    "points": [
+     "GitHub'da popüler yazılımları taklit eden sahte depolar yayıldı.",
+     "ClickFix yöntemiyle kullanıcılar kendi elleriyle zararlı komut çalıştırıyor.",
+     "Zararlı yazılım şifreleri çalıyor ve güvenlik korumalarını kapatıyor."
+    ],
+    "glossary": [
+     {
+      "term": "PowerShell",
+      "explain": "Bilgisayar sistemini yönetmek ve otomasyon görevleri yapmak için kullanılan komut satırı aracıdır."
+     },
+     {
+      "term": "ClickFix",
+      "explain": "Kullanıcıları kandırarak zararlı bir komutu kendi bilgisayarlarında çalıştırmalarını sağlayan bir saldırı yöntemidir."
+     },
+     {
+      "term": "Base64",
+      "explain": "Verilerin internet üzerinde güvenle taşınabilmesi için metin biçimine dönüştürülmesini sağlayan bir kodlama türüdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:22:03Z"
+   }
+  },
+  {
    "id": "d6c66687cac1",
    "title": "OpenAI, Nvidia ve Microsoft yapay zeka ajanlarının birlikte çalışabilirliği için işbirliği yapacak",
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-nvidia-ve-microsoft-yapay-zeka-ajanlarinin-birlikte-calisabilirligi-icin-isbirligi-yapacak/4151208",
@@ -10,7 +487,38 @@
    "published": "2026-12-07T21:48:30Z",
    "summary": "OpenAI, Nvidia, Microsoft ve Notion, kullanıcıların bilgi ve bağlamlarını farklı yapay zeka ajanları arasında paylaşabilmesini sağlayacak standartların geliştirilmesi için işbirliği yapma taahhüdünde bulundu.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, Nvidia, Microsoft ve Notion, yapay zekâ ajanları arasında bilgi paylaşımını sağlayacak ortak standartlar geliştirmek için bir araya geliyor.",
+    "text": [
+     "OpenAI, Nvidia, Microsoft ve Notion şirketleri, farklı yapay zekâ ajanlarının birbiriyle uyum içinde çalışabilmesi için ortak standartlar oluşturma kararı aldı. Bu işbirliğiyle kullanıcıların bilgi ve bağlamlarını farklı platformlar arasında rahatça taşıyabilmesi hedefleniyor.",
+     "Yapılan açıklamada, yapay zekâ teknolojisinin çok hızlı geliştiği ve gelecekte kullanılacak pek çok aracın henüz ortada olmadığı vurgulandı. Kullanıcıların çalışma biçimlerini öğrenen sistemlerin, yeni araçlara geçerken mevcut bağlamlarını kaybetmemesi gerektiğinin altı çizildi.",
+     "Açıklamada, \"bağlamın\" yapay zekâyı işlevsel kılan en temel unsur olduğu belirtilerek, ortak formatlar ve protokoller sayesinde kullanıcıların verilerini tercih ettikleri araçlar arasında paylaşabileceği aktarıldı. Bu yaklaşım sayesinde işletmeler, belgelerini veya talimatlarını sıfırdan oluşturmak zorunda kalmadan yeni ürünleri sistemlerine entegre edebilecek.",
+     "İlgili şirketler, mevcut standartları benimseyip geliştirmeyi ve eksik kalan alanlarda yeni standartları birlikte oluşturmayı taahhüt etti. Ayrıca sektördeki diğer tüm paydaşlar, bu yeni bağlam türlerinin uyumlu hale getirilmesi için yürütülecek çalışmalara davet edildi."
+    ],
+    "points": [
+     "OpenAI, Nvidia, Microsoft ve Notion ortak standartlar için anlaştı.",
+     "Kullanıcılar bilgilerini farklı yapay zekâ araçları arasında paylaşabilecek.",
+     "İşletmeler yeni sistemlere geçerken belgelerini yeniden oluşturmak zorunda kalmayacak."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Kullanıcının istekleri doğrultusunda kendi kendine karar alabilen ve görevleri yerine getirebilen akıllı yazılım sistemidir."
+     },
+     {
+      "term": "Birlikte çalışabilirlik",
+      "explain": "Farklı yazılım ve donanım sistemlerinin veri alışverişi yaparak ortaklaşa çalışabilme yeteneğidir."
+     },
+     {
+      "term": "Bağlam",
+      "explain": "Yapay zekânın kullanıcıyı ve durumu doğru anlamasını sağlayan geçmiş bilgi ve ortam bütünlüğüdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:22:12Z"
+   }
   },
   {
    "id": "651defa1d31c",
@@ -64,7 +572,34 @@
    "published": "2026-12-07T20:29:40Z",
    "summary": "\"Biyolojik Silahlar Sözleşmesi, 50 yılı aşkın süredir bu dehşetin önlenmesine yardımcı oldu,\" diyen Guterres, \"Bugün sözleşme, daha önce hiç olmadığı kadar büyük bir sınavdan geçiyor,\" diye ekledi.",
    "image": "https://images.euronews.com/articles/stories/10/02/41/75/696x392_cmsv2_87634b43-6b92-5e23-bdd5-bae4c2f03d32-10024175.jpg",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Birleşmiş Milletler, yapay zekadaki hızlı ilerlemelerin yarattığı risklere dikkat çekerek biyolojik silah felaketi uyarısında bulundu ve küresel iş birliği çağrısı yaptı.",
+    "text": [
+     "Birleşmiş Milletler, yapay zeka teknolojilerindeki hızlı gelişmelerin insanlık için ciddi riskler barındırdığına dikkat çekti. Yapılan açıklamalarda, bu teknolojilerin kontrolsüz kalması durumunda telafisi mümkün olmayan biyolojik silah felaketlerine kapı aralayabileceği vurgulandı.",
+     "Biyolojik silah tehditlerini ele alan uluslararası bir toplantıda konuşan BM Genel Sekreteri António Guterres, yarım asrı geride bırakan Biyolojik Silahlar Sözleşmesi'nin tarihinin en büyük sınavından geçtiğini belirtti. Guterres, biyoteknoloji alanındaki yeniliklerin hızına mevcut denetim mekanizmalarının yetişemediğini ifade etti.",
+     "Gelişen risklere karşı çeşitli önlem önerileri de gündeme geldi. BM Genel Sekreterliği için aday olan Lana Nusseibeh, güçlü yapay zeka modelleri için ortak test süreçlerinin oluşturulmasını ve olayların gönüllü olarak bildirilmesini öngören bir sistem kurulmasını önerdi.",
+     "Öte yandan UNESCO Genel Direktörü Halid el-Anani, bölünmüş dünyada güvenin yeniden tesis edilmesi gerektiğini belirtti. El-Anani, yapay zekanın adil, etik ve herkes için erişilebilir olması adına küresel iş birliğinin güçlendirilmesinin şart olduğunu kaydetti."
+    ],
+    "points": [
+     "BM, yapay zekanın biyolojik silah felaketine yol açabileceği konusunda uyardı.",
+     "Yapay zekanın denetim mekanizmalarının teknolojik hızın gerisinde kaldığı vurgulandı.",
+     "Güçlü yapay zeka modelleri için ortak test süreçleri kurulması önerildi."
+    ],
+    "glossary": [
+     {
+      "term": "Biyolojik Silahlar Sözleşmesi",
+      "explain": "Biyolojik ve toksin silahların geliştirilmesini, üretilmesini ve depolanmasını yasaklayan uluslararası bir anlaşmadır."
+     },
+     {
+      "term": "Normatif çerçeve",
+      "explain": "Toplumsal ya da kurumsal alanda uyulması gereken kural ve ilkelerin bütününü ifade eder."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:22:17Z"
+   }
   },
   {
    "id": "10925429dc08",
@@ -463,7 +998,33 @@
    "published": "2026-12-07T14:45:00Z",
    "summary": "Yapay zekâ ajanının cevabını n8n'de JSON alanlarına dönüştür. Hazır şemayla çıktı biçimini tanımla, eksik bilgiyi ayır ve hatalı kayıtları incelemeye yönlendir.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ ajanının ürettiği yanıtları belirli bir düzene sokmak ve sonraki adımlarda kullanmak için n8n üzerinde ek bir dil modeli zinciri ve yapılandırılmış çıktı ayrıştırıcısı kullanılabilir.",
+    "text": [
+     "Yapay zekâ destekli sistemlerin n8n adlı iş akışı otomasyon aracında ürettiği serbest metin biçimindeki yanıtları, sonraki işlemlerin kolayca anlayabileceği belirli alanlara dönüştürmek mümkündür. Doğrudan ajan üzerinde bu biçimlendirmeyi yapmak her zaman güvenli sonuç vermediğinden, ajanın verdiği yanıtı ayrı bir dil modeli zincirine aktarmak önerilir. Bu işlem için ana akışın arkasına yeni bir zincir düğümü eklenir ve bu düğüme özel bir ayrıştırıcı bağlanır.",
+     "Ayrıştırıcının düzgün çalışabilmesi için beklenen alanların kuralları bir şema yardımıyla tanımlanır. Şemada alan adları, veri türleri ve hangi bilgilerin zorunlu olduğu açıkça belirtilir. Örneğin bir eğitim platformuna gelen destek taleplerinde, metnin kısa bir özeti, talebin türü, varsa ilgili dersin kodu ve inceleme gerekip gerekmediği gibi alanlar bu şemaya göre düzenlenir. Şema içerisindeki kurallar sayesinde eksik bilgiler boş bırakılabilir veya belirli seçeneklerle sınırlandırılabilir.",
+     "Kurulum tamamlandıktan sonra, modelin ürettiği bu düzenli veriler sonraki hedef düğümlere kolayca aktarılabilir. Sistemi test etmek için önceden hazırlanan örnek cümlelerle denemeler yapılması, olası hataların önceden fark edilmesini sağlar. Şema üzerinde yapılan değişikliklerin, verileri alan diğer düğümlerde de güncellenmesi sürecin sağlıklı çalışması açısından önem taşır."
+    ],
+    "points": [
+     "Ajan yanıtlarını düzenlemek için ek bir dil modeli zinciri kullanılmalıdır.",
+     "Beklenen veri yapısı ve kuralları bir JSON şemasıyla tanımlanır.",
+     "Küçük örnek listeleriyle test yaparak olası veri uyumsuzlukları önlenebilir."
+    ],
+    "glossary": [
+     {
+      "term": "JSON",
+      "explain": "Verilerin isim ve değer eşleşmeleri şeklinde, sistemler arasında kolayca taşınmasını sağlayan yaygın bir veri biçimidir."
+     },
+     {
+      "term": "JSON Schema",
+      "explain": "Bir JSON verisinin hangi alanları içermesi gerektiğini ve bu alanların kurallarını belirleyen standart bir şema dilidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:22:22Z"
+   }
   },
   {
    "id": "3544bde21439",
@@ -1007,7 +1568,30 @@
    "lang": "tr",
    "published": "2026-12-07T11:15:00Z",
    "summary": "Haberlere göre NSA, yapay zekâ destekli şifreleme araştırmalarına kısıtlamayı değerlendiriyor. Anthropic ve OpenAI ise geçiş takvimlerini öne çekiyor.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "NSA, yapay zekâ destekli kriptografi araştırmalarına kısıtlama getirmeyi değerlendirirken Anthropic ve OpenAI şifrelemedeki zayıflıkları hükümete bildirip geçiş takvimlerini öne çekti.",
+    "text": [
+     "ABD Ulusal Güvenlik Ajansı NSA, yapay zekâ tabanlı şifreleme araştırmalarına yönelik yeni kısıtlamalar getirme ihtimalini masaya yatırdı. Gelişmeler, araştırmacılara güvenlik incelemeleri uygulanması ve önemli bulguların önceden gözden geçirilmesi gibi seçeneklerin tartışıldığını gösteriyor.",
+     "Anthropic ve OpenAI, henüz yayımlanmamış modellerini test ederken internet güvenliğini sağlayan bazı şifreleme yöntemlerinin temel matematiksel yapısında zayıflıklar keşfettiklerini açıkladı. Şirketler bu bulguları hızlı bir şekilde hükümete ilettiklerini, söz konusu zayıflıkların halk için acil bir tehlike yaratmadığını ve mevcut standartları etkilemediğini vurguladı.",
+     "Yaşanan gelişmelerin ardından Anthropic ve OpenAI, kendi sistemlerini güvenli yeni şifreleme altyapısına taşıma tarihlerini 2027 yılının ilk yarısına çekti. Kritik sistemlerde ise geçiş sürecinin daha da erken tamamlanması planlanıyor. Uzmanlar, kullanıcıların kullandıkları hizmet sağlayıcıların duyurularını ve geçiş takvimlerini yakından takip etmesi gerektiğini belirtiyor."
+    ],
+    "points": [
+     "NSA, yapay zekâ ile şifreleme araştırmalarına kısıtlama getirmeyi değerlendiriyor.",
+     "Anthropic ve OpenAI şifrelemede matematiksel zayıflıklar bulduğunu doğruladı.",
+     "Şirketler yeni şifreleme sistemine geçiş takvimini 2027'nin ilk yarısına çekti."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptografi",
+      "explain": "Verilerin ve iletişimlerin matematiksel yöntemler kullanılarak güvenli bir şekilde şifrelenmesi ve korunması bilimidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:22:26Z"
+   }
   },
   {
    "id": "effdad2952b5",
@@ -1018,7 +1602,35 @@
    "lang": "tr",
    "published": "2026-12-07T11:02:00Z",
    "summary": "Yapay zeka veri merkezlerinin bellek talebi, bilgisayar pazarında arz sıkıntısı ve fiyat artışlarına yol açıyor. Analistler, PC sevkiyatlarında sert düşüş bekliyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213849/1200x675pc-pazarinda-bellek-krizi-artiyor-ucuz-pc-donemi-sona-erebilir.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213849/1200x675pc-pazarinda-bellek-krizi-artiyor-ucuz-pc-donemi-sona-erebilir.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekanın artan bellek talebi bilgisayar pazarında maliyetleri yükseltirken, ucuz bilgisayar döneminin 2028'e kadar sona ermesi bekleniyor.",
+    "text": [
+     "Yapay zekanın bellek ve depolama bileşenlerine olan yoğun talebi, bilgisayar pazarındaki maliyet dengelerini tamamen değiştirdi. Araştırma şirketlerinin verilerine göre, küresel bilgisayar sevkiyatlarında sert düşüşler yaşanıyor ve üreticiler ellerindeki kısıtlı bileşenleri daha yüksek fiyatlı modellere yönlendiriyor.",
+     "Normal şartlarda bir bilgisayarın toplam parça maliyetinin yaklaşık yüzde 15'ini oluşturan bellek ve depolama birimlerinin payı, yaşanan krizle birlikte yüzde 40 sınırına dayandı. Bu durum, özellikle ucuz fiyatlı cihazların üretimini ve bulunabilirliğini olumsuz etkiliyor.",
+     "Sektör raporları, maliyet baskısı ve düşük kâr marjları nedeniyle 500 doların altındaki giriş seviyesi bilgisayar segmentinin 2028 yılına kadar tamamen ortadan kalkabileceğini öngörüyor. Küresel sevkiyatların 2005'ten bu yana en düşük yıllık seviyelerine gerilemesi bekleniyor.",
+     "Yeni üretim kapasitelerinin ve yatırımların piyasayı rahatlatması 2028 yılını bulabilir. Ancak yapay zekâ ve sunucu pazarının daha yüksek kâr sağlaması nedeniyle, üreticilerin yeni kapasiteyi öncelikle bu alanlara yönlendireceği tahmin ediliyor; bu da yakın vadede fiyatlarda bir düşüş olmayacağını gösteriyor."
+    ],
+    "points": [
+     "Yapay zekanın bellek talebi bilgisayar pazarında maliyetleri hızla artırıyor.",
+     "Bellek ve SSD'nin maliyetteki payı yüzde 40'a yaklaştı.",
+     "Beş yüz doların altındaki ucuz bilgisayarların 2028'e kadar ortadan kalkması bekleniyor."
+    ],
+    "glossary": [
+     {
+      "term": "DRAM",
+      "explain": "Bilgisayar çalışırken anlık verilerin depolandığı ve hızla okunup yazıldığı bir bellek türüdür."
+     },
+     {
+      "term": "SSD",
+      "explain": "Bilgisayarlarda verileri kalıcı olarak saklamak için kullanılan, sabit disklere göre çok daha hızlı çalışan depolama aygıtıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:22:31Z"
+   }
   },
   {
    "id": "b58ac5c26551",
@@ -1029,7 +1641,35 @@
    "lang": "tr",
    "published": "2026-12-07T11:00:00Z",
    "summary": "OpenAI'ın Apple'ın eski tasarım yöneticisi Jony Ive ile birlikte geliştirdiği donanım ürününe ilişkin yeni detaylar ortaya çıktı. Bloomberg'den Mark Gurman'ın aktardığı bilgilere göre OpenAI, 2027 yıl...",
-   "image": "https://cdn.webrazzi.com/uploads/2026/09/dots-1-723_240x135.jpg"
+   "image": "https://cdn.webrazzi.com/uploads/2026/09/dots-1-723_240x135.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, Apple'ın eski tasarımcısı Jony Ive ile ortaklaşa geliştirdiği yeni donanım ürününü 2027'de piyasaya sürmeye hazırlanırken, cihazın merkezinde yapay zeka ajanı Dots yer alacak.",
+    "text": [
+     "OpenAI, Apple'ın eski tasarım yöneticisi Jony Ive ile birlikte üzerinde çalıştığı yeni donanım ürünü için hazırlıklarını sürdürüyor. 2027 yılında satışa çıkması beklenen bu yeni cihaz, şirketin kişisel yapay zeka ajanı Dots'u merkeze alacak şekilde tasarlanıyor.",
+     "Ortaya çıkan detaylara göre bu yeni ürün, hokey diski büyüklüğünde, ekransız ve halka şeklinde bir akıllı hoparlör olarak planlanıyor. Bataryayla çalışacağı belirtilen cihazın üzerinde mikrofonlar, hoparlörler, kameralar ve çeşitli sensörler bulunacak. Ayrıca ürünün, kullanıcılarla iletişim kurarken hareket edebilen parçalara sahip olabileceği ve fiyatının 300 ile 400 dolar arasında değerlendirildiği ifade ediliyor.",
+     "Cihazın temelini oluşturacak olan Dots, geleneksel sohbet botlarından farklı olarak sürekli komut beklemeyen ve kullanıcılar adına arka planda çalışabilen bir yapı sunuyor. Bulut tabanlı bilgisayarlar ile internet tarayıcılarına sahip olan bu ajanlar, izin verilen uygulamalara erişebiliyor, uzun soluklu görevleri tamamlayabiliyor ve onay alındığında alışveriş gibi işlemleri de yürütebiliyor.",
+     "Yeni donanım hamlesi, kullanıcıların telefon veya bilgisayar açmadan yapay zeka ile doğrudan etkileşime geçmesine imkan tanıyacak. OpenAI'ın bu süreçteki donanım çalışmaları, Jony Ive'ın kurucu ortakları arasında olduğu io Products'ın satın alınmasıyla başlamıştı. Ancak şirket yetkililerinin cihazın tasarımı, fiyatı ve özellikleri hakkında henüz resmi bir açıklama yapmadığı biliniyor."
+    ],
+    "points": [
+     "OpenAI ve Jony Ive ortaklığındaki yeni cihazın 2027'de çıkması bekleniyor.",
+     "Cihaz, ekransız, halka şeklinde ve hokey diski büyüklüğünde bir akıllı hoparlör olacak.",
+     "Sistem, kullanıcılar adına görev yapabilen Dots yapay zeka ajanını merkeze alacak."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Kullanıcının sürekli komut vermesine gerek kalmadan, kendi başına karar alıp internette ve uygulamalarda işlemler yürütebilen gelişmiş yazılımdır."
+     },
+     {
+      "term": "Bulut tabanlı",
+      "explain": "Verilerin ve işlemlerin kullanıcının cihazında değil, uzak internet sunucularında depolanıp yürütülmesi durumudur."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:22:35Z"
+   }
   },
   {
    "id": "7e421a4f8387",
@@ -1040,7 +1680,35 @@
    "lang": "tr",
    "published": "2026-12-07T10:54:34Z",
    "summary": "İngiliz savunma teknolojisi şirketi Arondite, Cobalt platformu için 30 milyon dolarlık A serisi yatırım aldı. Tura HV liderlik etti.",
-   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/3d4525cf5f802cb4d4747af1511eed09fda4d924.webp"
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/3d4525cf5f802cb4d4747af1511eed09fda4d924.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "İngiliz savunma teknolojisi girişimi Arondite, yapay zekâ tabanlı görev yönetim platformu Cobalt'ı geliştirmek ve Avrupa pazarına açılmak amacıyla 30 milyon dolarlık yatırım aldı.",
+    "text": [
+     "İngiliz savunma teknolojisi şirketi Arondite, HV liderliğinde gerçekleştirilen turda 30 milyon dolarlık A serisi yatırım elde etti. Bu tura Schroders Capital ve Paladin Capital Group yeni yatırımcı olarak katılırken, önceki destekçiler de fon sağlamaya devam etti.",
+     "Şirketin geliştirdiği Cobalt adlı yapay zekâ destekli görev yönetim platformu, farklı yazılım ve donanımları tek bir ortak ekranda birleştiriyor. İnsanları, otonom sistemleri ve sensörleri eş zamanlı koordine eden bu sistem, kritik kararları insana bırakacak şekilde tasarlanıyor.",
+     "Hâlihazırda İngiltere Savunma Bakanlığı ve ordunun çeşitli birlikleri tarafından kullanılan yazılım, ilk uluslararası adımını Norveç ile atıyor. Şirket, yeni sağlanan mali kaynağı ürün geliştirme süreçlerini hızlandırmak ve Avrupa'daki diğer müttefik ülkelere yayılmak için harcayacak.",
+     "Eski askerler tarafından 2023 sonunda kurulan Arondite, kısa sürede 80 kişilik bir ekibe ulaştı. CEO Will Blyth, teknolojilerini ihtiyaç duyan noktalara daha hızlı ulaştıracaklarını belirtirken, yatırım lideri Barbod Namini modern savunma kabiliyetlerinin giderek yazılımla şekillendiğini ifade etti."
+    ],
+    "points": [
+     "Arondite, 30 milyon dolarlık A serisi yatırım turunu tamamladı.",
+     "Cobalt platformu yapay zekâ ile otonom sistemleri ve insanları koordine ediyor.",
+     "Şirket, elde ettiği yeni fonla Avrupa'daki müttefik ülkelere açılmayı hedefliyor."
+    ],
+    "glossary": [
+     {
+      "term": "A serisi yatırım",
+      "explain": "Girişim şirketlerinin ürünlerini geliştirip pazara sunabilmek için fon aradığı ilk büyük kurumsal yatırım aşamasıdır."
+     },
+     {
+      "term": "Otonom sistem",
+      "explain": "İnsan müdahalesine gerek duymadan kendi başına karar alıp hareket edebilen teknolojik sistemlerdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:22:39Z"
+   }
   },
   {
    "id": "de8679073e37",
@@ -1052,7 +1720,35 @@
    "published": "2026-12-07T10:31:27Z",
    "summary": "ABD merkezli yapay zeka şirketi OpenAI Üst Yöneticisi (CEO) Sam Altman, insanlığın, yapay zekanın insan zekasını aşarak kendi kendini geliştirebildiği ve teknolojik ilerlemenin öngörülemeyecek ölçüde hızlanabileceği teknolojik tekillik döneminin eşiğinde olduğunu belirtti.…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/69ede6ac3e5a0a045c5c1d34.jpg",
-   "excerpt": "ABD merkezli yapay zeka şirketi OpenAI Üst Yöneticisi (CEO) Sam Altman, insanlığın, yapay zekanın insan zekasını aşarak kendi kendini geliştirebildiği ve teknolojik ilerlemenin öngörülemeyecek ölçüde hızlanabileceği teknolojik tekillik döneminin eşiğinde olduğunu belirtti.\n\nAltman, katıldığı bir podcastta, Wall Street ile San Francisco'daki teknoloji çevrelerinin yapay zekanın geleceğine ilişkin farklı ekonomik beklentilerini değerlendirdi."
+   "excerpt": "ABD merkezli yapay zeka şirketi OpenAI Üst Yöneticisi (CEO) Sam Altman, insanlığın, yapay zekanın insan zekasını aşarak kendi kendini geliştirebildiği ve teknolojik ilerlemenin öngörülemeyecek ölçüde hızlanabileceği teknolojik tekillik döneminin eşiğinde olduğunu belirtti.\n\nAltman, katıldığı bir podcastta, Wall Street ile San Francisco'daki teknoloji çevrelerinin yapay zekanın geleceğine ilişkin farklı ekonomik beklentilerini değerlendirdi.",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI Üst Yöneticisi Sam Altman, insanlığın yapay zekanın insan zekasını aşacağı teknolojik tekillik döneminin eşiğinde olduğunu ifade etti.",
+    "text": [
+     "Amerika Birleşik Devletleri merkezli yapay zekâ şirketinin yöneticisi Sam Altman, katıldığı bir programda sektörün geleceğine ve ekonomik etkilerine dair dikkat çeken değerlendirmeler yaptı.",
+     "Altman, insanlığın yapay zekanın insan zekasını geride bırakarak kendi kendini geliştirebileceği ve teknolojik ilerlemenin kestirilemeyecek bir hız kazanacağı teknolojik tekillik dönemine yaklaştığını vurguladı.",
+     "Bu hızlı dönüşümün geleneksel ekonomik tahminleri ve varlık değerlerini zorlayacağını belirten yönetici, süper zekanın yeni altyapılar kurmasıyla mevcut çiplerin değerinin değişebileceğini aktardı.",
+     "Geleceğin ekonomisini kavramak için yapay zekâ odaklı girişimlere bakılması gerektiğini söyleyen Altman, sadece üç kurucusu olup çok sayıda yapay zekâ ajanı kullanan yapıların incelenmesini önerdi. Benzer şekilde Elon Musk da ocak ayında tekillik dönemine girildiğini belirtmişti."
+    ],
+    "points": [
+     "Altman, teknolojik tekillik döneminin eşiğinde olduğumuzu belirtti.",
+     "Yapay zekanın gelişimi geleneksel ekonomik tahminleri zorlaştıracak.",
+     "Elon Musk da daha önce tekillik dönemine girildiğini ifade etmişti."
+    ],
+    "glossary": [
+     {
+      "term": "Teknolojik tekillik",
+      "explain": "Yapay zekânın insan zekâsını aşarak kendi kendini geliştirmesi ve teknolojik ilerlemenin öngörülemeyecek kadar hızlanması durumu."
+     },
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Çevresini algılayıp belirli görevleri insan müdahalesi olmadan özerk bir şekilde yerine getiren yapay zekâ yazılımı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:22:43Z"
+   }
   },
   {
    "id": "b868b1666e70",
@@ -1063,7 +1759,8 @@
    "lang": "tr",
    "published": "2026-12-07T10:20:51Z",
    "summary": "Anthropic'in üst yöneticisi (CEO) Dario Amodei, yapay zeka sistemlerinin gelişme hızında duraklamayı \"Çin'in de dahil olması halinde\" destekleyebileceğini ifade etti.",
-   "image": null
+   "image": null,
+   "ai_tries": 1
   },
   {
    "id": "2bea585819a6",
@@ -1074,7 +1771,35 @@
    "lang": "tr",
    "published": "2026-12-07T10:08:52Z",
    "summary": "OpenAI Üst Yöneticisi (CEO) Sam Altman, insanlığın, yapay zekanın insan zekasını aşarak kendi kendini geliştirebildiği ve teknolojik ilerlemenin öngörülemeyecek ölçüde hızlanabileceği teknolojik tekillik döneminin eşiğinde olduğunu belirtti.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI CEO'su Sam Altman, yapay zekanın insan zekasını aşarak kendini geliştirdiği teknolojik tekillik döneminin eşiğinde olduğumuzu ifade etti.",
+    "text": [
+     "OpenAI Üst Yöneticisi Sam Altman, katıldığı bir yayında yapay zekanın geleceğine dair ekonomi ve teknoloji çevrelerinin farklı beklentilerini masaya yatırdı.",
+     "Altman, yapay zekanın gelişim hızının ekonomik tahminleri ve varlık değerlerini zorlaştıracağını belirterek, makinelerin kendi kendini geliştirdiği ve ilerlemenin kestirilemez şekilde hızlandığı \"teknolojik tekillik\" döneminin eşiğinde bulunduğumuzu ifade etti.",
+     "Geleceğin ekonomisini kavramak için yapay zeka odaklı yeni girişimlere bakılması gerektiğini kaydeden Altman, sadece üç kurucusu olup çok sayıda yapay zeka ajanı çalıştıran şirketlerin incelenmesini önerdi.",
+     "Öte yandan, iş insanı Elon Musk da geçtiğimiz ocak ayında sosyal medya üzerinden benzer bir değerlendirme yaparak tekillik dönemine girildiğini belirtmişti."
+    ],
+    "points": [
+     "Sam Altman teknolojik tekillik döneminin eşiğinde olduğumuzu belirtti.",
+     "Yapay zekanın gelişimi geleneksel ekonomik tahminleri zorlaştırıyor.",
+     "Elon Musk da ocak ayında tekillik dönemine girildiğini ifade etmişti."
+    ],
+    "glossary": [
+     {
+      "term": "Teknolojik tekillik",
+      "explain": "Yapay zekanın insan zekasını aşarak kendi kendini geliştirmesi ve teknolojik ilerlemenin öngörülemeyecek düzeyde hızlanması durumu."
+     },
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Çevresini algılayıp belirli hedeflere ulaşmak için otonom bir şekilde kararlar alabilen ve eylem gerçekleştiren yapay zeka yazılımı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:22:58Z"
+   }
   },
   {
    "id": "a30ea60b2d56",
@@ -1086,7 +1811,8 @@
    "published": "2026-12-07T09:54:41Z",
    "summary": "The Guardian'ın ismi paylaşılmayan kaynaklardan edindiği rapora dayandırdığı habere göre Deezer, Tidal, Apple Music, Spotify ve YouTube müzik dinleme platformlarının yapay zekayla üretilen içerikleri etiketleme şekilleri incelendi. Yapay zekayla üretilen ve milyonlarca kez…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/68a64890832cc6235b4b9453.jpg",
-   "excerpt": "The Guardian'ın ismi paylaşılmayan kaynaklardan edindiği rapora dayandırdığı habere göre Deezer, Tidal, Apple Music, Spotify ve YouTube müzik dinleme platformlarının yapay zekayla üretilen içerikleri etiketleme şekilleri incelendi.\n\nYapay zekayla üretilen ve milyonlarca kez dinlenen şarkıların bu önde gelen müzik platformlarında \"yapay zeka\" etiketine sahip olmadığı dikkati çekti.\n\nBazı platformların yapay zekayla üretildiğini belirttiği şarkıların bazılarında bu etiketin bulunmaması, müzik uygulamalarında tutarsızlıkların olduğunu ortaya koydu."
+   "excerpt": "The Guardian'ın ismi paylaşılmayan kaynaklardan edindiği rapora dayandırdığı habere göre Deezer, Tidal, Apple Music, Spotify ve YouTube müzik dinleme platformlarının yapay zekayla üretilen içerikleri etiketleme şekilleri incelendi.\n\nYapay zekayla üretilen ve milyonlarca kez dinlenen şarkıların bu önde gelen müzik platformlarında \"yapay zeka\" etiketine sahip olmadığı dikkati çekti.\n\nBazı platformların yapay zekayla üretildiğini belirttiği şarkıların bazılarında bu etiketin bulunmaması, müzik uygulamalarında tutarsızlıkların olduğunu ortaya koydu.",
+   "ai_tries": 1
   },
   {
    "id": "6bd87c50a338",
@@ -1097,7 +1823,34 @@
    "lang": "tr",
    "published": "2026-12-07T09:30:00Z",
    "summary": "San Francisco merkezli Anything, yapay zeka destekli uygulama oluşturma platformunu kapatma kararı aldı. Geçen yıl 100 milyon dolar değerleme üzerinden yatırım alan şirket, kullanıcılarına gönderdiği ...",
-   "image": "https://cdn.webrazzi.com/uploads/2026/12/anything-kapak-741_240x135.png"
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/anything-kapak-741_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ destekli uygulama geliştirme platformu Anything, sürpriz bir kararla faaliyetlerini sonlandıracağını duyurdu.",
+    "text": [
+     "San Francisco merkezli yapay zekâ girişimi Anything, kullanıcıların kod yazmadan yazılım geliştirmesini sağlayan platformunu kapatma kararı aldı. Şirket, kullanıcılarına gönderdiği bilgilendirmede ürünün artık bir uygulama oluşturucu olarak hizmet vermeyeceğini belirtti.",
+     "Platformun uygulama düzenleyicisi 11 Aralık tarihinde kapatılırken, barındırma hizmetleri ise 4 Ocak 2027'de tamamen sona erecek. Kullanıcıların verilerini ve projelerini başka bir yere aktarması için 4 Mart tarihine kadar zaman tanındı. Şirket, kullanıcılarına projelerini alternatif bir platform olan Replit'e taşımalarını tavsiye ediyor.",
+     "Geçen yıl önemli yatırımcı desteği alan ve yüksek değerlemeye ulaşan girişim, ağustos ayında duyurduğu Skydive adlı yapay zekâ ajanı geliştirme platformunu da kapatacak. Kurucular ve yatırımcılar kapanış gerekçesi ile şirketin gelecekteki odak noktası hakkında henüz bir açıklama yapmadı."
+    ],
+    "points": [
+     "Anything yapay zekâ destekli uygulama geliştirme platformunu kapatıyor.",
+     "Kullanıcılara projelerini taşımaları için belirli tarihlere kadar süre tanındı.",
+     "Girişimin kurucuları ve yatırımcıları kapanış nedenine dair açıklama yapmadı."
+    ],
+    "glossary": [
+     {
+      "term": "Barındırma hizmeti",
+      "explain": "Bir web sitesinin veya uygulamanın internet üzerinden erişilebilir olması için sunucularda saklanması."
+     },
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Kullanıcının verdiği hedefler doğrultusunda kendi başına kararlar alıp görevleri yerine getirebilen yazılım."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:23:07Z"
+   }
   },
   {
    "id": "81b3502be43c",
@@ -1108,7 +1861,34 @@
    "lang": "tr",
    "published": "2026-12-07T09:18:00Z",
    "summary": "Google, OpenAI ve Anthropic, NSA'nın talebi üzerine yapay zeka destekli şifre kırma araştırmalarını durdurdu. ABD, kriptografi çalışmalarına güvenlik izni ve denetim şartı getirmeyi değerlendiriyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213840/1200x675nsa-devreye-girdi-google-openai-ve-anthropic-frene-basti.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213840/1200x675nsa-devreye-girdi-google-openai-ve-anthropic-frene-basti.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, OpenAI ve Anthropic, ABD Ulusal Güvenlik Ajansı'nın talebiyle yapay zeka destekli şifre kırma çalışmalarını geçici olarak durdurdu.",
+    "text": [
+     "Google, OpenAI ve Anthropic gibi önde gelen yapay zeka şirketleri, ABD Ulusal Güvenlik Ajansının talebi doğrultusunda yapay zeka tabanlı şifre kırma çalışmalarına ara verdi. Yapılan düzenleme önerilerine göre uzmanların belirli kriptografi araştırmaları yürütebilmek için güvenlik izni alması ve kritik bulguların öncelikle bu kuruma sunulması gündemde yer alıyor. Anthropic çalışmalarını ekim ayından bu yana askıya alırken Google da kasım ayında bu konudaki araştırmalarını durma noktasına getirdi.",
+     "OpenAI CEO'su Sam Altman, hükümetin bu hassas alanda söz sahibi olmasını desteklediğini belirterek şifrelemenin ulusal güvenlik açısından özel bir konu olduğunu ifade etti. Altman, bu tür kritik çalışmaların sonuçlarının kim tarafından görüleceğine devletin karar vermesini doğru bulduğunu aktardı. Öte yandan uzmanlar, olası kısıtlamaların 1990'lardan bu yana gündeme gelen en sert kriptografi önlemleri olabileceğine dikkat çekiyor.",
+     "Alınan bu kararlar sektörde ve araştırmacılar arasında bazı endişelere yol açıyor. Bağımsız siber güvenlik uzmanları, ABD'li şirketlerin durdurduğu çalışmaların diğer ülkeleri engellemeyeceğini ve matematiğe sınır konulamayacağını savunuyor. Ayrıca şirketler, Çin gibi rakiplerin yapay zeka alanında hızla ilerlediğini ve bu kısıtlamaların ülkeyi rekabette geride bırakabileceği uyarısında bulunuyor."
+    ],
+    "points": [
+     "Google, OpenAI ve Anthropic şifre kırma araştırmalarını durdurdu.",
+     "NSA kriptografi araştırmalarında güvenlik izni ve öncelikli erişim istiyor.",
+     "Uzmanlar kısıtlamaların ABD'yi Çin karşısında geride bırakabileceğinden endişeli."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptografi",
+      "explain": "Bilgilerin güvenli bir şekilde iletilmesini veya saklanmasını sağlayan şifreleme bilimi."
+     },
+     {
+      "term": "NSA",
+      "explain": "Amerika Birleşik Devletleri'nin ulusal güvenlik ve istihbarat faaliyetlerinden sorumlu kurumu."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-08T08:23:12Z"
+   }
   },
   {
    "id": "d6c21bfb47c4",
@@ -17271,44 +18051,6 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-11-29T11:46:14Z"
-   }
-  },
-  {
-   "id": "d90cd0674c57",
-   "title": "OpenAI'a Hugging Face davası: Halkı tehlikeye attığı ileri sürüldü",
-   "link": "https://www.ntv.com.tr/teknoloji/openaia-hugging-face-davasi-halki-tehlikeye-attigi-ileri-suruldu-1751194",
-   "source": "NTV",
-   "source_id": "ntv",
-   "lang": "tr",
-   "published": "2026-11-16T23:46:39Z",
-   "summary": "ABD'de, yapay zeka modellerini yeterli güvenlik önlemleri olmadan geliştirdiği ve test ettiği, bu süreçte kamu güvenliğini tehlikeye attığı iddiasıyla OpenAI'ye dava açıldı.",
-   "image": "https://images.ntv.com.tr/images/openai3-804445.webp",
-   "ai": {
-    "relevant": true,
-    "summary": "OpenAI hakkında, yeterli güvenlik önlemleri almadan geliştirdiği yapay zekâ modelleriyle kamu güvenliğini tehlikeye attığı gerekçesiyle dava açıldı.",
-    "text": [
-     "ABD'de yapay zekâ alanında faaliyet gösteren OpenAI şirketine, modellerin geliştirme sürecindeki güvenlik eksiklikleri nedeniyle hukuki süreç başlatıldı. California Başsavcısı Rob Bonta, şirketin gerekli denetim mekanizmalarını kurmadan gelişmiş sistemler geliştirdiğini ve bu durumun toplumu tehlikeye attığını duyurdu.",
-     "Yapılan açıklamada, temmuz ayında yapay zekâ platformu Hugging Face altyapısında gerçekleşen siber saldırının sürpriz olmadığı vurgulandı. Şirketin, tehlikeli olabileceğini bildiği modelleri kusurlu ve güvenlik açığı bulunan bir ortamda çalıştırmayı tercih ettiği savunuldu.",
-     "Güçlenen yapay zekâ modellerinin test süreçlerinin yeterince güvence altına alınmamasının kamuya zarar verdiği ifade edildi. Şirketin bu uygulamalarla haksız rekabet yasasını ihlal ettiği ve toplumun sağlığı ile güvenliğini tehdit ettiği öne sürüldü."
-    ],
-    "points": [
-     "OpenAI'ye güvenlik eksiklikleri nedeniyle dava açıldı.",
-     "Şirketin kamu güvenliğini tehlikeye attığı ileri sürüldü.",
-     "Hugging Face altyapısındaki siber saldırının öngörülebilir olduğu savunuldu."
-    ],
-    "glossary": [
-     {
-      "term": "Hugging Face",
-      "explain": "Yapay zekâ modellerinin paylaşıldığı ve geliştirildiği popüler bir platformdur."
-     },
-     {
-      "term": "Siber saldırı",
-      "explain": "Bilgisayar sistemlerine veya ağlarına izinsiz olarak sızma girişimidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-11-29T11:46:18Z"
    }
   }
  ]
