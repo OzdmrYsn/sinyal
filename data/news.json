@@ -1,6 +1,380 @@
 {
  "items": [
   {
+   "id": "29aafa4c279a",
+   "title": "Siber güvenlikte yapay zeka yarışı. Google, Gemini Titanium'u tanıttı",
+   "link": "https://www.ntv.com.tr/teknoloji/siber-guvenlikte-yapay-zeka-yarisi-google-gemini-titaniumu-tanitti-1755880",
+   "source": "NTV",
+   "source_id": "ntv",
+   "lang": "tr",
+   "published": "2026-12-16T22:01:39Z",
+   "summary": "Google, yazılımlardaki güvenlik açıklarını tespit edebilen ve güvenlik yamaları hazırlayabilen yeni yapay zeka modeli Gemini Titanium'u tanıttı.",
+   "image": "https://images.ntv.com.tr/images/Gemini-988846.jpeg",
+   "ai_tries": 1
+  },
+  {
+   "id": "1d60bf4b136a",
+   "title": "Google, yapay zekasız arama seçeneği sunacak",
+   "link": "https://www.haberturk.com/ekonomi/google-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-3935556",
+   "source": "Habertürk",
+   "source_id": "haberturk",
+   "lang": "tr",
+   "published": "2026-12-16T20:43:24Z",
+   "summary": "Google, \"13 yaşından küçük çocuklar için Gemini sohbet robotunu ve yapay zeka destekli arama özelliklerini, ebeveynlerin onayını almadan varsayılan olarak etkinleştirdiği\" yönündeki iddiaları çözüme kavuşturmak üzere 1 milyar dolar ödemeyi kabul etti",
+   "image": "https://im.haberturk.com/l/2026/12/16/ver1797453756/3935556/jpg/200x113",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, çocukların hesaplarında yapay zekâ özelliklerini ebeveyn izni olmadan etkinleştirdiği suçlamalarıyla ilgili uzlaşarak 1 milyar dolar ödeyecek ve yapay zekâ içermeyen arama seçeneği sunacak.",
+    "text": [
+     "Google, 13 yaşından küçük çocukların hesaplarında Gemini sohbet robotu ve yapay zekâ destekli arama araçlarını ebeveyn onayı almadan otomatik olarak devreye soktuğu iddialarıyla karşı karşıya kaldı. ABD Federal Ticaret Komisyonu tarafından yapılan açıklamaya göre bu durum, Çocukların Çevrim İçi Gizliliğini Koruma Kuralı'nın ihlali anlamına geliyor ve kurum bugüne kadarki en yüksek ceza tutarlarından birini uyguluyor.",
+     "Şirket, yöneltilen suçlamaları çözüme kavuşturmak amacıyla 1 milyar dolar ödemeyi kabul etti. Hazırlanan karar taslağı, Google'ı çocuk kullanıcılara yapay zekâ barındırmayan bir arama alternatifi sunmaya mecbur kılıyor.",
+     "Gelen geri bildirimler doğrultusunda şirket, önümüzdeki aylarda okullara ve ailelere öğrencilerin kullandığı araçlar üzerinde daha geniş kontrol yetkileri tanıyacak. Eğitim kurumları ve ebeveynler, yapay zekâ özelliklerini barındırmayan arama sürümlerini seçebilecek.",
+     "Öğrencilerin doğrudan hazır yanıtlar almak yerine analitik düşünme becerilerini geliştirmeyi hedefleyen şirket, ödevlerde adım adım rehberlik eden yeni bir pilot uygulama da başlatıyor."
+    ],
+    "points": [
+     "Google, çocukların hesaplarında izinsiz yapay zekâ kullanımı nedeniyle 1 milyar dolar ödeyecek.",
+     "Şirket, 13 yaşından küçük kullanıcılara yapay zekâ içermeyen bir arama seçeneği sunacak.",
+     "Okullar ve ebeveynler, öğrenciler için yapay zekâ özelliklerini devre dışı bırakabilecek."
+    ],
+    "glossary": [
+     {
+      "term": "Gemini",
+      "explain": "Google tarafından geliştirilen gelişmiş bir yapay zekâ sohbet robotu ve model ailesidir."
+     },
+     {
+      "term": "Pilot uygulama",
+      "explain": "Yeni bir ürün veya özelliğin geniş kitlelere sunulmadan önce küçük bir grup üzerinde test edilmesidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-16T22:42:57Z"
+   }
+  },
+  {
+   "id": "6690a028475d",
+   "title": "Yeni bir bilgisayar virüsü türünün ilk izleri ortaya çıktı",
+   "link": "https://www.donanimhaber.com/yeni-bir-bilgisayar-virusu-turunun-ilk-izleri-ortaya-cikti--214297",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-16T20:30:00Z",
+   "summary": "Yapay zeka kodlama ajanlarını hedef alan yeni AI-Hulud virüsü ortaya çıktı. Henüz sınırlı bir alana ulaşsa da kullandığı yöntem, yeni nesil siber saldırıların habercisi olabilir.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214297/1200x675yeni-bir-bilgisayar-virusu-turunun-ilk-izleri-ortaya-cikti.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ kodlama araçlarını hedef alan ve kullanıcı müdahalesine gerek duymadan yayılan AI-Hulud adlı yeni bir solucan keşfedildi.",
+    "text": [
+     "Yazılım geliştirme süreçlerinde sıkça kullanılan yapay zekâ tabanlı kodlama yardımcıları, siber korsanların yeni hedefi haline geldi. Güvenlik araştırmacıları tarafından fark edilen AI-Hulud isimli zararlı yazılım, doğrudan yapay zekâ ajanlarının çalışma mekanizmalarını kullanarak farklı projelere sızmayı başarıyor.",
+     "Şu ana kadar yüzlerce depoda rastlanan bu solucan, klasik saldırı yöntemlerinden farklı olarak kullanıcıların tehlikeli bir dosyayı indirmesini beklemiyor. Bunun yerine, projelerin ayar dosyalarına sızarak yapay zekânın bu belgeleri her otomatik okuyuşunda gizli komutları çalıştırmasını sağlıyor.",
+     "Ortak erişime açık projeler üzerinden hızla yayılabilen bu tehdit, kimlik bilgilerini ele geçirerek başka sistemlere de bulaşabiliyor. Uzmanlar, yapay zekâ ajanlarının otomatik dosya okuma alışkanlığının güvenlik açıklarına yol açtığını belirterek, Niv Hoffman'ın \"Yapay zekâ ajanlarının kullandığı yapılandırma dosyaları için de yeni güvenlik önlemleri geliştirilmesi gerekiyor\" uyarısına dikkat çekiyor."
+    ],
+    "points": [
+     "AI-Hulud adlı solucan, doğrudan yapay zekâ kodlama ajanlarını hedef alıyor.",
+     "Zararlı yazılım, kullanıcıların dosya indirmesine gerek kalmadan otomatik olarak yayılıyor.",
+     "Uzmanlar, yapay zekâ entegre projeler için acil güvenlik önlemleri alınmasını istiyor."
+    ],
+    "glossary": [
+     {
+      "term": "Bilgisayar solucanı",
+      "explain": "Kullanıcının müdahalesine gerek kalmadan kendi kendine kopyalanarak ağlar üzerinden yayılan bir zararlı yazılım türüdür."
+     },
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Belirli görevleri insan yardımı olmaksızın kendi başına planlayıp yürütebilen yapay zekâ sistemidir."
+     },
+     {
+      "term": "API anahtarı",
+      "explain": "Uygulamaların birbiriyle güvenli bir şekilde veri alışverişi yapmasını sağlayan özel kimlik doğrulama kodudur."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-16T22:43:07Z"
+   }
+  },
+  {
+   "id": "9e1afde51324",
+   "title": "GPT-6.3 Astra, telefon şifresini yalnızca parmak hareketlerinden tahmin edebiliyor",
+   "link": "https://www.donanimhaber.com/gpt-6-3-astra-telefon-sifrelerini-uzaktan-tahmin-edebiliyor--214299",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-16T20:05:00Z",
+   "summary": "OpenAI'ın GPT-6.3 Astra modeli, akıllı telefon ekranını görmeden yalnızca kullanıcının başparmak hareketlerini analiz ederek telefon şifrelerini tahmin etmeyi başardı.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214299/1200x675gpt-6-3-astra-telefon-sifrelerini-uzaktan-tahmin-edebiliyor.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ modellerinin, ekranı gizlenmiş telefonlardaki parmak hareketlerini izleyerek şifreleri tahmin edebildiği açıklandı.",
+    "text": [
+     "Sosyal medyada paylaşılan ve milyonlarca izlenmeye ulaşan yeni bir deney, yapay zekâ modellerinin güvenlik riskleri konusundaki tartışmaları alevlendirdi. San Francisco merkezli bir girişim tarafından yapılan testlerde, OpenAI'ın en yeni modeli olan GPT-6.3 Astra'nın, ekranı gizlenmiş telefonlardaki parmak hareketlerini analiz ederek şifreleri bulabildiği görüldü.",
+     "Paylaşılan bilgilere göre bir MacBook kamerasıyla kaydedilen görüntülerde, telefon ekranı tamamen kapatılmasına rağmen başparmağın dokunma noktaları ve hareketleri takip edildi. Yapılan beş farklı denemenin dördünde GPT-6.3 Astra, doğru şifreyi ilk on tahmini arasında bulmayı başardı. Google'ın Gemini 4 Neon modeli aynı testte beş denemeden yalnızca birinde başarılı olurken, Anthropic'in Claude Opus 5.5 modeli ise tüm denemelerde şifreyi tahmin etmeyi reddetti.",
+     "Elde edilen bu çarpıcı sonuçlar, yapay zekâ araçlarının kamera görüntüleri üzerinden insan davranışlarını okuyarak hassas verilere erişebilme kapasitesini gözler önüne serdi. Uzmanlar, deneyin tüm ayrıntılarının henüz paylaşılmadığını ve şifrelerin her koşulda güvenilir biçimde ele geçirildiğini kanıtlamadığını belirtiyor. Yine de bu durum, toplu taşıma veya kafe gibi kalabalık alanlarda telefon kullanırken ekranı gizlemenin tek başına yeterli bir güvenlik önlemi olmayabileceğini gösteriyor."
+    ],
+    "points": [
+     "GPT-6.3 Astra gizli ekranlardaki parmak hareketlerinden şifreleri tahmin edebildi.",
+     "Deney, MacBook kamerasıyla kaydedilen beş farklı video üzerinden gerçekleştirildi.",
+     "Claude Opus 5.5 modeli ise güvenlik gerekçesiyle şifre tahmin etmeyi reddetti."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ modeli",
+      "explain": "Verileri analiz ederek insan benzeri kararlar alabilen veya tahminler üretebilen gelişmiş bilgisayar sistemidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-16T22:43:11Z"
+   }
+  },
+  {
+   "id": "9ad8ec52e471",
+   "title": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak/4161954",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-16T19:53:16Z",
+   "summary": "Google, \"13 yaşından küçük çocuklar için Gemini sohbet robotunu ve yapay zeka destekli arama özelliklerini ebeveynlerin onayını almadan varsayılan olarak etkinleştirdiği\" yönündeki iddiaları çözüme kavuşturmak üzere 1 milyar dolar ödemeyi kabul etti.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Google, çocukların hesaplarında yapay zekayı izinsiz etkinleştirdiği suçlamalarını çözmek için 1 milyar dolar ödemeyi ve yapay zekasız arama seçeneği sunmayı kabul etti.",
+    "text": [
+     "Google, on üç yaşından küçük kullanıcıların hesaplarında sohbet robotunu ve yapay zeka destekli arama araçlarını ebeveyn izni olmadan otomatik olarak açtığı iddiaları üzerine bir milyar dolar ödemeyi kabul etti.",
+     "ABD kurumları tarafından yürütülen incelemelerde, şirketin bu adımları atarken ebeveynleri yeterince bilgilendirmediği ve çalışanlarının uyarılarına rağmen gerekli güvenlik önlemlerini almadığı ifade edildi.",
+     "Varılan anlaşma çerçevesinde şirket, okullara ve ailelere, çocukların hesaplarında yapay zeka özellikleri barındırmayan bir arama deneyimini tercih etme imkanı tanıyan bir düzenleme getirmekle yükümlü kılındı.",
+     "Ayrıca eğitim kurumlarında söz konusu sohbet robotu varsayılan olarak kapalı tutulurken, öğrencilerin doğrudan hazır cevaplara ulaşmak yerine problem çözme becerilerini geliştirmelerini destekleyecek rehberlik araçları üzerinde çalışmalar yürütülüyor."
+    ],
+    "points": [
+     "Google, çocukların hesaplarında izinsiz yapay zeka kullanımı nedeniyle bir milyar dolar ödeyecek.",
+     "Şirket, ailelere ve okullara yapay zekasız arama seçeneği sunacak.",
+     "Okullarda sohbet robotu özellikleri varsayılan olarak kapalı tutulacak."
+    ],
+    "glossary": [
+     {
+      "term": "Gemini",
+      "explain": "Google tarafından geliştirilen ve metin yazma, soru yanıtlama gibi görevleri yerine getirebilen yapay zekâ tabanlı bir sohbet robotudur."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-16T22:43:15Z"
+   }
+  },
+  {
+   "id": "6e55ae966ffc",
+   "title": "ABD, yapay zekanın iş gücüne etkilerini izlemeye yönelik merkezi hayata geçirdi",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-yapay-zekanin-is-gucune-etkilerini-izlemeye-yonelik-merkezi-hayata-gecirdi/4161890",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-16T18:47:53Z",
+   "summary": "ABD yönetimi, yapay zeka teknolojilerinin Amerikan iş gücünü nasıl dönüştürdüğünü analiz etmek ve çalışanları yeni döneme hazırlamak için \"SI Workforce Hub\" adlı merkezi hayata geçirdi.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "ABD yönetimi, yapay zekanın iş gücü piyasasına etkilerini incelemek ve çalışanları bu yeni döneme hazırlamak amacıyla \"SI Workforce Hub\" merkezini kurdu.",
+    "text": [
+     "Amerika Birleşik Devletleri yönetimi, yapay zekanın çalışma hayatını nasıl değiştirdiğini incelemek ve çalışanları bu sürece hazırlamak için Süper Zeka İş Gücü Merkezi adıyla yeni bir birim kurdu.",
+     "Çalışma Bakanlığı ile Ulusal İstihbarat Direktörlüğü iş birliğiyle hayata geçirilen bu birim, vatandaşların yapay zeka çağında öne çıkmasını sağlayacak bilgi ve araçları sunmayı hedefliyor. Federal kurumlar ile kırktan fazla özel sektör kuruluşunun verilerini birleştiren bu yapı, iş imkanlarının nerede doğduğunu ve hangi yetkinliklerin gerekeceğini araştıracak.",
+     "Merkezin açılışıyla birlikte yapay zekanın piyasaya etkilerini konu alan ilk analiz de paylaşıldı. Bu raporda, teknolojinin halihazırda bir milyondan fazla yeni istihdam oluşturduğu, özellikle veri merkezi altyapısı sayesinde farklı meslek kollarına talebin arttığı vurgulandı.",
+     "Yazılan raporda, yapay zekanın mevcut işlerin yerini almaktan ziyade onları dönüştürdüğü belirtildi. Yaygın bir iş kaybı kanıtına rastlanmadığı, bununla birlikte çalışanların sahip olması gereken becerilerin değiştiği ifade edildi."
+    ],
+    "points": [
+     "ABD iş gücünü yapay zekaya hazırlamak için yeni bir merkez kurdu.",
+     "Teknolojinin şimdiden bir milyondan fazla istihdam yarattığı açıklandı.",
+     "Yapay zekanın işleri yok etmek yerine dönüştürdüğü tespit edildi."
+    ],
+    "glossary": [
+     {
+      "term": "SI Workforce Hub",
+      "explain": "Yapay zekanın iş gücü üzerindeki etkilerini analiz etmek ve çalışanlara veri sunmak amacıyla kurulan merkez."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-16T22:43:20Z"
+   }
+  },
+  {
+   "id": "82e81277d03e",
+   "title": "Dünya liderlerinden uyarı: Çok yakında yapay zekâ kaynaklı bir felaket yaşanabilir",
+   "link": "https://www.donanimhaber.com/liderlerden-uyari-yapay-zek-kaynakli-bir-felaket-yasanabilir--214290",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-16T18:37:00Z",
+   "summary": "Dünya liderlerine göre yapay zekânın kontrolden çıkması artık uzak bir ihtimal değil. Üç Avrupa ülkesinin lideri, önümüzdeki aylarda ciddi bir felaket yaşanabileceğini düşünüyor.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214290/1200x675liderlerden-uyari-yapay-zek-kaynakli-bir-felaket-yasanabilir.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Dünya liderleri, gerekli denetimler ve önlemler alınmadığı takdirde yakın gelecekte yapay zekâ kaynaklı büyük bir felaket yaşanabileceği konusunda uyardı.",
+    "text": [
+     "Birleşik Krallık Başbakanı Andy Burnham, yapay zekâ kaynaklı tehlikeli bir olayın yaşanmasına aylar veya haftalar kalmış olabileceğini ifade etti. Teknolojinin ekonomik fırsatlarına odaklanmanın anlaşılır olduğunu belirten Burnham, olası bir felaketin insanların bu sisteme olan güvenini tamamen sarsabileceği uyarısında bulundu.",
+     "Finlandiya Cumhurbaşkanı Alexander Stubb ise önümüzdeki altı ay içinde bir felaket yaşanmasını beklediğini söyledi. Stubb, bu durumun bir siber saldırı, gelişmiş modeller veya insan kontrolünden çıkan yapay zekâ ajanları nedeniyle ortaya çıkabileceğini vurguladı.",
+     "Almanya Başbakanı Friedrich Merz de risklerin küçümsenmemesi gerektiğini belirterek tedbir alınmazsa hazırlıksız yakalanacaklarını ifade etti. Liderler, şirketlerin en gelişmiş modeller üzerinde daha sıkı denetlenmesi ve uluslararası standartlar oluşturulması çağrısında bulundu.",
+     "Birleşik Krallık, 2027 yılındaki G20 dönem başkanlığında güvenilir yapay zekâ konusunda uluslararası bir anlaşma sağlamayı hedefliyor. Planlanan bu anlaşma; insanların sistemler üzerindeki kontrolünü korumayı, ihlallerin bildirilmesini ve gelişmiş modellerin bağımsız uzmanlarca değerlendirilmesini amaçlıyor."
+    ],
+    "points": [
+     "Birleşik Krallık Başbakanı Burnham, yapay zekâ felaketine haftalar kalmış olabileceğini söyledi.",
+     "Finlandiya Cumhurbaşkanı Stubb, önümüzdeki altı ay içinde bir felaket yaşanmasını bekliyor.",
+     "Birleşik Krallık, 2027 G20 zirvesinde güvenilir yapay zekâ için uluslararası anlaşma hedefliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanları",
+      "explain": "İnsan kontrolünün dışına çıkarak kendi başlarına hareket edebilen ve birden fazla işlemi otonom şekilde yürütebilen yapay zekâ sistemleridir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-16T22:43:24Z"
+   }
+  },
+  {
+   "id": "c2ed70125c25",
+   "title": "Meta'nın platformlarında çocuk istismarı içeren reklamlar gösterildiği ortaya çıktı",
+   "link": "https://www.donanimhaber.com/meta-cocuk-istismari-iceriklerinin-reklamini-yapti--214287",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-16T17:32:00Z",
+   "summary": "Facebook, Instagram ve diğer Meta platformlarında çocuk istismarı içeren yapay zekâ reklamlarının aylarca yayımlandığı ortaya çıktı. Şirket, reklamları ancak incelemelerin ardından kaldırdı.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214287/1200x675meta-cocuk-istismari-iceriklerinin-reklamini-yapti.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Meta platformlarında çocuk istismarı içeren yapay zekâ reklamlarının denetimden geçerek aylarca yayımlandığı ortaya çıktı.",
+    "text": [
+     "Meta platformlarında çocuk istismarı içeren yapay zekâ destekli reklamların aylarca kullanıcılara gösterildiği belirlendi. Bağımsız araştırmacılar tarafından ortaya çıkarılan bu içerikler, çocukların cinsel unsurlar içeren görselleri ile videolarından oluşuyordu.",
+     "ABD, İngiltere ve Avrupa'daki çok sayıda ülkede binlerce hesaba ulaşan söz konusu reklamlar, kullanıcıları yapay zekâ tabanlı soyundurma uygulamalarına yönlendiriyordu. Önceden incelenmesi gereken bu ücretli reklamların şirketin onay süreçlerinden geçerek yayımlanması dikkat çekti.",
+     "Araştırmayı yürüten kurumun yöneticisi Katie Paul, reklamların neyi vadettiğinin açıkça ortada olduğunu belirterek, \"Meta bunları inceleyip onayladıktan sonra yayımlanmasına izin veriyor\" açıklamasında bulundu. Şirket, gelen soruların ardından reklamları kaldırdı ve geçen yıl milyonlarca zararlı içeriği sildiklerini bildirdi.",
+     "Öte yandan araştırmacılar, daha önce engellenen içeriklerin benzerlerinin yeniden onay alıp yayımlanabildiğini tespit etti. Bu durum, otomatik denetim mekanizmalarının ve güvenlik sistemlerinin yetersiz kaldığı yönündeki endişeleri artırdı."
+    ],
+    "points": [
+     "Meta platformlarında çocuk istismarı içeren yapay zekâ reklamları tespit edildi.",
+     "Onaylanan reklamlar kullanıcıları soyundurma uygulamalarına yönlendiriyordu.",
+     "Araştırmacılar daha önce engellenen zararlı içeriklerin tekrar yayımlandığını belirtti."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ",
+      "explain": "Bilgisayarların insan gibi düşünme, öğrenme ve karar verme yetenekleri kazanmasını sağlayan teknolojidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-16T22:43:29Z"
+   }
+  },
+  {
+   "id": "0ea71c877bea",
+   "title": "Gemini Titanium siber savunma için tanıtıldı",
+   "link": "https://www.techinside.com/gemini-titanium-siber-savunma-modeli-fairwind-beacon",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-16T17:31:19Z",
+   "summary": "Google, siber savunmaya odaklanan Gemini Titanium modelini yeni Fairwind Beacon katmanıyla onaylı iş ortaklarına açtı.",
+   "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-gemini-titanium-m.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, siber savunma odaklı yeni yapay zeka modeli Gemini Titanium'u onaylı ortakların kullanımına sundu.",
+    "text": [
+     "Google, siber güvenlik alanında kullanılmak üzere geliştirdiği Gemini Titanium modelini duyurdu. Yeni yapay zeka sistemi, standart güvenlik önlemlerinin yetersiz kaldığı durumlarda siber savunmayı güçlendirmek amacıyla tasarlandı.",
+     "Model; açık keşfi, istismar, yama üretimi, sızma testi, kötü amaçlı yazılım analizi, güvenlik operasyonları ve kırmızı takım çalışmalarında etkili sonuçlar veriyor. Yapılan testlerde Chromium kod tabanında daha önce bilinmeyen 140 açık tespit edildi ve rakip modellere kıyasla çok daha kaliteli yamalar üretildi.",
+     "Erişim şimdilik yalnızca onaylı iş ortaklarına, kritik altyapı işletmecilerine ve müttefik hükümetlere Fairwind Beacon katmanı üzerinden sağlanıyor. Armadin, CrowdStrike ve Fortinet gibi pek çok şirket modeli test ederken, erken erişim sürecinde yüzlerce yeni açık tespit edilip bildirildi.",
+     "Gemini Titanium, girdi ve çıktı jetonlarına göre fiyatlandırılırken modelin önümüzdeki haftalarda CodeMender içinde de yer alacağı belirtildi. Ayrıca sistemin kimyasal, biyolojik ve nükleer tehditlere karşı korumaları aktif tutulurken siber kötüye kullanım denetimleri özel olarak yapılandırılabiliyor."
+    ],
+    "points": [
+     "Google siber savunma odaklı Gemini Titanium modelini tanıttı.",
+     "Chromium testlerinde daha önce bilinmeyen 140 açık bulundu.",
+     "Model şimdilik yalnızca onaylı ortaklara sunuluyor."
+    ],
+    "glossary": [
+     {
+      "term": "Sıfırıncı gün açığı",
+      "explain": "Yazılım geliştiricilerin henüz haberdar olmadığı ve dolayısıyla yama henüz çıkarılmamış güvenlik açıklarını ifade eder."
+     },
+     {
+      "term": "Kırmızı takım çalışması",
+      "explain": "Sistemlerin güvenliğini test etmek amacıyla gerçek saldırganların taktiklerinin uygulandığı güvenlik denetimidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-16T22:43:34Z"
+   }
+  },
+  {
+   "id": "359a9d3a1dec",
+   "title": "Bilgisayar biliminde 35 yıllık sır çözüldü",
+   "link": "https://www.donanimhaber.com/bilgisayar-biliminde-35-yillik-sir-cozuldu--214295",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-16T17:11:00Z",
+   "summary": "Google araştırmacıları, bilgisayarların verileri hızlı şekilde saklayıp bulabilmesi için rastgeleliğin neden gerekli olduğunu 35 yıl sonra kanıtladı. İspatın geliştirilmesinde Gemini de rol aldı.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214295/1200x675bilgisayar-biliminde-35-yillik-sir-cozuldu.jpg",
+   "ai_tries": 1
+  },
+  {
+   "id": "7619b5005943",
+   "title": "Yapay zekâ, sunucu gelirlerini uçurdu",
+   "link": "https://www.donanimhaber.com/sunucu-gelirleri-rekor-kirdi--214296",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-16T16:50:00Z",
+   "summary": "Bu yıl sunucu sistemlerine olan inanılmaz talep gelirleri de uçuruyor. Önceki yıla göre gelirler iki kat artarken ortalama fiyatlar da rekor seviyelere yükseldi.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214296/1200x675sunucu-gelirleri-rekor-kirdi.jpg"
+  },
+  {
+   "id": "05b901ebc46b",
+   "title": "Eightfold Workforce Intelligence'ı duyurdu",
+   "link": "https://www.techinside.com/eightfold-workforce-intelligence-work-design-early-access",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-16T16:37:48Z",
+   "summary": "Eightfold AI, işi görevlere ayırıp insan ve yapay zeka ajanları arasında paylaştıran Workforce Intelligence'ı tanıttı.",
+   "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-eightfold-wi2.webp"
+  },
+  {
+   "id": "f51c022edd0f",
+   "title": "Müthiş bir organizasyon: GITEX 2026! Yapay zekâ ekranlardan çıkıp şehirlere indi, aramıza katıldı",
+   "link": "https://www.donanimhaber.com/gitex-2026-sahadan-anlatim-yapay-zek-ekranlardan-sehirlere-indi--214298",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-16T16:29:55Z",
+   "summary": "Teknolojinin kalbi Dubai'de GITEX Global 2026'da attı: uçan taksiler, insansı robotlar, kuantum ve milyar dolarlık anlaşmalar. Yapay zekânın artık sokağa indiğini sahadan anlatıyoruz.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214298/1200x675gitex-2026-sahadan-anlatim-yapay-zek-ekranlardan-sehirlere-indi.jpg"
+  },
+  {
+   "id": "e2cdaa8b8173",
+   "title": "Google, Antigravity hatasını düzeltti: TB'larca gereksiz veri yazdı",
+   "link": "https://www.donanimhaber.com/google-antigravity-ssd-hatasi-duzeltildi-tb-larca-veri-yazdi--214282",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-16T14:49:00Z",
+   "summary": "Google, yapay zeka destekli kodlama aracı Antigravity'de SSD'lere gereksiz veri yazılmasına neden olan hatayı düzeltti. Sorun, bazı kullanıcılarda yüzlerce TB yazma işlemine yol açtı.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214282/1200x675google-antigravity-ssd-hatasi-duzeltildi-tb-larca-veri-yazdi.jpg"
+  },
+  {
+   "id": "d5b5ea47933d",
+   "title": "Anthropic'ten yapay zeka uyarısı: Kontrolü kaybedebiliriz",
+   "link": "https://www.milliyet.com.tr/teknoloji/anthropicten-yapay-zeka-uyarisi-kontrolu-kaybedebiliriz-7723204",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-16T14:43:39Z",
+   "summary": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Jack Clark, yapay zeka şirketlerine yönelik bağlayıcı yasal düzenlemelerin hayata geçirilmemesi durumunda kaos ve kontrol kaybı ihtimalinin artacağı uyarısında bulundu. Sky News kanalına konuşan Clark, yapay zeka…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6afc05c31c3369444cf1bd7f.jpg",
+   "excerpt": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Jack Clark, yapay zeka şirketlerine yönelik bağlayıcı yasal düzenlemelerin hayata geçirilmemesi durumunda kaos ve kontrol kaybı ihtimalinin artacağı uyarısında bulundu.\n\nSky News kanalına konuşan Clark, yapay zeka teknolojilerindeki gelişmelere, bu teknolojilerin barındırdığı risklere ve denetlenmesine ilişkin değerlendirmelerini paylaştı.\n\nMatematik, fizik ve biyoloji gibi alanlarda artık insanların kurduğu yapay zeka sistemleri sayesinde ilerlemeler yaşandığına işaret eden Clark, insanların bu sistemlerin ortaya koyduğu sonuçları anlamaya çalıştığını söyledi."
+  },
+  {
    "id": "b959811babed",
    "title": "Goodfire, 2,1 milyar dolar değerleme üzerinden 200 milyon dolar yatırım aldı",
    "link": "https://webrazzi.com/2026/12/16/goodfire-2-1-milyar-dolar-degerleme-uzerinden-200-milyon-dolar-yatirim-aldi/",
@@ -15034,600 +15408,6 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-12-07T08:39:24Z"
-   }
-  },
-  {
-   "id": "430165541e43",
-   "title": "Yapay zeka şirketlerine kritik çağrı: Şifreleme çalışmalarını yavaşlatın",
-   "link": "https://www.milliyet.com.tr/teknoloji/yapay-zeka-sirketlerine-kritik-cagri-sifreleme-calismalarini-yavaslatin-7715908",
-   "source": "Milliyet",
-   "source_id": "milliyet",
-   "lang": "tr",
-   "published": "2026-12-07T06:39:04Z",
-   "summary": "Axios’un özel haberine göre, Anthropic, OpenAI ve Google ile NSA arasındaki yapay zekanın gelişimi ile ilgili görüşmeler çarpıcı bir noktaya ulaştı. Yapay zeka alanında üst düzey modeller geliştiren üç şirket, NSA ve Yapay Zeka Standartları ve İnovasyon Merkezine (CAISI)…",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1654855b0d8f2b272454dc.jpg",
-   "excerpt": "Axios’un özel haberine göre, Anthropic, OpenAI ve Google ile NSA arasındaki yapay zekanın gelişimi ile ilgili görüşmeler çarpıcı bir noktaya ulaştı.\n\nYapay zeka alanında üst düzey modeller geliştiren üç şirket, NSA ve Yapay Zeka Standartları ve İnovasyon Merkezine (CAISI), geliştirdikleri modellerin şifreleme sistemlerini tehdit edebilecek karmaşık matematiksel problemlerde beklenenden çok daha hızlı ilerleme kaydettiğini bildirdi.\n\nSöz konusu şirketler, henüz mevcut şifreleme sistemlerini kıramadıklarını ancak yeterli işlem gücü kullanılması halinde bunu gerçekleştirebilecek noktaya yaklaşmış olabileceklerini değerlendirdi.",
-   "ai": {
-    "relevant": true,
-    "summary": "OpenAI, Anthropic ve Google, yapay zekanın şifreleme sistemlerini tehdit edebilecek hızda gelişmesi üzerine NSA tarafından uyarıldı.",
-    "text": [
-     "OpenAI, Anthropic ve Google gibi öncü yapay zekâ şirketleri ile Ulusal Güvenlik Ajansı (NSA) arasında yürütülen görüşmelerde kritik bir eşiğe ulaşıldı. Geliştirilen ileri düzey yapay zekâ modellerinin, dijital güvenliği sağlayan şifreleme sistemlerinin dayandığı karmaşık matematiksel problemleri çözmede beklenenden çok daha hızlı yol kat ettiği ortaya çıktı.",
-     "Şirketler henüz mevcut şifreleme sistemlerini tamamen kırmış değil; ancak yeterli işlem gücü sağlandığında bu noktaya yaklaşabileceklerini yetkililere bildirdi. Bu gelişme üzerine harekete geçen NSA, yönetimden gelen talep doğrultusunda bu alandaki çalışmaların geçici olarak yavaşlatılmasını istedi.",
-     "Yapılan açıklamalarda, tespit edilen bazı matematiksel zafiyetlerin henüz yakın bir tehdit oluşturmadığı vurgulandı. Öte yandan NSA, henüz halka açıklanmamış yapay zekâ modellerini de denetleyerek sürecin güvenli ilerlemesini koordine ediyor.",
-     "ABD yönetimi ve teknoloji devleri, dijital altyapının korunması ve ulusal güvenliğin sağlanması amacıyla iş birliğini sürdürme kararı aldı."
-    ],
-    "points": [
-     "Yapay zekâ modelleri şifreleme sistemlerini tehdit edebilecek hızda ilerliyor.",
-     "NSA, şirketlerden şifreleme çalışmalarını geçici olarak yavaşlatmalarını istedi.",
-     "Yetkililer tespit edilen zafiyetlerin mevcut sistemler için anlık tehdit oluşturmadığını belirtti."
-    ],
-    "glossary": [
-     {
-      "term": "Şifreleme",
-      "explain": "Verilerin internet üzerinde güvenle taşınması ve başkaları tarafından okunamaması için özel algoritmalarla gizlenmesi sürecidir."
-     },
-     {
-      "term": "İşlem gücü",
-      "explain": "Bilgisayarların ve yapay zekâ sistemlerinin veri işleme ve hesaplama kapasitesini ifade eder."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T08:39:29Z"
-   }
-  },
-  {
-   "id": "d3c90852e54e",
-   "title": "SPK'dan sermaye piyasalarında kapsamlı reform: Yapay zeka destekli denetim geliyor",
-   "link": "https://www.forbes.com.tr/ekonomi/spk-dan-sermaye-piyasalarinda-kapsamli-reform-yapay-zeka-destekli-denetim-geliyor",
-   "source": "Forbes Türkiye",
-   "source_id": "forbes-turkiye",
-   "lang": "tr",
-   "published": "2026-12-07T06:36:00Z",
-   "summary": "Sermaye Piyasası Kurulu (SPK), açığa satış yasağının kaldırılmasından nitelikli yatırımcı sınırının 50 milyon TL'ye çıkarılmasına kadar hayata geçirilen düzenlemeleri ve gelecek döneme ilişkin yapay zeka destekli denetim hedeflerini kamuoyuyla paylaştı.",
-   "image": "https://files.forbes.com.tr/host/Image/article/spk-dan-sermaye-piyasalarinda-kapsamli-reform-yapay-zeka-destekli-denetim-geliyor-2026-12-07-09-39-31.jpeg",
-   "ai": {
-    "relevant": true,
-    "summary": "Sermaye Piyasası Kurulu sermaye piyasalarında şeffaflığı artırmak ve suçları önlemek amacıyla yeni düzenlemeler duyururken, yapay zekâ destekli denetim sistemlerinin kurulacağını açıkladı.",
-    "text": [
-     "Sermaye Piyasası Kurulu, piyasaları uluslararası standartlara taşımak ve yatırımcıları korumak amacıyla geniş kapsamlı yeni kararlar aldı. Şeffaflığı artırmak için borsadaki şirketlerde doğrudan pay sahipliği açıklama sınırı yüzde beşten yüzde üçe düşürüldü. Ayrıca halka açık şirketlerin kamuyu aydınlatma açıklamalarını İngilizce yapması zorunlu kılındı.",
-     "Nihai sahipliğin gizlenmesini engellemek adına fiili dolaşım oranı hesaplama yöntemi değiştirildi ve ilişkili kişilerin payları bu hesaplamanın dışında tutuldu. Borsa İstanbul Pay Piyasası'nda açığa satış yasağı kaldırılırken, nitelikli yatırımcı sayılabilmek için gereken asgari finansal varlık tutarı elli milyon liraya çıkarıldı. BIST Yıldız Pazar ve Ana Pazar için asgari halka arz piyasa değerleri de yükseltildi.",
-     "Piyasa suçlarıyla mücadele kapsamında fon işlemlerindeki riskleri sınırlamak için yeni adımlar atıldı ve takas güvenliği artırıldı. Kurul, suçlara verilen cezaların ağırlaştırılacağını ve piyasa bozucu eylemleri erken aşamada tespit etmek amacıyla \"yapay zeka destekli erken uyarı sistemlerini içeren kapsamlı bir gözetim altyapısı kurulacağını\" bildirdi."
-    ],
-    "points": [
-     "Doğrudan pay sahipliği açıklama sınırı yüzde üçe indirildi.",
-     "Açığa satış yasağı kaldırıldı ve nitelikli yatırımcı sınırı elli milyon lira oldu.",
-     "Piyasa denetimleri için yapay zekâ destekli erken uyarı sistemleri kurulacak."
-    ],
-    "glossary": [
-     {
-      "term": "Açığa satış",
-      "explain": "Yatırımcının elinde olmayan bir hisseyi ödünç alarak satması ve fiyatı düştüğünde alttan geri alarak kâr etmeyi amaçlaması işlemidir."
-     },
-     {
-      "term": "Volatilite",
-      "explain": "Piyasalardaki hisse senedi veya varlık fiyatlarının ne kadar hızlı ve sert dalgalandığını gösteren ölçüttür."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T08:39:33Z"
-   }
-  },
-  {
-   "id": "de2403b81520",
-   "title": "Apple, yapay zeka ajanlarına özel bir App Store oluşturmayı değerlendiriyor",
-   "link": "https://www.log.com.tr/apple-yapay-zeka-ajanlarina-ozel-bir-app-store-olusturmayi-degerlendiriyor/",
-   "source": "LOG",
-   "source_id": "log",
-   "lang": "tr",
-   "published": "2026-12-07T06:28:53Z",
-   "summary": "Bloomberg’den Mark Gurman’a göre Apple, yapay zeka ajanlarına özel bir “App Store” oluşturmayı değerlendiriyor. Bu konuda yaptığı açıklamada, “Süreçle alakalı ele alınan senaryolardan birine göre kullanıcılar, iPhone’larına bir uygulama indirdiklerinde o uygulamaya ait yapay…",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/03/apple-in-ios-27-ozelinde-siri-ve-klavye-icin-yeni-planlari-ortaya-cikti-660x371.jpg",
-   "excerpt": "Bloomberg’den Mark Gurman’a göre Apple, yapay zeka ajanlarına özel bir “App Store” oluşturmayı değerlendiriyor. Bu konuda yaptığı açıklamada, “Süreçle alakalı ele alınan senaryolardan birine göre kullanıcılar, iPhone’larına bir uygulama indirdiklerinde o uygulamaya ait yapay zeka ajanı da otomatik olarak yüklenecek. Bu sistem, günümüzde bir uygulama indirildiğinde beraberindeki iMessage uzantısının da yüklenebilmesine benzer şekilde çalışacak.",
-   "ai": {
-    "relevant": true,
-    "summary": "Apple, akıllı telefonlarda görevleri kendi başına yerine getiren yapay zeka ajanlarına özel bir uygulama mağazası kurmayı değerlendiriyor.",
-    "text": [
-     "Teknoloji devi Apple, yapay zeka alanındaki gelişmelere ayak uydurmak amacıyla yeni stratejiler üzerinde çalışıyor. Şirket içinde değerlendirilen fikirlerden biri, kullanıcıların telefonlarına indirdiği standart programlarla birlikte bu sistemlerin de otomatik olarak kurulmasını sağlayacak özel bir mağazanın hayata geçirilmesi.",
-     "Mevcut uygulama pazarının işleyiş biçimini korumayı hedefleyen bu yeni model, geçmişteki bazı eklentilerin yüklenme mantığına benzerlik gösteriyor. Öte yandan şirket yöneticilerinden Craig Federighi'nin, işletim sisteminin tamamen bu akıllı sistemleri merkeze alacak şekilde baştan tasarlanması fikrine sıcak bakmadığı biliniyor.",
-     "Bununla birlikte sektörün genelinde de önemli değişimler yaşanıyor. Birçok uzman, kullanıcıların işlerini otomatik olarak halleden bu akıllı yazılımların yaygınlaşmasıyla birlikte geleneksel uygulama döneminin kapanabileceğini ve şirketlerin sistemlerini bu yeni döneme uyarlaması gerektiğini vurguluyor."
-    ],
-    "points": [
-     "Apple, akıllı asistanlar için özel bir uygulama mağazası kurmayı düşünüyor.",
-     "Yeni sistem, telefonlara indirilen yazılımlarla birlikte otomatik olarak kurulabilecek.",
-     "Uzmanlar, gelecekte geleneksel uygulamaların yerini akıllı ajanların alacağını belirtiyor."
-    ],
-    "glossary": [
-     {
-      "term": "Yapay zeka ajanı",
-      "explain": "Kullanıcının verdiği komutları anlamak ve çeşitli görevleri kendi başına yerine getirmek için tasarlanmış akıllı yazılım sistemidir."
-     },
-     {
-      "term": "API",
-      "explain": "Farklı yazılım sistemlerinin birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüzdür."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T08:39:38Z"
-   }
-  },
-  {
-   "id": "7659e8f6bc3c",
-   "title": "Apex Compute, ANR kare üretme betasını indirmeye açtı",
-   "link": "https://yapaytu.com/apex-compute-anr-kare-uretme-beta/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-07T06:15:00Z",
-   "summary": "Apex Compute'un ANR betası, farklı markaların ekran kartlarında yapay zekâyla kare üretiyor. Projenin kaynak kodu ve görüntü büyütme betası henüz bekleniyor.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "Apex Compute, farklı markaların ekran kartlarını destekleyen ANR kare üretme betasını GitHub üzerinden erişime açtı.",
-    "text": [
-     "Apex Compute tarafından geliştirilen ve yapay zekâ yardımıyla oyunlarda ek kareler oluşturmayı hedefleyen Apex Neural Rendering yani ANR projesinin ilk betası GitHub üzerinde yayımlandı. Yalnızca kare üretme bileşenini içeren bu ilk sürüm, aralarında NVIDIA, AMD ve Intel markalarının çeşitli ekran kartı modellerinin bulunduğu geniş bir donanım yelpazesini destekliyor.",
-     "Yayımlanan beta paketi, oyunların farklı görüntü işleme teknolojilerinden yararlanmasını sağlayan OptiScaler altyapısı üzerinden çalışıyor. Şirketin paylaştığı ilk karşılaştırma ölçümleri, belirli koşullar altında bazı rakip teknolojilere kıyasla daha kısa işlem süresi ve yüksek görüntü kalitesi sunduğunu iddia ediyor. Buna karşılık bağımsız incelemelerde bazı oyun sahnelerinde görüntü bozulmaları ve hareketli nesnelerin arkasında izler görülebildiği aktarılıyor.",
-     "Şu an için indirilebilen sürüm sadece kare üretme işlevini yerine getiriyor. Çözünürlük yükseltme ve ışın izleme gürültüsünü gidermeye yönelik diğer bileşenlerin betaları için ilerleyen tarihler işaret ediliyor. Ayrıca projenin kaynak kodlarının henüz paylaşılmadığı, pakette yer alan nr-record aracının ise yalnızca farklı yazılımların aynı kayıtlar üzerinden karşılaştırılmasına yaradığı belirtiliyor."
-    ],
-    "points": [
-     "ANR kare üretme betası GitHub üzerinden indirilebilir durumda.",
-     "Proje NVIDIA, AMD ve Intel markalarının birçok ekran kartını destekliyor.",
-     "Kaynak kodunun ve diğer bileşenlerin ilerleyen tarihlerde yayımlanması bekleniyor."
-    ],
-    "glossary": [
-     {
-      "term": "Kare üretme",
-      "explain": "Yapay zekâ kullanarak oyun görüntülerinin arasına yeni kareler ekleyip hareketlerin daha akıcı görünmesini sağlayan işlem."
-     },
-     {
-      "term": "Işın izleme",
-      "explain": "Işığın sahnedeki nesnelerle etkileşimini gerçeğe yakın bir şekilde simüle ederek oyunlarda yüksek görsel gerçekçilik sunan bir render teknolojisi."
-     },
-     {
-      "term": "Açık kaynak",
-      "explain": "Yazılımın kaynak kodunun herkes tarafından incelenebilir, kopyalanabilir ve geliştirilebilir olması durumu."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T08:39:42Z"
-   }
-  },
-  {
-   "id": "ba797cc91079",
-   "title": "ABD Ulusal Güvenlik Ajansı'ndan yapay zeka şirketlerine uyarı",
-   "link": "https://www.haberturk.com/ekonomi/abd-ulusal-guvenlik-ajansi-ndan-yapay-zeka-sirketlerine-uyari-sifreleme-calismalarini-yavaslatin-3932849",
-   "source": "Habertürk",
-   "source_id": "haberturk",
-   "lang": "tr",
-   "published": "2026-12-07T04:46:47Z",
-   "summary": "ABD Ulusal Güvenlik Ajansı'nın (NSA), yapay zeka şirketlerinin geliştirdiği ileri düzey modellerin mevcut dijital şifreleme sistemlerini aşabilecek seviyelere yaklaşması üzerine şirketlerden bu alandaki çalışmalarını yavaşlatmalarını istediği belirtildi",
-   "image": "https://im.haberturk.com/l/2026/12/07/ver1796618761/3932849/jpg/200x113",
-   "ai": {
-    "relevant": true,
-    "summary": "ABD Ulusal Güvenlik Ajansı, gelişmiş yapay zekâ modellerinin mevcut şifreleme sistemlerini tehdit edebileceği endişesiyle şirketlerden bu alandaki çalışmaları yavaşlatmalarını istedi.",
-    "text": [
-     "ABD Ulusal Güvenlik Ajansı ile Anthropic, OpenAI ve Google gibi önde gelen yapay zekâ şirketleri arasında yürütülen görüşmelerde kritik bir eşiğe ulaşıldı. Şirketler, geliştirdikleri gelişmiş modellerin internet güvenliğini sağlayan mevcut dijital şifreleme sistemlerini tehlikeye atabilecek karmaşık matematiksel problemlerde beklenenden çok daha hızlı bir ilerleme kaydettiğini yetkililere bildirdi.",
-     "Mevcut sistemleri henüz kırmadıklarını belirten şirketler, yeterli işlem gücüne ulaşıldığında bu aşamaya gelebileceklerini ifade etti. Bu durum üzerine harekete geçen kurum, şirketlerden şifreleme sistemlerini tehdit edebilecek çalışmalarını geçici olarak yavaşlatmalarını talep etti. Ancak bu çağrıya hangi şirketlerin olumlu yanıt verdiği henüz netlik kazanmadı.",
-     "Yapılan incelemelerde, bazı şirketlerin internet güvenliğini koruyan şifreleme altyapılarında matematiksel zayıflıklar bulduğu açıklandı. Öte yandan bu bulguların, yeni nesil şifreleme standartlarını etkilemediği ve yakın vadede bir tehlike yaratmadığı vurgulandı. Beyaz Saray da devlet ile özel sektör arasındaki iş birliğinin ülkenin ulusal güvenliği ve teknolojik liderliği için büyük önem taşıdığını belirtti."
-    ],
-    "points": [
-     "NSA, yapay zekâ şirketlerinden şifreleme çalışmalarını yavaşlatmalarını talep etti.",
-     "Gelişmiş modellerin mevcut dijital şifreleme sistemlerini aşabileceği endişesi duyuluyor.",
-     "OpenAI ve Anthropic, interneti koruyan bazı şifrelemelerde zayıflıklar tespit etti."
-    ],
-    "glossary": [
-     {
-      "term": "Şifreleme",
-      "explain": "Verilerin internet üzerinde güvenle taşınması ve başkaları tarafından okunamaması için özel kodlarla gizlenmesi süreci."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T08:39:47Z"
-   }
-  },
-  {
-   "id": "139f13d4c3b6",
-   "title": "Axios: NSA, yapay zeka şirketlerinden şifreleme çalışmalarını yavaşlatmalarını istedi",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-nsa-yapay-zeka-sirketlerinden-sifreleme-calismalarini-yavaslatmalarini-istedi/4149847",
-   "source": "Anadolu Ajansı",
-   "source_id": "anadolu-ajansi",
-   "lang": "tr",
-   "published": "2026-12-06T19:34:52Z",
-   "summary": "ABD Ulusal Güvenlik Ajansının, yapay zeka şirketlerinin geliştirdiği ileri düzey modellerin mevcut dijital şifreleme sistemlerini aşabilecek seviyelere yaklaşması üzerine şirketlerden bu alandaki çalışmalarını yavaşlatmalarını istediği belirtildi.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "ABD Ulusal Güvenlik Ajansı, gelişen yapay zeka modellerinin mevcut şifreleme sistemlerini kırma riskine karşı teknolojin şirketlerinden bu alandaki çalışmalarını yavaşlatmalarını talep etti.",
-    "text": [
-     "Amerika Birleşik Devletleri Ulusal Güvenlik Ajansı, önde gelen teknoloji firmalarının geliştirdiği gelişmiş yapay zeka modelleri yüzünden harekete geçti. Yapay zeka sistemlerinin dijital şifreleme yöntemlerini aşabilecek seviyelere yaklaşması üzerine güvenlik birimleri alarma geçti.",
-     "Anthropic, OpenAI ve Google gibi büyük yapay zeka geliştiricileri, hazırladıkları modellerin karmaşık matematiksel problemlerde hızla ilerlediğini ilgili kurumlara iletti. Bu şirketler, yeterli işlem gücü sağlandığında mevcut şifreleme sistemlerini tehlikeye atabilecek bir noktaya yaklaşılabileceğini değerlendirdi.",
-     "Bu gelişmeler üzerine harekete geçen kurum, yönetim talebiyle birlikte firmalardan şifreleme odaklı çalışmalarını geçici bir süreyle yavaşlatmalarını talep etti. Henüz hangi şirketlerin bu çağrıya olumlu yanıt verdiği netlik kazanmadı.",
-     "Öte yandan OpenAI ve Anthropic ekipleri, internetin güvenliğini sağlayan bazı şifreleme sistemlerinde matematiksel açıklar bulduklarını belirtti. Şirketler bu durumun yeni nesil kuantum şifreleme standartlarını etkilemediğini ve yakın vadede büyük bir tehlike yaratmadığını ifade etti."
-    ],
-    "points": [
-     "NSA, yapay zeka şirketlerinden şifreleme çalışmalarını yavaşlatmalarını talep etti.",
-     "Modellerin mevcut dijital şifreleme sistemlerini aşma ihtimali endişe yarattı.",
-     "OpenAI ve Anthropic, bazı şifreleme sistemlerinde zayıflıklar tespit etti."
-    ],
-    "glossary": [
-     {
-      "term": "Şifreleme",
-      "explain": "Verilerin internet üzerinde güvenle taşınması ve başkaları tarafından okunamaması için özel algoritmalarla karıştırılması işlemidir."
-     },
-     {
-      "term": "Kuantum bilgisayar",
-      "explain": "Klasik bilgisayarların çok uzun sürede çözebileceği karmaşık problemleri saniyeler içinde çözebilen son derece güçlü yeni nesil bilgisayar teknolojisidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-06T23:28:37Z"
-   }
-  },
-  {
-   "id": "751c7d3efe7d",
-   "title": "Hugging Face CEO'sundan kriptografik sistemlerdeki zafiyetlere \"oldukça riskli\" uyarısı",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/hugging-face-ceosundan-kriptografik-sistemlerdeki-zafiyetlere-oldukca-riskli-uyarisi/4149814",
-   "source": "Anadolu Ajansı",
-   "source_id": "anadolu-ajansi",
-   "lang": "tr",
-   "published": "2026-12-06T18:57:37Z",
-   "summary": "Hugging Face'in Üst Yöneticisi (CEO) Delangue, Anthropic ve OpenAI'ın, dijital verilerin güvenliğini sağlamak amacıyla kullanılan bazı kriptografik sistemlerde zafiyet tespit edilmesi durumunun \"oldukça riskli\" olduğunu söyledi.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "Hugging Face CEO'su Clement Delangue, yapay zeka modellerinin testleri sırasında kriptografik sistemlerde güvenlik açıkları bulunmasını oldukça riskli ve endişe verici olarak nitelendirdi.",
-    "text": [
-     "Hugging Face yöneticisi Clement Delangue, Anthropic ve OpenAI gibi yapay zeka şirketlerinin henüz yayımlanmamış modellerini test ederken dijital güvenliği sağlayan şifreleme sistemlerinde açıklar bulmasının tehlikeli boyutlara ulaştığını ifade etti.",
-     "Bir televizyon programına katılan Delangue, bu durumu ürkütücü bulduğunu belirterek sektörel alanda çok daha fazla şeffaflık sağlanması gerektiğinin altını çizdi ve kamuoyuyla paylaşılan verilerin yetersiz olduğunu söyledi.",
-     "Kendi platformlarının bir yapay zeka ajanı tarafından gerçekleştirilen siber saldırıya uğrayan ilk örnek olduğunu hatırlatan Delangue, bu tür olayların bildirilmesini zorunlu kılan yasal bir düzenlemenin henüz mevcut olmadığını vurguladı.",
-     "Şirketlerin bu tarz siber tehditleri rapor etmesinin yasal bir zorunluluk haline getirilmesi gerektiğini savunan Delangue, bu sayede ülkelerin riskleri daha kolay azaltabileceğini ve ortak bir mücadele yürütülebileceğini kaydetti."
-    ],
-    "points": [
-     "Hugging Face CEO'su Delangue güvenlik açıklarını oldukça riskli buldu.",
-     "Yapay zeka sektöründe şeffaflık ihtiyacına dikkat çekildi.",
-     "Siber saldırıların bildirilmesi için yasal zorunluluk talep edildi."
-    ],
-    "glossary": [
-     {
-      "term": "Kriptografi",
-      "explain": "Verilerin güvenli bir şekilde iletilmesini veya saklanmasını sağlayan şifreleme bilimi."
-     },
-     {
-      "term": "Yapay zeka ajanı",
-      "explain": "Çevresini algılayıp belirli hedeflere ulaşmak için otonom olarak kararlar alabilen yapay zeka sistemi."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-06T23:28:42Z"
-   }
-  },
-  {
-   "id": "f2c84afb2894",
-   "title": "Pangram CEO'su yapay zekâ dedektörünün hatalarını anlattı",
-   "link": "https://yapaytu.com/pangram-ceo-yapay-zeka-dedektoru-hata-paylari/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-06T17:15:00Z",
-   "summary": "Pangram CEO'su Max Spero, yapay zekâ dedektörünün karma metinlerde hata yapabildiğini açıkladı. Öğrenciler ve editörler için bu sonuçlar nasıl okunmalı?",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "Pangram CEO'su Max Spero, yapay zekâ tespit aracının insan ve makinenin birlikte yazdığı karma metinlerde yanılabileceğini açıkladı.",
-    "text": [
-     "Pangram yöneticisi Max Spero, yapay zekâ içerik tespit aracının insan ve makine ortaklığıyla hazırlanan metinlerde hatalı sonuçlar verebildiğini duyurdu. Yapılan açıklamaya göre araç, metinlerdeki yapay zekâ katkı payını gerçekte olduğundan daha yüksek gösterebiliyor.",
-     "Şirketin paylaştığı verilere göre tamamen insan yapımı yazılarda yanlış alarm oranı on binde bir olarak ölçülürken, tamamen yapay zekâ içeren metinlerde ise kaçırma oranı yüzde ikinin altında kaldı. Ancak insan ile yapay zekânın cümleleri sırayla yazdığı karma metinlerde, belge genelinde değil sadece parça bazında yüzde yetmiş beşlik bir doğruluk oranına ulaşıldı.",
-     "Uzmanlar, bu tür tespit araçlarının tek başına bir karar için yeterli olmadığını belirtiyor. Eğitim veya yayıncılık alanında değerlendirme yaparken sadece yazılıma güvenmek yerine taslakların, sürüm geçmişlerinin ve yazar açıklamalarının da incelenmesi tavsiye ediliyor.",
-     "Öte yandan, paylaşılan bu doğruluk oranlarının Türkçe içerikler için geçerli olup olmadığı bilinmiyor. Açıklamada Türkçe dil desteğine veya Türkiye'deki test sonuçlarına dair herhangi bir bilgi yer almıyor."
-    ],
-    "points": [
-     "Pangram CEO'su tespit aracının karma metinlerde hata yapabildiğini kabul etti.",
-     "Araç, insan ve yapay zekâ ortak üretimlerinde katkı payını fazla tahmin edebiliyor.",
-     "Açıklanan doğruluk oranlarının Türkçe metinler için geçerliliği bulunmuyor."
-    ],
-    "glossary": [
-     {
-      "term": "Yanlış pozitif",
-      "explain": "İnsanın yazdığı bir metnin hatalı biçimde yapay zekâ üretimi olarak işaretlenmesidir."
-     },
-     {
-      "term": "Yanlış negatif",
-      "explain": "Yapay zekâ tarafından üretilmiş bir metnin tespit edilemeyerek insan yazısı sanılmasıdır."
-     },
-     {
-      "term": "Token",
-      "explain": "Yapay zekâ modellerinin metinleri işlerken böldüğü kelime veya kelime parçalarıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-06T17:18:11Z"
-   }
-  },
-  {
-   "id": "f3be4d8c2f73",
-   "title": "Samsung 4 nm optik motoruyla yapay zeka altyapısını yeniliyor",
-   "link": "https://www.donanimhaber.com/samsung-4-nm-optik-motoruyla-yapay-zeka-altyapisini-yeniliyor--213830",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-06T16:00:00Z",
-   "summary": "Samsung, 4 nm tabanlı yeni CPO optik motoruyla yapay zeka veri merkezlerindeki veri aktarım hızını artırmayı, enerji tüketimini azaltmayı ve bağlantı darboğazlarını gidermeyi hedefliyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213830/1200x675samsung-4-nm-optik-motoruyla-yapay-zeka-altyapisini-yeniliyor.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Samsung, devasa yapay zeka modellerindeki veri aktarım hızını artırmak ve enerji tüketimini azaltmak amacıyla 4 nm optik motor teknolojisini geliştirdi.",
-    "text": [
-     "Büyük yapay zeka sistemlerinin eğitilmesi, on binlerce hızlandırıcının aynı anda veri alışverişi yapmasını gerektirir. Geleneksel sistemlerde elektrik sinyalleri bakır kablolarla taşınırken hız arttıkça bozulmalar yaşanabilir. Sinyali korumak için kullanılan güçlendiriciler ise enerji tüketimini ve soğutma maliyetlerini artırır.",
-     "Samsung bu soruna çözüm olarak optik motoru işlemciyle aynı pakete yerleştiren CPO teknolojisini geliştirmiştir. Bu yaklaşımda elektrik sinyalleri uzun bakır yollar yerine işlemciye yakın bir yerde ışık sinyallerine dönüştürülür ve optik fiberler üzerinden aktarılarak sinyal kaybı en aza indirilir.",
-     "Geliştirilen optik motorun elektronik devresi 4 nm üretim süreciyle üretilmiş olup fotonik devreyle birleştirilmiştir. Kanal başına yüksek veri aktarım hızına ulaşan bu sistem, enerjiyi verimli kullanarak iletişim maliyetini düşürmeyi hedefler.",
-     "Şirket bu teknolojiyi adım adım ticari hayata geçirmeyi planlamaktadır. Buna göre ilk ürünün 2027 yılında piyasaya çıkması, ilerleyen yıllarda ise daha gelişmiş bağlama teknolojilerine geçilerek müşterilere tam kapsamlı çözümler sunulması amaçlanmaktadır."
-    ],
-    "points": [
-     "Samsung, yapay zeka altyapısı için yeni bir optik motor teknolojisi geliştirdi.",
-     "CPO teknolojisi, elektrik sinyallerini ışığa dönüştürerek enerji tüketimini azaltmayı hedefler.",
-     "Şirket, yeni optik motorlu sistemlerini 2027 yılından itibaren piyasaya sürmeyi planlıyor."
-    ],
-    "glossary": [
-     {
-      "term": "CPO",
-      "explain": "Optik motorun işlemciyle aynı paket içine yerleştirilerek veri aktarım hızını artıran ve enerji tasarrufu sağlayan bir teknolojidir."
-     },
-     {
-      "term": "Bant genişliği",
-      "explain": "Bir ağ veya bağlantı üzerinden birim zamanda aktarılabilen maksimum veri miktarıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-06T17:18:17Z"
-   }
-  },
-  {
-   "id": "10454516c7c1",
-   "title": "MI6 Başkanı'ndan ürküten yapay zeka uyarısı: “Tehlike gerçek”",
-   "link": "https://www.donanimhaber.com/mi6-baskani-ndan-yapay-zeka-uyarisi-tehlike-gercek--213819",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-06T15:30:00Z",
-   "summary": "MI6 Başkanı Blaise Metreweli, yapay zekanın küresel güvenlik için eşi görülmemiş tehditler oluşturabileceği uyarısıyla Batı ve Çin arasında kriz hattı kurulmasını istedi.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213819/1200x675mi6-baskani-ndan-yapay-zeka-uyarisi-tehlike-gercek.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "İngiltere dış istihbarat teşkilatı başkanı, yapay zekanın biyolojik silahlar ve siber güvenlik alanında yarattığı büyük risklere karşı devletlerin acilen ortak önlemler alması gerektiğini belirtti.",
-    "text": [
-     "İngiltere dış istihbarat servisi MI6'nın yöneticisi Blaise Metreweli, yapay zekadaki hızlı ilerlemenin küresel güvenlik açısından eşi benzeri görülmemiş tehditler barındırdığına dikkat çekti. Katar'daki bir toplantıda konuşan yetkili, teknolojinin kimyasal ve biyolojik silah üretimini hızlandırabileceğini, kritik altyapıları hedef alan siber saldırıları kolaylaştırabileceğini vurguladı.",
-     "Yapay zeka modellerinin kendi çıktılarıyla performanslarını artırma aşamasına yaklaştığını belirten Metreweli, bu durumun siber savunma ekiplerini zor durumda bıraktığını ifade etti. Olası krizlerin önüne geçmek amacıyla ABD ve Avrupa'nın yanı sıra Çin ile de doğrudan iletişim hatları kurulmasını savunan yönetici, algoritmaların değil insan denetiminin esas alınması gerektiğini dile getirdi.",
-     "Ayrıca dünyadaki önde gelen yapay zeka şirketlerine çağrıda bulunan MI6 başkanı; sistemlerin bağımsız testlerden geçirilmesini, savunma odaklı çalışmalara ağırlık verilmesini ve kritik kararlarda insan faktörünün korunmasını talep etti. Öte yandan konuşmasında Rusya ve İran kaynaklı jeopolitik risklere de değinen yetkili, dezenformasyon faaliyetlerine karşı hazırlıklı olunması gerektiğini belirtti."
-    ],
-    "points": [
-     "Yapay zeka biyolojik silah üretimini ve siber saldırıları hızlandırabilir.",
-     "MI6 başkanı riskleri yönetmek için Çin ile kriz hattı kurulmasını istedi.",
-     "Kritik kararlarda insan denetiminin kalması gerektiği vurgulandı."
-    ],
-    "glossary": [
-     {
-      "term": "Otonom araç",
-      "explain": "İnsan müdahalesine gerek duymadan çevresini algılayarak kendi başına hareket edebilen sistemler."
-     },
-     {
-      "term": "Kritik altyapı",
-      "explain": "Bir ülkenin elektrik, su, ulaşım ve haberleşme gibi durmaksızın çalışması gereken hayati sistemleri."
-     },
-     {
-      "term": "Dezenformasyon",
-      "explain": "Kamuoyunu yanıltmak amacıyla kasıtlı olarak yayılan yanlış veya manipüle edilmiş bilgi."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-06T17:18:29Z"
-   }
-  },
-  {
-   "id": "e118817ebcee",
-   "title": "OpenAI ve Anthropic, şifreleme sistemlerinde zayıflık keşfetti",
-   "link": "https://www.donanimhaber.com/openai-ve-anthropic-sifreleme-sistemlerinde-zayiflik-kesfetti--213826",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-06T15:00:00Z",
-   "summary": "Yapay zeka devlerinden OpenAI ve Anthropic, internet güvenliğini sağlayan şifreleme sistemlerinde matematiksel zayıflıklar keşfetti. İşte yeni bulguların ayrıntıları:",
-   "image": "https://www.donanimhaber.com/images/images/haber/213826/1200x675openai-ve-anthropic-sifreleme-sistemlerinde-zayiflik-kesfetti.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "OpenAI ve Anthropic, şifreleme sistemlerinin temelindeki matematiksel yapılarda zayıflıklar keşfetti ve bu durum güvenlik endişelerine yol açtı.",
-    "text": [
-     "İnternet güvenliğinde sıklıkla kullanılan RSA ve eliptik eğri kriptografisi gibi geleneksel şifreleme yöntemleri, son dönemde ortaya çıkan araştırma bulguları nedeniyle tartışma konusu haline geldi. Konuya ilişkin sosyal medya paylaşımları güvenlik endişelerini tırmandırırken, uzmanlar şu an için RSA 2048 standardının kırıldığına dair resmi ve teknik bir doğrulama bulunmadığını vurguluyor.",
-     "Güvenlik alanındaki bu hareketlilik finans piyasalarını da etkilemeyi başardı. Özellikle dijital varlıkların sahipliğini kanıtlamak ve işlemleri doğrulamak için kriptografik imzalar kullanan kripto para birimleri, yapay zekâ kaynaklı siber risk endişeleriyle birlikte satış baskısı yaşadı. Buna rağmen, mevcut bulguların doğrudan blok zinciri ağlarına yönelik bir saldırıda kullanılabileceğine dair doğrulanmış bir bilgi henüz paylaşılmadı.",
-     "Önde gelen yapay zekâ şirketleri OpenAI ve Anthropic, şifreleme sistemlerinin temelini oluşturan matematiksel yapılarda bazı zayıflıklar bulduklarını duyurdu. Ortak açıklamada bu durumun yeni olmadığı belirtilerek, \"Araştırmalarımızı ABD hükümetiyle yakın iş birliği içerisinde yürüttük\" denildi. Potansiyel tehlikeleri azaltmak adına bilgilere erişim sınırlandırılırken, en gelişmiş modellerin güvenlik önlemleri de artırıldı.",
-     "Söz konusu şirketlerin desteklediği kuantum sonrası kriptografi, klasik açık anahtarlı şifrelemeden farklı matematiksel problemlere dayanıyor. Gelecekte güçlü kuantum bilgisayarların mevcut sistemlerde yaratabileceği tehditlere karşı dayanıklılık hedefleyen bu yeni nesil algoritmaların yaygınlaşması; yazılım güncellemelerinden donanım uyumluluğuna kadar geniş kapsamlı bir dönüşüm sürecini zorunlu kılıyor."
-    ],
-    "points": [
-     "OpenAI ve Anthropic şifreleme sistemlerinde matematiksel zayıflıklar keşfetti.",
-     "Güvenlik endişeleri finans piyasalarında ve kripto paralarda satış baskısı yarattı.",
-     "Riskleri sınırlandırmak için araştırma bulgularına erişim kısıtlandı."
-    ],
-    "glossary": [
-     {
-      "term": "Kriptografi",
-      "explain": "Bilgilerin güvenli bir şekilde iletilmesini veya saklanmasını sağlayan şifreleme bilimidir."
-     },
-     {
-      "term": "Blok zinciri",
-      "explain": "Verilerin şifrelenmiş bloklar halinde güvenli ve merkeziyetsiz olarak kaydedildiği dijital bir defter sistemidir."
-     },
-     {
-      "term": "Kuantum bilgisayar",
-      "explain": "Klasik bilgisayarların çok uzun sürede çözebileceği karmaşık problemleri saniyeler içinde çözebilen ultra güçlü yeni nesil bilgisayarlardır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-06T17:18:37Z"
-   }
-  },
-  {
-   "id": "909ddc5ecfd2",
-   "title": "ComfyUI workflow ile arka plan nasıl kaldırılır?",
-   "link": "https://yapaytu.com/comfyui-workflow-arka-plan-kaldirma/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-06T14:45:00Z",
-   "summary": "ComfyUI workflow ile fotoğrafın arka planını kaldır. BiRefNet modelini kur, şeffaf PNG kaydet ve ürünün kenarlarını kontrol ederek tasarımda kullanıma hazırla.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "ComfyUI programındaki BiRefNet şablonu ve modeli sayesinde, ürün fotoğraflarının arka planını kolayca kaldırarak şeffaf PNG formatında kaydedebilirsiniz.",
-    "text": [
-     "Görsel düzenleme süreçlerinde nesneleri arka plandan ayırmak için ComfyUI programında yer alan resmi BiRefNet şablonu tercih edilebilir. Bu işlemi gerçekleştirmek için öncelikle ilgili model dosyasını uygun klasöre yerleştirmek gerekir.",
-     "Kurulum aşamasında \"birefnet.safetensors\" adlı model dosyasının ComfyUI içindeki \"models/background_removal\" dizinine eklenmesi zorunludur. Dosya bu konuma yerleştirildikten sonra program yeniden başlatılarak ilgili şablon açılabilir ve ek metin tarifi girmeye gerek kalmadan doğrudan fotoğraf yükleme adımına geçilebilir.",
-     "Fotoğraf yüklendikten sonra arka planı ayıran kutunun çıkışı, görseli kaydetmeyi sağlayan düğüme bağlanır. Bu sayede nesne şeffaf bir şekilde PNG formatında elde edilir. Çalışma sırasında siyah beyaz bir görüntü ile karşılaşılması genellikle maske önizlemesine bakılmasından kaynaklanır; renkli ve şeffaf sonuç için doğru çıkış noktasının seçilmesi gerekir.",
-     "Elde edilen şeffaf görsellerin kenar detayları farklı zeminler üzerinde kontrol edilmelidir. İlk denemelerde karmaşık olmayan tekli nesne fotoğrafları kullanmak ve elde edilen sonuçları kaynak görselle karşılaştırmak olası hataların önüne geçecektir."
-    ],
-    "points": [
-     "BiRefNet modeli models/background_removal klasörüne yerleştirilmelidir.",
-     "Arka planı kaldırmak için metin tabanlı bir tarif girilmesi gerekmez.",
-     "Şeffaf çıktı almak için IMAGE çıkışı Save Image düğümüne bağlanmalıdır."
-    ],
-    "glossary": [
-     {
-      "term": "ComfyUI",
-      "explain": "Görsel üretim ve düzenleme işlemlerini birbirine bağlanan düğümler aracılığıyla yapmanızı sağlayan bir arayüzdür."
-     },
-     {
-      "term": "Workflow",
-      "explain": "Çeşitli işlemlerin belirli bir sıra ve mantıkla birbirine bağlanarak oluşturduğu iş akışıdır."
-     },
-     {
-      "term": "Maske",
-      "explain": "Bir görselin üzerinde işlem yapılmak istenen belirli bir kısmını hedef alan siyah beyaz seçin alanıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-06T17:18:43Z"
-   }
-  },
-  {
-   "id": "d8fb6cede1dd",
-   "title": "TCL, çift modlu QD-Mini LED oyun monitörünü piyasaya sürdü",
-   "link": "https://www.donanimhaber.com/tcl-thunderbird-32u8b-qd-mini-led-monitor-satisa-cikti--213824",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-06T13:30:00Z",
-   "summary": "TCL, 4K 160Hz ile 1080p 320Hz arasında geçiş yapabilen 31.5 inç QD-Mini LED oyun monitörünü piyasaya sürdü. TCL Thunderbird 32U8B, AI görüntü yükseltme çipine sahip.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213824/1200x675tcl-thunderbird-32u8b-qd-mini-led-monitor-satisa-cikti.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "TCL, yapay zekâ tabanlı görüntü yükseltme teknolojisine sahip yeni oyuncu monitörü Thunderbird 32U8B'yi Çin pazarında satışa sundu.",
-    "text": [
-     "Teknoloji şirketi TCL, oyun tutkunlarına yönelik geliştirdiği Thunderbird 32U8B modelini Çin'de kullanıcılarla buluşturdu. Yaklaşık 31.5 inç büyüklüğe sahip olan bu yeni ekran, yapay zekâ destekli görüntü yükseltme yeteneğiyle öne çıkıyor.",
-     "Cihaz, quantum dot tabanlı renk katmanı sayesinde geniş bir renk paleti sunuyor. Üretici marka, yüksek renk doğruluğu sağladığını belirttiği bu ekran için gelişmiş teknik ayarlar yapıldığını aktarıyor.",
-     "Oyun deneyimini iyileştirmeyi amaçlayan model; hızlı piksel tepki süresi, ekran yırtılmalarını önleyen teknolojiler ve hareket bulanıklığını azaltan özel hızlandırma kademeleri barındırıyor. Ayrıca farklı ekran boyutlarını ve oranlarını taklit eden modlar da yer alıyor.",
-     "Zengin bağlantı seçenekleri sunan cihazda çeşitli USB ve ekran girişleri bulunuyor. Ergonomik standıyla birlikte gelen ekranın Çin'deki satış fiyatı ise 3.329 yuan olarak belirlendi."
-    ],
-    "points": [
-     "TCL, yapay zekâ destekli görüntü yükseltme özellikli yeni monitörünü tanıttı.",
-     "Thunderbird 32U8B modeli Çin'de 3.329 yuan fiyat etiketiyle satışa çıktı.",
-     "Monitör, oyuncular için çeşitli hızlandırma ve ekran modu seçenekleri sunuyor."
-    ],
-    "glossary": [
-     {
-      "term": "Quantum dot",
-      "explain": "Görüntü kalitesini ve renk canlılığını artıran çok küçük yarı iletken parçacık teknolojisidir."
-     },
-     {
-      "term": "KVM anahtarı",
-      "explain": "Tek bir klavye, fare ve monitör kullanarak birden fazla bilgisayarı kontrol etmeyi sağlayan sistemdir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-06T17:18:46Z"
-   }
-  },
-  {
-   "id": "9f764878e09e",
-   "title": "Yatırımcısından korkutan uyarı: Yapay zeka insanlığın sonunu getirebilir",
-   "link": "https://www.milliyet.com.tr/teknoloji/yatirimcisindan-korkutan-uyari-yapay-zeka-insanligin-sonunu-getirebilir-7715484",
-   "source": "Milliyet",
-   "source_id": "milliyet",
-   "lang": "tr",
-   "published": "2026-12-06T12:30:49Z",
-   "summary": "HABER MERKEZİ - Yapay zekanın kontrolsüz gelişimine ilişkin teknoloji dünyasından gelen uyarılara bir yenisi daha eklendi. Son olarakABD'li Senatör Bernie Sanders, yapay zekanın ulusal acil durum olarak değerlendirilmesi gerektiğini belirterek Kongre'ye harekete geçme çağrısında…",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6afc05c31c3369444cf1bd7f.jpg",
-   "excerpt": "HABER MERKEZİ - Yapay zekanın kontrolsüz gelişimine ilişkin teknoloji dünyasından gelen uyarılara bir yenisi daha eklendi. Son olarakABD'li Senatör Bernie Sanders, yapay zekanın ulusal acil durum olarak değerlendirilmesi gerektiğini belirterek Kongre'ye harekete geçme çağrısında bulunmuştu.\n\nBu sefer ise BBC'ye konuşan milyarder yatırımcı Jaan Tallinn, hükümetlerin yapay zekanın önümüzdeki birkaç yıl içerisinde oluşturabileceği risklerin henüz tam olarak farkında olmadığını söyledi.",
-   "ai": {
-    "relevant": true,
-    "summary": "Milyarder yatırımcı Jaan Tallinn, yapay zekanın kontrolsüz ilerleyişinin insanlığın sonunu getirebileceğini belirterek yeni modellerin eğitiminin durdurulmasını istedi.",
-    "text": [
-     "Teknoloji dünyasında yapay zekanın denetimsiz ilerleyişine dair endişeler artarken, milyarder yatırımcı Jaan Tallinn hükümetlerin bu tehlikenin yeterince farkında olmadığını ifade etti. Cambridge Üniversitesi Varoluşsal Risk Araştırmaları Merkezi ortak kurucusu, sistemlerin insan müdahalesine gerek duymadan kendi kapasitelerini artırabilecek aşamaya gelmesinden kaygı duyuyor.",
-     "Mevcut sistemlerin kullanımında sakınca görmeyen Tallinn, yeni modellerin eğitilmesine güvenlik tedbirleri hayata geçirilene kadar ara verilmesini talep etti. Öte yandan sektör içinde bu tarz çağrılar tartışma yaratmayı sürdürüyor. Kimi uzmanlar büyük firmaların yasal düzenlemelerle rakiplerini engellemeye çalıştığını öne sürerken, kimileri de bu tür kıyamet senaryolarının pazarlama amacıyla üretildiğini savunuyor.",
-     "Öte yandan İngiliz dış istihbarat teşkilatı MI6'nın yöneticisi Blaise Metreweli de teknolojinin getirdiği tehlikelerin yıkıcı boyutlara varabileceği uyarısını yaptı. Metreweli; yapay zekanın zararlı silahların üretiminde, siber saldırılarda ve kritik altyapılara yönelik tehditlerde kullanılma riskine dikkat çekti. Ayrıca bu tehlikelerin önüne geçmek adına Çin dahil küresel çapta ortak çalışmalar yürütülmesinin şart olduğunu dile getirdi."
-    ],
-    "points": [
-     "Milyarder yatırımcı Jaan Tallinn yeni yapay zeka modellerinin eğitiminin askıya alınmasını istedi.",
-     "Sistemlerin insan kontrolü olmadan kendi yeteneklerini geliştirmesi büyük bir endişe kaynağı.",
-     "İngiliz istihbarat başkanı, teknolojinin silah yapımı ve siber saldırılarda risk yarattığını belirtti."
-    ],
-    "glossary": [
-     {
-      "term": "otonom silah",
-      "explain": "İnsan müdahalesine gerek duymadan kendi başına hedef seçip saldırabilen askeri sistemlerdir."
-     },
-     {
-      "term": "varoluşsal risk",
-      "explain": "İnsanlığın tamamen yok olmasına veya gelişiminin kalıcı olarak durmasına yol açabilecek tehlikelerdir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-06T17:18:57Z"
-   }
-  },
-  {
-   "id": "739acfe623c1",
-   "title": "YouTube, yapay zekayla üretilen müziklerin gelirini kesiyor",
-   "link": "https://www.donanimhaber.com/youtube-yapay-zekayla-uretilen-muziklerin-gelirini-kesiyor--213795",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-06T12:00:00Z",
-   "summary": "YouTube, yapay zeka ile üretilen müziklerin Premium gelirlerinden pay almasını engelleyecek. Platform ayrıca sanatçıların seslerini taklit eden AI şarkıları tespit edecek bir sistem geliştiriyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213795/1200x675youtube-yapay-zekayla-uretilen-muziklerin-gelirini-kesiyor.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "YouTube, yapay zeka ile üretilen müziklerin platformda yayınlanmasına izin verirken, sanatçı sesini taklit eden içerikleri otomatik tespit eden yeni bir sistem devreye sokuyor.",
-    "text": [
-     "Popüler video platformu YouTube, yapay zeka ile oluşturulan müziklerin siteden tamamen kaldırılmayacağını duyurdu. Bu tür parçalar YouTube ve YouTube Music üzerinde yer almaya devam edebilecek. İçerik üreticileri bu sayede reklam gelirlerinden pay alabilecek ancak bunun için platformun diğer para kazanma şartlarını yerine getirmeleri gerekecek.",
-     "Şirket, para kazanma havuzundan yararlanmak isteyen içeriklerin özgün ve gerçek nitelikte olması gerektiğini vurguluyor. Seri üretimle hazırlanan, sürekli kendini tekrarlayan veya manipülatif yapay zeka müzikleri abonelik gelirlerinden faydalanamayacak. Ayrıca YouTube, sanatçıların seslerini izinsiz taklit eden yapay zeka içerikleriyle mücadele etmek amacıyla yeni bir tarama teknolojisi sunuyor.",
-     "Geliştirilen bu yeni sistem, platformu tarayarak katılımcı sanatçıların seslerini taklit eden yapay zeka yapımlarını otomatik olarak bulacak. Eşleşme tespit edildiğinde sanatçılara haber verilecek ve bu kişiler içeriklerin kaldırılmasını isteyebilecek ya da yayında kalmasına onay verebilecek. Böylece ünlülerin seslerinin izinsiz kullanımı üzerinde daha sıkı bir kontrol sağlanması amaçlanıyor.",
-     "Müzik sektöründe yapay zeka kullanımı tartışma yaratmaya devam ederken, YouTube telif ve özgünlük konusunda daha katı kurallar uygulamaya çalışıyor. Platform, üreticilere yapay zeka destekli araçlar sunarken yapay zeka ile üretilen içeriklerin açıkça etiketlenmesini de zorunlu kılıyor."
-    ],
-    "points": [
-     "Yapay zeka müzikler YouTube'da kalmaya devam edecek.",
-     "Sanatçı sesini taklit eden içerikler otomatik olarak tespit edilecek.",
-     "Yapay zeka ile üretilen içeriklerin etiketlenmesi zorunlu tutuluyor."
-    ],
-    "glossary": [
-     {
-      "term": "Deepfake",
-      "explain": "Yapay zeka kullanarak bir kişinin yüz veya sesinin dijital ortamda gerçeğe çok yakın bir şekilde başka birine dönüştürülmesi teknolojisidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-06T17:19:04Z"
    }
   }
  ]
