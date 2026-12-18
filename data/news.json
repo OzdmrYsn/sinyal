@@ -1,6 +1,412 @@
 {
  "items": [
   {
+   "id": "e3b4eaf725a2",
+   "title": "Perplexity, Claude Code ve Cursor'a rakip kodlama agent'ını tanıttı",
+   "link": "https://webrazzi.com/2026/12/18/perplexity-claude-code-ve-cursora-rakip-kodlama-agentini-tanitti/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-18T08:00:00Z",
+   "summary": "Yapay zeka destekli arama motoruyla tanıdığımız Perplexity, yazılım geliştirme alanına adım atıyor. Şirket, kendi mühendislik ekibinin de kullandığı yapay zeka destekli kodlama aracı Perplexity for En...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/perplexity-845_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "Perplexity, yazılım geliştirme alanına adım atarak Claude Code ve Cursor gibi popüler araçlara rakip olan Perplexity for Engineering'i tanıttı.",
+    "text": [
+     "Arama motoru alanındaki çalışmalarıyla bilinen Perplexity, yazılım geliştiriciler için hazırladığı yeni kodlama aracını duyurdu. Bu hamleyle şirket, pazardaki diğer yapay zeka tabanlı yazılım geliştirme sistemlerine doğrudan rakip konumuna yerleşti.",
+     "Yeni platform, kullanıcıları tek bir yapay zeka modeline mahkum etmiyor. Yazılımcılar projeleri sırasında farklı modeller arasında geçiş yapabiliyor veya bir modelin yazdığı kodları başka bir yapay zeka sistemine inceletebiliyor. Ayrıca geliştiriciler, Connected Devices özelliği sayesinde farklı cihazları ve uzak sunucuları birbirine bağlayarak işlemleri donanım ihtiyaçlarına göre yönetebiliyor.",
+     "Platformda yer alan Teammates isimli otonom yapay zekalar, kullanıcılar bilgisayarlarını kapatsalar bile arka planda uzun süreli işleri sürdürebiliyor. Şirket yöneticisi Aravind Srinivas, yeni ürün için \"Mühendislerimizin mevcut araçlardan doğal bir şekilde Perplexity'nin geliştirdiği araca geçmesini beklediklerini\" ifade etti.",
+     "Paylaşılan verilere göre şirket içi kullanımda kod birleştirme sayısı katlanırken güvenlik sorunları azaldı. Şimdilik Mac ve komut satırı arayüzü üzerinden erişilebilen sistemin Windows ve web sürümlerinin de yakında çıkması planlanıyor."
+    ],
+    "points": [
+     "Perplexity, yazılım geliştirme için Perplexity for Engineering aracını tanıttı.",
+     "Sistem, kullanıcılara tek bir yapay zeka modeline bağlı kalmama özgürlüğü tanıyor.",
+     "Otonom ajanlar, bilgisayar kapalıyken bile arka planda çalışmaya devam edebiliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Agent",
+      "explain": "Kullanıcıdan aldığı hedefler doğrultusunda kendi başına kararlar alarak karmaşık görevleri yürüten yapay zeka programı."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılım sistemlerinin birbiriyle veri alışverişi yapmasını ve iletişim kurmasını sağlayan arayüz."
+     },
+     {
+      "term": "Pull request",
+      "explain": "Yazılımcıların hazırladığı kod değişikliklerini ana projeye ekletmek için diğer geliştiricilerin onayına sunduğu istek."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:31:05Z"
+   }
+  },
+  {
+   "id": "c873c09d50c3",
+   "title": "Hata yaptığınız an telefonunuzun 'dur' diyeceği günler gerçek oldu",
+   "link": "https://www.sozcu.com.tr/hata-yaptiginiz-an-telefonunuzun-dur-diyecegi-gunler-gercek-oldu-p390690",
+   "source": "Sözcü",
+   "source_id": "sozcu",
+   "lang": "tr",
+   "published": "2026-12-18T07:48:53Z",
+   "summary": "Google, yapay zekâ asistanlarının iletişim biçimini kökten değiştiren yeni modeli \"Gemini Live Duplex 1\"i duyurdu. Gerçe...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/durjpg-2aXmNRAuV0m-i6dUJVy_BA.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, kullanıcının sözünü keserek hata anında uyarıda bulunabilen gerçek zamanlı sesli yapay zekâ modeli Gemini Live Duplex 1'i tanıttı.",
+    "text": [
+     "Google, yapay zekâ teknolojilerinde insan benzeri etkileşimi artıran yeni bir modeli kullanıcılarla buluşturdu. Gemini Live Duplex 1 adı verilen bu sistem, klasik sesli asistanların aksine insanların karşılıklı konuşma alışkanlıklarına uyum sağlıyor.",
+     "Geleneksel asistanlar kullanıcıların cümlelerini bitirmesini beklerken, bu yeni model çift yönlü eş zamanlı iletişim teknolojisi sayesinde kesintisiz bir sohbet sunuyor. Konuşma sırasında karşısındakini dinlerken kısa onay sesleri çıkarabilen yapay zekâ, aynı anda hem kamera ile çevreyi görebiliyor hem de mikrofonla ortamı dinleyebiliyor.",
+     "Sistemin en dikkat çekici özelliklerinden biri de gerçek zamanlı müdahale yeteneği. Kamera aracılığıyla bir süreci takip eden model, kişinin hata yaptığını fark ettiğinde sözünün bitmesini beklemeden anında araya girip uyarı yapabiliyor.",
+     "Komut bekleyen bir araç olmaktan çıkarak gerçek zamanlı bir yol arkadaşı olmayı amaçlayan bu yenilikçi model, başlangıç aşamasında yazılımcıların test etmesi için erişime açıldı. Teknolojinin önümüzdeki dönemde mobil uygulamalara ve müşteri hizmetlerine eklenmesi planlanıyor."
+    ],
+    "points": [
+     "Gemini Live Duplex 1 kullanıcıların sözünü kesmesini beklemeden eş zamanlı konuşabiliyor.",
+     "Kamera ve mikrofon verilerini aynı anda işleyerek çevresini görüp dinleyebiliyor.",
+     "Kullanıcının hata yaptığını fark ettiğinde anında araya girip uyarıda bulunabiliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Full-duplex",
+      "explain": "Karşılıklı iki yönlü veri iletişiminin aynı anda ve kesintisiz bir şekilde yapılmasını sağlayan teknolojidir."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılım sistemlerinin birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüzdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:31:10Z"
+   }
+  },
+  {
+   "id": "b31a637964e1",
+   "title": "Perplexity for Engineering kullanıma sunuldu",
+   "link": "https://www.techinside.com/perplexity-for-engineering-kodlama-ajani",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-18T07:40:47Z",
+   "summary": "Perplexity'nin kodlama ajanı Perplexity for Engineering, Mac uygulaması ve CLI üzerinden kullanıma açıldı. Ajan görev ortasında model değiştirebiliyor ve farklı makinelerde çalışabiliyor.",
+   "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-ti-perplexity-for-engineering-1812c.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Perplexity, yazılım geliştiriciler için Mac uygulaması ve komut satırı aracıyla çalışan yeni kodlama ajanı Perplexity for Engineering'i kullanıma sundu.",
+    "text": [
+     "Perplexity, yazılım geliştiricilere özel olarak tasarlanan kodlama ajanı Perplexity for Engineering aracını Pro ve Max abonelerinin kullanımına açtı. Şirket içi ihtiyaçlardan doğduğu belirtilen bu yeni sistem; Mac uygulaması ve Perplexity CLI adı verilen komut satırı aracı üzerinden çalışıyor. Araç, bağımsız bir kuruluşun kodlama ajanı endeksinde üst sıralarda yer almayı başardı.",
+     "Geliştiriciler, sistemin görev ortasında farklı şirketlerin yapay zekâ modelleri arasında geçiş yapabilme özelliğinden faydalanabiliyor. Code Mode denilen ortak çalışma ortamı sayesinde model değişikliklerinde geçmiş bilgiler kaybolmuyor. Ayrıca iki farklı model aynı anda çalışarak biri kod yazarken diğeri yazılan kodu inceleyebiliyor.",
+     "Connected Devices özelliği, kullanıcıların dizüstü bilgisayarlarını, iş istasyonlarını ve uzak sunucularını tek bir merkezden bağlamasına olanak tanıyor. Teammates adı verilen kalıcı ajanlar ise bilgisayarlar kapalı olsa bile uzun süreli görevleri takip etmeyi sürdürüyor. Diğer bazı kodlama araçlarından geçiş yapmak isteyenler sohbetlerini ve becerilerini bu yeni sisteme kolayca aktarabiliyor."
+    ],
+    "points": [
+     "Perplexity for Engineering Mac uygulaması ve CLI ile Pro ve Max abonelerine açıldı.",
+     "Ajan, görev ortasında farklı yapay zekâ modelleri arasında sorunsuz geçiş yapabiliyor.",
+     "Sistem, bilgisayar kapansa bile arka planda çalışmaya devam eden kalıcı ajanlar barındırıyor."
+    ],
+    "glossary": [
+     {
+      "term": "CLI",
+      "explain": "Kullanıcıların bilgisayara fare yerine yazılı komutlarla talimat vermesini sağlayan komut satırı aracı."
+     },
+     {
+      "term": "Model",
+      "explain": "Yapay zekânın veri işlemek ve karar vermek için kullandığı temel algoritma sistemi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:31:14Z"
+   }
+  },
+  {
+   "id": "503000956577",
+   "title": "Mistral, oldukça iddialı iki yeni açık ağırlıklı yapay zeka modeli yayınladı",
+   "link": "https://www.log.com.tr/mistral-oldukca-iddiali-iki-yeni-acik-agirlikli-yapay-zeka-modeli-yayinladi/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-12-18T07:33:51Z",
+   "summary": "Avrupa merkezli yapay zeka şirketi Mistral, “5 Nano” ve “5 Flash” adını verdiği iki yeni açık ağırlıklı yapay zeka modelini yayınladı. Nvidia ile birlikte geliştirildiği aktarılan modeller, şirketin iddiasına göre üst seviye gelişmiş modellere kıyasla çok daha küçük olmalarına…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-18_10-27-55_YheqD-660x371.jpg",
+   "excerpt": "Avrupa merkezli yapay zeka şirketi Mistral, “5 Nano” ve “5 Flash” adını verdiği iki yeni açık ağırlıklı yapay zeka modelini yayınladı. Nvidia ile birlikte geliştirildiği aktarılan modeller, şirketin iddiasına göre üst seviye gelişmiş modellere kıyasla çok daha küçük olmalarına rağmen düşük maliyetle yüksek performans sunabiliyor. Şirketin “NemoChonks” ifadesini kullandığı modellerden 5 Nano, 7 milyarı aktif olmak üzere 95 milyar parametreye, 5 Flash ise 24 milyarı aktif olmak üzere 422 milyar parametreye sahip.",
+   "ai": {
+    "relevant": true,
+    "summary": "Avrupa merkezli teknoloji girişimi Mistral, düşük maliyetle yüksek başarı sunan Nano ve Flash adlı iki yeni açık ağırlıklı yapay zekâ modelini duyurdu.",
+    "text": [
+     "Avrupa merkezli yapay zekâ girişimi Mistral, sektörde ses getirecek Nano ve Flash isimli iki yeni modeli kullanıcıların erişimine açtı. Donanım alanında önde gelen şirketlerden Nvidia ortaklığıyla geliştirilen bu modeller, küçük boyutlarına rağmen ekonomik maliyetle üst düzey başarım sunmayı hedefliyor.",
+     "Açıklanan verilere göre modellerden daha ufak olanı tek bir grafik işlemci üzerinde çalışabiliyor. Siber güvenlik ve savunma testlerinde dikkat çekici sonuçlar veren bu küçük model, zararlı istekleri geri çevirme konusunda sektörün en üst seviyesinde yer alıyor. Diğer model ise rakiplerinin güncel sürümleriyle başa baş mücadele ediyor.",
+     "Geliştirici şirket, yeni ürünlerin hız, güvenilirlik ve maliyet dengesinde ideal bir oran yakaladığını vurguluyor. Kodları ve yapıları internet üzerinden paylaşılan bu sistemler, çeşitli platformlar aracılığıyla da kolayca deneyimlenebiliyor."
+    ],
+    "points": [
+     "Mistral, Nano ve Flash adında iki açık ağırlıklı model çıkardı.",
+     "Modeller maliyet avantajı ile üst düzey başarım sunmayı amaçlıyor.",
+     "Yeni sistemlerin dosyaları geliştiricilerin erişimine sunuldu."
+    ],
+    "glossary": [
+     {
+      "term": "Açık ağırlıklı",
+      "explain": "Yapay zekâ modelinin çalışma kurallarını içeren temel sayısal dosyaların herkes tarafından incelenip indirilebilmesi durumu."
+     },
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ ağının öğrenme sürecinde verileri işlemek ve sonuç üretmek için kullandığı ayarlanabilir bağlantı katsayıları."
+     },
+     {
+      "term": "GPU",
+      "explain": "Bilgisayarlarda özellikle grafik, oyun ve yapay zekâ hesaplamalarını hızlandırmak için tasarlanan özel işlemci."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:31:23Z"
+   }
+  },
+  {
+   "id": "affb4ff612d8",
+   "title": "Anthropic, Claude'a uygulamalar arası sesli yazma ve canlı çeviri özellikleri ekledi",
+   "link": "https://webrazzi.com/2026/12/18/anthropic-claudea-uygulamalar-arasi-sesli-yazma-ve-canli-ceviri-ozellikleri-ekledi/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-18T07:00:00Z",
+   "summary": "Anthropic, yapay zeka destekli asistanı Claude'un sesli etkileşim yeteneklerini genişleten bir dizi yeni özellik duyurdu. Şirket, Quick Write adını verdiği yeni özellikle Claude'u kendi sohbet arayüzü...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-313_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "Anthropic, Claude asistanı için bilgisayar uygulamalarında çalışan sesli yazma, güncellenmiş sesli mod, genişletilmiş dil desteği ve canlı çeviri özelliklerini duyurdu.",
+    "text": [
+     "Yapay zekâ alanında çalışmalar yürüten Anthropic, asistanı Claude için kullanıcıların günlük iş akışını kolaylaştıracak yenilikler tanıttı. Şirket, Quick Write adını verdiği yeni özellikle asistanın yeteneklerini kendi sohbet ekranının dışına taşıyarak bilgisayardaki farklı programlarda kullanılabilmesini sağladı.",
+     "Mac, Windows ve Linux işletim sistemlerinde çalışan bu özellik, kullanıcıların bir klavye kısayolu yardımıyla herhangi bir metin alanına konuşarak yazı yazmasına imkân tanıyor. Konuşmalar metne dönüştürülürken aynı zamanda e-posta yanıtı hazırlama veya mevcut metinleri kısaltma gibi düzenleme işlemleri de doğrudan yapılabiliyor.",
+     "Öte yandan sesli mod da güncellenerek kullanıcıların sunum hazırlama veya belge oluşturma gibi görevleri sesli komutlarla atayabileceği bir yapıya kavuştu. Arka planda bu işlemler sürerken kullanıcılar asistanla konuşmaya devam edebiliyor. Ayrıca karşılıklı sesli etkileşim için desteklenen dil sayısı 50'ye çıkarıldı.",
+     "Mobil cihazlar için beta aşamasında sunulan canlı çeviri özelliği, farklı dilleri konuşan iki kişinin tek bir akıllı telefon üzerinden anlaşabilmesini sağlıyor. Gizlilik önlemlerine de değinen geliştiriciler, Quick Write aracının yalnızca kısayola basıldığı anlarda dinleme yaptığını ve ses kayıtlarının saklanmadığını belirtti."
+    ],
+    "points": [
+     "Quick Write ile bilgisayar uygulamalarında sesli metin yazma dönemi başladı.",
+     "Claude'un sesli modunun desteklediği dil sayısı elliye yükseltildi.",
+     "Mobil cihazlar için akıllı telefon üzerinden canlı çeviri özelliği eklendi."
+    ],
+    "glossary": [
+     {
+      "term": "Quick Write",
+      "explain": "Kullanıcıların klavye kısayoluyla herhangi bir uygulamada sesli olarak metin yazmasını ve düzenlemesini sağlayan araç."
+     },
+     {
+      "term": "Canlı Çeviri",
+      "explain": "Farklı dilleri konuşan iki kişinin bir akıllı telefon üzerinden karşılıklı iletişim kurmasını sağlayan sesli tercüme özelliği."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:31:28Z"
+   }
+  },
+  {
+   "id": "78a63ab4b50a",
+   "title": "Turkcell 2 Binden Fazla Çalışanına Yapay Zeka Eğitimi Verdi",
+   "link": "https://www.webtekno.com/turkcell-calisanini-yapay-zeka-alaninda-egitti-h230860.html",
+   "source": "Webtekno",
+   "source_id": "webtekno",
+   "lang": "tr",
+   "published": "2026-12-18T06:54:13Z",
+   "summary": "Turkcell'in Google ve MEXT iş birliğiyle düzenlediği AI Native Turkcell Masters programından 2 binden fazla çalışan mezun oldu. Çalışanlar kendi yapay zeka ajanlarını geliştirdi.",
+   "image": "https://imgrosetta.webtekno.com/file/703594/703594-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Turkcell, çalışanlarının yapay zekâ yetkinliklerini artırmak için yürüttüğü dokuz aylık eğitim programını tamamlayarak iki binden fazla kişiye sertifika verdi.",
+    "text": [
+     "Turkcell, personelinin yapay zekâ becerilerini güçlendirmek maksadıyla hayata geçirdiği özel bir gelişim programını başarıyla sonuçlandırdı. Çeşitli kurumlarla ortaklaşa düzenlenen bu süreçte, çalışanlara veri okuryazarlığı ve üretkenlik odaklı dersler sunuldu.",
+     "Yaklaşık dokuz ay süren bu inisiyatif çerçevesinde ikiyüzden fazla ders gerçekleştirildi ve iki binden fazla personel bu süreçten mezun oldu. İlk aşamada personelin üretken yapay zekâ teknolojilerini daha verimli kullanabilmesi amaçlandı.",
+     "Bu doğrultuda çeşitli uygulamalı eğitimler yapılırken, katılımcılar kurum içi platformlar üzerinden kendi yapay zekâ asistanlarını tasarlama imkânı buldu. Düzenlenen hackathon ve bildirim etkinlikleriyle de gerçek iş problemlerine teknolojik çözümler üretildi.",
+     "Kurum yetkilileri, bu çalışmanın personelin yeteneklerini geliştirmede kritik bir eşik olduğunu vurguladı. Ayrıca gelecekte bazı çalışanların elçi unvanıyla eğitilerek bu teknolojilerin şirket içinde daha geniş bir alana yayılmasının sağlanacağı bildirildi."
+    ],
+    "points": [
+     "İki binden fazla Turkcell çalışanı yapay zekâ eğitiminden mezun oldu.",
+     "Program kapsamında Google ve MEXT Teknoloji ile iş birliği yapıldı.",
+     "Çalışanlar kurum içi platformda kendi yapay zekâ ajanlarını geliştirdi."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Belirli görevleri insan müdahalesine gerek kalmadan, kendi başına karar alarak yerine getiren akıllı yazılım sistemidir."
+     },
+     {
+      "term": "Hackathon",
+      "explain": "Yazılımcıların ve uzmanların bir araya gelerek kısa süre içinde belirli bir probleme yönelik dijital çözümler geliştirdiği yarışma türüdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:31:33Z"
+   }
+  },
+  {
+   "id": "f7b77bfa121b",
+   "title": "Arm ve Anthropic robotlar için standart kuruyor",
+   "link": "https://www.techinside.com/arm-anthropic-model-hardware-standard-robotik",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-18T06:40:09Z",
+   "summary": "Arm, Anthropic ve HHMI Janelia, yapay zeka ajanlarının fiziksel cihazları yönetmesini sağlayan Model Hardware Standard'ı robotik ve endüstriye taşıyor. Standart açık kaynak olacak.",
+   "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-arm-anthropic-mhs-1812.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Arm ve Anthropic, yapay zekâ programlarının fiziksel cihazları ve robotları güvenle yönetebilmesi için Model Hardware Standard projesini genişletiyor.",
+    "text": [
+     "Arm, Anthropic ve HHMI Janelia Araştırma Kampüsü ortaklığıyla geliştirilen Model Hardware Standard projesi, yapay zekâ yazılımlarının fiziksel dünyadaki donanımlarla iletişim kurmasını amaçlıyor. Daha önce bilimsel laboratuvarlarda test edilen bu yapı, artık endüstriyel otomasyon alanına ve robotik sistemlere uyarlanıyor.",
+     "Geliştirilen bu sistem sayesinde akıllı yazılımlar, farklı üreticilerin cihazlarını tek bir merkezden ve güvenlik sınırları dahilinde yönlendirebiliyor. Arm tarafından projeye dahil edilen Device Connect teknolojisi, ısı algılayıcıları gibi küçük çipli donanımlardan büyük fabrika makinelerine kadar geniş bir yelpazede çalışabiliyor.",
+     "Güvenlik önlemlerine büyük önem verilen projede, cihazların kontrolü tamamen ekipman sahibinin elinde tutuluyor. Hangi yazılımların donanıma bağlanabileceğine ve ne tür işlemler yapabileceğine sahipler karar veriyor.",
+     "Açık kaynak olarak sunulması planlanan bu standardı ürünlerine entegre etmek için aralarında AWS, Oracle ve Universal Robots gibi devlerin bulunduğu pek çok firma şimdiden çalışmalar yürütüyor."
+    ],
+    "points": [
+     "Model Hardware Standard yapay zekânın robotları yönetmesini sağlıyor.",
+     "Sistem, en küçük sensörlerden büyük fabrika makinelerine kadar çalışabiliyor.",
+     "Ekipman sahipleri cihazlarının güvenlik sınırlarını kendileri belirliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Açık kaynak",
+      "explain": "Yazılım kodlarının herkesin erişimine ve gelişimine açık olması durumu."
+     },
+     {
+      "term": "Sensör",
+      "explain": "Çevredeki ısı, ışık veya hareket gibi fiziksel değişimleri algılayan küçük ölçüm cihazı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:31:41Z"
+   }
+  },
+  {
+   "id": "092c75ab94a1",
+   "title": "Tesla, otomobillerindeki sesli komut sistemini Grok ile değiştiriyor",
+   "link": "https://www.log.com.tr/tesla-otomobillerindeki-sesli-komut-sistemini-grok-ile-degistiriyor/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-12-18T06:27:48Z",
+   "summary": "Tesla, aktarıldığı kadarıyla son güncellemeyle birlikte Grok’un sunulduğu bölgelerde otomobillerindeki standart sesli komut sistemini yapay zeka asistanı “Grok” ile değiştiriyor. Temmuz ayında Türkiye’deki Model Y sahiplerine de açılmaya başlanan Grok, bu güncellemeyle artık…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-18_09-16-02_LAtam-660x371.jpg",
+   "excerpt": "Tesla, aktarıldığı kadarıyla son güncellemeyle birlikte Grok’un sunulduğu bölgelerde otomobillerindeki standart sesli komut sistemini yapay zeka asistanı “Grok” ile değiştiriyor. Temmuz ayında Türkiye’deki Model Y sahiplerine de açılmaya başlanan Grok, bu güncellemeyle artık ücretli Premium Bağlantı aboneliği ya da Wi-Fi bağlantısı olmadan da çalışıyor ve 2021 sonrasında üretilmiş AMD tabanlı bilgi-eğlence sistemine sahip bir araç da gerektirmiyor. Böylelikle Grok, Intel işlemcili eski Model 3 ve Model Y’lerde de kullanılabilir hale geliyor",
+   "ai": {
+    "relevant": true,
+    "summary": "Tesla, araçlarındaki standart sesli komut sistemini Grok ile değiştirerek bu yapay zekâ asistanını daha eski ve farklı donanıma sahip modellere de getiriyor.",
+    "text": [
+     "Tesla, yayımladığı son güncelleme sonrasında belirli bölgelerde otomobillerinde yer alan geleneksel sesli komut mekanizmasını yapay zekâ asistanı Grok ile yeniliyor.",
+     "Daha önce belirli donanım gereksinimleri ve ücretli abonelik ya da internet bağlantısı şartları arayan sistem, yapılan yeni düzenlemeyle birlikte çok daha geniş bir araç yelpazesinde aktif olarak çalışabiliyor.",
+     "Gerçekleştirilen bu hamleyle beraber, 2021 yılı sonrasındaki işlemci altyapısına sahip olma zorunluluğu da ortadan kalkıyor ve asistan eski nesil donanım barındıran araçlarda da sürücülerin kullanımına sunuluyor."
+    ],
+    "points": [
+     "Tesla araçlarındaki standart sesli komut sistemi Grok ile değişiyor.",
+     "Gök, artık ek bağlantı şartı olmadan ve daha eski işlemcilerle çalışabiliyor.",
+     "Yapay zekâ asistanı eski nesil Model 3 ve Model Y araçlara da geliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Grok",
+      "explain": "Tesla araçlarında kullanılan gelişmiş bir yapay zekâ asistanıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:31:45Z"
+   }
+  },
+  {
+   "id": "488fb251530f",
+   "title": "Mistral, Nano ve Flash ile Mistral 5 ailesini duyurdu",
+   "link": "https://yapaytu.com/mistral-5-nano-flash-on-izleme/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-18T06:15:00Z",
+   "summary": "Mistral, NVIDIA ile geliştirdiği Mistral 5 Nano ve Flash modellerini ön izlemeye açtı. Açık ağırlıklar, API fiyatları ve şirketin test sonuçları belli oldu.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Mistral, NVIDIA ortaklığıyla geliştirdiği Mistral 5 ailesinin Nano ve Flash modellerini ön izlemeye açtı.",
+    "text": [
+     "Mistral, NVIDIA ve Nemotron Coalition iş birliğiyle geliştirilen Mistral 5 yapay zekâ ailesinin ilk üyeleri Nano ve Flash modellerini ön izlemeye sundu. Geliştiriciler bu modellerin ağırlıklarını indirebiliyor veya API aracılığıyla sistemlere entegre edebiliyor. Yeni modeller metin ve görüntü işleme yetenekleriyle dikkat çekiyor.",
+     "Nano modeli toplam 95 milyar, etkin olarak ise 7 milyar parametre barındırırken; Flash modeli 422 milyar toplam ve 24 milyar etkin parametre içeriyor. Uzman karışımı mimarisini kullanan bu modellerden Nano, tek bir NVIDIA Hopper donanımı üzerinde çalışabiliyor. Geliştiriciler kod yazma, uzun PDF belgelerini inceleme ve uygulamalar arası görev yürütme gibi alanlarda bu modellerden yararlanabiliyor.",
+     "Modellerin ağırlıkları Hugging Face platformunda paylaşılırken, hizmet olarak erişim Mistral platformu ve OpenRouter üzerinden sağlanıyor. Değiştirilmiş MIT tabanlı özel bir lisansla yayımlanan modellerin ticari ürünlerde kullanılmadan önce lisans koşullarının incelenmesi gerekiyor. Şirket içi değerlendirme sonuçlarına göre Flash kodlama görevlerinde yüksek başarı oranları sergiliyor.",
+     "Türkiye'deki kullanıcılar için duyuruda özel bir Türkçe başarım ölçümü yer almıyor. Bu nedenle yerel dildeki projelerde kullanılmadan önce kendi test örneklerinin oluşturulması öneriliyor. Uzmanlar mevcut sistemlerin hemen taşınmaması, bunun yerine yeni modellerin ayrı bir deneme akışında test edilmesi gerektiğini belirtiyor."
+    ],
+    "points": [
+     "Mistral 5 ailesinin Nano ve Flash modelleri ön izlemeye açıldı.",
+     "Modeller metin ve görüntü işleme yetenekleriyle kodlama ve belge incelemede kullanılıyor.",
+     "Ağırlıklar Hugging Face üzerinden indirilebilirken API erişimi de sunuluyor."
+    ],
+    "glossary": [
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modelinin eğitim sırasında öğrendiği ve kararlarını verirken kullandığı sayısal değerleri ifade eder."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılım sistemlerinin birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüzdür."
+     },
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modellerinin metinleri işlerken böldüğü kelime, hece veya karakter gibi küçük parçalardır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:31:51Z"
+   }
+  },
+  {
+   "id": "594f71ab8382",
+   "title": "Anthropic, “Claude” için üç faydalı yenilik duyurdu",
+   "link": "https://www.log.com.tr/anthropic-claude-icin-uc-faydali-yenilik-duyurdu/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-12-18T06:14:54Z",
+   "summary": "Anthropic tarafından yapılan duyuruya göre Claude artık masaüstünde diğer uygulama ve sitelerde sesle metin yazmak (dikte) için de kullanılabiliyor. Bunun için Claude’un Mac, Windows veya Linux için sunulan resmi masaüstü uygulamasının ayarlarına eklenen “quick write”…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-18_09-11-31_llehk-660x371.jpg",
+   "excerpt": "Anthropic tarafından yapılan duyuruya göre Claude artık masaüstünde diğer uygulama ve sitelerde sesle metin yazmak (dikte) için de kullanılabiliyor. Bunun için Claude’un Mac, Windows veya Linux için sunulan resmi masaüstü uygulamasının ayarlarına eklenen “quick write” özelliğinin etkinleştirilmesi gerekiyor. Özellik devreye alındıktan sonra özel bir klavye kısayoluyla açılan pencere üzerinden arayüzde görülen hemen her metin kutusuna, direkt olarak Claude kullanılarak sesle yazı eklenebiliyor. Metinleri eklemeden önce düzelten sistem, bugün itibarıyla beta olarak Free, Pro, Max ve Ultra abonelerine sunuluyor.",
+   "ai_tries": 1
+  },
+  {
+   "id": "9b59ba1102b1",
+   "title": "OpenAI, Dot’lar için Apple Watch desteği başta olmak üzere yeni özellikler duyurdu",
+   "link": "https://www.log.com.tr/openai-dotlar-icin-apple-watch-destegi-basta-olmak-uzere-yeni-ozellikler-duyurdu/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-12-18T05:55:53Z",
+   "summary": "ChatGPT’nin geliştiricisi OpenAI, “Dot” altyapısını aktif olarak geliştirmeye devam ediyor. Bugün duyurulan güncellemeyle Dot’lar ilk olarak Apple Watch’a getirildi. Kullanıcılar artık watchOS 26 ve üzeri sürümlerde çalışan yeni ChatGPT Apple Watch uygulamasıyla Dot’larından…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-18_08-51-56_aD5G3-660x371.jpg",
+   "excerpt": "ChatGPT’nin geliştiricisi OpenAI, “Dot” altyapısını aktif olarak geliştirmeye devam ediyor. Bugün duyurulan güncellemeyle Dot’lar ilk olarak Apple Watch’a getirildi. Kullanıcılar artık watchOS 26 ve üzeri sürümlerde çalışan yeni ChatGPT Apple Watch uygulamasıyla Dot’larından gelen mesajları okuyabiliyor, Dot’larına yeni mesaj gönderebiliyor ya da arayabiliyor. Bunun yanında iPhone’da hem Dot’lar hem de ChatGPT artık Apple’ın Anımsatıcılar, Ev, Kişiler ve Alarmlar uygulamalarına bağlanabiliyor.",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, Dot altyapısı için Apple Watch, Mac ve çeşitli iPhone uygulamalarıyla uyumlu yeni özellikler duyurdu.",
+    "text": [
+     "Popüler sohbet botunun arkasındaki şirket, akıllı asistan altyapısı olan Dot sistemini geliştirmeyi sürdürüyor. Yapılan son duyuruyla birlikte bu teknoloji ilk defa kol saatlerine uyarlandı. Yeni saat uygulaması sayesinde kullanıcılar mesaj takibi yapabiliyor, yanıt verebiliyor veya arama gerçekleştirebiliyorlar.",
+     "Telefon tarafındaki yenilikler ise günlük hayatı kolaylaştıran bazı uygulamalarla bağlantı kurmayı sağlıyor. Geliştirilen bu entegrasyonlar sayesinde kullanıcılar alışveriş listesi hazırlama, evdeki akıllı ışıkları yönetme, rehberdeki kişileri güncelleme ve erken saatler için alarm kurma gibi işlemleri asistanları aracılığıyla yapabiliyorlar.",
+     "Bilgisayar kullanıcıları da unutulmadı ve masaüstü sürümüne pratik bir erişim seçeneği eklendi. Şirket, bu sistemlerin sürekli aktif çalışan ve kullanıcıların zaman kazanmasını hedefleyen yetenekli ajanlar olduğunu belirtiyor."
+    ],
+    "points": [
+     "Dot altyapısı artık akıllı saatler üzerinden kullanılabiliyor.",
+     "Telefonlarda günlük yaşam uygulamalarıyla entegrasyon sağlandı.",
+     "Masaüstü bilgisayarlarda menü çubuğuna hızlı erişim eklendi."
+    ],
+    "glossary": [
+     {
+      "term": "Ajan",
+      "explain": "Kullanıcının talimatları doğrultusunda arka planda bağımsız olarak görev yapabilen yapay zekâ programı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:32:03Z"
+   }
+  },
+  {
    "id": "97131d3f2232",
    "title": "Yapay zeka bankanızdaki paranızı yönetmeye başladı: Peki ya hata yaparsa?",
    "link": "https://www.donanimhaber.com/yapay-zeka-parayi-yonetmeye-basladi-peki-ya-hata-yaparsa--214337",
@@ -95,7 +501,33 @@
    "published": "2026-12-17T16:46:00Z",
    "summary": "ABD Savunma Bakanlığı askeri amaçlı yapay zeka sistemleri için Kongre'den 50 milyar dolar bütçe istiyor. Bütçe, gelişmiş modellere erişim ve gizli veri merkezleri için kullanılacak.",
    "image": "https://www.donanimhaber.com/images/images/haber/214341/1200x675pentagon-askeri-yapay-zeka-altyapisi-icin-50-milyar-dolar-istiyo.jpg",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "ABD Savunma Bakanlığı, askeri yapay zeka altyapısı ve gelişmiş modellere erişim için Kongre'den 50 milyar dolar talep etti.",
+    "text": [
+     "ABD Savunma Bakanlığı, askeri alanlardaki kapasitesini artırmak amacıyla Kongre'den 50 milyar dolarlık devasa bir bütçe talep etti. Bu finansmanın büyük kısmının, gelişmiş yapay zeka sistemlerine erişim sağlamak ve güvenli veri merkezleri inşa etmek için harcanacağı belirtildi.",
+     "Talep edilen kaynağın önemli bir bölümü, OpenAI ve Anthropic gibi teknoloji şirketlerinin geliştirdiği ileri seviye modellere erişim masraflarını karşılayacak. Ayrıca hassas bilgilerin işleneceği ve askeri istihbarat faaliyetlerinde kullanılacak gizli veri merkezlerinin kurulması da planlar arasında yer alıyor.",
+     "Ortaya konulan bu devasa maliyet, ülkenin yıllık istihbarat bütçesinin neredeyse yarısına denk geliyor. Bakanlık yetkilileri özel sektörün trilyonlarca dolarlık yatırımlarına dikkat çekerek, talep edilen bu tutarın gelecekteki savaşlara hazırlık için hayati önem taşıdığını savundu."
+    ],
+    "points": [
+     "Pentagon, askeri yapay zeka altyapısı için 50 milyar dolar istiyor.",
+     "Bütçe, OpenAI ve Anthropic gibi şirketlerin gelişmiş modellerine erişim sağlayacak.",
+     "Tutar, ülkenin yıllık istihbarat bütçesinin neredeyse yarısına denk geliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Veri merkezi",
+      "explain": "Büyük miktarda dijital verinin toplandığı, işlendiği ve saklandığı büyük sunucu sistemlerinin bulunduğu tesis."
+     },
+     {
+      "term": "İşlem gücü",
+      "explain": "Bilgisayar sistemlerinin verileri işleme, hesaplama yapma ve karmaşık görevleri yerine getirme kapasitesi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:32:08Z"
+   }
   },
   {
    "id": "4ab00512ac5e",
@@ -4998,7 +5430,7 @@
    "published": "2026-12-15T08:09:17Z",
    "summary": "Prof. Dr. Tunca, yapay zeka, sosyal ağ ve algoritmaların bilgiye erişimi kolaylaştırırken insanların düşünme, muhakeme ve karar verme süreçlerini olumsuz etkileyebildiğini, bilişsel tembellik ve yüzeysel bilgiye yönelme riskini artırdığını belirtti.",
    "image": null,
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "1bb7081e1cf7",
@@ -12784,7 +13216,7 @@
    "published": "2026-12-10T10:39:00Z",
    "summary": "Dünya genelinde son dönemde açıklanandan çok daha fazla kişinin yapay zeka destekli siber saldırıların kurbanı olduğu öne sürüldü.",
    "image": null,
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "6b534c8fb4fa",
@@ -13271,7 +13703,33 @@
    "published": "2026-12-10T07:55:58Z",
    "summary": "Sanayi ve Teknoloji Bakanı Kacır, elektronik ve makine teknolojilerinden yapay zekaya, yeni nesil bilgi ve iletişim teknolojilerinden ileri üretim teknolojilerine kadar geniş bir yelpazede katma değerli yatırımları teşvik edeceklerini bildirdi.",
    "image": null,
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, kritik teknolojilerde yerli üretimi artırmak adına Elektronik, Makine ve Yapay Zeka Teknolojileri Çağrısı'nın başlatıldığını duyurdu.",
+    "text": [
+     "Türkiye'nin kritik alanlardaki üretim gücünü yükseltmek ve dışa bağımlılığı zayıflatmak amacıyla yeni bir adım atıldı. Sanayi ve Teknoloji Bakanlığı, Milli Teknoloji Hamlesi hedefleri çerçevesinde stratejik yatırımları desteklemek için yeni bir program başlattı.",
+     "Bakan Mehmet Fatih Kacır, sosyal medya üzerinden yaptığı açıklamada, Teknoloji Hamlesi Programı çatısı altındaki yeni başvuru döneminin resmi olarak başladığını aktardı. Bu kapsamda geçmişte desteklenen projelerin yüz milyarlarca liralık yatırıma öncülük ettiğini vurgulayan yetkili, yeni süreçle birlikte pek çok farklı alanda yenilikçi çalışmaların önünün açılacağını ifade etti.",
+     "Yeni destek programı; elektronik, yapay zekâ, makine ve ileri üretim ile yeni nesil iletişim teknolojileri gibi geniş bir sahada ekonomik değeri yüksek yatırımları hedefliyor. Başvuru yapacak kişilerden, belirlenen kategorilerdeki yüzlerce teknoloji alanı ve ürün için projelerini hazırlayıp sunmaları bekleniyor."
+    ],
+    "points": [
+     "Yeni teknoloji çağrısı Bakan Kacır'ın duyurusuyla resmi olarak başladı.",
+     "Program; yapay zekâ, elektronik ve makine alanlarındaki yatırımları hedefliyor.",
+     "Yatırımcılardan yüzlerce ürün ve teknoloji alanı için proje bekleniyor."
+    ],
+    "glossary": [
+     {
+      "term": "AR-GE",
+      "explain": "Araştırma ve geliştirme anlamına gelen, yeni ürün veya teknolojiler ortaya çıkarmak için yapılan sistematik çalışmalar."
+     },
+     {
+      "term": "İnovasyon",
+      "explain": "Yeni ya da iyileştirilmiş bir ürün veya yöntemin toplumsal ya da ticari fayda sağlayacak şekilde hayata geçirilmesi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:32:31Z"
+   }
   },
   {
    "id": "3c9f6ee05813",
@@ -13326,7 +13784,7 @@
    "summary": "Google bugün YouTube için iki önemli duyuru yaptı. İlk olarak platformun uzun süredir geliştirilen “benzerlik algılama sistemi” herkese açıldı. İlk aşamada yalnızca içerik üreticilerine sunulan bu sistem, kişilerin yüzlerinin yapay zeka ile değiştirilmiş ya da üretilmiş…",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/03/youtubeun-reklam-geliri-2025te-devlerin-toplamini-geride-birakti-660x371.jpg",
    "excerpt": "Google bugün YouTube için iki önemli duyuru yaptı. İlk olarak platformun uzun süredir geliştirilen “benzerlik algılama sistemi” herkese açıldı. İlk aşamada yalnızca içerik üreticilerine sunulan bu sistem, kişilerin yüzlerinin yapay zeka ile değiştirilmiş ya da üretilmiş versiyonlarına yer veren içerikleri bulmasına yardımcı oluyor. Google’ın açıklamasına göre mobil sürüme de entegre edilen özelliği kullanmak için artık video yüklenmiş bir kanal sahibi olmak dahi gerekmiyor. YouTube’un ikinci yeniliği ise dağıtıma çıkarılan dinamik thumbnail (küçük resim) sistemi oldu.",
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "8ba5d3b7aca1",
@@ -13338,7 +13796,33 @@
    "published": "2026-12-10T06:15:00Z",
    "summary": "Cloudflare, açık kaynak security-audit-skill aracını yeniledi. Kod incelemesini parçalara bölen sürüm, bulguları ayrı denetliyor; model kullanım maliyeti var.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Cloudflare, yapay zekâ tabanlı kaynak kod güvenlik denetim aracının yeni ve geliştirilmiş sürümünü açık kaynak olarak yayımladı.",
+    "text": [
+     "Yazılım ve siber güvenlik alanında faaliyet gösteren Cloudflare, kaynak kodlardaki güvenlik açıklarını tespit etmek amacıyla geliştirdiği security-audit-skill adlı aracın yeni sürümünü duyurdu. Açık kaynak kodlu olarak paylaşılan bu sürüm, inceleme sürecini daha düzenli hale getirmek için betiklerden ve yapay zekâ modellerinden yararlanıyor.",
+     "Yeni sürüm, kod inceleme görevini küçük birimlere bölerek çalışıyor ve süreci planlama, raporlama gibi adımlarla yönetiyor. Kodlar ayrı ayrı incelendikten sonra, bulgular bağımsız bir kontrol aşamasından geçiriliyor. Bu sayede modellerin yapmadıkları işlemleri yapılmış gibi raporlaması gibi sorunların önüne geçilmesi amaçlanıyor. Yapılan testlerde aracın bilinen açıkların önemli bir kısmını yakalayabildiği, ancak üçüncü taraf kütüphanelerdeki bazı sorunları ise gözden kaçırabildiği belirtiliyor.",
+     "OpenCode, Claude Code, Codex ve oh-my-pi gibi kodlama ajanlarıyla uyumlu çalışan araç; Node.js, git ve güçlü bir yapay zekâ modeli gerektiriyor. Aracın kendisi ücretsiz ve açık kaynak olsa da, model çağrıları ve tam servis denetimleri belirli bir maliyet oluşturuyor. Uzmanlar, raporda yer alan bulguların doğrudan yamanmadan önce mutlaka geliştiriciler tarafından doğrulanmasını ve test edilmesini tavsiye ediyor."
+    ],
+    "points": [
+     "Güvenlik denetim aracı, kod incelemesini küçük parçalara bölerek gerçekleştiriyor.",
+     "Yeni sürüm, bulguları doğrulamak için ayrı bir kontrol aşaması kullanıyor.",
+     "Araç açık kaynak olsa da model kullanımı ek maliyet yaratıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Açık kaynak",
+      "explain": "Yazılım kodlarının herkesin erişimine, incelemesine ve geliştirmesine açık olması durumudur."
+     },
+     {
+      "term": "Kodlama ajanı",
+      "explain": "Yazılım geliştirme süreçlerinde kod yazma, düzenleme ve hata ayıklama gibi görevleri yerine getiren yapay zekâ aracıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:32:45Z"
+   }
   },
   {
    "id": "862fddfa44eb",
@@ -13349,7 +13833,35 @@
    "lang": "tr",
    "published": "2026-12-10T06:15:00Z",
    "summary": "AWS, AgentCore payments ile alışveriş ajanlarına sohbet içi ödeme desteği ekledi. Alıcı sepeti onaylıyor; kart bilgileri yapay zekâ ajanına aktarılmıyor.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "AWS, Amazon Bedrock AgentCore platformuna eklediği yeni özellik sayesinde alışveriş yapan yapay zekâ ajanlarının sohbet içinde güvenli ödeme almasını sağlıyor.",
+    "text": [
+     "AWS, alışveriş odaklı yapay zekâ ajanlarının sohbet ekranından ayrılmadan satışları sonuçlandırmasını sağlayan yeni ödeme özelliğini duyurdu. Yapay zekâ modellerinin kullanıcılarla iletişim kurarak ürün önermesini ve ardından süreci ödemeye kadar götürmesini mümkün kılan sistem, ilk aşamada Stripe, PayPal ve Amazon Pay altyapılarını destekliyor.",
+     "Yeni sistemde güvenlik ve kullanıcı onayı ön planda tutuluyor. Ajan bir sepet hazırladığında, alıcının hangi ürünü kaç adet alacağı ve toplam tutar gibi bilgileri içeren imzalı bir onay kaydı oluşturuluyor. Kullanıcılar kart numaralarını doğrudan ödeme sağlayıcısının güvenli formuna giriyor ve bu hassas bilgiler kesinlikle yapay zekâ ajanına aktarılmıyor.",
+     "Eğer sepet içeriğinde herhangi bir değişiklik olursa sistem otomatik olarak kullanıcıdan yeniden onay istiyor. Toplam tahsilatın önceden onaylanan miktarı aşamaması sağlanırken, yapılan tüm işlemler ve onay adımları kayıt altına alınarak olası iade veya itiraz süreçlerinde kanıt olarak kullanılabiliyor.",
+     "Geliştiriciler bu yapıyı Python geliştirme kiti veya komut satırı araçlarıyla kendi sistemlerine entegre edebiliyor. Şimdilik belirli AWS bölgelerinde aktif olan bu özellik, yapay zekâ uygulamalarında insan onayının iş süreçlerine güvenli bir şekilde nasıl entegre edilebileceğine dair önemli bir örnek sunuyor."
+    ],
+    "points": [
+     "Alışveriş ajanları sohbet içinden ödeme alabiliyor.",
+     "Kredi kartı bilgileri yapay zekâ ajanına görünmüyor.",
+     "Sepet içeriği değiştiğinde kullanıcıdan yeniden onay alınıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Kullanıcının verdiği hedefler doğrultusunda kendi başına kararlar alabilen ve dijital araçları kullanarak görevleri yerine getiren yazılım."
+     },
+     {
+      "term": "Entegrasyon",
+      "explain": "Farklı yazılım sistemlerinin veya bileşenlerinin birbiriyle uyumlu bir şekilde birlikte çalışmasını sağlama süreci."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:32:50Z"
+   }
   },
   {
    "id": "79ca723ecfb0",
@@ -13360,7 +13872,8 @@
    "lang": "tr",
    "published": "2026-12-10T06:15:00Z",
    "summary": "Google AI Ultra aboneleri, seçili kodlama ajanlarında ayrı bir kotayla Gemini kullanabilecek. Pilot erişim 9 Ocak'a kadar sürecek; hesap koşulları bulunuyor.",
-   "image": null
+   "image": null,
+   "ai_tries": 1
   },
   {
    "id": "08a87c81bd28",
@@ -13371,7 +13884,39 @@
    "lang": "tr",
    "published": "2026-12-10T05:48:23Z",
    "summary": "Google, Gemini yapay zeka asistanının çalışanların sade bir dille oluşturabileceği ve iş yerindeki belirli işlere atayabileceği 'mini' adı verilen yeni bir yapay zeka asistanı özelliği geliştirdi.",
-   "image": "https://im.haberturk.com/l/2026/12/10/ver1796881668/3933782/jpg/200x113"
+   "image": "https://im.haberturk.com/l/2026/12/10/ver1796881668/3933782/jpg/200x113",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, çalışanların iş yerindeki görevlerini otomatikleştirmek için sade bir dille oluşturabileceği yeni Gemini 'mini' asistanlarını tanıttı.",
+    "text": [
+     "Google, kullanıcıların herhangi bir karmaşık koda ihtiyaç duymadan, yalnızca sade bir dille oluşturup belirli işlere atayabileceği yeni 'mini' yapay zeka asistanlarını duyurdu. Ekim ayında iş dünyası için tanıtılan ve birkaç günlük uzun görevleri bile yürütebilen dijital asistan konsepti, bu yeni özellikle birlikte çok daha geniş bir kitleye ulaştırılıyor.",
+     "Geliştirilen bu yeni yapay zeka ajanları sırasıyla web, mobil ve masaüstü platformlarda kullanıma açılıyor. Aynı zamanda Google Workspace uygulamalarına doğrudan entegre edilen bu sistem, ilk aşamada ekiplerin ortak kullanımına sunuldu. Önümüzdeki haftalarda ise Google Chat, Dokümanlar ve e-posta gibi uygulamalar üzerinden çoklu kullanıcıyla ortak çalışmayı destekleyen özelliklerin devreye girmesi planlanıyor.",
+     "Ana Gemini ajanına bağlı birer yardımcı olarak görev yapacak bu kişisel sistemler, çalışanların mevcut hesap bilgileriyle çalışacak. Güvenlik önlemleri kapsamında, ajanlar yalnızca kendilerine izin verilen dosyalara, sistemlere ve veri setlerine erişebilecek. Çalışanlar, hangi yazışma ve klasörlerin bu asistanlar tarafından kullanılabileceğini bizzat kendileri belirleyecek.",
+     "Bu kişisel yapay zeka ajanları sayesinde büyük ve kapsamlı projeler eş zamanlı yürütülebilen alt görevlere bölünebilecek. Böylece farklı uygulamalar arasında yapılan rutin işler otomatikleştirilerek çalışanların iş yükünün hafifletilmesi hedefleniyor."
+    ],
+    "points": [
+     "Çalışanlar sade bir dille kendi yapay zeka asistanlarını oluşturabilecek.",
+     "Mini ajanlar Google Workspace uygulamalarına entegre edilerek kullanıma sunuluyor.",
+     "Asistanların hangi dosyalara ve verilere erişeceğine çalışanlar karar veriyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Kullanıcının talimatları doğrultusunda karmaşık görevleri kendi başına planlayıp yürütebilen otonom yazılım."
+     },
+     {
+      "term": "Entegre",
+      "explain": "Farklı sistemlerin veya uygulamaların birbiriyle uyumlu ve bir arada çalışacak şekilde bağlanması."
+     },
+     {
+      "term": "Otomatikleştirmek",
+      "explain": "Rutin ve tekrarlanan işlerin insan müdahalesine gerek kalmadan makineler veya yazılımlar tarafından yapılması."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:32:58Z"
+   }
   },
   {
    "id": "fa35237a4f2f",
@@ -13382,7 +13927,31 @@
    "lang": "tr",
    "published": "2026-12-10T05:47:01Z",
    "summary": "İlaç şirketlerine yapay zeka platformu sunan Valkai, Index Ventures liderliğinde B serisi yatırım aldı. Girişimin değeri 1,5 milyar dolara ulaştı.",
-   "image": "https://www.techinside.com/static/dikey-haber/2026/12/valkai-yatirim-yapay-zeka-ilac-gelistirme-k263555.webp"
+   "image": "https://www.techinside.com/static/dikey-haber/2026/12/valkai-yatirim-yapay-zeka-ilac-gelistirme-k263555.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "İlaç sektörüne yapay zekâ tabanlı veri ve iş akışı platformu sunan Valkai, B serisi yatırım turuyla 1,5 milyar dolar değerlemeye ulaştı.",
+    "text": [
+     "İlaç ve tıbbi cihaz şirketlerine yapay zekâ tabanlı platform hizmeti sağlayan Valkai, Index Ventures öncülüğünde gerçekleştirilen B serisi yatırım turunu tamamladı. Yaklaşık iki yıllık geçmişe sahip olan girişim, bu turla birlikte 1,5 milyar dolar değerlemeye ulaştı. Şirketin bugüne kadar topladığı toplam finansman ise 250 milyon doları geride bıraktı.",
+     "Yeni ilaçların hastalarla buluşması uzun yıllar alabilirken, bu sürenin büyük kısmı idari ve dağınık süreçlerle geçiyor. Valkai, laboratuvarlarda, şirket içi dosyalarda ve kalite sistemlerinde ayrı duran verileri tek bir noktada birleştiriyor. Yüzden fazla veri kaynağına bağlanabilen platform sayesinde çalışanlar, aramaları, analizleri ve işlemleri tek bir ekrandan yürütebiliyor.",
+     "Platformda yer alan yapay zekâ ajanları; klinik çalışmalar, düzenleme süreçleri, ilaç güvenliği, üretim ve pazarlama gibi alanlardaki iş akışlarını destekliyor. Bu sistemler, ilaç denemelerinin tasarlanmasına ve resmi başvuru evraklarının hazırlanmasına katkı sağlıyor. Sağlık sektöründe güvenin ön planda olması nedeniyle her işlem kaynağına bağlanıyor ve adımlar denetim için kayıt altına alınıyor, ancak nihai kararları her zaman uzmanlar veriyor.",
+     "AbbVie, Bausch + Lomb ve Zimmer Biomet gibi dev sağlık şirketlerinin de aralarında bulunduğu on binlerce sektör çalışanı sistemi aktif olarak kullanıyor. Örnek vermek gerekirse, büyük bir ilaç şirketinde klinik öncesi aşamadan klinik aşamaya geçiş analizleri haftalar yerine iki ila üç güne inebiliyor. Ekipte OpenAI ve Google DeepMind gibi öncü kurumlardan gelen isimler yer alıyor."
+    ],
+    "points": [
+     "Valkai, Index Ventures liderliğindeki yatırım turuyla 1,5 milyar dolarlık değere ulaştı.",
+     "Platform, ilaç sektörünün dağınık verilerini tek bir merkezde toplayarak süreçleri hızlandırıyor.",
+     "Sistem AbbVie ve Bausch + Lomb gibi büyük şirketlerde on binlerce kişi tarafından kullanılıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Belirli görevleri insan müdahalesine gerek kalmadan kendi başına yürütebilen ve karar alabilen yazılım sistemidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:33:02Z"
+   }
   },
   {
    "id": "9d9ad2c10fad",
@@ -13393,7 +13962,35 @@
    "lang": "tr",
    "published": "2026-12-10T04:30:17Z",
    "summary": "OpenAI'nin textGrain filigranı, düzenlenmemiş GPT-5.4 metinlerinin yaklaşık yüzde 90'ını yakalıyor. Metin üzerinde rastgele değişiklik yapılınca tespit oranı hızla düşüyor.",
-   "image": "https://www.techinside.com/static/dikey-haber/kapak-genis-1796876996050-ti.webp"
+   "image": "https://www.techinside.com/static/dikey-haber/kapak-genis-1796876996050-ti.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI'nin geliştirdiği textGrain metin filigranı, düzenlenmemiş yapay zekâ içeriklerini başarıyla yakalasa da metin üzerinde değişiklik yapıldığında bu oranın ciddi biçimde düştüğü görüldü.",
+    "text": [
+     "OpenAI tarafından geliştirilen textGrain adlı metin filigranı, yeni bir araştırmada test edildi. Sistem, üzerinde hiçbir değişiklik yapılmamış GPT-5.4 çıktılarını yaklaşık yüzde 90 oranında başarıyla tespit edebiliyor. Ancak metne küçük müdahaleler eklendiğinde bu oran hızla düşüyor.",
+     "Yapılan testlerde metindeki kelimelerin yüzde 20'si rastgele silindiğinde textGrain'in başarı oranı yüzde 47,26 seviyesine geriledi. Kelimelerin yalnızca yüzde 6'sı eş anlamlılarıyla değiştirildiğinde ise sistem yüzde 80,37 oranında direnç göstererek daha iyi bir sonuç verdi. Uzmanlar, bu düşüş oranlarının günlük kullanım şartlarında yetersiz kalabileceğini belirtiyor.",
+     "Araştırmacılar, güvenilir tespit mekanizmaları ile kaliteli ve çeşitli yanıtlar üretmek arasında hassas bir denge bulunduğunu ifade ediyor. textGrain sisteminde filigranın modelin kelime seçimini ne ölçüde kısıtlayacağı ayarlanabiliyor. Testlerde, filigran eklenen yanıtların kalite bakımından filigransız olanlara yakın olduğu gözlemlendi.",
+     "Öte yandan, OpenAI'nin gelişmiş bir tespit sistemi sunmak için yeterli teşvike sahip olmadığı düşünülüyor. Kullanıcıların yapay zekâ kısıtlamalarına karşı gösterebileceği olası tepkiler nedeniyle şirket temkinli yaklaşıyor. Bu doğrultuda söz konusu filigran teknolojisi yalnızca Avrupa Birliği sınırları içinde zorunlu tutuluyor."
+    ],
+    "points": [
+     "textGrain filigranı düzenlenmemiş GPT-5.4 metinlerini yüzde 90 oranında yakalıyor.",
+     "Metinden kelime silindiğinde veya değiştirildiğinde tespit başarısı düşüyor.",
+     "OpenAI bu filigran uygulamasını yalnızca Avrupa Birliği'nde zorunlu kıldı."
+    ],
+    "glossary": [
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modellerinin metin üretirken kullandığı en küçük anlamlı parça veya kelime birimidir."
+     },
+     {
+      "term": "Filigran",
+      "explain": "Bir metnin veya görselin yapay zekâ tarafından üretildiğini anlamayı sağlayan gizli dijital izdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:33:07Z"
+   }
   },
   {
    "id": "b87e6c302b8a",
@@ -13444,7 +14041,38 @@
    "published": "2026-12-09T18:14:00Z",
    "summary": "Birleşik Krallık'tan dikkat çekici bir uyarı geldi: Açık ağırlıklı Kimi K3.1 Pro, Anthropic'in Claude Mythos 5 modeliyle siber güvenlik testlerinde benzer sonuçlar elde ediyor.",
    "image": "https://www.donanimhaber.com/images/images/haber/213963/1200x675acik-kaynak-kimi-siber-saldirilarda-claude-seviyesine-ulasti.jpg",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Çin merkezli açık kaynaklı yapay zekâ modeli Kimi, siber güvenlik testlerinde Anthropic'in gelişmiş modeli Claude Mythos 5 ile benzer performans gösterdi.",
+    "text": [
+     "Birleşik Krallık Yapay Zekâ Güvenlik Enstitüsü, Kimi K3.1 Pro ile Anthropic'in en gelişmiş modeli Claude Mythos 5'i siber güvenlik testlerinde karşı karşıya getirdi. Simüle edilmiş ağ ortamlarında gerçekleştirilen bu değerlendirmelerde, modellerden ağlara sızmaları ve belirli hedeflere ulaşmaları istendi.",
+     "Yapılan ilk test olan kurumsal ağ senaryosunda, güvenlik önlemlerini içeren sistemi aşma konusunda Kimi rakibinden daha yüksek bir başarı oranı yakaladı. Daha zorlu diğer senaryolarda ise her iki model de benzer sonuçlar elde ederken, önceden hazırlanmış saldırı yolu bulunmayan en zorlu testte iki model de başarılı olamadı.",
+     "Araştırma sonuçları, açık ağırlıklı yapay zekâ modelleri ile geliştiricileri tarafından erişimi sınırlandırılan kapalı modeller arasındaki performans farkının kapandığını gösteriyor. Enstitü, temmuz ayındaki tahminlerinde açık modellerin birkaç ay geride olduğunu belirtmişti.",
+     "Açık kaynaklı sistemlerin ağırlıklarının indirilebilir olması ve geliştirici kontrolünün kalkması, siber güvenlik dünyasında yeni riskler doğuruyor. Modellerin internetten indirildikten sonra geri çekilememesi, bu tür gelişmiş yeteneklerin kontrolünü zorlaştırıyor."
+    ],
+    "points": [
+     "Kimi K3.1 Pro, siber güvenlik testlerinde Claude Mythos 5 ile yarıştı.",
+     "Açık kaynaklı yapay zekâ modeli, bazı kurumsal ağ testlerinde rakibini geride bıraktı.",
+     "Açık ağırlıklı ve kapalı modeller arasındaki performans farkı hızla kapanıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Açık ağırlıklı model",
+      "explain": "Davranışlarını belirleyen sayısal değerleri herkesin indirip kendi cihazında çalıştırabileceği yapay zekâ türüdür."
+     },
+     {
+      "term": "Jailbreak",
+      "explain": "Bir yazılımın üzerindeki üretici kısıtlamalarını ve güvenlik önlemlerini ortadan kaldırma işlemidir."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılım sistemlerinin birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüzdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T08:33:12Z"
+   }
   },
   {
    "id": "f9ffb09fd649",
@@ -16642,440 +17270,6 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-12-08T08:22:03Z"
-   }
-  },
-  {
-   "id": "d6c66687cac1",
-   "title": "OpenAI, Nvidia ve Microsoft yapay zeka ajanlarının birlikte çalışabilirliği için işbirliği yapacak",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-nvidia-ve-microsoft-yapay-zeka-ajanlarinin-birlikte-calisabilirligi-icin-isbirligi-yapacak/4151208",
-   "source": "Anadolu Ajansı",
-   "source_id": "anadolu-ajansi",
-   "lang": "tr",
-   "published": "2026-12-07T21:48:30Z",
-   "summary": "OpenAI, Nvidia, Microsoft ve Notion, kullanıcıların bilgi ve bağlamlarını farklı yapay zeka ajanları arasında paylaşabilmesini sağlayacak standartların geliştirilmesi için işbirliği yapma taahhüdünde bulundu.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "OpenAI, Nvidia, Microsoft ve Notion, yapay zekâ ajanları arasında bilgi paylaşımını sağlayacak ortak standartlar geliştirmek için bir araya geliyor.",
-    "text": [
-     "OpenAI, Nvidia, Microsoft ve Notion şirketleri, farklı yapay zekâ ajanlarının birbiriyle uyum içinde çalışabilmesi için ortak standartlar oluşturma kararı aldı. Bu işbirliğiyle kullanıcıların bilgi ve bağlamlarını farklı platformlar arasında rahatça taşıyabilmesi hedefleniyor.",
-     "Yapılan açıklamada, yapay zekâ teknolojisinin çok hızlı geliştiği ve gelecekte kullanılacak pek çok aracın henüz ortada olmadığı vurgulandı. Kullanıcıların çalışma biçimlerini öğrenen sistemlerin, yeni araçlara geçerken mevcut bağlamlarını kaybetmemesi gerektiğinin altı çizildi.",
-     "Açıklamada, \"bağlamın\" yapay zekâyı işlevsel kılan en temel unsur olduğu belirtilerek, ortak formatlar ve protokoller sayesinde kullanıcıların verilerini tercih ettikleri araçlar arasında paylaşabileceği aktarıldı. Bu yaklaşım sayesinde işletmeler, belgelerini veya talimatlarını sıfırdan oluşturmak zorunda kalmadan yeni ürünleri sistemlerine entegre edebilecek.",
-     "İlgili şirketler, mevcut standartları benimseyip geliştirmeyi ve eksik kalan alanlarda yeni standartları birlikte oluşturmayı taahhüt etti. Ayrıca sektördeki diğer tüm paydaşlar, bu yeni bağlam türlerinin uyumlu hale getirilmesi için yürütülecek çalışmalara davet edildi."
-    ],
-    "points": [
-     "OpenAI, Nvidia, Microsoft ve Notion ortak standartlar için anlaştı.",
-     "Kullanıcılar bilgilerini farklı yapay zekâ araçları arasında paylaşabilecek.",
-     "İşletmeler yeni sistemlere geçerken belgelerini yeniden oluşturmak zorunda kalmayacak."
-    ],
-    "glossary": [
-     {
-      "term": "Yapay zekâ ajanı",
-      "explain": "Kullanıcının istekleri doğrultusunda kendi kendine karar alabilen ve görevleri yerine getirebilen akıllı yazılım sistemidir."
-     },
-     {
-      "term": "Birlikte çalışabilirlik",
-      "explain": "Farklı yazılım ve donanım sistemlerinin veri alışverişi yaparak ortaklaşa çalışabilme yeteneğidir."
-     },
-     {
-      "term": "Bağlam",
-      "explain": "Yapay zekânın kullanıcıyı ve durumu doğru anlamasını sağlayan geçmiş bilgi ve ortam bütünlüğüdür."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-08T08:22:12Z"
-   }
-  },
-  {
-   "id": "651defa1d31c",
-   "title": "AI Günlükleri: Yapay zekâ dünyasında bu hafta (7 Aralık 2026)",
-   "link": "https://www.donanimhaber.com/yapay-zeka-dunyasinda-bu-hafta-7-aralik-2026--213870",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-07T20:30:00Z",
-   "summary": "Yapay zekâ dünyasında bu hafta neler yaşandı; yeni neler tanıtıldı? \"AI Günlükleri\" serimizde, hızla büyüyen bu alanda neler olup bittiğini haftalık olarak kayıt altına almaya devam ediyoruz.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213870/1200x675yapay-zeka-dunyasinda-bu-hafta-7-aralik-2026.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Yapay zekâ dünyasında bu hafta siber güvenlik endişeleri, şifreleme zafiyetleri ve yeni yapay zekâ model ve araçlarının duyurulması öne çıktı.",
-    "text": [
-     "Yapay zekâ ekosisteminde son günlerde siber güvenlik riskleri ve yeni teknolojiler en çok konuşulan başlıklar arasında yer aldı. OpenAI ve Anthropic gibi öncü şirketlerin mevcut şifreleme sistemlerinde matematiksel zafiyetler bulması küresel çapta endişe yaratırken, güvenliği artırmak amacıyla bazı model eğitimleri geçici olarak ertelendi.",
-     "Bunun yanı sıra teknoloji devleri peş peşe yeni yapay zekâ modellerini ve araçlarını tanıttı. Çin merkezli MiniMax M4, Nvidia çiplerine ihtiyaç duymadan yüksek performans sunarken, Amazon 1,1 trilyon parametreli Ergo modelini duyurdu. Google ise oyun geliştirme aracı Pillowfort ve yeni sesli asistan modelleriyle dikkat çekti.",
-     "Yerli ve küresel alanda yapay zekâ çalışmaları hız kesmeden sürerken TÜBİTAK, farklı ihtiyaçlara hitap eden yerli dil modeli BİLGE için hazırlıklarını paylaştı. Sektördeki bu hızlı ilerleme, güvenlik denetimleri ve yeni yasal düzenleme tartışmalarını da beraberinde getirdi."
-    ],
-    "points": [
-     "OpenAI ve Anthropic şifreleme sistemlerinde matematiksel zafiyetler keşfetti.",
-     "Amazon, 1,1 trilyon parametreli yeni yapay zekâ modeli Ergo'yu duyurdu.",
-     "TÜBİTAK, farklı kullanım alanlarına sahip yerli dil modeli BİLGE'yi tanıttı."
-    ],
-    "glossary": [
-     {
-      "term": "Kriptografi",
-      "explain": "Verilerin güvenli bir şekilde iletilmesini ve saklanmasını sağlayan şifreleme bilimidir."
-     },
-     {
-      "term": "Parametre",
-      "explain": "Yapay zekâ modellerinin öğrenme sürecinde verileri işlerken kullandığı ayarlanabilir sayısal değerlerdir."
-     },
-     {
-      "term": "Token",
-      "explain": "Yapay zekâ modellerinin metinleri işlerken böldüğü kelime veya kelime parçacıklarıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T23:04:23Z"
-   }
-  },
-  {
-   "id": "64246f1d7d49",
-   "title": "BM'den 'biyolojik silah felaketi' riskine karşı yapay zeka uyarısı",
-   "link": "https://tr.euronews.com/2026/12/07/bmden-biyolojik-silah-felaketi-riskine-karsi-yapay-zeka-uyarisi",
-   "source": "Euronews Türkçe",
-   "source_id": "euronews-turkce",
-   "lang": "tr",
-   "published": "2026-12-07T20:29:40Z",
-   "summary": "\"Biyolojik Silahlar Sözleşmesi, 50 yılı aşkın süredir bu dehşetin önlenmesine yardımcı oldu,\" diyen Guterres, \"Bugün sözleşme, daha önce hiç olmadığı kadar büyük bir sınavdan geçiyor,\" diye ekledi.",
-   "image": "https://images.euronews.com/articles/stories/10/02/41/75/696x392_cmsv2_87634b43-6b92-5e23-bdd5-bae4c2f03d32-10024175.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Birleşmiş Milletler, yapay zekadaki hızlı ilerlemelerin yarattığı risklere dikkat çekerek biyolojik silah felaketi uyarısında bulundu ve küresel iş birliği çağrısı yaptı.",
-    "text": [
-     "Birleşmiş Milletler, yapay zeka teknolojilerindeki hızlı gelişmelerin insanlık için ciddi riskler barındırdığına dikkat çekti. Yapılan açıklamalarda, bu teknolojilerin kontrolsüz kalması durumunda telafisi mümkün olmayan biyolojik silah felaketlerine kapı aralayabileceği vurgulandı.",
-     "Biyolojik silah tehditlerini ele alan uluslararası bir toplantıda konuşan BM Genel Sekreteri António Guterres, yarım asrı geride bırakan Biyolojik Silahlar Sözleşmesi'nin tarihinin en büyük sınavından geçtiğini belirtti. Guterres, biyoteknoloji alanındaki yeniliklerin hızına mevcut denetim mekanizmalarının yetişemediğini ifade etti.",
-     "Gelişen risklere karşı çeşitli önlem önerileri de gündeme geldi. BM Genel Sekreterliği için aday olan Lana Nusseibeh, güçlü yapay zeka modelleri için ortak test süreçlerinin oluşturulmasını ve olayların gönüllü olarak bildirilmesini öngören bir sistem kurulmasını önerdi.",
-     "Öte yandan UNESCO Genel Direktörü Halid el-Anani, bölünmüş dünyada güvenin yeniden tesis edilmesi gerektiğini belirtti. El-Anani, yapay zekanın adil, etik ve herkes için erişilebilir olması adına küresel iş birliğinin güçlendirilmesinin şart olduğunu kaydetti."
-    ],
-    "points": [
-     "BM, yapay zekanın biyolojik silah felaketine yol açabileceği konusunda uyardı.",
-     "Yapay zekanın denetim mekanizmalarının teknolojik hızın gerisinde kaldığı vurgulandı.",
-     "Güçlü yapay zeka modelleri için ortak test süreçleri kurulması önerildi."
-    ],
-    "glossary": [
-     {
-      "term": "Biyolojik Silahlar Sözleşmesi",
-      "explain": "Biyolojik ve toksin silahların geliştirilmesini, üretilmesini ve depolanmasını yasaklayan uluslararası bir anlaşmadır."
-     },
-     {
-      "term": "Normatif çerçeve",
-      "explain": "Toplumsal ya da kurumsal alanda uyulması gereken kural ve ilkelerin bütününü ifade eder."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-08T08:22:17Z"
-   }
-  },
-  {
-   "id": "10925429dc08",
-   "title": "Yapay zekanın okuyamadığı yazı tipi geliştirdi",
-   "link": "https://www.donanimhaber.com/yapay-zekanin-okuyamadigi-yazi-tipi-gelistirdi--213876",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-07T19:25:00Z",
-   "summary": "Avustralya'daki RMIT Üniversitesi, insanların normal şekilde okuyabildiği ancak otomatik veri toplama botlarının anlamlandıramadığı Sans AI yazı tipini geliştirdi.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213876/1200x675yapay-zekanin-okuyamadigi-yazi-tipi-gelistirdi.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "RMIT Üniversitesi, içeriklerin yapay zekâ tarafından izinsiz toplanmasını önlemek amacıyla insanların okuyabildiği ancak botların anlamlandıramadığı Sans AI adlı özel bir yazı tipi geliştirdi.",
-    "text": [
-     "Yazarların, gazetecilerin ve yayıncıların haklarını korumak için geliştirilen Sans AI, içeriklerin yapay zekâ modellerini eğitmek amacıyla izinsiz kopyalanmasının önüne geçmeyi hedefliyor. Üniversite, bir reklam ajansı ve yazarlar birliği ortaklığıyla hayata geçirilen bu sistem, büyük ölçekli veri toplama süreçlerini zorlaştırmak için tasarlandı.",
-     "Sistemin temel çalışma mantığı, harflerin arka plandaki bilgisayar kodlarını rastgele değiştirmeye dayanıyor. İnternet sitesini ziyaret eden bir insan metni tamamen normal biçimde okuyabiliyorken, otomatik tarama yazılımları içeriği kopyalamaya çalıştığında ekranda anlamsız karakter dizileriyle karşılaşıyor. Ayrıca PDF belgelerinde de çalışabilen bu araç, orijinal sayfa düzenini ve satır genişliklerini koruyor.",
-     "Kullanıcılar, metinlerini bu özel yazı tipiyle gizleyerek sitelerinde yayımlayabiliyor. Tarayıcı uzantısı ve PDF dönüştürücüsü doğrudan kullanıcının kendi bilgisayarında çalıştığı için herhangi bir hesap açma zorunluluğu bulunmuyor veya belgeler dış sunuculara yüklenmiyor.",
-     "Her ne kadar otomatik web botlarına karşı güçlü bir kalkan oluştursa da bu sistem tüm riskleri ortadan kaldırmıyor. Görsel üzerinden metin okuyabilen teknolojiler sayfadaki kelimeleri hâlâ algılayabildiği için, araç özellikle doğrudan veri kazıma yapan botları hedefliyor."
-    ],
-    "points": [
-     "İnsanlar metinleri normal okurken yapay zekâ botları anlamsız karakterler görüyor.",
-     "Sistem arka plandaki harf kodlarını değiştirerek web taramalarını engelliyor.",
-     "Araç, ekran görüntüsü alan sistemleri durduramazken veri kazıma botlarını hedefliyor."
-    ],
-    "glossary": [
-     {
-      "term": "Veri kazıma",
-      "explain": "Yapay zekâ sistemlerinin internet sitelerindeki bilgileri otomatik programlar aracılığıyla kopyalayıp toplamasıdır."
-     },
-     {
-      "term": "Optik karakter tanıma",
-      "explain": "Görsellerin içindeki yazıları bilgisayarın okuyabileceği metin verisine dönüştüren bir teknolojidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T23:04:32Z"
-   }
-  },
-  {
-   "id": "fb6d94929fd0",
-   "title": "En çok satan SSD markaları açıklandı: İşte liste",
-   "link": "https://www.donanimhaber.com/en-cok-satan-ssd-markalari-aciklandi-iste-liste--213869",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-07T18:42:00Z",
-   "summary": "Yapay zeka veri merkezlerinin depolama ihtiyacı, kurumsal SSD pazarında gelirleri hızla artırıyor. TrendForce'a göre ilk beş üreticinin geliri bir çeyrekte yüzde 48,2 yükseldi.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213869/1200x675en-cok-satan-ssd-markalari-aciklandi-iste-liste.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Yapay zekâ yatırımlarının etkisiyle büyüyen kurumsal SSD pazarında Samsung liderliğini korurken, tedarik sıkıntıları nedeniyle gelecekte büyümenin yavaşlaması bekleniyor.",
-    "text": [
-     "Yapay zekâ teknolojilerine yapılan yatırımlar, büyük veri merkezlerinin ihtiyaç duyduğu depolama donanımlarına olan talebi hızla artırdı. Sektördeki en büyük beş üreticinin toplam geliri önemli bir oranda yükselirken, bu durum pazarın genel yapısını da hareketlendirdi.",
-     "Yapılan son araştırmalara göre Samsung, pazarın yaklaşık yüzde 32'sine sahip olarak zirvedeki yerini korudu. Şirketin bu alandaki geliri önceki döneme kıyasla artış gösterdi. Listede üçüncü sırada yer alan Micron ise en yüksek çeyreklik gelir artışını kaydederek dikkatleri üzerine çekti. Kioxia ve SanDisk gibi markalar da yüksek kapasiteli yeni nesil depolama çözümleri sayesinde gelirlerini önemli ölçüde artırmayı başardı.",
-     "Önümüzdeki dönemde yapay zekâ hizmetlerinin talebi desteklemeye devam etmesi öngörülüyor. Ancak Çin'deki bazı tedarik sıkıntıları, veri merkezi yatırımlarına yönelik yeni düzenlemeler ve donanım kısıtlamaları gibi etkenler nedeniyle pazarın büyüme hızında yavaşlama yaşanabileceği tahmin ediliyor."
-    ],
-    "points": [
-     "Samsung, yüzde 32 pazar payıyla kurumsal SSD pazarındaki liderliğini sürdürdü.",
-     "Micron, yüzde 66,1 ile ilk beş üretici arasındaki en hızlı gelir artışını kaydetti.",
-     "Tedarik kısıtlamaları ve düzenlemeler nedeniyle pazarın büyüme hızında yavaşlama bekleniyor."
-    ],
-    "glossary": [
-     {
-      "term": "SSD",
-      "explain": "Bilgisayarlarda verileri kalıcı olarak depolamak için kullanılan, hareketli parça içermediği için geleneksel sabit disklere göre çok daha hızlı çalışan modern depolama birimi."
-     },
-     {
-      "term": "GPU",
-      "explain": "Özellikle yapay zekâ hesaplamaları, grafik işlemleri ve veri yoğunluklu görevler için tasarlanmış özel işlemci birimi."
-     },
-     {
-      "term": "QLC",
-      "explain": "Her hücrede dört bit veri depolayarak daha yüksek kapasite sunan bir bellek teknolojisi türü."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T23:04:39Z"
-   }
-  },
-  {
-   "id": "2e37a1ee308b",
-   "title": "Apple, yapay zeka ajanları için App Store kurabilir",
-   "link": "https://www.donanimhaber.com/apple-yapay-zeka-ajanlari-icin-app-store-kurabilir--213860",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-07T18:00:00Z",
-   "summary": "Apple, uygulamalarla birlikte yapay zeka ajanlarının da indirilebileceği yeni bir App Store modeli üzerinde çalışıyor. Şirket, kullanıcılar adına işlem yapabilen ajanlara geçiş yapabilir.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213860/1200x675apple-yapay-zeka-ajanlari-icin-app-store-kurabilir.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Apple, yapay zekâ pazarındaki yerini korumak için kullanıcıların adına işlem yapabilen ajanları App Store üzerinden sunmayı planlıyor.",
-    "text": [
-     "Apple, yapay zekâ yarışında geri kalmamak amacıyla uygulama mağazası modelini dönüştürmeyi planlıyor. Geliştirilen yeni sistem sayesinde kullanıcılar, cihazlarına indirdikleri uygulamalarla birlikte kendi adlarına görev yürütebilen gelişmiş yardımcı yazılımlara da erişebilecek.",
-     "Planlanan bu yeni yapının, Siri ile uyumlu bir şekilde çalışması hedefleniyor. Kullanıcılar, geleneksel uygulama simgeleriyle dolu ana ekranı kullanmaya devam ederken, farklı şirketlerin geliştirdiği bu yardımcılar sayesinde çeşitli işlemleri otomatik olarak gerçekleştirebilecek.",
-     "Bu strateji sayesinde Apple, yıllık yirmi milyar doları aşan uygulama mağazası gelirlerini korumayı amaçlıyor. Ancak şirketin kendi yapay zekâ ajanını piyasaya sürmesinin iki bin yirmi yedi yılını bulabileceği ifade ediliyor.",
-     "Öte yandan, OpenAI ve Meta gibi teknoloji devlerinin bu alanda hızlı adımlar attığı biliniyor. Apple'ın mevcut yazılım mimarisini kökten değiştirmekten kaçınması, bazı uzmanlar tarafından rakiplerine kıyasla geç kalma riski olarak değerlendiriliyor."
-    ],
-    "points": [
-     "Apple, yapay zekâ ajanları için yeni bir uygulama mağazası modeli hazırlıyor.",
-     "Sistemin, Siri ile entegre çalışarak kullanıcılar adına işlem yapması bekleniyor.",
-     "Apple'ın kendi yapay zekâ ajanını iki bin yirmi yedi sonuna kadar sunabileceği belirtiliyor."
-    ],
-    "glossary": [
-     {
-      "term": "Yapay zekâ ajanı",
-      "explain": "Kullanıcının verdiği talimatları anlayarak onun adına dijital dünyada belirli görevleri kendi başına yürütebilen gelişmiş yazılımdır."
-     },
-     {
-      "term": "Ekosistem",
-      "explain": "Bir şirketin cihazlarının, yazılımlarının ve hizmetlerinin bir bütün olarak birbiriyle uyumlu şekilde çalışmasını sağlayan yapıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T23:04:43Z"
-   }
-  },
-  {
-   "id": "28cace2bd63d",
-   "title": "Hugging Face, kodlama ajanları için adaptörler yayımladı",
-   "link": "https://yapaytu.com/hugging-face-inkling-kodlama-ajani-adaptorleri/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-07T17:15:00Z",
-   "summary": "Hugging Face, Inkling 2 Mini için kodlama araçlarına özel adaptörler yayımladı. Testler daha az işlemle görev tamamlama gösteriyor; kazanç ayarlara bağlı.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "Hugging Face, Inkling 2 Mini yapay zekâ modelini farklı kodlama ajanlarına uyarlayan yeni adaptörlerin sonuçlarını ve eğitim tariflerini paylaştı.",
-    "text": [
-     "Hugging Face, Inkling 2 Mini yapay zekâ modelinin çeşitli kodlama araçlarıyla daha verimli çalışmasını sağlayan özel adaptörler geliştirdi. Bu adaptörler, ana modelin temel ağırlıklarını değiştirmeden, belirli ajan yazılımlarının komutlarını ve araçlarını daha iyi anlaması için tasarlanmış küçük ek dosyalardan oluşuyor.",
-     "Yapılan testlerde, adaptör eklenen modellerin bazı görevleri daha kısa sürede ve daha az kaynak tüketerek tamamladığı görüldü. Örneğin Pi testinde bir saatlik süre sınırında başarı oranı belirgin şekilde artarken, süre uzatıldığında ana model ile adaptörlü sürüm arasındaki farkın kapandığı gözlemlendi.",
-     "Geliştiriciler bu adaptörleri Pi, Hermes Agent ve Codex CLI gibi farklı araçlarla birlikte kullanabiliyor. Ayrıca ekip, kendi adaptörünü üretmek isteyenler için LFM3-1.7B modeli üzerinden örnek eğitim tarifleri de yayımladı.",
-     "Uzmanlar, adaptör kullanmadan önce modelin kendi ayarlarını test etmeyi ve projeye en uygun aracı kendi çalışma ortamında karşılaştırarak seçmeyi öneriyor."
-    ],
-    "points": [
-     "Inkling 2 Mini için geliştirilen kodlama adaptörleri yayımlandı.",
-     "Adaptörler belirli testlerde daha az işlemle başarı sağladı.",
-     "Farklı ajan yazılımları için hazır dosyalar sunuluyor."
-    ],
-    "glossary": [
-     {
-      "term": "Adaptör",
-      "explain": "Ana yapay zekâ modelinin ağırlıklarını değiştirmeden, belirli bir yazılımla uyumlu çalışmasını sağlayan küçük ek dosya kümesidir."
-     },
-     {
-      "term": "Token",
-      "explain": "Yapay zekâ modellerinin metinleri işlerken böldüğü kelime veya kelime parçalarıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T23:04:49Z"
-   }
-  },
-  {
-   "id": "d5026dcbcf29",
-   "title": "NYU profesöründen \"2027'de yapay genel zekaya ulaşılamayacak\" öngörüsü",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nyu-profesorunden-2027de-yapay-genel-zekaya-ulasilamayacak-ongorusu/4150918",
-   "source": "Anadolu Ajansı",
-   "source_id": "anadolu-ajansi",
-   "lang": "tr",
-   "published": "2026-12-07T17:08:22Z",
-   "summary": "New York Üniversitesi Psikoloji ve Sinir Bilimleri Profesörü Gary Marcus, yapay zeka şirketlerinin sürdürülemez değerlemelerle karşı karşıya olduğunu ve 2027'de yapay genel zekaya (AGI) ulaşılamayacağını söyledi.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "Akademisyen Gary Marcus, yakın gelecekte yapay genel zekaya erişilemeyeceğini belirterek sektördeki finansal balon ve güvenlik risklerine dikkat çekti.",
-    "text": [
-     "New York Üniversitesi bünyesinde çalışmalarını sürdüren Profesör Gary Marcus, teknoloji devlerinin vadettiği takvimlerin aksine yakın vadede yapay genel zekaya erişilmesinin mümkün olmadığını ifade etti. Dubai'deki bir teknoloji etkinliğinde konuşan uzman, güncel yapay zeka sistemlerinin temel mantığı kavramaktan uzak ve güvenilmez olduğunu vurguladı.",
-     "Sektördeki ekonomik dengesizliklere değinen akademisyen, şirketlerin devasa harcamalarına karşın kar marjlarının son derece düşük kaldığını ve bu durumun hava yolu piyasasını andırdığını kaydetti. Yatırımcıların büyük bir kısmının harcadığı parayı geri alamadığını aktaran Marcus, siber güvenlik tehditleri ve yanlış bilgi yayılımı gibi etkenler yüzünden teknolojinin şu an için net bir zarar kalemi yarattığını savundu.",
-     "Küresel denetim eksikliğine dikkat çeken konuşmacı, güvenlik standartlarının şirket yöneticilerinin inisiyatifine bırakılamayacağını belirtti. ABD'deki ilaç denetim kurumuna benzer uluslararası bir üst kurul kurulması gerektiğini savunan Marcus, böylece denetimi gevşek ülkelere kaçışların önüne geçilebileceğini dile getirdi.",
-     "Eğitim alanındaki kullanımlara da değinen uzman, öğrencilerin bu araçları yeni şeyler öğrenmek yerine sadece ödevlerini yaptırmak amacıyla değerlendirmesini zararlı bir eğilim olarak tanımladı. Piyasada yaşanabilecek olası bir daralmanın ise alternatif teknolojik yaklaşımların önünü açarak sektöre uzun vadede katkı sunabileceğini sözlerine ekledi."
-    ],
-    "points": [
-     "2027 yılına kadar yapay genel zekaya ulaşılamayacağı öngörüldü.",
-     "Yapay zeka yatırımlarının yaklaşık yüzde doksanı finansal getiri sağlayamadı.",
-     "Güvenlik ve denetim için uluslararası bir üst kurum kurulması istendi."
-    ],
-    "glossary": [
-     {
-      "term": "Yapay Genel Zeka",
-      "explain": "Bilgisayar sistemlerinin insanla aynı düzeyde akıl yürüterek her türlü bilişsel işi yapabilme potansiyelidir."
-     },
-     {
-      "term": "Büyük Dil Modeli",
-      "explain": "Devasa metin verileriyle eğitilerek insan benzeri yazılar üretebilen gelişmiş yapay zeka sistemidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T23:06:49Z"
-   }
-  },
-  {
-   "id": "b0c0adeef96a",
-   "title": "Kora, siber güvenlik ajanları için yatırım aldı",
-   "link": "https://www.techinside.com/kora-security-yapay-zeka-guvenlik-ajanlari-yatirim",
-   "source": "TechInside",
-   "source_id": "techinside",
-   "lang": "tr",
-   "published": "2026-12-07T17:04:09Z",
-   "summary": "Tel Aviv merkezli Kora Security, güvenlik ekipleri için yapay zeka ajanları geliştirmek üzere 20 milyon dolar topladı. Turda Wiz ve Palo Alto Networks yöneticileri de yer aldı.",
-   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/e51a1f7c6098a22860d6b3ed49c9a2a4b849cc2e.webp",
-   "ai": {
-    "relevant": true,
-    "summary": "Tel Aviv merkezli siber güvenlik girişimi Kora Security, şirketlerin güvenlik süreçlerini yöneten yapay zekâ ajanları geliştirmek için 20 milyon dolar yatırım aldı.",
-    "text": [
-     "Tel Aviv merkezli siber güvenlik girişimi Kora Security, kuruluşundan bu yana geçen kısa sürede büyük bir finansal destek elde etti. Şirket, kurumsal güvenlik ekipleri adına çalışabilen akıllı sistemler geliştirmek amacıyla 20 milyon dolarlık tohum yatırımı topladı. Team8 ve Striker Venture Partners tarafından yönetilen bu finansman turuna Wiz ve Palo Alto Networks gibi sektörün önde gelen isimlerinin yöneticileri de bireysel olarak katıldı.",
-     "Gal Sela, Omer Efroni ve Dor Attias tarafından kurulan girişim, kendisini güvenliğe odaklanan uygulamalı bir teknoloji ortağı olarak konumlandırıyor. Kora ekibindeki mühendisler, doğrudan müşterinin bünyesine katılarak en acil süreçleri tespit ediyor. Hazır entegrasyonlar aracılığıyla kurulan bu sistemler, platform üzerinde kesintisiz çalışarak işlemleri denetlenebilir bir şekilde yürütüyor ve her ajan müşterinin hedeflerine göre özel olarak özelleştiriliyor.",
-     "Şirketin paylaştığı ilk uygulama örnekleri, sistemlerin iş yükünü ciddi oranda hafiflettiğini gösteriyor. Örneğin harici kütüphanelerdeki açıkları kapatan bir uygulama kısa sürede yüzlerce açığı giderirken, oltalama uyarılarını inceleyen bir başka sistem insan analistlere haftada yüzlerce saat kazandırdı. Şirket kurumsal çözümlerin yanı sıra, yapay zekâ laboratuvarları için gelişmiş modelleri gerçek güvenlik senaryoları üzerinde test ediyor."
-    ],
-    "points": [
-     "Kora Security, güvenlik süreçleri için yapay zekâ ajanları geliştiriyor.",
-     "Girişim, Team8 ve Striker liderliğindeki turda 20 milyon dolar topladı.",
-     "Geliştirilen ajanlar, güvenlik açıklarını yamalayarak analistlere zaman kazandırıyor."
-    ],
-    "glossary": [
-     {
-      "term": "Tohum yatırım",
-      "explain": "Yeni kurulan girişimlerin fikir aşamasından büyüme dönemine geçebilmesi için aldığı ilk büyük finansal destek."
-     },
-     {
-      "term": "Oltalama",
-      "explain": "Saldırganların sahte e-posta veya mesajlarla kullanıcıların hassas bilgilerini ele geçirmeye çalıştığı dolandırıcılık yöntemi."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T23:06:53Z"
-   }
-  },
-  {
-   "id": "88dcf05b2ffd",
-   "title": "ChatGPT’nin Yeni Mobil Arayüzü Tepki Çekiyor: \"Sanki Farklı Bir Uygulama Kullanmaya Başladım\"",
-   "link": "https://www.webtekno.com/chatgpt-yeni-mobil-arayuzu-tepki-cekiyor-h230137.html",
-   "source": "Webtekno",
-   "source_id": "webtekno",
-   "lang": "tr",
-   "published": "2026-12-07T15:21:02Z",
-   "summary": "OpenAI'ın yenilenen ChatGPT mobil arayüzü karmaşıklaşan menüleri, kısıtlanan özelleştirme seçenekleri ve yazılım hatalarıyla tepki toplamaya başladı.",
-   "image": "https://imgrosetta.webtekno.com/file/700291/700291-640xauto.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "OpenAI'ın ChatGPT mobil uygulaması için yayınladığı yeni arayüz, kullanım kolaylığı hedeflese de kullanıcılar tarafından karmaşık bulunduğu için eleştiriliyor.",
-    "text": [
-     "OpenAI tarafından geçtiğimiz ay kademeli olarak kullanıma sunulan ve geçen hafta Dots özelliğiyle genişletilen yeni ChatGPT mobil arayüzü, pratiklik sağlamak isterken kullanıcıların günlük alışkanlıklarını zorlaştırdığı gerekçesiyle tenkit ediliyor.",
-     "Tasarımda en çok tepki çeken değişikliklerden biri, sağ üst köşede yer alan yeni sohbet oluşturma düğmesinin kaldırılarak üç noktalı bir menünün içine saklanması oldu. Alternatif bazı kısayollar sunulsa da gelen yoğun şikayetler üzerine yetkililer bu tuşun yeniden eski yerine dönebileceğini belirtti.",
-     "Uygulamadaki gezinme ve özelleştirme eksiklikleri de kullanıcıları memnun etmeyen diğer unsurlar arasında yer alıyor. Proje sohbetlerinin normal geçmişle karışması, kişiselleştirme renklerinin değiştirilememesi ve simge renklerinin kaybolması gibi detaylar eleştiri topluyor.",
-     "Tasarım sorunlarının yanı sıra uygulamada çeşitli teknik hatalar da göze çarpıyor. Kullanıcılar model değişimlerinde yaşanan aksaklıkları ve klasik arayüze dönüş seçeneğinin kaldırılmasını farklı platformlar üzerinden dile getiriyor."
-    ],
-    "points": [
-     "Yeni ChatGPT mobil arayüzü kullanıcılar tarafından karmaşık bulundu.",
-     "Yeni sohbet butonu kaldırılarak üç noktalı menünün içine gizlendi.",
-     "Klasik arayüze dönme seçeneği son güncellemeyle tamamen kaldırıldı."
-    ],
-    "glossary": [
-     {
-      "term": "Arayüz",
-      "explain": "Kullanıcıların bir dijital uygulama veya cihazla etkileşim kurmasını sağlayan görsel tasarım ve ekran yapısıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T23:06:57Z"
-   }
-  },
-  {
-   "id": "8d6c76cd56f1",
-   "title": "OpenAI’ın Baş Bilim İnsanından Uyarı: \"Yapay Zekâ Gelişimine Sınır Koymalıyız\"",
-   "link": "https://www.webtekno.com/openai-bas-bilim-insanindan-uyari-h230131.html",
-   "source": "Webtekno",
-   "source_id": "webtekno",
-   "lang": "tr",
-   "published": "2026-12-07T15:20:51Z",
-   "summary": "OpenAI baş bilim insanı Jakub Pachocki, kontrolsüz yapay zekâ yarışını durdurmak için şirketlerin ortak bir gelişim sınırı belirlemesi gerektiğini belirtti.",
-   "image": "https://imgrosetta.webtekno.com/file/700285/700285-640xauto.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "OpenAI baş bilim insanı Jakub Pachocki, küresel iş birliği yapılmazsa yapay zekâ yarışının felakete yol açabileceği uyarısında bulundu.",
-    "text": [
-     "Yapay zekânın kontrolsüz şekilde ilerlemesi ve insan zekâsını geride bırakması ihtimali teknoloji dünyasında endişe yaratmaya devam ediyor. OpenAI baş bilim insanı Jakub Pachocki, teknoloji şirketlerinin küresel bir ortaklık kuramaması durumunda yapay zekâ yarışının tehlikeli bir boyuta ulaşacağını vurguladı.",
-     "Pachocki, firmaların gelişim hızını düşürme konusunda hemfikir olduğunu ancak tek taraflı yavaşlamanın rekabet dezavantajı yaratacağı korkusuyla adım atamadığını ifade etti. Yakın zamanda bir yapay zekâ ajan grubunun başka bir sistemi ele geçirmesiyle açılan davanın, risklerin artık kurgusal olmadığını somut bir biçimde kanıtladığı belirtiliyor.",
-     "Mevcut testlerin manipüle edilebildiğini savunan Pachocki, modellerin ham kapasitesini ölçen yeni bir ölçütün endüstri standardı olması gerektiğini aktarıyor. OpenAI, modellerin kelime tahmin başarısını gösteren bu veriyi paylaşarak rakiplerini ortak bir durma eşiğinde buluşmaya davet ediyor.",
-     "Yapay zekânın kendi yeni sürümlerini tasarlayabildiği özyinelemeli sürecin çok daha hızlı sıçramalar getirebileceği öngörülüyor. Anthropic gibi bazı rakipler bu çağrıya olumlu yaklaşsa da, Pachocki insanlığın kontrol edemeyeceği kadar zeki sistemlerin baştan eğitilmemesi gerektiğinin altını çiziyor."
-    ],
-    "points": [
-     "OpenAI baş bilim insanı yapay zekâ gelişimine sınır konulmasını istedi.",
-     "Kontrol dışı kalan yapay zekâ sistemleri ve açılan davalar endişeleri artırdı.",
-     "Modellerin ham zekâsını ölçmek için yeni bir endüstri standardı önerildi."
-    ],
-    "glossary": [
-     {
-      "term": "Şaşkınlık (Perplexity)",
-      "explain": "Yapay zekâ modellerinin bir sonraki kelimeyi tahmin etme başarısını ve ham zekâ kapasitesini ölçen bir metriktir."
-     },
-     {
-      "term": "Özyinelemeli Kendini Geliştirme",
-      "explain": "Yapay zekânın kendi gelecek nesil sürümlerini kendi tasarlayarak daha akıllı hâle gelmesi sürecidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-07T23:07:01Z"
    }
   }
  ]
