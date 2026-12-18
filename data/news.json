@@ -95,7 +95,7 @@
    "published": "2026-12-17T16:46:00Z",
    "summary": "ABD Savunma Bakanlığı askeri amaçlı yapay zeka sistemleri için Kongre'den 50 milyar dolar bütçe istiyor. Bütçe, gelişmiş modellere erişim ve gizli veri merkezleri için kullanılacak.",
    "image": "https://www.donanimhaber.com/images/images/haber/214341/1200x675pentagon-askeri-yapay-zeka-altyapisi-icin-50-milyar-dolar-istiyo.jpg",
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "4ab00512ac5e",
@@ -180,7 +180,38 @@
    "published": "2026-12-17T14:15:00Z",
    "summary": "Meta, 30 saniyeye kadar ses ve görüntü senkronizasyonuna sahip videolar oluşturabilen Muse Video 2 modelini duyurdu. Yeni Muse Image 2 ise görsel üretimi geliştiriyor.",
    "image": "https://www.donanimhaber.com/images/images/haber/214322/1200x675meta-dan-sesli-videolar-olusturabilen-yapay-zeka-muse-video-2.jpg",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Meta, yazılan komutlarla sesle uyumlu 30 saniyelik videolar üreten Muse Video 2 ve daha gerçekçi görseller sunan Muse Image 2 modellerini tanıttı.",
+    "text": [
+     "Meta, içerik üretme süreçlerini ileri taşıyan Muse Video 2 ve Muse Image 2 adındaki yeni yapay zekâ modellerini duyurdu. Bu yenilikçi araçlar, kullanıcıların yazdığı komutlardan yola çıkarak çok daha kaliteli görsel ve işitsel içerikler ortaya koymayı hedefliyor.",
+     "Serinin video tarafındaki yeni üyesi Muse Video 2, kullanıcıların istekleri doğrultusunda sesle tam uyumlu 30 saniyeye kadar video klipler tasarlayabiliyor. Sahne geçişlerinde görsel ve işitsel bütünlüğü koruyan bu model, mevcut videoların düzenlenmesine, uzatılmasına ve farklı kliplerin birleştirilmesine imkân tanıyor.",
+     "Görsel odaklı Muse Image 2 ise portreler, posterler ve illüstrasyonlar gibi birçok farklı alanda daha gerçekçi sonuçlar veriyor. Geliştiriciler bu modellere API aracılığıyla erişebilirken, sistemler Instagram, WhatsApp ve Messenger gibi popüler uygulamalara entegre ediliyor.",
+     "Güvenlik konusunu göz ardı etmeyen şirket, yapay zekâ marifetiyle üretilen tüm içeriklere görünmez bir filigran ekliyor. Yeni modeller 16 Aralık tarihinden itibaren kademeli olarak kullanıcıların erişimine sunuluyor."
+    ],
+    "points": [
+     "Muse Video 2, komutlarla sesle uyumlu 30 saniyelik videolar üretebiliyor.",
+     "Muse Image 2 modeli, önceki sürüme kıyasla çok daha gerçekçi görseller hazırlıyor.",
+     "Yapay zekâ ile üretilen tüm içeriklere görünmez Content Seal filigranı ekleniyor."
+    ],
+    "glossary": [
+     {
+      "term": "API",
+      "explain": "Farklı yazılımların birbirleriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüzdür."
+     },
+     {
+      "term": "Filigran",
+      "explain": "Dijital içeriklerin üzerine eklenen ve onların kim tarafından üretildiğini belirten gizli veya görünür işaretlerdir."
+     },
+     {
+      "term": "Entegrasyon",
+      "explain": "Farklı sistemlerin veya uygulamaların birbiriyle uyumlu bir şekilde bir araya getirilmesidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T01:35:00Z"
+   }
   },
   {
    "id": "00cd82581865",
@@ -3649,7 +3680,30 @@
    "published": "2026-12-16T06:31:49Z",
    "summary": "ABD'nin yüksek tirajlı gazetelerinden The New York Times (NYT), teknoloji şirketi Google'ın yapay zeka (AI) ürünlerinde gazetenin haber içeriklerini kullanmasına izin veren bir anlaşma yaptı.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "The New York Times gazetesi, içeriklerinin Google'ın yapay zeka ürünlerinde kullanılması için bir lisans anlaşması imzaladı.",
+    "text": [
+     "Amerikan basın kuruluşu The New York Times, teknoloji devi Google ile yeni bir ortaklığa imza attı.",
+     "Yapılan açıklamaya göre, gazetenin haber metinleri Google'ın geliştirdiği yapay zeka sistemlerinde yasal olarak yer alacak ve bu durum kurumun benimsediği stratejik yaklaşımla örtüşüyor.",
+     "Taraflar arasında imzalanan bu işbirliğinin maddi boyutu hakkında ise kamuoyuna herhangi bir rakam sunulmadı.",
+     "Öte yandan gazete, geçmişte telif haklarını korumak amacıyla OpenAI, Microsoft ve Elon Musk'ın yapay zeka girişimi gibi farklı teknoloji aktörlerine karşı hukuki süreçler başlatmıştı."
+    ],
+    "points": [
+     "The New York Times, Google ile yapay zeka içerik ortaklığı kurdu.",
+     "Anlaşmayla birlikte gazetenin haberleri Google'ın yapay zeka araçlarına aktarılacak.",
+     "Kurum daha önce telif ihlali iddiasıyla bazı yapay zeka şirketlerine dava açmıştı."
+    ],
+    "glossary": [
+     {
+      "term": "Telif hakkı",
+      "explain": "Bir eserin ya da haberin izinsiz kopyalanmasını veya kullanılmasını önleyen yasal koruma hakkıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T01:35:08Z"
+   }
   },
   {
    "id": "c0bfa06d0cf9",
@@ -4130,7 +4184,34 @@
    "published": "2026-12-15T14:45:00Z",
    "summary": "ChatGPT komutlarıyla PDF içindeki tabloyu Excel'e aktar. Hazır promptlarla eksik hücreleri belirle, ürün kodlarını koru ve sonucu kaynak belgeyle kontrol et.",
    "image": null,
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ kullanarak PDF belgelerindeki tabloları hatasız bir şekilde Excel dosyasına aktarmanın ve verileri doğrulamanın püf noktaları açıklandı.",
+    "text": [
+     "Yapay zekâ araçları, PDF formatındaki belgelerde yer alan tabloları ayıklayarak Excel dosyası haline getirebilir. Sürece başlamadan önce dosyanın sohbete eklenmesi ve hangi sütunların istendiğinin net bir şekilde belirtilmesi gerekir.",
+     "Hatalı sonuçların önüne geçmek için doğrudan tüm belgeden veri istemek yerine önce birkaç satırlık bir önizleme talep edilmelidir. Hücrelerin doğru sütunlara yerleştiği doğrulandıktan sonra geriye kalan satırlar aktarılabilir ve tahmin yapılması kesinlikle engellenmelidir.",
+     "Taranmış ve net okunmayan belgelerde ise ilgili kısmın ekran görüntüsünü ekleyerek alanın tarif edilmesi süreci kolaylaştırır. Ürün kodları gibi başında sıfır bulunan verilerin kaybolmaması için sütun türünün metin olarak ayarlanması önemlidir.",
+     "Son aşamada oluşturulan Excel dosyası mutlaka indirilmeli ve orijinal kaynak metinle tek tek karşılaştırılmalıdır. Kontrol notları ekletmek ve şüpheli hücreleri raporda işaretlemek verilerin doğruluğunu korumaya yardımcı olur."
+    ],
+    "points": [
+     "Tablo aktarımına başlamadan önce yapay zekâdan yalnızca ilk birkaç satırı isteyin.",
+     "Ürün kodlarının başındaki sıfırların silinmemesi için sütun türünü metin olarak belirleyin.",
+     "Oluşturulan Excel dosyasını indirdikten sonra orijinal kaynak PDF ile mutlaka karşılaştırın."
+    ],
+    "glossary": [
+     {
+      "term": "Prompt",
+      "explain": "Yapay zekâ modellerinden istenen sonucu almak için yazılan komut veya talimat."
+     },
+     {
+      "term": "CSV",
+      "explain": "Verilerin virgüllerle ayrıldığı, tabloların metin halinde saklanmasını sağlayan bir dosya formatı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T01:35:17Z"
+   }
   },
   {
    "id": "5bc1f84244a4",
@@ -4297,7 +4378,7 @@
    "summary": "ABD merkezli teknoloji şirketi Apple, kullanıcı gizliliğine ilişkin endişeler nedeniyle akıllı saatleri için geliştirdiği yapay zeka destekli dinleme özelliklerini erteledi. CNBC televizyonunun haberine göre, Apple, akıllı saatlerinde dün kullanıma açmayı planladığı Siri Recap…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aa1a5d860744e6561405ebe.jpg",
    "excerpt": "ABD merkezli teknoloji şirketi Apple, kullanıcı gizliliğine ilişkin endişeler nedeniyle akıllı saatleri için geliştirdiği yapay zeka destekli dinleme özelliklerini erteledi.\n\nCNBC televizyonunun haberine göre, Apple, akıllı saatlerinde dün kullanıma açmayı planladığı Siri Recap ve Live Rewind adlı yapay zeka destekli dinleme özelliklerinin son güncellemeden çıkarıldığını duyurdu.\n\nApple'dan bir sözcü, konuya dair CNBC'ye yaptığı açıklamada, \"Müşterilerden ve geniş topluluktan gelen geri bildirimleri ele alıp özellikleri geliştirmeye devam ederken, Siri Recap ve Live Rewind'in herkese açık sürümünü erteliyoruz.\" ifadesini kullandı.",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "32118a23e9c5",
@@ -4348,7 +4429,7 @@
    "published": "2026-12-15T11:45:49Z",
    "summary": "ABD merkezli teknoloji şirketi Apple, kullanıcı gizliliğine ilişkin endişeler nedeniyle akıllı saatleri için geliştirdiği yapay zeka destekli dinleme özelliklerini erteledi.",
    "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b21284e9a7be0d9c9fab2d6.jpg",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "a340a2162307",
@@ -4360,7 +4441,7 @@
    "published": "2026-12-15T11:21:42Z",
    "summary": "ABD merkezli teknoloji şirketi Apple, kullanıcı gizliliğine ilişkin endişeler nedeniyle akıllı saatleri için geliştirdiği yapay zeka destekli dinleme özelliklerini erteledi.",
    "image": null,
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "e4900ef9d46e",
@@ -4883,7 +4964,29 @@
    "published": "2026-12-15T08:15:00Z",
    "summary": "ChatGPT komutları ile Türkçe yazılı afiş hazırla. Kopyalanabilir promptlarla metni yerleştir, harf hatalarını düzelt ve paylaşmadan önce afişini kontrol et.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "ChatGPT kullanarak Türkçe afiş tasarlamak, komutlarla metin eklemek ve harf hatalarını düzeltmek için adım adım rehber.",
+    "text": [
+     "Yapay zekâ sohbet araçları yardımıyla etkinlik afişleri tasarlarken, görünecek yazıları tırnak içinde belirterek ve yerleşim yerlerini tarif ederek istenen sonuçlar elde edilebilir. Çalışmaya başlamadan önce etkinlik adı, saati ve mekânı gibi bilgilerin kesinleştirilmesi ve taslakta eksik bırakılmaması gerekir.",
+     "Türkçe karakterlerde veya noktalama işaretlerinde hata oluştuğunda, tüm görseli baştan üretmek yerine hatalı satır doğrudan hedeflenebilir. Doğru metnin harf harf belirtilmesi ve diğer alanların korunmasının istenmesi süreci kolaylaştırır. Yoğun metin içeren veya sık güncellenen tasarımlarda ise arka planı yazısız üretip metinleri ayrı bir tasarım programında eklemek pratik bir yöntemdir.",
+     "Afiş tamamlandıktan sonra görsel cihazına kaydedilmeli ve başlık ile yer bilgisi gibi detaylar asıl metinle satır satır karşılaştırılmalıdır. Paylaşım öncesinde yazının kenarlarda kesilmediğinden ve telefonda okunabilir boyutta olduğundan emin olunmalıdır."
+    ],
+    "points": [
+     "Afişteki yazıları tırnak içinde belirtip yerleşimini tarif edin.",
+     "Türkçe harf hatalarını satırı ve harfleri tek tek vererek düzeltin.",
+     "Yazıların düzgün çıkmadığı durumlarda arka planı yazısız üretip metni tasarım aracında ekleyin."
+    ],
+    "glossary": [
+     {
+      "term": "Prompt",
+      "explain": "Yapay zekâ araçlarından istenen sonucu almak için yazılan komut veya yönlendirme metni."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T01:35:44Z"
+   }
   },
   {
    "id": "90ad9a3a42b8",
@@ -4895,7 +4998,7 @@
    "published": "2026-12-15T08:09:17Z",
    "summary": "Prof. Dr. Tunca, yapay zeka, sosyal ağ ve algoritmaların bilgiye erişimi kolaylaştırırken insanların düşünme, muhakeme ve karar verme süreçlerini olumsuz etkileyebildiğini, bilişsel tembellik ve yüzeysel bilgiye yönelme riskini artırdığını belirtti.",
    "image": null,
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "1bb7081e1cf7",
@@ -4907,7 +5010,33 @@
    "published": "2026-12-15T08:04:33Z",
    "summary": "Yapay zeka destekli arama motoru Perplexity'nin 20 milyar dolar değerleme üzerinden 200 milyon dolar yatırım aldığının bildirildiğini geçtiğimiz yılın eylül ayında sizlere aktarmıştık. Perplexity, Nvi...",
    "image": "https://cdn.webrazzi.com/uploads/2026/12/perplexity-nvidia-469_240x135.png",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zeka arama motoru Perplexity, Nvidia'nın da katıldığı yeni turda 35 milyar dolar değerlemeye ulaştı.",
+    "text": [
+     "Yapay zekâ odaklı arama motoru alanında faaliyet gösteren Perplexity, yeni yatırım turunu tamamlayarak şirket değerini 35 milyar dolara yükseltti. Daha önceki dönemde 20 milyar dolar değerleme ile yatırım alan girişim, bu turda yüzde 75'lik bir değer artışı yakaladı. Yatırımın finansal detayları ve Nvidia'nın şirketten aldığı hisse payı kamuoyuyla paylaşılmadı.",
+     "Şirketin kurucu ortağı ve üst yöneticisi Aravind Srinivas, finansal performansın hızla yükseldiğini belirtti. Yapılan açıklamaya göre yıllık gelirler 4,5 katına çıkarken nakit tüketimi azaldı ve brüt kâr marjı yükseliş gösterdi. Toplam kazancın yaklaşık yüzde 48'lik kısmı kurumsal müşterilerden elde ediliyor. Dünyanın en büyük şirketlerini barındıran listeden çok sayıda marka da bu müşteri kitlesi arasında yer alıyor.",
+     "Perplexity, sadece soru yanıtlayan bir sistem olmaktan çıkıp kullanıcılar adına görev yürüten akıllı asistanlara evrildi. Srinivas, şirket ürünlerindeki sistemlerin yıl başından bu yana devasa boyutta veri işlediğini kaydetti. Ayrıca iki şirket arasındaki ortaklık teknik alanda da sürüyor; Perplexity, çip üreticisinin açık modellerinin geliştirilme süreçlerine destek veriyor."
+    ],
+    "points": [
+     "Perplexity yeni yatırım turuyla 35 milyar dolar değerlemeye ulaştı.",
+     "Şirket gelirlerinin yüzde 48'ini kurumsal müşterilerden sağlıyor.",
+     "Perplexity, Nvidia'nın Nemotron modellerinin geliştirilmesine destek veriyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Kullanıcının talimatları doğrultusunda karmaşık görevleri kendi başına planlayıp yürütebilen otonom yapay zekâ sistemidir."
+     },
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modellerinin anlamlandırmak için metinleri böldüğü en küçük kelime veya hece parçalarıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T01:36:06Z"
+   }
   },
   {
    "id": "252a12bb4255",
@@ -5346,7 +5475,7 @@
    "published": "2026-12-15T06:15:00Z",
    "summary": "OpenAI, Skydive ile ChatGPT'nin Mac ekranını görüp uygulamalarda işlem yapmasını sağlıyor. Pro ve Business Premium erişiminde ortak kullanım kotası geçerli.",
    "image": null,
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "cba83ae96156",
@@ -5516,7 +5645,7 @@
    "published": "2026-12-15T05:29:26Z",
    "summary": "OpenAI, bilgisayar ekranındaki görevleri insanlardan 48 kat daha hızlı tamamlayan yeni yapay zeka özelliği Skydive’ı Tür...",
    "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/chatgptjpeg-F50TNdbYJEOlXmtHJ3UbnQ.jpeg",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "c9f1489dc811",
@@ -7423,7 +7552,7 @@
    "summary": "HABER MERKEZİ - ABD merkezli teknoloji devi Meta'nın bünyesinde bulunan sosyal medya, mesajlaşma ve yapay zeka platformlarında sabah saatlerinden itibaren geniş çaplı erişim sorunları yaşanıyor. Başta şirketin en büyük pazarlarından ABD ve Hindistan olmak üzere birçok ülkede…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6a50f065d043e11f6c7a7c04.jpg",
    "excerpt": "HABER MERKEZİ - ABD merkezli teknoloji devi Meta'nın bünyesinde bulunan sosyal medya, mesajlaşma ve yapay zeka platformlarında sabah saatlerinden itibaren geniş çaplı erişim sorunları yaşanıyor.\n\nBaşta şirketin en büyük pazarlarından ABD ve Hindistan olmak üzere birçok ülkede kullanıcıların Instagram, Facebook, WhatsApp ve Muse hizmetlerine erişmekte güçlük çektiği belirtilmişti. İnternet siteleri ve çevrim içi hizmetlerde yaşanan kesintileri takip eden Downdetector platformuna göre yalnızca Instagram'a ilişkin sorun bildirimlerinin sayısı 30 bini aştı.",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "5cf49439eb1c",
@@ -11844,7 +11973,7 @@
    "published": "2026-12-10T14:52:25Z",
    "summary": "Yandex Türkiye, 2026 yılında yapay zekâdan navigasyona kadar birçok alanda büyüme kaydetti. Yandex aramaları yüzde 13 oranında, Yandex Navigasyon kullanımı ise yüzde 8 oranında arttı.",
    "image": "https://www.donanimhaber.com/images/images/haber/214035/1200x675yandex-turkiye-2026-yili-verilerini-acikladi.jpg",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "b659bcc244fc",
@@ -12540,7 +12669,33 @@
    "published": "2026-12-10T11:15:00Z",
    "summary": "Tether, telefonda ve bilgisayarda çalışabilen iki TranscribePsy2 konuşma tanıma modeli yayımladı. Açıklanan dil listelerinde Türkçe desteği ise bulunmuyor.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Tether ses kayıtlarını yazıya çeviren TranscribePsy2 modellerini çıkardı ancak sistemde Türkçe dil desteği bulunmuyor.",
+    "text": [
+     "Tether AI Research, ses kayıtlarını metne dönüştürmek amacıyla geliştirilen TranscribePsy2 adlı iki yeni konuşma tanıma modelini duyurdu. Hem telefonlarda hem de dizüstü bilgisayarlarda çalışabilen bu yapılar, büyüklüklerine göre farklı dil seçenekleri sunuyor.",
+     "Büyük model yirmi beş dili desteklerken, küçük model sekiz dille sınırlı kalıyor. Her iki sürümün dil listesinde de Türkçe yer almıyor; bu nedenle uygulamanın çok dilli yapısı Türkçe sesler için geçerli değil. Büyük modelde ayrıca konuşma sırasındaki tekrarları temizleyen isteğe bağlı bir mod da bulunuyor.",
+     "Modeller ekran kartı üzerinde veya yerel cihazlarda çalıştırılabiliyor. Şirket, yeni araçların canlı ses akışını desteklemediğini, yalnızca tamamlanmış ses parçalarını işleyebildiğini belirtiyor."
+    ],
+    "points": [
+     "TranscribePsy2 iki farklı boyutta konuşma tanıma modeli sunuyor.",
+     "Modellerin desteklediği diller arasında Türkçe bulunmuyor.",
+     "Sistemler canlı ses akışını değil, hazır kayıtları işliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modelinin eğitim sürecinde öğrendiği ve kararlarını vermesini sağlayan sayısal değerler."
+     },
+     {
+      "term": "GGUF",
+      "explain": "Yapay zekâ modellerinin yerel cihazlarda ve bilgisayarlarda çalıştırılmasını sağlayan bir dosya biçimi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T01:36:26Z"
+   }
   },
   {
    "id": "2d0cace3c1ae",
@@ -12629,7 +12784,7 @@
    "published": "2026-12-10T10:39:00Z",
    "summary": "Dünya genelinde son dönemde açıklanandan çok daha fazla kişinin yapay zeka destekli siber saldırıların kurbanı olduğu öne sürüldü.",
    "image": null,
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "6b534c8fb4fa",
@@ -12755,7 +12910,30 @@
    "summary": "Kısa süre önce gerçekleşen Çin ila Orta Asya arasındaki İş Birliği Forumu Nanjing İnisiyatifi’ni ortaya koydu; bu dokuz maddelik program Çin’i Orta Asya’nın ekonomik, sosyal ve siyasi gelişimine sıkı bir biçimde dahil etmeyi hedefliyor. Belge, ulaştırma, temiz enerji, sanayi…",
    "image": null,
    "excerpt": "Kısa süre önce gerçekleşen Çin ila Orta Asya arasındaki İş Birliği Forumu Nanjing İnisiyatifi’ni ortaya koydu; bu dokuz maddelik program Çin’i Orta Asya’nın ekonomik, sosyal ve siyasi gelişimine sıkı bir biçimde dahil etmeyi hedefliyor. Belge, ulaştırma, temiz enerji, sanayi yatırımı, dijital gelişme ve eğitim değişim programları gibi pek çok alanda iş birliğini geliştirmeyi öngörüyor. Belge, […]\n\nThe post Çin’den Yapay Zeka ve Enerjiyle Orta Asya Atağı first appeared on Fortune Turkey .",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Çin ve Orta Asya ülkeleri arasında imzalanan Nanjing İnisiyatifi, dijital gelişim, temiz enerji ve yapay zeka alanlarında stratejik ortaklıklar kurmayı hedefliyor.",
+    "text": [
+     "Çin ile Orta Asya ülkeleri arasında düzenlenen İş Birliği Forumu kapsamında Nanjing İnisiyatifi duyuruldu. Toplam dokuz maddeden oluşan bu program, Çin'in bölgedeki ekonomik, sosyal ve siyasi alanlardaki gelişimine güçlü bir katkı sağlamayı amaçlıyor.",
+     "İmzalanan belge ulaştırma, sanayi yatırımları, eğitim değişim programları, temiz enerji ve dijital gelişme gibi geniş bir yelpazede iş birliği öngörüyor. Ortaklığın temelinde tarafların karşılıklı çıkar sağlayacağı bir strateji yer alıyor.",
+     "Bu hamle, Amerika Birleşik Devletleri ve Çin arasında yapay zeka konusunda yaşanan küresel yarışta Orta Asya'yı Pekin'in çizgisine taşıyor. Dijital alandaki ortak çalışmaların, temmuz ayında Çin liderliğinde kurulan Dünya Yapay Zeka İş Birliği Örgütü bünyesinde yürütülmesi planlanıyor.",
+     "Forum sırasında Kazakistan Başbakan Yardımcısı Serik Zhumangarin ülkesinin 2027 yılında Çin ile bir ortaklık kurmaya hazır olduğunu ifade etti. Ayrıca taraflar arasında rüzgar enerjisi ve tarım endüstrisi yatırımlarını içeren yaklaşık 1,37 milyar dolar değerinde on üç anlaşma imzalandı."
+    ],
+    "points": [
+     "Nanjing İnisiyatifi ile Çin ve Orta Asya arasında çok yönlü iş birliği hedefleniyor.",
+     "Dijital çalışmalar Dünya Yapay Zeka İş Birliği Örgütü çatısı altında şekillenecek.",
+     "Kazakistan ve Çinli şirketler arasında 1,37 milyar dolar değerinde anlaşmalar yapıldı."
+    ],
+    "glossary": [
+     {
+      "term": "Yönetişim",
+      "explain": "Bir sistemin, kurumun veya alanın kurallar, politikalar ve denetim mekanizmalarıyla yönetilmesi süreci."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T01:36:35Z"
+   }
   },
   {
    "id": "4ce1263a944f",
@@ -12807,7 +12985,7 @@
    "summary": "Kaspersky Küresel Araştırma ve Analiz Ekibi’nin (GReAT) yeni öngörüleri, 2027 yılında siber saldırıların daha kısa sürede gerçekleştirileceğine, otonom yapay zekâ destekli saldırı araçlarının kullanımının yaygınlaşacağına ve gelişmiş kalıcı tehdit (APT) gruplarının daha küçük ve…",
    "image": "https://im.haberturk.com/l/2026/12/10/ver1796894289/3933877/jpg/200x113",
    "excerpt": "Kaspersky Küresel Araştırma ve Analiz Ekibi’nin (GReAT) yeni öngörüleri, 2027 yılında siber saldırıların daha kısa sürede gerçekleştirileceğine, otonom yapay zekâ destekli saldırı araçlarının kullanımının yaygınlaşacağına ve gelişmiş kalıcı tehdit (APT) gruplarının daha küçük ve çevik operasyon ekiplerine dönüşeceğine işaret ediyor",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "cc99c1ca810c",
@@ -13054,7 +13232,34 @@
    "published": "2026-12-10T08:04:16Z",
    "summary": "Yapay zeka araçlarının saniyeler içinde görsel ve farklı sanat ürünleri oluşturabildiği bir dönemde insan emeği, sanatçının yaratıcı katkısı ve eserin ortaya çıkış süreci, bir yapıtın değerini belirleyen temel unsurlar arasında öne çıkıyor.",
    "image": null,
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekanın sanat alanındaki yaygın kullanımı eserlerin estetik algısını düşürürken, insan emeğini ve yaratım sürecini daha değerli hale getiriyor.",
+    "text": [
+     "Yapay zeka araçlarının saniyeler içinde görsel ve benzeri ürünler ortaya koyabildiği günümüzde, bir sanat eserinin değeri yeniden tartışılıyor. Araştırmacılar, bir yapıtın yapımında yapay zekanın payı olduğunun anlaşılmasının izleyicilerin estetik yargılarını olumsuz yönde etkilediğini belirtiyor.",
+     "Yapılan son akademik çalışmalar, insanların yaratıcılık ve sahicilik kavramlarını doğrudan insan faktörüyle bağdaştırdığını gösteriyor. Algoritmalarla zahmetsizce elde edilen içerikler toplumda yapay zekayı boşlukla özdeşleştiren bir algı yaratırken, insan emeğiyle ortaya çıkan yapıtlar giderek nadide bir nitelik kazanıyor.",
+     "Uzmanlar, sanat piyasasında şeffaflığın şart olduğunu vurgulayarak eser üretiminde insan ile algoritmanın görev dağılımının net bir şekilde belirtilmesini istiyor. Sadece kısa komutlarla üretilen içerikler sanata duyulan güveni sarsarken, yaratım sürecini belgeleyen eskizler ve atölye çalışmaları gelecekte daha büyük önem taşıyacak.",
+     "Gelecekte sanat yapıtlarının kıymeti anlık ortaya çıkan sonuçlara göre değil, arkasındaki insan niyetine ve harcanan zamana göre belirlenecek. Fiziksel tablolar ve heykeller gibi yapay zekanın kolayca taklit edemediği geleneksel pratikler bu süreçte yeniden gözde olabilir."
+    ],
+    "points": [
+     "Yapay zeka katkısı bilindiğinde izleyicilerin estetik değerlendirmeleri düşüyor.",
+     "Sanat piyasasında yapay zeka kullanımının şeffaf şekilde etiketlenmesi gerekiyor.",
+     "İnsan emeği ve yaratım süreci gelecekte eserlerin en temel kıstası olacak."
+    ],
+    "glossary": [
+     {
+      "term": "Estetik değerlendirme",
+      "explain": "Bir sanat eserinin güzellik, yaratıcılık ve etki açısından zihinsel olarak süzgeçten geçirilip derecelendirilmesidir."
+     },
+     {
+      "term": "Sahicilik",
+      "explain": "Bir yapıtın gerçeğe uygunluğu, taklit olmayışı ve sanatçının özgün kimliğini yansıtma durumu."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T01:36:54Z"
+   }
   },
   {
    "id": "19b72728d396",
@@ -13066,7 +13271,7 @@
    "published": "2026-12-10T07:55:58Z",
    "summary": "Sanayi ve Teknoloji Bakanı Kacır, elektronik ve makine teknolojilerinden yapay zekaya, yeni nesil bilgi ve iletişim teknolojilerinden ileri üretim teknolojilerine kadar geniş bir yelpazede katma değerli yatırımları teşvik edeceklerini bildirdi.",
    "image": null,
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "3c9f6ee05813",
@@ -13077,7 +13282,38 @@
    "lang": "tr",
    "published": "2026-12-10T07:35:39Z",
    "summary": "Yapay zeka ile maden yatağı arayan Londra merkezli MINML, tohum turunda 8,27 milyon euro topladı. Şirket artık kendi kritik mineral projelerini geliştirecek.",
-   "image": "https://www.techinside.com/static/dikey-haber/2026/12/minml-yapay-zeka-maden-arama-yatirim-k263566.webp"
+   "image": "https://www.techinside.com/static/dikey-haber/2026/12/minml-yapay-zeka-maden-arama-yatirim-k263566.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâyla maden yatakları arayan MINML, yeni yatırım turunda 8,27 milyon euro toplayarak kendi mineral projelerini geliştirmeye odaklanacak.",
+    "text": [
+     "Londra merkezli MINML, yapay zekâ teknolojisi kullanarak yeni maden yatakları keşfeden bir girişim olarak dikkat çekiyor. Şirket, tohum yatırım turunda Contrarian Ventures ve Visionaries Tomorrow öncülüğünde 8,27 milyon euro topladı. Daha önceki yatırımlarla birlikte şirketin ulaştığı toplam fon miktarı 10,11 milyon euroyu buldu.",
+     "Aralık 2025'te Cambridge Üniversitesi'nden iki yer bilimci tarafından kurulan girişim, başlangıçta maden arama şirketlerine hizmet sunuyordu. Yeni elde edilen fonlarla birlikte iş modelini değiştiren şirket, bundan böyle kendi kritik mineral projelerini satın alıp geliştirmeyi hedefliyor. Ayrıca toplanan kaynak, veri altyapısını güçlendirmek ve ekibi büyütmek için kullanılacak.",
+     "Madencilik sektöründe keşif maliyetlerinin yüksek olmasına ve başarı oranlarının düşmesine dikkat çeken girişim, dağınık hâldeki sondaj kayıtlarını ve haritaları işleyerek yapay zekâ modellerini besliyor. Bu sistemler, en uygun sondaj noktalarını jeolojik gerekçeleriyle birlikte sıralıyor. Teknolojinin başarısı, ilk aylarda müşterilerden elde edilen gelirler ve yapılan saha testleriyle doğrulandı."
+    ],
+    "points": [
+     "MINML, tohum yatırım turunda 8,27 milyon euro fon topladı.",
+     "Girişim, hizmet satmak yerine kendi maden projelerini geliştirecek.",
+     "Yapay zekâ modelleri, sondaj yapılacak en uygun alanları sıralıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Tohum turu",
+      "explain": "Yeni kurulan bir şirketin ürün veya hizmetini geliştirmesi için aldığı ilk önemli aşama yatırımı."
+     },
+     {
+      "term": "Tungsten",
+      "explain": "Sanayide ve özellikle sert alaşımların yapımında kullanılan dayanıklı bir metal türü."
+     },
+     {
+      "term": "Jeolog",
+      "explain": "Dünyanın yapısını, taşları ve yer altı kaynaklarını inceleyen bilim insanı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-18T01:37:04Z"
+   }
   },
   {
    "id": "eabb92415583",
@@ -13089,7 +13325,8 @@
    "published": "2026-12-10T07:28:32Z",
    "summary": "Google bugün YouTube için iki önemli duyuru yaptı. İlk olarak platformun uzun süredir geliştirilen “benzerlik algılama sistemi” herkese açıldı. İlk aşamada yalnızca içerik üreticilerine sunulan bu sistem, kişilerin yüzlerinin yapay zeka ile değiştirilmiş ya da üretilmiş…",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/03/youtubeun-reklam-geliri-2025te-devlerin-toplamini-geride-birakti-660x371.jpg",
-   "excerpt": "Google bugün YouTube için iki önemli duyuru yaptı. İlk olarak platformun uzun süredir geliştirilen “benzerlik algılama sistemi” herkese açıldı. İlk aşamada yalnızca içerik üreticilerine sunulan bu sistem, kişilerin yüzlerinin yapay zeka ile değiştirilmiş ya da üretilmiş versiyonlarına yer veren içerikleri bulmasına yardımcı oluyor. Google’ın açıklamasına göre mobil sürüme de entegre edilen özelliği kullanmak için artık video yüklenmiş bir kanal sahibi olmak dahi gerekmiyor. YouTube’un ikinci yeniliği ise dağıtıma çıkarılan dinamik thumbnail (küçük resim) sistemi oldu."
+   "excerpt": "Google bugün YouTube için iki önemli duyuru yaptı. İlk olarak platformun uzun süredir geliştirilen “benzerlik algılama sistemi” herkese açıldı. İlk aşamada yalnızca içerik üreticilerine sunulan bu sistem, kişilerin yüzlerinin yapay zeka ile değiştirilmiş ya da üretilmiş versiyonlarına yer veren içerikleri bulmasına yardımcı oluyor. Google’ın açıklamasına göre mobil sürüme de entegre edilen özelliği kullanmak için artık video yüklenmiş bir kanal sahibi olmak dahi gerekmiyor. YouTube’un ikinci yeniliği ise dağıtıma çıkarılan dinamik thumbnail (küçük resim) sistemi oldu.",
+   "ai_tries": 1
   },
   {
    "id": "8ba5d3b7aca1",
@@ -13100,7 +13337,8 @@
    "lang": "tr",
    "published": "2026-12-10T06:15:00Z",
    "summary": "Cloudflare, açık kaynak security-audit-skill aracını yeniledi. Kod incelemesini parçalara bölen sürüm, bulguları ayrı denetliyor; model kullanım maliyeti var.",
-   "image": null
+   "image": null,
+   "ai_tries": 1
   },
   {
    "id": "862fddfa44eb",
