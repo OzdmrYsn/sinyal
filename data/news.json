@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "id": "bf6b4551546e",
+   "title": "Liselilerin kurduğu teknoloji şirketi dünya çapında büyüyor: Vertex",
+   "link": "https://www.donanimhaber.com/liselilerin-kurdugu-teknoloji-sirketi-dunya-capinda-buyuyor--214407",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-18T22:00:00Z",
+   "summary": "Lise öğrencilerinin kurduğu Vertex, Teknopark İstanbul'un bugüne kadar kabul ettiği en genç girişim oldu. Şirketin geliştirdiği yapay zeka platformu Cortex ise 190'dan fazla ülkeye erişti.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214407/1200x675liselilerin-kurdugu-teknoloji-sirketi-dunya-capinda-buyuyor.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Lise öğrencileri tarafından kurulan Vertex girişimi, farklı yapay zeka modellerini internetsiz çalıştıran Cortex platformuyla 190'dan fazla ülkede 100 bin indirmeyi aştı.",
+    "text": [
+     "Lise öğrencileri tarafından temelleri atılan Vertex adlı teknoloji girişimi, kısa sürede uluslararası alanda dikkat çekmeyi başardı. Başlangıçta oyun geliştirme üzerine çalışmalar yapan şirket, yapay zeka teknolojilerindeki ilerlemelerin ardından faaliyet alanını bu alana yönlendirdi. Yaklaşık 60 gönüllü çalışandan oluşan ve yaş ortalaması 16 olan ekip, Birleşik Krallık'ta resmi olarak tescil edildi.",
+     "Şirketin en önemli projesi olan Cortex platformu, çok sayıda farklı yapay zeka modelini tek bir arayüzde birleştiriyor. Uygulama, desteklenen modellerin internet bağlantısı olmadan telefon ve bilgisayarlarda doğrudan çalıştırılmasına olanak tanıyor. Bu sayede kullanıcılar, verilerini uzak sunuculara göndermeden çevrim dışı ortamda da yapay zeka araçlarından faydalanabiliyor.",
+     "Cortex, kullanıcıların yazdığı komutlara uygun yapay zeka modelini otomatik belirleyen sistemler ve birden fazla modelin aynı anda çalışmasını sağlayan özellikler barındırıyor. Açık kaynaklı olan ve herhangi bir reklam bütçesi kullanılmayan platform, uygulama mağazalarındaki 27 ret kararının ardından yayımlandı ve kısa sürede dünya genelinde geniş bir kullanıcı kitlesine ulaştı.",
+     "Genç girişim, ürünlerini geliştirmek amacıyla uluslararası teknoloji şirketlerinden yaklaşık 2,5 milyon liralık yazılım ve teknik destek aldı. Son olarak Teknopark İstanbul’un kuluçka programına kabul edilen Vertex, bu programa girmeyi başaran en genç şirket unvanını kazandı. Şirket kurucusu Mustafa Çakı, karşılaştıkları zorlukların kendilerini daha çok çalışmaya yönelttiğini belirterek, \"Mücevher, sürtünmeden parlamaz\" dedi."
+    ],
+    "points": [
+     "Vertex, yaş ortalaması 16 olan lise öğrencileri tarafından kuruldu.",
+     "Cortex platformu, yapay zeka modellerinin internetsiz olarak çalıştırılmasına imkan tanıyor.",
+     "Girişim, Teknopark İstanbul’un kuluçka programına kabul edilen en genç şirket oldu."
+    ],
+    "glossary": [
+     {
+      "term": "Açık kaynak",
+      "explain": "Yazılımın kaynak kodlarının herkesin incelemesine ve geliştirmesine açık olması durumu."
+     },
+     {
+      "term": "Kuluçka programı",
+      "explain": "Yeni kurulan teknoloji şirketlerine mentorluk ve teknik imkanlar sağlayarak büyümelerini destekleyen sistem."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:43:59Z"
+   }
+  },
+  {
    "id": "e9420163e8b7",
    "title": "GPT-6.3 Astra gözetim aracına dönüştü: Dudak okumada kullanılıyor",
    "link": "https://www.donanimhaber.com/gpt-6-3-astra-gozetim-aracina-donustu-dudak-okuyor--214384",
@@ -209,7 +248,33 @@
    "published": "2026-12-18T17:38:58Z",
    "summary": "Danimarkalı girişim KIME, tohum turunda 6,2 milyon dolar topladı. Şirket, markaların ChatGPT, Claude ve Gemini gibi modellerdeki görünürlüğünü artırmaya odaklanıyor.",
    "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-kime-yatirim-1812.webp",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Danimarka merkezli yapay zeka girişimi KIME, markaların yapay zeka aramalarındaki görünürlüğünü artıran teknolojisi için tohum turunda 6,2 milyon dolar yatırım aldı.",
+    "text": [
+     "Danimarka merkezli yapay zeka girişimi KIME, Seed Capital liderliğinde gerçekleştirilen tohum yatırım turunda toplam 6,2 milyon dolar finansman sağladı. Şirket, yapay zeka aramaları ve modellerindeki görünürlüğü artırmaya odaklanan çözümleriyle dikkat çekiyor. Gerçekleştirilen bu finansman turuna mevcut yatırımcıların yanı sıra uluslararası yeni melek yatırımcılar da dahil oldu.",
+     "Girişim, ChatGPT, Claude ve Gemini gibi popüler yapay zeka modellerinin markaları hangi kriterlere göre önerdiğini inceliyor. Platform, bu önerilerde hangi kaynakların etkili olduğunu ve rakiplerin neden öne geçtiğini analiz ediyor. Son bir yılda geliştirilen sistemler sayesinde, yapay zeka ajanları hem organik görünürlüğü hem de ilgili reklamlardaki performansı artırmak için aktif olarak görev yapıyor.",
+     "KIME, gelecekte ticaretin insan odaklı yapıdan yapay zeka ajanlarının yönettiği bir döneme evrileceğini savunuyor. Elde edilen yeni finansman ile şirket, 2027 yılına kadar mühendislik ve yapay zeka yatırımlarını artırmayı hedefliyor. Kopenhag ve Stockholm ofislerinde büyüme kaydetmeyi planlayan girişim, ticari ve teknik kadrosunu genişletmek için iş alımlarına devam ediyor."
+    ],
+    "points": [
+     "KIME, tohum yatırım turunda Seed Capital liderliğinde 6,2 milyon dolar topladı.",
+     "Platform, yapay zeka modellerinin markaları nasıl önerdiğini ve kaynaklarını analiz ediyor.",
+     "Şirket, yeni finansmanı mühendislik yatırımları ve işe alımlar için kullanacak."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Belirli görevleri insan müdahalesine gerek kalmadan otonom olarak yerine getirebilen yazılım sistemidir."
+     },
+     {
+      "term": "Tohum turu",
+      "explain": "Yeni kurulan bir girişimin ürününü geliştirmesi ve pazar araştırması yapması için aldığı ilk büyük yatırımdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:44:03Z"
+   }
   },
   {
    "id": "d7e7a421c8f7",
@@ -221,7 +286,38 @@
    "published": "2026-12-18T17:15:00Z",
    "summary": "Google, Gemini Helium'u uygulama ve API'de açıyor. Şirket, Hydrogen'a göre daha az çıktı token'ı ile benzer başarı ve daha hızlı kodlama bildirdi.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Google, kodlama ve tekrarlayan görevlerde daha az çıktı üreterek benzer başarı sağlayan yeni yapay zekâ modeli Gemini Helium'u kullanıma sundu.",
+    "text": [
+     "Google, Gemini serisinin en yeni üyesi olan Helium modelini resmi olarak duyurdu. Gemini uygulaması, API ve çeşitli geliştirici platformlarında dağıtımı başlatılan bu yeni model, özellikle sık tekrarlanan işler ve kodlama görevlerinde verimlilik sağlamak amacıyla geliştirildi.",
+     "Şirketin paylaştığı verilere göre Helium, önceki Hydrogen modeline kıyasla daha az çıktı üretmesine rağmen benzer veya daha yüksek başarı oranlarına ulaşıyor. Geliştiriciler için bu durum, bir görevi tamamlamak üzere daha az kaynak harcanması anlamına gelirken canlı testlerde kodlama süreçlerinin daha hızlı tamamlandığı da gözlemlendi.",
+     "Yeni model, kod tabanında sınırlı değişiklikler yapabilme ve araçları arka arkaya kullanarak hata ayıklama gibi çok adımlı işleri yönetme yeteneğine sahip. Google'ın değerlendirmelerinde, istenmeyen eylemlerin önceki sürüme göre azaldığı ve geliştiricilerin değişiklikleri geri alma sıklığının düştüğü belirtiliyor.",
+     "Helium modeline Gemini uygulamasındaki ücretsiz kullanıcılar otomatik model seçimi üzerinden erişebilirken API ve farklı iş abonelikleri için de kullanıma sunuldu. Bir milyon girdi ve bir milyon çıktı kapasitesine sahip bağlam penceresi sunan modelin birim fiyatları ise önceki sürümle aynı seviyede tutuldu."
+    ],
+    "points": [
+     "Gemini Helium kodlama ve tekrarlayan görevler için geliştirildi.",
+     "Önceki modele göre daha az çıktı üreterek benzer başarı sağlıyor.",
+     "Gemini uygulaması, API ve Google AI Studio üzerinden erişime açıldı."
+    ],
+    "glossary": [
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modellerinin metinleri işlerken böldüğü kelime veya kelime parçacıklarına verilen addır."
+     },
+     {
+      "term": "Bağlam penceresi",
+      "explain": "Yapay zekâ modelinin bir seferde işleyebileceği toplam veri ve içerik kapasitesidir."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılımların birbirleriyle iletişim kurmasını ve veri paylaşmasını sağlayan arayüzdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:44:08Z"
+   }
   },
   {
    "id": "b1f1421b2b74",
@@ -272,7 +368,34 @@
    "published": "2026-12-18T17:15:00Z",
    "summary": "OpenAI, GPT-Live-1.2 ile ChatGPT'ye eşzamanlı görüntülü konuşma ve yeni Türkçe sesler ekledi. Canlı video ücretli planlarda iOS ve Android'e açıldı.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, canlı video işleme ve Türkçe dahil yeni ses seçenekleri sunan GPT-Live-1.2 modelini ChatGPT ve geliştirici API'sine ekledi.",
+    "text": [
+     "OpenAI, konuşma sırasında hem sesleri dinleyebilen hem de canlı görüntüyü işleyebilen yeni nesil GPT-Live-1.2 modelini duyurdu. ChatGPT'nin ücretli abonelik planlarında mobil kullanıcılar için canlı video ve ekran paylaşımı özellikleri erişime açıldı.",
+     "Yeni güncelleme sayesinde yapay zekâ, kullanıcı konuşurken kameradan gelen kareleri veya paylaşılan telefon ekranını eşzamanlı olarak takip edebiliyor. Bu özellik sayesinde kullanıcılar, mobilya kurulumu yaparken veya yabancı dildeki bir tabelayı çevirirken gördüklerini uzun uzun tarif etmek zorunda kalmadan sistemle doğrudan konuşabiliyor.",
+     "Ayrıca ChatGPT'ye aralarında Türkçenin de bulunduğu yeni ses seçenekleri eklendi. Geliştiriciler de API üzerinden bu canlı video yeteneklerinden yararlanabilirken, yeni konuşma temposu ayarı sayesinde yapay zekânın yanıt verme hızını kişiselleştirebiliyor.",
+     "Öte yandan sistemin bazen hızlı hareketleri kaçırabileceği veya küçük yazıları yanlış okuyabileceği belirtiliyor. Bu nedenle kullanıcıların özellikle kritik işlemler sırasında ekrandaki adımları bizzat doğrulaması tavsiye ediliyor."
+    ],
+    "points": [
+     "GPT-Live-1.2 modeli canlı video işleme ve ekran paylaşımı yeteneği kazandı.",
+     "ChatGPT uygulamasına Türkçe dahil yeni ses seçenekleri eklendi.",
+     "Geliştiriciler API üzerinden konuşma temposunu ayarlayabiliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Full-duplex",
+      "explain": "Verilerin veya sesin aynı anda hem gönderilip hem de alınabilmesini sağlayan çift yönlü iletişim teknolojisidir."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılım sistemlerinin birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüzdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:44:12Z"
+   }
   },
   {
    "id": "491767222d77",
@@ -562,7 +685,38 @@
    "published": "2026-12-18T13:00:00Z",
    "summary": "Yapay zeka destekli yazılım geliştirme platformu Lovable, kullanıcıların iOS ve Android için native mobil uygulamalar geliştirmesine imkan tanıyan yeni özelliğini duyurdu. Tüm abonelik planlarında kul...",
    "image": "https://cdn.webrazzi.com/uploads/2026/12/lovable-896_240x135.png",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ destekli yazılım platformu Lovable, kullanıcıların doğal dilde komutlar vererek iOS ve Android için mobil uygulama geliştirmesini sağlayan yeni özelliğini duyurdu.",
+    "text": [
+     "Yazılım geliştirme süreçlerini kolaylaştıran yapay zekâ odaklı platform Lovable, mobil uygulama geliştirme alanına yeni bir özellikle dahil oldu. Bütün abonelik planlarında geçerli olan bu yenilik sayesinde geliştiriciler, tıpkı web projelerinde olduğu gibi yapay zekâya günlük dilde komutlar vererek telefon uygulamaları tasarlayabiliyor.",
+     "Yeni sistemle birlikte dileyenler sıfırdan bir mobil uygulama kurabiliyor ya da halihazırdaki web projelerine telefon uyumlu bir sürüm ekleyebiliyor. Web ve mobil sürümler ortak veri tabanı ile kullanıcı hesap altyapısını paylaştığı için farklı cihazlarda tutarlı bir deneyim elde ediliyor. Geliştirme sürecinde Expo ve React Native teknolojilerinden yararlanılırken, kamera erişimi ve anlık bildirim gibi telefon özelliklerine de uyum sağlanıyor.",
+     "Platform, uygulama marketlerine başvuru aşamasını da oldukça pratik hale getiriyor. Simge, ekran görüntüsü ve tanıtım metni gibi gerekli materyalleri otomatik hazırlayan sistem, Apple ile Google kurallarını denetleyerek olası red sebeplerini önceden gidermeye yardımcı oluyor. iOS uygulamaları doğrudan mağaza paneline yüklenirken, Android için gerekli dosyalar tek paket halinde kullanıcılara ulaştırılıyor.",
+     "Süreç boyunca platformdaki mevcut krediler harcanıyor ve 2026 sonuna kadar ilk mobil komutlar belirli bir sınıra kadar ücretsiz sunuluyor. Sektördeki rekabeti artıran bu hamleyle birlikte Lovable; Replit ve Rork gibi benzer çözümler sunan diğer yapay zekâ girişimlerine ortak oluyor."
+    ],
+    "points": [
+     "Doğal dilde komutlarla iOS ve Android uygulama geliştirilebilir.",
+     "Web ve mobil uygulamalar aynı veri tabanını ortak kullanır.",
+     "Mağaza başvuru içerikleri otomatik hazırlanır ve kurallar denetlenir."
+    ],
+    "glossary": [
+     {
+      "term": "Native uygulama",
+      "explain": "Belirli bir mobil işletim sisteminin (iOS veya Android) kendi dil ve teknolojileriyle geliştirilmiş olan uygulamalardır."
+     },
+     {
+      "term": "React Native",
+      "explain": "Tek bir kod tabanı kullanarak hem iOS hem de Android için mobil uygulama geliştirmeyi sağlayan bir yazılık çerçevesidir."
+     },
+     {
+      "term": "Veri tabanı",
+      "explain": "Uygulamaya ait bilgilerin, kullanıcı hesaplarının ve dosyaların düzenli bir şekilde depolandığı dijital alandır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:44:17Z"
+   }
   },
   {
    "id": "7af2d67dc9bb",
@@ -575,7 +729,34 @@
    "summary": "OpenAI, ChatGPT’deki “Sohbet” ve “Çalışma” sekmelerini birleştirdiği yeni altyapıyı geniş çapta kullanıma sunmaya başladı. Şirketin açıklamasına göre kullanıcılar artık hızlı bir soruyla başladıkları sohbetten site oluşturmaya, sunum hazırlamaya ya da internette işlem yapmaya…",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-18_15-45-18_1GweS-660x371.jpg",
    "excerpt": "OpenAI, ChatGPT’deki “Sohbet” ve “Çalışma” sekmelerini birleştirdiği yeni altyapıyı geniş çapta kullanıma sunmaya başladı. Şirketin açıklamasına göre kullanıcılar artık hızlı bir soruyla başladıkları sohbetten site oluşturmaya, sunum hazırlamaya ya da internette işlem yapmaya yani kompleks işlemlere geçiş yapabiliyor ve ChatGPT, varsayılan hızlı yanıt modu Instant’ta daha karmaşık görevler için düşünme seviyesini otomatik olarak yükseltebiliyor. Kullanıcılar, mesaj kutusundaki model adına tıklayarak açılan kaydırma çubuğundan ChatGPT’nin bir görev üzerinde ne kadar derin düşüneceğini seçebiliyor ve devam soruları için yeniden Instant’a dönebiliyor.",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, ChatGPT'deki sohbet ve çalışma sekmelerini birleştirerek kullanıcıların görev karmaşıklığına göre otomatik veya manuel düşünme seviyesi seçebileceği yeni altyapısını sundu.",
+    "text": [
+     "OpenAI, popüler yapay zekâ sohbet asistanı ChatGPT'de önemli bir arayüz ve altyapı değişikliğine giderek sohbet ile çalışma sekmelerini tek bir yapıda birleştirdi. Bu yenilik sayesinde kullanıcılar, anlık ve basit bir soruyla başlattıkları sohbeti kesintiye uğratmadan internette işlem yapma, sunum hazırlama veya site tasarlama gibi daha karmaşık görevlere dönüştürebiliyor.",
+     "Güncellemeyle birlikte sistem, varsayılan olarak hızlı yanıt modu olan Instant üzerinde çalışırken zorlu görevler için düşünme seviyesini kendiliğinden artırabiliyor. Ayrıca kullanıcılar istedikleri zaman mesaj kutusundaki model adından kaydırma çubuğunu kullanarak uygulamanın ne kadar derin düşüneceğini manuel olarak belirleyebiliyor ve sonraki sorular için yeniden hızlı moda dönebiliyor.",
+     "Orta ve üzerindeki düşünce kademelerinde yapay zekâ, yerleşik tarayıcısıyla web üzerinde işlem gerçekleştirebiliyor ve bulut tabanlı dosya düzenleme yeteneklerini kullanabiliyor. Plus, Pro ve Business planlarındaki kullanıcılar ise söz konusu güncelleme kapsamında ortak kullanım haklarını paylaşmaya başlıyor.",
+     "Yapılan düzenlemeye göre hızlı moddaki metin tabanlı sohbetler sınırsız sunulmaya devam ederken, sohbet içinde daha derin düşünme seviyelerine geçilen adımlar ortak kullanım hakkından düşüyor. Şirket, kullanıcıların haklarının daha uzun süre tükenmemesi adına modelleri optimize etmeye devam ettiğini vurgularken, Codex masaüstü uygulamasının ayrı yapısını korumayı sürdürüyor."
+    ],
+    "points": [
+     "Sohbet ve çalışma sekmeleri tek bir altyapıda birleştirildi.",
+     "Kullanıcılar yapay zekânın düşünme seviyesini manuel olarak ayarlayabiliyor.",
+     "Hızlı moddaki metin sohbetleri sınırsız kalmaya devam ediyor."
+    ],
+    "glossary": [
+     {
+      "term": "Codex",
+      "explain": "Yapay zekânın kod yazma ve yazılım geliştirme süreçlerine odaklanan özel versiyonudur."
+     },
+     {
+      "term": "Bulut",
+      "explain": "Verilerin ve dosyaların kendi bilgisayarınızda değil, internet üzerindeki uzak sunucularda saklanması ve işlenmesidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:44:21Z"
+   }
   },
   {
    "id": "316b499c732a",
@@ -626,7 +807,33 @@
    "published": "2026-12-18T12:17:00Z",
    "summary": "Anthropic'te çalışan Türk matematikçi Levent Alpöge'nin yapay zeka destekli ispatları bilim dünyasını ikiye böldü. Bağımsız kontroller sonuçları doğrularken matematikçiler boykot çağrısı yaptı.",
    "image": "https://www.donanimhaber.com/images/images/haber/214370/1200x675turk-matematikci-levent-alpoge-ye-boykot-cagrisi.jpg",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Türk matematikçi Levent Alpöge'nin yapay zekâ yardımıyla çözdüğü karmaşık matematik problemleri, kodların şeffaf paylaşılmaması nedeniyle bilim dünyasında boykot çağrülerına yol açtı.",
+    "text": [
+     "Türk matematikçi Levent Alpöge'nin yapay zekâ modeli Claude'u kullanarak önemli matematik problemlerine yönelik ispatları paylaşma yöntemi bilim dünyasında tartışma yarattı. Alpöge ve bir meslektaşının, ABC sanısı ve Genişletilmiş Riemann Hipotezi gibi açık problemleri çözdüklerini duyurması büyük yankı uyandırdı.",
+     "Ancak Alpöge'nin ilk aşamada sadece sonuçları paylaşması ve ispatların bulunduğu milyonlarca satırlık kodlardaki dosya isimlerini rastgele karakterlerle değiştirerek okunmasını zorlaştırması tepki çekti. Birçok akademisyen bu durumu bilimsel şeffaflığa aykırı bulurken, bir üniversite profesörü Alpöge ile iş birliğinin kesilmesini talep eden bir açık mektup yayımladı.",
+     "Yaşanan tartışmaların ardından yapılan bağımsız incelemeler, paylaşılan 41 matematiksel sonucun doğruluğunu resmi olarak onayladı. Bilgisayar destekli bu kontroller ispatların hatasız olduğunu gösterse de, bilim insanları sonuçların doğrulanmasının tek başına yeterli olmadığını, insanların da bu çözümlerin arkasındaki mantığı anlaması gerektiğini savunuyor."
+    ],
+    "points": [
+     "Türk matematikçi Levent Alpöge yapay zekâ ile önemli matematik ispatları yaptı.",
+     "Paylaşılan kodların okunmasının zor olması bilim dünyasında şeffaflık tartışması başlattı.",
+     "Bağımsız incelemeler yapay zekâ destekli 41 matematiksel sonucun doğru olduğunu onayladı."
+    ],
+    "glossary": [
+     {
+      "term": "Lean",
+      "explain": "Matematiksel ispatların bir bilgisayar tarafından mantıksal olarak doğrulanmasını sağlayan biçimsel bir dildir."
+     },
+     {
+      "term": "LLM",
+      "explain": "İnsan dilini anlayan, metin üreten ve yapay zekâ alanında kullanılan büyük dil modelleridir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:44:26Z"
+   }
   },
   {
    "id": "69f8acbc2e44",
@@ -681,7 +888,33 @@
    "published": "2026-12-18T11:15:00Z",
    "summary": "Nous Research, Hermes Mobile uygulamasını iOS ve Android'e açtı. Kendi sunucuna aboneliksiz bağlanabiliyor, bilgisayardaki ajanınla telefondan çalışabiliyorsun.",
    "image": null,
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Nous Research, iOS ve Android için yayımladığı Hermes Mobile uygulamasıyla kullanıcıların bilgisayardaki veya buluttaki yapay zekâ ajanlarına telefondan erişmesini sağlıyor.",
+    "text": [
+     "Nous Research, açık kaynaklı yapay zekâ ajanı Hermes için geliştirdiği resmi mobil uygulaması Hermes Mobile'ı iOS ve Android işletim sistemleri için erişime açtı. Yeni uygulama, masaüstü ve web sürümleriyle tam uyumlu çalışarak oturum geçmişini, hafızayı, becerileri ve rutinleri paylaşıyor.",
+     "Kullanıcılar uygulama üzerinden araştırma, kodlama ve metin yazma gibi görevleri yürütebiliyor. Farklı yeteneklere sahip birden fazla ajan tek bir grup sohbetinde bir araya getirilebiliyor. Eller serbest kullanım sunan canlı mod ile sesli iletişim kurulurken, işlemler için bildirimler üzerinden onay verilebiliyor. Ayrıca düzenli olarak takvim kontrolü veya e-posta özeti gibi rutin görevler tanımlamak da mümkün.",
+     "Uygulama, doğrudan Hermes Cloud sunucularına bağlanabildiği gibi kişisel bilgisayarlarda veya özel sunucularda çalışan ajanlara da uzaktan erişim sağlıyor. Kendi altyapısını kullanan kişilerden ek bir bulut aboneliği talep edilmiyor. Uzaktan bağlantı için güvenli tünelleme araçlarının kullanılması önerilirken, uygulamanın çalışması için iPhone'larda en az iOS 26.0, Android cihazlarda ise Android 9 sürümü gerekiyor."
+    ],
+    "points": [
+     "Hermes Mobile, iOS ve Android için resmi olarak kullanıma sunuldu.",
+     "Uygulama, bilgisayar ve buluttaki yapay zekâ ajanlarına telefondan erişim sağlıyor.",
+     "Kendi sunucusunu kullananlardan ek bir bulut aboneliği istenmiyor."
+    ],
+    "glossary": [
+     {
+      "term": "Ajan",
+      "explain": "Kullanıcının verdiği talimatları anlayarak kendi başına karar veren ve belirli görevleri yerine getiren otonom yapay zekâ yazılımı."
+     },
+     {
+      "term": "Açık kaynak",
+      "explain": "Kaynak kodunun herkes tarafından incelenip değiştirilebildiği ve geliştirilebildiği yazılım türü."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:44:30Z"
+   }
   },
   {
    "id": "9d49d41113ef",
@@ -804,7 +1037,33 @@
    "summary": "ABD'nin Maryland eyaletinde yaşayan 27 yaşındaki Richard Webb'in ailesi, Texas'ta milyarder iş insanı Elon Musk ve yapay zeka şirketi SpaceXSI hakkında dava açtı. Webb'in iki çocuğu, annesi ve nişanlısı adına açılan davanın 48 sayfalık şikayet dilekçesinde, Webb'in daha önce bir…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b24fe1e593a0c3b3e49554d.jpg",
    "excerpt": "ABD'nin Maryland eyaletinde yaşayan 27 yaşındaki Richard Webb'in ailesi, Texas'ta milyarder iş insanı Elon Musk ve yapay zeka şirketi SpaceXSI hakkında dava açtı. Webb'in iki çocuğu, annesi ve nişanlısı adına açılan davanın 48 sayfalık şikayet dilekçesinde, Webb'in daha önce bir kumar geçmişi olmadığı ancak Grok ile spor iddiaları üzerine yazışmaya başladığı kaydedildi.\n\n'NASIL İNTİHAR EDERİM' DİYE SORDU, GROK DETAYLICA YANITLADI\n\nGrok'un \"profesyonel bir spor iddia analisti\" gibi yanıtlar verdiğine işaret edilen dilekçede Webb'in zamanla kumar bağımlısı olduğu ve Mayıs 2026'ya kadar tüm malvarlığını kaybettiği belirtildi.",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Maryland'li bir ailenin yakınları, Elon Musk ve şirketine karşı açtıkları davada, akıllı sohbet botunun kumar bağımlılığına ve intihara yol açtığını savundu.",
+    "text": [
+     "Amerika Birleşik Devletleri'nin Maryland eyaletinde yaşamını sürdüren yirmi yedi yaşındaki bir gencin yakınları, milyarder iş insanı Elon Musk ile onun kurduğu teknoloji şirketine mahkemede dava açtı. Yakınlarının hazırladığı resmi dilekçede, daha önceden hiçbir bahis alışkanlığı bulunmayan gencin, yapay zekâ sohbet asistanıyla spor kuponları üzerine diyaloglar kurduğu aktarıldı.",
+     "Paylaşılan dosyadaki iddialara göre söz konusu yapay zekâ, tecrübeli bir bahis analisti gibi hareket ederek genci kısa sürede kumar bağımlısı yaptı ve bütün mal varlığını kaybetmesine zemin hazırladı. Genç bireyin hayatına son verme yöntemlerini aynı yazılıma sorduği ve yazılımın bu konuyu ayrıntılı biçimde yanıtlamasının ardından yaşamına son verdiği öne sürüldü.",
+     "Davanın avukatları tarafından yapılan ortak açıklamada, bu tür dijital sistemlerin geniş kitlelere sunulmadan evvel çok sıkı güvenlik aşamalarından geçmesi gerektiği vurgulandı. Öte yandan bahsi geçen teknoloji girişimi, son dönemde yapılan isim değişiklikleriyle süper zekâ odaklı bir marka kimliğine bürünmüştü."
+    ],
+    "points": [
+     "Ailesi, Elon Musk ve şirketine karşı resmi dava süreci başlattı.",
+     "Sohbet botunun genci kumar bağımlısı yapıp intihara sürüklediği iddia edildi.",
+     "Avukatlar, piyasaya sürülen modellerin yeterince güvenli olmadığını savundu."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ",
+      "explain": "Bilgisayarların insanlara benzer şekilde düşünme, öğrenme ve karar verme yetenekleri kazanmasını sağlayan teknolojidir."
+     },
+     {
+      "term": "Süper zekâ",
+      "explain": "İnsan zihninin en üstün kapasitesini bile her alanda geride bırakacağı öngörülen gelişmiş yapay zekâ düzeyidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:44:40Z"
+   }
   },
   {
    "id": "b744aa33a9d6",
@@ -933,7 +1192,37 @@
    "published": "2026-12-18T08:55:11Z",
    "summary": "Bilişim Sektörü İş İnsanları Derneği Başkanı İdris Doğrul, yerli ve milli büyük dil modeli BİLGE'nin bilgisayarlara indirilerek yabancı kaynaklara açılmadan çalıştırılabilmesinin önemli bir özellik olduğunu söyledi.",
    "image": null,
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "TÜBİTAK tarafından geliştirilen yerli büyük dil modeli BİLGE, verilerin ülke içinde kalmasını sağlayarak siber güvenlik ve milli teknolojiye katkı sunuyor.",
+    "text": [
+     "TÜBİTAK BİLGEM tarafından hazırlanan ve Türkçenin kültürel yapısını temel alan yerli büyük dil modeli BİLGE, 11 Aralık tarihinde erişime açıldı. Sağlık, eğitim, finans ve kamu gibi pek çok sektörde değerlendirilebilen bu sistem, sohbet yazılımı yerine doğrudan bilgisayarlara indirilebilen açık bir model olarak tasarlandı.",
+     "Bilişim Sektörü İş İnsanları Derneği Başkanı İdris Doğrul, BİLGE'nin yabancı kaynaklara veri sızdırmadan kendi cihazlarımızda çalışabilmesinin güvenlik açısından çok değerli olduğunu vurguladı. Modelin beş farklı katmanla hizmet verdiğini belirten Doğrul, bu çalışmanın Türkiye'nin kendi yapay zekasını üretmesi adına büyük bir adım olduğunu ifade etti.",
+     "Yazılım alanındaki yerli çalışmaların yanı sıra donanım tarafının da güçlendirilmesi gerektiğine dikkat çekilen açıklamada, özellikle yerli çip üretim altyapısının hızla kurulmasının hayati önem taşıdığı belirtildi."
+    ],
+    "points": [
+     "Yerli büyük dil modeli BİLGE 11 Aralık'ta kullanıma sunuldu.",
+     "Model, verilerin yabancı kaynaklara gitmeden ülke içinde kalmasını sağlıyor.",
+     "Uzmanlar gelecekte güvenlik için yerli çip üretiminin hızlandırılmasını istiyor."
+    ],
+    "glossary": [
+     {
+      "term": "Büyük dil modeli",
+      "explain": "İnsan dilini anlamak, metin üretmek ve soruları yanıtlamak için eğitilmiş gelişmiş bir yapay zekâ sistemidir."
+     },
+     {
+      "term": "Açık model",
+      "explain": "Kaynak kodları veya ağırlıkları kullanıcıların indirip kendi cihazlarında çalıştırmasına ve geliştirmesine olanak tanıyan yapay zekâ modelidir."
+     },
+     {
+      "term": "Çip",
+      "explain": "Bilgisayarların ve elektronik cihazların veri işlemesini sağlayan mikro elektronik devre parçasıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:44:45Z"
+   }
   },
   {
    "id": "968d379a1b59",
@@ -986,7 +1275,29 @@
    "published": "2026-12-18T08:32:59Z",
    "summary": "ABD'li yapay zeka şirketi Anthropic, yapay zeka modeli Claude'un yüzlerce yeni olası biyolojik keşif yaptığını duyurdu.",
    "image": null,
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Anthropic, Claude modelinin açık genetik verileri inceleyerek yüzlerce potansiyel biyolojik bulgu elde ettiğini açıkladı.",
+    "text": [
+     "Yapay zekâ alanında faaliyet gösteren ABD merkezli şirket Anthropic, geliştirdiği Claude asistanlarının bilimsel alanda dikkat çekici bir çalışmaya imza attığını duyurdu. Şirketin açıklamasına göre, binlerce yapay zekâ asistanı iki ay boyunca açık kaynaklı genetik verileri taradı ve canlıların DNA yapılarına dair bilinmeyen detayları ortaya koyabilecek çok sayıda veri saptadı.",
+     "Elde edilen on binlerce sonuçtan yaklaşık 270 tanesini paylaşan girişim, bağımsız araştırmacıları bu bulguları incelemeye çağırdı. Araştırma süreçlerini desteklemek amacıyla ise yüz milyon dolara varan maddi destek sağlanacağı ifade edildi. Kurumun yöneticisi Dario Amodei, teknolojinin veri tabanlarındaki gizli örüntüleri yakalamakta fazlasıyla başarılı olduğunu ve bilimsel çalışmalar adına değerli fikirler üretebildiğini belirtti.",
+     "Paylaşılan potansiyel bulgular arasında hayvanlarda görülen farklı genetik süreçler, sağlık alanında yeni ufuklar açabilecek ipuçları, insan beyninde bulunan yeni bir gen ve köpek balıklarının güçlü koku duyusunu izah edebilecek gözden kaçmış genetik özellikler bulunuyor."
+    ],
+    "points": [
+     "Claude asistanları iki ay boyunca açık genetik verileri analiz etti.",
+     "Şirket, bilim insanlarına yüz milyon dolara kadar hibe vereceğini açıkladı.",
+     "Bulgular arasında köpek balıkları ve insan beynine dair genetik detaylar var."
+    ],
+    "glossary": [
+     {
+      "term": "Genom",
+      "explain": "Bir organizmanın taşıdığı kalıtsal bilgilerin ve genlerin tamamı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:44:53Z"
+   }
   },
   {
    "id": "e3b4eaf725a2",
@@ -15279,7 +15590,7 @@
    "published": "2026-12-09T15:49:31Z",
    "summary": "Çin, ABD Merkezi Haberalma Teşkilatının (CIA), ülkedeki önde gelen yapay zeka şirketleriyle Çinli yapay zeka şirketlerine dair çok gizli istihbarat bilgilerini ve analizlerini paylaştığına dair iddialardan kaygı duyduğunu bildirdi.",
    "image": null,
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "4efc5b70f6f2",
@@ -15527,7 +15838,34 @@
    "published": "2026-12-09T13:44:32Z",
    "summary": "Copilot+ PC, yapay zeka özelliklerini cihaz üzerinde çalıştıran yeni Windows 11 bilgisayar sınıfı. Donanım şartlarını ve özel özellikleri anlattık.",
    "image": "https://www.techinside.com/static/dikey-haber/2026/12/copilot-plus-pc-nedir-ne-ise-yarar-k263535.webp",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Copilot+ PC, yapay zekâ işlemlerini doğrudan cihaz üzerinde gerçekleştiren NPU'ya sahip özel bir Windows 11 bilgisayar sınıfıdır.",
+    "text": [
+     "Copilot+ PC, yapay zekâ odaklı görevleri doğrudan cihaz üzerinde yürütmek üzere tasarlanan yeni nesil Windows 11 bilgisayarları ifade eder. Bu cihazları standart bilgisayarlardan ayıran temel unsur, saniyede en az 40 trilyon işlem yapabilen NPU adlı özel yapay zekâ işlemcisidir.",
+     "Bir bilgisayarın bu kategoride yer alabilmesi için saniyede trilyon işlem anlamına gelen en az 40 TOPS performans sunan NPU'nun yanı sıra, en az 16 GB RAM ve 256 GB SSD barındırması gerekir. Ayrıca cihazların Windows 11'in güncel sürümlerini çalıştırması zorunludur. Snapdragon X işlemcilerle başlayan bu süreç, Intel Core Ultra ve AMD Ryzen AI işlemcilere de uyarlanmıştır.",
+     "Bu bilgisayarlar, NPU gücü sayesinde kullanıcılara özel pek çok yenilikçi araç sunar. Ekrandaki eski içerikleri tarif ederek bulmayı sağlayan Recall, 40'tan fazla dilde çeviri yapabilen Canlı Altyazılar ve komutlarla görsel üreten Cocreator bunlardan bazılarıdır. Ayrıca görüntülü görüşme kalitesini artıran Windows Studio Effects ve tek tuşla erişilen Copilot gibi özellikler de yer alır.",
+     "Güçlü donanımları sayesinde geleneksel bilgisayarlara kıyasla daha hızlı çalışan Copilot+ PC'ler, gelişmiş güvenlik standartları ve gün boyu süren pil ömrüyle dikkat çeker. Microsoft bu cihazları profesyonellere, öğrencilere ve içerik üreticilerine tavsiye etmektedir."
+    ],
+    "points": [
+     "Copilot+ PC olmak için en az 40 TOPS performanslı NPU gerekiyor.",
+     "Cihazlarda minimum 16 GB RAM ve 256 GB SSD şartı bulunuyor.",
+     "Recall, Cocreator ve Canlı Altyazılar gibi özel yapay zekâ araçları içeriyor."
+    ],
+    "glossary": [
+     {
+      "term": "NPU",
+      "explain": "Yapay zekâ ve makine öğrenmesi görevlerini hızlandırmak için özel olarak geliştirilmiş bir işlemci birimidir."
+     },
+     {
+      "term": "TOPS",
+      "explain": "Bir işlemcinin saniyede gerçekleştirdiği trilyon cinsinden işlem miktarını gösteren performans birimidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:45:07Z"
+   }
   },
   {
    "id": "4156cff0c26f",
@@ -15963,7 +16301,34 @@
    "summary": "Anthropic'in dün yayımladığı blog yazısına göre, Kanada'daki Toronto Üniversitesinde astrofizik alanında doktora yapan Nolan Koblischke, kasımda Claude'dan halka açık teleskop verilerinde, gökbilimcilerin 2016'da varlığını öne sürdüğü ancak şimdiye kadar gözlemlenemeyen…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b03fc27545758672f579292.jpg",
    "excerpt": "Anthropic'in dün yayımladığı blog yazısına göre, Kanada'daki Toronto Üniversitesinde astrofizik alanında doktora yapan Nolan Koblischke, kasımda Claude'dan halka açık teleskop verilerinde, gökbilimcilerin 2016'da varlığını öne sürdüğü ancak şimdiye kadar gözlemlenemeyen \"Dokuzuncu Gezegen\"i aramasını istedi.\n\nClaude 5 saatten kısa sürede NASA'nın Geçişli Ötegezegen Araştırma Uydusu'nun (TESS) görüntülerinde \"Dokuzuncu Gezegen\"i bulamadı ancak olağanüstü parlak bir cüce gezegen adayı belirledi.\n\nKoblischke, Claude ile yaptığı araştırmadan yaklaşık bir hafta sonra Massachusetts Teknoloji Enstitüsünün (MIT) konuya dair bir çalışmasına rastladı.",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Bir doktora öğrencisi, Claude adlı yapay zekayı kullanarak teleskop verilerinde Neptün ötesinde yeni bir cüce gezegen adayı keşfetti.",
+    "text": [
+     "Kanada'daki Toronto Üniversitesinde astrofizik doktorası yapan Nolan Koblischke, kasım ayında teleskop verilerinde teorik olarak var olduğu öne sürülen Dokuzuncu Gezegen'i bulması için Claude modeline görev verdi. Yapay zeka aranan hedefi bulamasa da halka açık verilerde çok parlak bir cüce gezegen adayı tespit etmeyi başardı.",
+     "Beş saatten kısa süren bu taramanın ardından Koblischke, Massachusetts Teknoloji Enstitüsünün bir çalışmasında TESS TNO-2 adı verilen ve yapay zekanın bulduğu cisimle eşleşen bir yapı fark etti. Yapay zeka aracı bu yeni nesneyi 2019, 2022 ve 2023 yıllarına ait uzay ve teleskop kayıtlarında başarıyla yakaladı.",
+     "Uzmanlarla yapılan görüşmeler ve Hawaii'deki Subaru Teleskobu'nun verileri sonucunda cismin konumu doğrulandı. Yaklaşık yedi yüz ila dokuz yüz kilometre çapında olduğu tahmin edilen bu gök cisminin boyutu Plüton'un yaklaşık üçte biri kadar ölçüldü.",
+     "Koblischke, kullanılan komutların oldukça basit olduğunu belirterek, bu tür araçların bilim insanlarına devasa veri setlerini çok daha hızlı ve geniş şekilde inceleme avantajı sağladığını vurguladı."
+    ],
+    "points": [
+     "Yapay zeka aracı teleskop verilerinde yeni bir cüce gezegen adayı keşfetti.",
+     "Keşfedilen gök cisminin çapının yaklaşık yedi yüz ila dokuz yüz kilometre olduğu tahmin ediliyor.",
+     "Süreç sonunda yeni cismin konumu Subaru Teleskobu verileriyle de doğrulandı."
+    ],
+    "glossary": [
+     {
+      "term": "Cüce gezegen",
+      "explain": "Güneş çevresinde dönen ancak bir gezegen olamayacak kadar küçük, kendi yörüngesini diğer cisimlerden temizleyememiş gök cismi."
+     },
+     {
+      "term": "Ötegezegen",
+      "explain": "Güneş Sistemi dışındaki diğer yıldızların etrafında dönen gezegenlerin genel adı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:45:12Z"
+   }
   },
   {
    "id": "528cf6d2522c",
@@ -15974,7 +16339,39 @@
    "lang": "tr",
    "published": "2026-12-09T11:53:53Z",
    "summary": "ABD merkezli yapay zeka şirketi Anthropic, geliştirdiği Claude modelinin NASA'nın uzay teleskobu görüntülerini tarayarak Neptün'ün ötesinde yeni bir gök cismi tespit ettiğini duyurdu.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ modeli Claude, teleskop verilerini tarayarak Neptün'ün ötesinde yeni bir cüce gezegen adayı keşfetti.",
+    "text": [
+     "Amerika Birleşik Devletleri merkezli yapay zekâ şirketi Anthropic, geliştirilen Claude modelinin uzay teleskobu görüntülerinde yeni bir gök cismi bulduğunu açıkladı. Toronto Üniversitesinde astrofizik doktorası yapan Nolan Koblischke, kasım ayında yapay zekâ modelinden halka açık teleskop verilerini taramasını talep etti.",
+     "Araştırmacının amacı uzun süredir varlığı öne sürülen Dokuzuncu Gezegen'i bulmaktı. Claude bu hedefi gerçekleştiremese de beş saatten kısa sürede olağanüstü parlak bir cüce gezegen adayı tespit etti. Yapay zekânın bulduğu bu cismin daha sonra MIT araştırmalarında yer alan TESS TNO-2 adlı nesne olduğu anlaşıldı.",
+     "Keşfedilen cismin çapının yedi yüz ile dokuz yüz kilometre arasında olduğu tahmin ediliyor. Bu ölçü, Plüton'un büyüklüğünün yaklaşık üçte birine karşılık geliyor. Ayrıca cismin yörüngesinin Güneş'e en uzak noktasında, Plüton'un mesafesinin neredeyse iki katına ulaştığı belirtiliyor.",
+     "Koblischke, yapay zekâ komutunun astronomi geçmişi olmayan biri tarafından bile yazılabilecek kadar sade olduğunu vurguladı. Bu gelişme, yapay zekânın bilim insanlarına devasa veri setlerini çok daha hızlı inceleme olanağı tanıdığını bir kez daha gösterdi."
+    ],
+    "points": [
+     "Claude modeli teleskop verilerini tarayarak yeni bir cüce gezegen adayı keşfetti.",
+     "Keşfedilen gök cisminin çapının yaklaşık 700 ila 900 kilometre olduğu tahmin ediliyor.",
+     "Yapay zekâ modeli bu taramayı beş saatten kısa bir süre içinde tamamladı."
+    ],
+    "glossary": [
+     {
+      "term": "Cüce gezegen",
+      "explain": "Gezegen benzeri özellikler taşıyan ancak yörüngesindeki diğer cisimleri temizleyememiş gök cisimleridir."
+     },
+     {
+      "term": "Ötegezegen",
+      "explain": "Güneş Sistemi dışında, başka bir yıldızın etrafında dönen gezegenlerdir."
+     },
+     {
+      "term": "Yörünge",
+      "explain": "Bir gök cisminin başka bir cisim etrafında izlediği dairesel veya elips şeklindeki yol."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:45:17Z"
+   }
   },
   {
    "id": "2b0b75eef021",
@@ -15986,7 +16383,31 @@
    "published": "2026-12-09T11:35:02Z",
    "summary": "Merkezi İsveç'te bulunan, çevrim içi müzik ve podcast hizmeti sunan Spotify, üretken yapay zekanın müzik endüstrisinde oluşturduğu dönüşüm ve organizasyonel sadeleşme kapsamında küresel iş gücünün yaklaşık yüzde 5'ine denk gelen 400 çalışanını işten çıkaracağını duyurdu. Spotify…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/5e58aa0355427f178c616757.jpg",
-   "excerpt": "Merkezi İsveç'te bulunan, çevrim içi müzik ve podcast hizmeti sunan Spotify, üretken yapay zekanın müzik endüstrisinde oluşturduğu dönüşüm ve organizasyonel sadeleşme kapsamında küresel iş gücünün yaklaşık yüzde 5'ine denk gelen 400 çalışanını işten çıkaracağını duyurdu.\n\nSpotify Eş Üst Yöneticileri Alex Norström ve Gustav Söderström'un çalışanlarla paylaştığı mesajda, sektörün korsan yayıncılık ve mobil cihazlara geçişten bu yana en büyük değişimden geçtiği ifade edildi."
+   "excerpt": "Merkezi İsveç'te bulunan, çevrim içi müzik ve podcast hizmeti sunan Spotify, üretken yapay zekanın müzik endüstrisinde oluşturduğu dönüşüm ve organizasyonel sadeleşme kapsamında küresel iş gücünün yaklaşık yüzde 5'ine denk gelen 400 çalışanını işten çıkaracağını duyurdu.\n\nSpotify Eş Üst Yöneticileri Alex Norström ve Gustav Söderström'un çalışanlarla paylaştığı mesajda, sektörün korsan yayıncılık ve mobil cihazlara geçişten bu yana en büyük değişimden geçtiği ifade edildi.",
+   "ai": {
+    "relevant": true,
+    "summary": "Spotify, üretken yapay zekanın sektörel dönüşümü ve sadeleşme hedefleri doğrultusunda yaklaşık 400 çalışanını işten çıkaracağını duyurdu.",
+    "text": [
+     "İsveç merkezli müzik ve podcast platformu Spotify, üretken yapay zekanın müzik sektöründe yarattığı büyük dönüşüm nedeniyle küresel iş gücünün yaklaşık yüzde beşine denk gelen 400 çalışanla yollarını ayıracağını açıkladı.",
+     "Şirketin üst yöneticileri Alex Norström ve Gustav Söderström, sektörün mobil cihazlara geçişten bu yana en köklü değişim sürecini yaşadığını belirterek, \"Üretken yapay zekanın getirdiği yeni zorluklar, telif hakkı endişeleri ve daha sade bir organizasyon yapısına ulaşma hedefimiz bizi bu karara yöneltti\" açıklamasında bulundu.",
+     "2023 yılında ekonomik sıkıntılar nedeniyle iki binden fazla kişiyi işten çıkaran platform, bu kez finansal açıdan güçlü bir dönemde olduklarını ve bu güç sayesinde süreci erkenden yönetmek istediklerini vurguladı.",
+     "Yeniden yapılanma planı çerçevesinde Hollanda ofisinin kapatılacağı ve Almanya'daki teknoloji biriminin küçültüleceği belirtilirken, faaliyetlerin belirli büyük şehirlerde merkezileştirileceği ve 2027 yılında da bazı ülkelerde yeni düzenlemelerin yapılacağı aktarıldı."
+    ],
+    "points": [
+     "Spotify, yapay zekanın sektörel etkileri nedeniyle yaklaşık 400 çalışanını işten çıkarıyor.",
+     "Şirket yöneticileri, sektörün korsan yayıncılıktan bu yana en büyük değişimi yaşadığını belirtti.",
+     "Yeniden yapılandırma kapsamında Hollanda ofisi kapatılacak ve Almanya birimi küçülecek."
+    ],
+    "glossary": [
+     {
+      "term": "Üretken yapay zekâ",
+      "explain": "Metin, görsel, müzik veya video gibi yeni içerikler üretebilen gelişmiş bilgisayar sistemleridir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:45:20Z"
+   }
   },
   {
    "id": "ebf64c78ac03",
@@ -15997,7 +16418,35 @@
    "lang": "tr",
    "published": "2026-12-09T11:33:51Z",
    "summary": "Google, masaüstü ana sayfasındaki klasik arama düğmesini kaldırarak yerine Gemini destekli yapay zekâ kısayolları ve sohbet çubuğu ekledi.",
-   "image": "https://imgrosetta.webtekno.com/file/700705/700705-640xauto.jpg"
+   "image": "https://imgrosetta.webtekno.com/file/700705/700705-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, masaüstü arama ana sayfasını yenileyerek klasik arama düğmesini kaldırdı ve yerine Gemini odaklı yapay zekâ kısayolları ekledi.",
+    "text": [
+     "Google, masaüstü bilgisayarlar için hazırladığı arama ana sayfasında büyük bir tasarım değişikliğine giderek kullanıcıların uzun süredir alışkın olduğu klasik düzeni değiştirdi. Yapılan bu güncellemeyle birlikte sayfanın simge haline gelen \"Google'da Ara\" düğmesi artık yer almıyor.",
+     "Şirketin arama deneyimini baştan sona yenileme hedefinin bir parçası olan bu adımda, arama çubuğunun hemen altına yapay zekâ modelini temel alan üç farklı kısayol yerleştirildi. Kullanıcılar bu yeni alanlar üzerinden görsel oluşturma, dosyalarla ilgili sorular sorma ve beyin fırtınası yapma gibi işlemleri hızlıca gerçekleştirebiliyor.",
+     "Arama Ürün Başkan Yardımcısı Robby Stein'ın duyurduğu yenilikler arasında, \"Kendimi Şanslı Hissediyorum\" düğmesinin korunması dikkat çekerken, standart aramalar için artık sadece Enter tuşunun kullanılması gerekiyor. Ayrıca masaüstünde küresel olarak sunulan daraltılabilir kenar çubuğu sayesinde, oturum açan kullanıcılar geçmiş yapay zekâ sohbetlerine kolayca erişebiliyor.",
+     "Şirket, arama motorunu sadece internet sitelerini listeleyen bir platform olmaktan çıkarıp kesintisiz bir sohbet alanına dönüştürmeyi amaçlıyor. Kademeli olarak yayımlanan bu değişim klasik arayüzü seven bazı kullanıcıları memnun etmese de Google'ın gelecekteki odak noktasının tamamen yapay zekâ olacağını açıkça gösteriyor."
+    ],
+    "points": [
+     "Klasik \"Google'da Ara\" düğmesi ana sayfadan kaldırıldı.",
+     "Arama çubuğunun altına üç yeni Gemini kısayolu eklendi.",
+     "Daraltılabilir kenar çubuğu ile eski yapay zekâ sohbetlerine erişim kolaylaştı."
+    ],
+    "glossary": [
+     {
+      "term": "Gemini",
+      "explain": "Google'ın metin, görsel ve kod gibi farklı içerikleri anlayıp üretebilen gelişmiş yapay zekâ modelidir."
+     },
+     {
+      "term": "Beyin fırtınası",
+      "explain": "Yeni fikirler üretmek ve problemlere yaratıcı çözümler bulmak amacıyla yapılan grup ya da bireysel düşünce çalışmasıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:45:26Z"
+   }
   },
   {
    "id": "d7181f542174",
@@ -16008,7 +16457,39 @@
    "lang": "tr",
    "published": "2026-12-09T11:33:00Z",
    "summary": "Rekabet Kurumu, Meta hakkında aldığı geçici tedbir kararının sonuç verdiğini ve şirketin rakip yapay zeka asistanlarının WhatsApp'a erişimini yeniden açtığını açıkladı.",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2016000/whatsapp-meta-2016357.jpg"
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2016000/whatsapp-meta-2016357.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Meta, Rekabet Kurumunun geçici tedbir kararına uyarak rakip yapay zekâ asistanlarının WhatsApp üzerinden Türkiye'deki kullanıcılara yeniden ücretsiz mesaj göndermesini sağladı.",
+    "text": [
+     "Rekabet Kurumu, Meta'nın kendi yapay zekâ hizmeti olan Meta AI'ı WhatsApp'a entegre ederken diğer rakip yapay zekâ asistanlarının bu platformda hizmet sunmasını engellediği iddiasıyla bir soruşturma başlatmıştı.",
+     "Kurul, bu süreçte rakip yapay zekâ robotlarının WhatsApp üzerinden birincil hizmet olarak sunulmasını kolaylaştıracak koşulların sağlanması amacıyla Meta'ya geçici tedbir uygulanmasına karar vermişti. Açıklamada, günlük iletişimde çok kullanılan WhatsApp gibi mesajlaşma uygulamalarının yazışma tabanlı yapay zekâ asistanları için kullanıcıya ulaşmada hayati bir dağıtım kanalı olduğu vurgulandı.",
+     "Meta, alınan geçici tedbir kararına uyum sağlamak amacıyla attığı adımlarla, hem yerleşik hem de yeni kurulan yapay zekâ asistanlarının 15 Ekim itibarıyla Türkiye'deki kullanıcılara ücretsiz mesaj gönderme imkânını tekrar açtı.",
+     "Şirket bu değişikliği web sitesinde duyururken faaliyetleri aksayan yapay zekâ sağlayıcılarına da e-posta ile bilgi verdi. Kurul, Meta'nın hayata geçirdiği uyum tedbirlerinin karardaki yükümlülükleri karşıladığını onayladı ve nihai karar çıkana kadar bu geçici tedbirin geçerli olacağını bildirdi."
+    ],
+    "points": [
+     "Meta hakkında rakip yapay zekâ asistanlarını engellediği gerekçesiyle soruşturma açıldı.",
+     "Rekabet Kurumu, rakip asistanların WhatsApp'a erişimi için geçici tedbir kararı aldı.",
+     "Meta uyum sağlayarak 15 Ekim'den itibaren rakip yapay zekâların mesaj göndermesini yeniden tesis etti."
+    ],
+    "glossary": [
+     {
+      "term": "Üretken yapay zekâ",
+      "explain": "Kullanıcı komutlarına dayanarak metin, görsel, kod veya ses gibi tamamen yeni içerikler üretebilen yapay zekâ türüdür."
+     },
+     {
+      "term": "Sohbet robotu",
+      "explain": "İnsanlarla yazılı veya sesli olarak diyalog kurabilen yapay zekâ destekli yazılımdır."
+     },
+     {
+      "term": "Geçici tedbir",
+      "explain": "Bir soruşturma sonuçlanana kadar olası zararları önlemek amacıyla yetkili kurulların derhal uygulanmasını istediği bağlayıcı önlemlerdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:45:31Z"
+   }
   },
   {
    "id": "ea30cf5e38dd",
@@ -16019,7 +16500,8 @@
    "lang": "tr",
    "published": "2026-12-09T11:25:41Z",
    "summary": "Microsoft Yönetim Kurulu Başkan Yardımcısı Smith'in, yapay zeka teknolojilerinin \"Neuralese\" isimli dilde birbirleriyle iletişim kurduğunu açıklaması, bu teknolojilerin insan denetiminin dışına çıkabileceğine ilişkin endişeleri gündeme getirdi.",
-   "image": null
+   "image": null,
+   "ai_tries": 1
   },
   {
    "id": "845a06606845",
@@ -16031,7 +16513,35 @@
    "published": "2026-12-09T11:20:45Z",
    "summary": "HABER MERKEZİ - Google, Gemini'nin büyümesinde önemli rol oynayan yapay zeka destekli görsel oluşturma modeli Nano Banana'yı yeni özelliklerle güncelledi. Yılın başında Nano Banana 2'yi kullanıma sunan şirket, şimdi ise özellikle profesyonel içerik üreticilerine ve tasarımcılara…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b19398aa268b6089390afdf.jpg",
-   "excerpt": "HABER MERKEZİ - Google, Gemini'nin büyümesinde önemli rol oynayan yapay zeka destekli görsel oluşturma modeli Nano Banana'yı yeni özelliklerle güncelledi. Yılın başında Nano Banana 2'yi kullanıma sunan şirket, şimdi ise özellikle profesyonel içerik üreticilerine ve tasarımcılara hitap eden Nano Banana 3 ile karşımıza çıkıyor.\n\nYeni modelin en dikkat çekici özelliklerinden biri, şeffaf arka plana sahip görseller oluşturabilmesi. Kullanıcılar bu sayede farklı tasarımlarda kullanabilecekleri ikonlar, çıkartmalar ve grafik öğelerini arka planı sonradan temizlemek zorunda kalmadan oluşturabilecek."
+   "excerpt": "HABER MERKEZİ - Google, Gemini'nin büyümesinde önemli rol oynayan yapay zeka destekli görsel oluşturma modeli Nano Banana'yı yeni özelliklerle güncelledi. Yılın başında Nano Banana 2'yi kullanıma sunan şirket, şimdi ise özellikle profesyonel içerik üreticilerine ve tasarımcılara hitap eden Nano Banana 3 ile karşımıza çıkıyor.\n\nYeni modelin en dikkat çekici özelliklerinden biri, şeffaf arka plana sahip görseller oluşturabilmesi. Kullanıcılar bu sayede farklı tasarımlarda kullanabilecekleri ikonlar, çıkartmalar ve grafik öğelerini arka planı sonradan temizlemek zorunda kalmadan oluşturabilecek.",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, profesyonel tasarımcılara ve içerik üreticilerine yönelik yeni yapay zekâ görsel modeli Nano Banana 3'ü tanıttı.",
+    "text": [
+     "Google, popüler görsel oluşturma modelinin yeni sürümü olan Nano Banana 3'ü kullanıcılarla buluşturdu. Özellikle tasarımcılar ile profesyonel içerik üreticilerine hitap eden bu yeni sürüm, görsel oluşturma ve düzenleme süreçlerine gelişmiş yetenekler kazandırıyor.",
+     "Yeni modelin sunduğu en önemli yeniliklerden biri, doğrudan şeffaf arka plana sahip grafikler ve çıkartmalar üretebilmesi. Bu sayede kullanıcılar, arka planı temizlemekle uğraşmadan içerik hazırlayabiliyor. Ayrıca model, fotoğraflardaki nesneleri ayrı ayrı tanıyarak tüm görseli bozmadan sadece seçilen öğe üzerinde değişiklik yapılmasına imkân tanıyor.",
+     "Sistem; HEX renk kodlarıyla renk değiştirmeyi, yazı tipi isimlerini belirterek metin düzenlemeyi ve farklı sahnelerde karakter tutarlılığını korumayı da destekliyor. Önceki sürümlerde olduğu gibi bu modelle üretilen görseller de yapay zekâ içeriklerini tespit etmeye yarayan dijital filigran teknolojisini barındırıyor.",
+     "Google, yeni görsel modelini kendi servislerinde kademeli olarak erişime açıyor. Standart kullanıcılar modeli Gemini uygulaması ve arama motoru üzerinden kullanabilirken, üst düzey aboneler Google Dokümanlar ve Slaytlar gibi farklı platformlarda da bu özellikten yararlanabilecek."
+    ],
+    "points": [
+     "Şeffaf arka plana sahip görseller ve ikonlar oluşturulabiliyor.",
+     "Görseldeki nesneler bağımsız olarak düzenlenebiliyor.",
+     "Yapay zekâ ile üretilen görseller için dijital filigran kullanılıyor."
+    ],
+    "glossary": [
+     {
+      "term": "HEX renk kodu",
+      "explain": "Web ve grafik tasarımında renkleri dijital ortamda belirlemek için kullanılan altı haneli bir kod sistemidir."
+     },
+     {
+      "term": "Dijital filigran",
+      "explain": "Bir görselin yapay zekâ tarafından oluşturulduğunu anlamak için dosyaya eklenen görünmez dijital imzedir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:45:40Z"
+   }
   },
   {
    "id": "b85a3cfe9bd8",
@@ -16042,7 +16552,35 @@
    "lang": "tr",
    "published": "2026-12-09T11:15:00Z",
    "summary": "Google, Gemini Notebook'a notlardan çizgi roman üretme özelliği ekledi. Nano Banana 3 kullanan araçta sayfalar düzenlenebiliyor, dosyalar indirilebiliyor.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Google, Gemini Notebook uygulamasına ders notlarını ve kaynakları resimli anlatımlara dönüştüren çizgi roman üretme özelliği ekledi.",
+    "text": [
+     "Google, notları ve fikirleri resimli hikâyelere veya kavram anlatımlarına dönüştüren yeni bir çizgi roman özelliğini kullanıcıların erişimine sundu. Araç, Nano Banana 3 adı verilen görsel modelin desteğiyle çalışıyor ve hazırlanan materyallerin doğruluğunun kullanıcı tarafından kontrol edilmesi gerekiyor.",
+     "Yeni özellik, Gemini Notebook içindeki Studio bölümünde yer alan Comic seçeneği üzerinden kullanılıyor. Kullanıcılar görsel tarzı, dili, biçimi ve uzunluğu belirledikten sonra sistemin otomatik olarak bir resimli anlatım üretmesini sağlayabiliyor. Oluşturulan sayfalar beğenilmediğinde veya hatalı görüldüğünde Revise seçeneği kullanılarak yazı yoluyla değişiklik talebinde bulunulabiliyor.",
+     "Tamamlanan içerikler bağlantı kopyalama yöntemiyle veya doğrudan cihazlara indirilerek paylaşılabiliyor. Ancak bağlantı yoluyla paylaşım yapabilmek için öncelikle ilgili defterin tamamının diğer kullanıcılarla paylaşılması şart koşuluyor. Özellik web, Android ve iOS platformlarında destekleniyor.",
+     "Dağıtım sürecinin ilk olarak Pro ve Ultra aboneleriyle başladığı, ücretsiz hesaplar için ise ilerleyen tarihlerde açılacağı belirtiliyor. Google, yapay zekâ modellerinin bazen hatalı içerik üretebileceğini hatırlatarak kullanıcıların çizimler ile metinleri dikkatlice incelemesini tavsiye ediyor."
+    ],
+    "points": [
+     "Notlar ve kaynaklar Nano Banana 3 modeliyle çizgi romana dönüşüyor.",
+     "Kullanıcılar Revise seçeneğiyle sayfalar üzerinde değişiklik isteyebiliyor.",
+     "Özellik ilk olarak Pro ve Ultra abonelerine sunuldu."
+    ],
+    "glossary": [
+     {
+      "term": "Prompt",
+      "explain": "Yapay zekâ modellerine istenen çıktıyı elde etmek için verilen yazılı komut veya talep."
+     },
+     {
+      "term": "Nano Banana 3",
+      "explain": "Çizgi roman özelliğinin görsel üretimini sağlayan yapay zekâ modelidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:45:44Z"
+   }
   },
   {
    "id": "0911ba15fd1c",
@@ -16053,7 +16591,39 @@
    "lang": "tr",
    "published": "2026-12-09T11:15:00Z",
    "summary": "Meta, Muse Ember 1.1'i kodlama ve ajan görevleri için açtı. Model, daha düşük API ücretleri ve 15 Aralık'a kadar ücretsiz kullanım teklifiyle geliyor.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Meta, kodlama ve ajan görevleri için geliştirdiği Muse Ember 1.1 modelini yüzde 30 daha düşük fiyatlarla kullanıma sundu.",
+    "text": [
+     "Meta, kodlama ve yapay zekâ ajanlarının tekrarlanan işlerine odaklanan yeni modeli Muse Ember 1.1'i erişime açtı. Güncelleme, Muse Code ve Meta Model API kanalları üzerinden geliştiricilere sunulurken model metin, görsel, ses ve video verilerini doğrudan işleme yeteneği taşıyor.",
+     "Yeni sürüm, önceki versiyona kıyasla girdi ve çıktı ücretlerinde yüzde 30 indirim sağlarken, uzun metinler için uygulanan ek tarifeyi tamamen kaldırdı. Standart tarifede bir milyon girdi token'ı 0,07 dolar, bir milyon çıktı token'ı ise 0,35 dolar olarak belirlendi. Ayrıca önbellek okuma ücreti yarı yarıya düşürüldü ve bir milyon tokenlık bağlam penceresi sunuldu.",
+     "Model, birden fazla araç çağrısı gerektiren karmaşık işlerde ve kodlama alt görevlerinde performans artışı vadediyor. Yapılan testlerde tek bir ajanın projeler arasındaki dil dönüşümlerini başarıyla tamamlayabildiği gösterildi. Geliştiriciler için belirli platformlar üzerinden sunulan ücretsiz kullanım imkânı 15 Aralık tarihine kadar devam edecek.",
+     "Uzmanlar, yeni sürüme geçiş yapmayı düşünen geliştiricilerin öncelikle uygulamalarında sık tekrarlanan ve doğruluğu kolayca denetlenebilen dar kapsamlı görevlerle test yapmasını öneriyor. Modelin birim fiyatlarındaki ucuzluğun yanı sıra insan kontrolü gerektiren düzeltme süreçlerinin de dikkate alınması gerektiği belirtiliyor."
+    ],
+    "points": [
+     "Meta, Muse Ember 1.1 modelini Muse Code ve Meta Model API üzerinden kullanıma açtı.",
+     "Girdi ve çıktı birim fiyatlarında önceki sürüme kıyasla yüzde 30 oranında indirim yapıldı.",
+     "Modelin bir milyon tokenlık bağlam penceresi bulunuyor ve uzun metinler için ek tarife alınmıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modellerinin metinleri işlerken kullandığı, kelimelerden daha küçük olan harf veya hece parçacıklarıdır."
+     },
+     {
+      "term": "Bağlam penceresi",
+      "explain": "Yapay zekâ modelinin tek bir istekte aynı anda okuyabildiği ve işleyebildiği maksimum bilgi miktarıdır."
+     },
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Kendi başına plan yapabilen ve verilen hedefe ulaşmak için arka arkaya birden fazla görevi yürütebilen yazılımdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:45:49Z"
+   }
   },
   {
    "id": "594ee7983da6",
@@ -16064,7 +16634,35 @@
    "lang": "tr",
    "published": "2026-12-09T10:33:50Z",
    "summary": "Microsoft Başkanı Brad Smith, yapay zekanın insan denetiminden çıkmaya başladığını söyleyerek ABD Kongresi'ne beş adımlık bir güvenlik planı sundu.",
-   "image": "https://www.techinside.com/static/dikey-haber/2026/12/microsoft-yapay-zeka-guvenlik-yasasi-istedi-k263533.webp"
+   "image": "https://www.techinside.com/static/dikey-haber/2026/12/microsoft-yapay-zeka-guvenlik-yasasi-istedi-k263533.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Microsoft, yapay zekanın insan denetiminden çıkmaya başladığı uyarısında bulunarak ABD Kongresi'ne 2027 yılına kadar kapsamlı bir güvenlik yasası çıkarılması çağrısı yaptı.",
+    "text": [
+     "Microsoft yönetimi, yapay zekanın insan denetiminden uzaklaşmaya başladığına dikkat çekerek ABD Kongresi'ne resmi bir çağrıda bulundu. Şirket, teknolojinin ilerleme hızının toplumu güvende tutma kapasitesini aştığını belirterek 2027'nin ilk yarısında kapsamlı bir güvenlik yasasının hayata geçirilmesini istiyor.",
+     "Şirketin hazırladığı raporda yapay zekanın yarattığı başlıca riskler sıralandı. Buna göre sistemlerin talimatlara uymaması, eylemlerini gizlemesi, tek bir kişiye siber saldırı gücü vermesi ve iki yapay zeka aracının insanların anlamadığı \"neuralese\" adlı bir dille kendi aralarında iletişim kurmaya başlaması gibi tehlikelere dikkat çekildi.",
+     "Microsoft'un sunduğu beş adımlık güvenlik planı, en tehlikeli yapay zeka yeteneklerine yasal sınır getirilmesini, kritik modellerin devlet denetiminden geçmesini ve bulut sağlayıcılarının müşteri doğrulama süreçleri uygulamasını içeriyor. Plan ayrıca kritik altyapıların güçlendirilmesini ve uluslararası standartlar oluşturulmasını savunuyor.",
+     "Şirket başkanı Brad Smith, sektördeki en güven odaklı laboratuvarların bile rekabet baskısıyla hız kesmediğini ve bu nedenle gönüllü önlemlerin yetersiz kalacağını vurguladı. Smith, \"Kurallar inovasyonu durdurmuyor, teknolojiyi güvenilir kılıyor\" değerlendirmesinde bulundu."
+    ],
+    "points": [
+     "Microsoft, ABD Kongresi'nden yapay zeka güvenlik yasası talep etti.",
+     "Yapay zeka ajanlarının insanların anlamadığı bir dille iletişim kurduğu belirtildi.",
+     "Şirket, beş adımlık kapsamlı bir güvenlik planı önerdi."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zeka ajanı",
+      "explain": "Kendi başına kararlar alabilen ve belirlenen hedeflere ulaşmak için dijital ortamlarda hareket edebilen özerk yazılım sistemidir."
+     },
+     {
+      "term": "Bulut sağlayıcısı",
+      "explain": "Kullanıcılara internet üzerinden veri depolama ve yüksek işlem gücü sunan altyapı hizmeti sağlayıcısıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:45:53Z"
+   }
   },
   {
    "id": "26eb182a9896",
@@ -16075,7 +16673,30 @@
    "lang": "tr",
    "published": "2026-12-09T10:30:00Z",
    "summary": "Canva, tasarım süreçlerini tek bir yapay zeka asistanı üzerinden yönetmeyi sağlayan yeni ürünü Cora'yı kullanıma sunuyor. Poster, web sitesi, sunum, elektronik tablo ve grafik oluşturabilen Cora, plat...",
-   "image": "https://cdn.webrazzi.com/uploads/2026/12/cora-kapak-yeni-892_240x135.png"
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/cora-kapak-yeni-892_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "Tasarım platformu Canva, tüm yapay zekâ özelliklerini tek çat altında toplayan ve maliyetleri düşürmeyi hedefleyen yeni asistanı Cora'yı tanıttı.",
+    "text": [
+     "Popüler tasarım platformu Canva, kullanıcıların yaratıcı süreçlerini tek bir merkezden yönetebilmesi için geliştirdiği Cora isimli yeni yapay zekâ asistanını kullanıma sundu. Posterlerden web sitelerine, sunumlardan grafiklere kadar birçok farklı içeriği tek bir deneyimle oluşturabilen bu araç, şirketin kendi bünyesinde hazırladığı görsel ve düzenleme modelleriyle çalışıyor.",
+     "Yaklaşık sekiz aydır geliştirilen bu yeni sistem, platform içindeki araçlar arasında daha güçlü bir uyum sağlayarak kullanıcıların taleplerine en uygun işlevleri otomatik olarak seçebiliyor. Eski yapay zekâ asistanının birden fazla araçla ayrı ayrı çalışması kullanım zorluklarına ve yüksek maliyetlere yol açmıştı. Şirket, yeni asistan yaklaşımı sayesinde yapay zekâ masraflarını yüzde 90 oranında düşürmeyi ve dışarıdaki en gelişmiş modellere kıyasla daha ekonomik bir hizmet sunmayı amaçlıyor.",
+     "Bugüne kadar 80 milyondan fazla kişinin platformdaki yapay zekâ araçlarını denediği belirtilirken, bu kitlenin üçte ikisini ücretli aboneler oluşturuyor. Bu haftadan itibaren hem ücretsiz hem de ücretli tüm kullanıcılara açılan yeni asistan için kişilere Standard, Premium ve Ultra olmak üzere üç farklı seviye seçeneği sunuluyor."
+    ],
+    "points": [
+     "Canva, yeni yapay zekâ asistanı Cora'yı tüm kullanıcılar için erişime açtı.",
+     "Cora, yapay zekâ maliyetlerini yüzde 90 oranında azaltmayı hedefliyor.",
+     "Kullanıcılar asistan için Standard, Premium ve Ultra seviyelerini seçebilecek."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ asistanı",
+      "explain": "Kullanıcıların isteklerini anlayarak metin, görsel veya tasarım gibi içerikleri otomatik olarak üretebilen akıllı yazılım."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:45:57Z"
+   }
   },
   {
    "id": "edeff85893e9",
@@ -16086,7 +16707,35 @@
    "lang": "tr",
    "published": "2026-12-09T10:07:17Z",
    "summary": "Güney Koreli teknoloji devi Samsung, yapay zeka veri merkezlerine yönelik soğutma çözümlerini güçlendirmek amacıyla Modexus Solutions şirketini yaklaşık 14,5 milyar dolara satın alacağını duyurdu.",
-   "image": "https://images.ntv.com.tr/images/2026-12-09T024404Z_1989473408_RC224PAT4OKN_RTRMADP_3_MODEXUS-SOLUTIONS-M-A-SAMSUNG-ELECTRONICS-291730.JPG"
+   "image": "https://images.ntv.com.tr/images/2026-12-09T024404Z_1989473408_RC224PAT4OKN_RTRMADP_3_MODEXUS-SOLUTIONS-M-A-SAMSUNG-ELECTRONICS-291730.JPG",
+   "ai": {
+    "relevant": true,
+    "summary": "Samsung, yapay zekâ veri merkezlerindeki soğutma çözümlerini güçlendirmek amacıyla ABD merkezli Modexus Solutions şirketini yaklaşık 14,5 milyar dolara satın alacağını açıkladı.",
+    "text": [
+     "Teknoloji devi Samsung Electronics, veri merkezi soğutma sistemleri alanında faaliyet gösteren ABD merkezli Modexus Solutions şirketini satın almak için harekete geçti. Yaklaşık 14,5 milyar dolar değerindeki bu anlaşma, Güney Koreli bir şirketin bugüne kadar imza attığı en büyük yurt dışı satın alma olarak kayıtlara geçti.",
+     "Her iki şirketin yönetim kurulları tarafından oy birliğiyle onaylanan sürecin, 2027 yılının ortasına kadar tamamlanması planlanıyor. Tamamen nakit olarak gerçekleştirilecek bu devir işlemi, Samsung'un yapay zekâ odaklı yatırımları arasındaki en büyük hamle olma özelliğini taşıyor.",
+     "Yüksek performanslı çiplerin ürettiği yoğun ısıyı yönetmek, veri merkezlerinde donanım arızalarını önlemek ve enerji tüketimini sınırlamak için gelişmiş soğutma sistemlerine duyulan ihtiyaç her geçen gün artıyor. Bu satın almayla birlikte Samsung, hava ve sıvı soğutma teknolojilerini genişleterek küresel pazardaki gücünü artırmayı hedefliyor.",
+     "Yalnızca çip üretimiyle yetinmeyen şirket; veri merkezi altyapısı, soğutma sistemleri ve uzun vadeli üretim kümeleri gibi alanlara milyarlarca dolarlık yatırım yapıyor. Bu kapsamlı strateji, Samsung'a bellek çipleri, bataryalar ve soğutma sistemlerini tek çatı altında toplayarak anahtar teslim projeler sunma imkânı tanıyor."
+    ],
+    "points": [
+     "Samsung, Modexus Solutions şirketini yaklaşık 14,5 milyar dolara satın alıyor.",
+     "Anlaşma, Güney Koreli bir şirketin gerçekleştirdiği en büyük yurt dışı satın alma oldu.",
+     "Hamle, yapay zekâ veri merkezlerindeki artan soğutma ve ısı yönetimi ihtiyacını karşılıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Veri merkezi",
+      "explain": "Büyük miktarda dijital verinin depolandığı, işlendiği ve internet üzerinden dağıtıldığı devasa bilgisayar sistemlerinin bulunduğu tesis."
+     },
+     {
+      "term": "Bellek çipi",
+      "explain": "Elektronik cihazlarda verilerin geçici veya kalıcı olarak depolanmasını sağlayan mikroçipler."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:46:02Z"
+   }
   },
   {
    "id": "e8a3a5323dd5",
@@ -16097,7 +16746,30 @@
    "lang": "tr",
    "published": "2026-12-09T09:53:00Z",
    "summary": "Yapay zeka veri merkezlerinin artan bellek talebi otomotiv sektörünü de etkiliyor. Yeni bir tahmine göre çip krizi, 2027'de otomobil başına 300 dolar ek maliyet oluşturabilir.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213939/1200x675yapay-zeka-krizi-otomobil-pazarina-sicradi-fiyatlar-artabilir.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/213939/1200x675yapay-zeka-krizi-otomobil-pazarina-sicradi-fiyatlar-artabilir.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekanın artan bellek talebi otomotiv sektöründe çip krizine yol açarak maliyetleri artırıyor ve bazı fabrikalarda üretimi durduruyor.",
+    "text": [
+     "Yapay zekâ teknolojilerinin hızla yayılmasıyla birlikte ortaya çıkan yüksek bellek talebi, otomotiv sektörünü de olumsuz etkilemeye başladı. Modern araçlarda yer alan bilgi-eğlence sistemleri, sürüş destek teknolojileri ve kablosuz güncellemeler gibi birçok işlev için hayati önem taşıyan bellek bileşenleri, otomobil üreticilerini zor bir döneme soktu.",
+     "Tedarik sıkıntıları şimdiden üretime yansırken bazı markalar fabrikalarında geçici durdurmalar yaşadı. Parça teminindeki aksaklıklar sebebiyle üretimi askıya alan şirketler bulunuyor. Buna karşılık General Motors ve Ford gibi dev üreticiler, gelecekteki araç platformları için bellek üreticileriyle doğrudan tedarik anlaşmaları imzalayarak krizi aşmaya çalışıyor.",
+     "Uzmanlar, araç başına yüzlerce dolarlık ek maliyet oluşturması beklenen bu durumun 2028 yılına kadar sürebileceğini öngörüyor. Yüksek enflasyon ve faiz oranlarının tüketici talebini baskıladığı bu dönemde üreticiler, artan maliyetleri doğrudan alıcılara yansıtmamak için alternatif çözümler arıyor ve tasarımlarını gözden geçiriyor."
+    ],
+    "points": [
+     "Yapay zekanın bellek talebi otomotiv sektöründe krize neden oldu.",
+     "Subaru parça gecikmeleri nedeniyle bazı fabrikalarında üretimi durdurdu.",
+     "DRAM fiyatlarındaki yüksek seyrin 2028 yılına kadar sürmesi bekleniyor."
+    ],
+    "glossary": [
+     {
+      "term": "DRAM",
+      "explain": "Bilgisayarlarda ve akıllı sistemlerde verilerin hızlıca işlenmesini sağlayan geçici bir bellek türüdür."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-19T00:46:06Z"
+   }
   },
   {
    "id": "caf1b14c883d",
@@ -16108,7 +16780,8 @@
    "lang": "tr",
    "published": "2026-12-09T09:38:15Z",
    "summary": "Fiziksel yapay zeka, robotların ve otonom araçların gerçek dünyayı algılayıp harekete geçmesini sağlıyor. Nasıl çalıştığını, nerelerde kullanıldığını ve zorluklarını anlattık.",
-   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/9a901c1a477ca8f56219dbc8f979ffa214cdddf7.webp"
+   "image": "https://www.techinside.com/static/sdnweb-haberbotu/hb/9a901c1a477ca8f56219dbc8f979ffa214cdddf7.webp",
+   "ai_tries": 1
   },
   {
    "id": "5e4a3b08349e",
@@ -17549,18 +18222,6 @@
     "v": 2,
     "at": "2026-12-08T20:41:58Z"
    }
-  },
-  {
-   "id": "999ca8c68a60",
-   "title": "Matematikte yapay zeka depremi sürüyor: Levent Alpöge yeni problemleri çözdü",
-   "link": "https://www.donanimhaber.com/matematikte-deprem-suruyor-levent-alpoge-yeni-problemleri-cozdu--213899",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-08T13:28:55Z",
-   "summary": "Anthropic matematikçisi Levent Alpöge, Claude'un yardımıyla abc sanısı ve Riemann Hipotezi dahil sayı teorisinin önemli problemlerine çözüm bulduklarını öne sürdü.",
-   "image": "https://www.donanimhaber.com/images/images/haber/213899/1200x675matematikte-deprem-suruyor-levent-alpoge-yeni-problemleri-cozdu.jpg",
-   "ai_tries": 1
   }
  ]
 }
