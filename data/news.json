@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "8112a47dc61a",
+   "title": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-19T23:52:34Z",
+   "summary": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını bildirdi.",
+   "image": null,
+   "ai_tries": 1
+  },
+  {
    "id": "37081decb985",
    "title": "Google yeni yapay zekâsı Gemini Helium'u tanıttı: Hem daha hızlı, hem daha ucuz",
    "link": "https://www.donanimhaber.com/google-yeni-yapay-zeka-modeli-gemini-helium-u-tanitti--214432",
@@ -123,6 +135,45 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-12-19T18:38:25Z"
+   }
+  },
+  {
+   "id": "e01cb1cc04b2",
+   "title": "Anthropic, kodu kanıtlarla denetleyen Rattle dilini açtı",
+   "link": "https://yapaytu.com/anthropic-rattle-kod-dogrulama-dili/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-19T17:15:00Z",
+   "summary": "Anthropic, yapay zekânın yazdığı kodu matematiksel kanıtlarla denetlemek için Rattle dilini paylaştı. Araştırma ön izlemesi üretimde kullanıma uygun değil.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Anthropic, yapay zekâ modellerinin yazdığı kodların doğruluğunu matematiksel kanıtlarla denetlemeyi amaçlayan yeni araştırma dili Rattle'ı duyurdu.",
+    "text": [
+     "Anthropic, yapay zekâ tarafından oluşturulan yazılımların belirlenen kurallara uyduğunu matematiksel yöntemlerle test etmeyi hedefleyen Rattle adlı yeni bir programlama dilini tanıttı. GitHub üzerinde araştırma ön izlemesi olarak paylaşılan bu dil, Rust diline benzer bir yapı ile gelişmiş kanıt denetleme araçlarını bir araya getiriyor.",
+     "Projede yer alan AnTT adlı matematiksel tanımlama aracı sayesinde geliştiriciler, işlevlerin hangi şartlarda çalışacağını ve ne sonuç vereceğini kodun yanında açıkça belirtebiliyor. Biçimsel doğrulama adı verilen bu yöntemle, programın hatalardan arınmış ve kurallara uygun çalışıp çalışmadığı matematiksel olarak gösterilmeye çalışılıyor.",
+     "Buna karşın Rattle henüz üretim ortamları için tasarlanmış değil ve projeye dışarıdan katkı kabul edilmiyor. Derleme zincirinin bazı aşamaları ile işlemci ve işletim sistemi gibi çalışma ortamı bileşenleri güvenilen varsayımlara dayanıyor; bu nedenle sistemin tamamı matematiksel olarak kanıtlanmış sayılmıyor.",
+     "Yazılım geliştiriciler mevcut durumda bu dili doğrudan kendi projelerine uyarlamak yerine, kod yazmadan önce beklenen davranışları ve kuralları açıkça tanımlama fikrini incelemek için kullanabiliyor. Proje şu an için sadece belirli Linux sistemlerini hedefliyor."
+    ],
+    "points": [
+     "Anthropic, yapay zekâ kodlarını denetleyen Rattle dilini paylaştı.",
+     "Proje, kodun doğruluğunu matematiksel kanıtlarla test etmeyi amaçlıyor.",
+     "Rattle şu an üretim için önerilmiyor ve bir araştırma ön izlemesi."
+    ],
+    "glossary": [
+     {
+      "term": "Biçimsel doğrulama",
+      "explain": "Bir programın veya sistemin doğru çalışıp çalışmadığının matematiksel yöntemler ve kanıtlarla denetlenmesi sürecidir."
+     },
+     {
+      "term": "Derleyici",
+      "explain": "İnsan tarafından yazılan kaynak kodunu bilgisayarın doğrudan çalıştırabileceği makine diline çeviren yazılımdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-20T01:16:24Z"
    }
   },
   {
@@ -282,6 +333,44 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-12-19T18:38:48Z"
+   }
+  },
+  {
+   "id": "fc5679130f03",
+   "title": "Yapay zekâ ajanı Google Sheets'e nasıl bağlanır?",
+   "link": "https://yapaytu.com/yapay-zeka-ajani-n8n-google-sheets/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-19T14:50:00Z",
+   "summary": "Yapay zekâ ajanını n8n ile Google Sheets stok tablosuna bağla. Ürün koduyla satır bulmayı, eksik kayıtları ayırmayı ve cevapları kontrol etmeyi adım adım öğren.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ ajanlarını n8n platformu üzerinden Google Sheets tablosuna bağlayarak ürün stoklarını otomatik sorgulama rehberi.",
+    "text": [
+     "Yapay zekâ ajanları, n8n platformundaki Google Sheets aracı kullanılarak elektronik tablo verilerine bağlanabilir. Bu entegrasyon sayesinde kullanıcılar her seferinde ürün bilgilerini sohbete yeniden yazmak zorunda kalmaz. İlk adım olarak çalışma tablosu oluşturulur; ilk satıra sütun adları yazılır ve her ürüne özel bir kod atanır. Bağlantı için ya n8n Cloud üzerindeki hazır kimlik doğrulama yöntemi seçilir ya da Google Cloud Console üzerinden OAuth2 yapılandırması yapılarak gerekli erişim izinleri tanımlanır.",
+     "Tablo bağlantısı kurulduktan sonra sohbet tetikleyicisi yapay zekâ ajanına bağlanır ve araç olarak Google Sheets eklenir. Ajanın doğru satırı okuyabilmesi için filtre alanına ifade modu kullanılarak ürün kodunu modelden alan özel bir işlev eklenir. Model, kullanıcının yazdığı mesajdan ürün kodunu çıkararak ilgili satırı tabloda aratır. Ajanın sistem mesajı bölümüne kurallar eklenerek Türkçe yanıt vermesi, stok adedinin sıfır olması durumunu doğru aktarması ve ürün adından kod tahmin etmemesi sağlanır.",
+     "Kurulum yapılırken araca gönderilen kod ile dönen satırın karşılaştırılması ve ara adımların çıktıya dahil edilmesi hata ayıklamayı kolaylaştırır. Küçük işletmelerde müşteri bilgisi içermeyen deneme tablolarıyla başlanması ve tablonun güncelliğinin korunması önerilir. Ajanların doğru çalışıp çalışmadığını düzenli olarak test etmek, olası yetkilendirme veya veri okuma hatalarını önceden fark etmeyi sağlar."
+    ],
+    "points": [
+     "Yapay zekâ ajanı n8n üzerinden Google Sheets tablosuna bağlanabilir.",
+     "Ürün kodu filtresi kullanılarak doğru satırın okunması sağlanır.",
+     "Sistem mesajı ile ajanın stok sorularını hatasız yanıtlaması kurala bağlanır."
+    ],
+    "glossary": [
+     {
+      "term": "n8n",
+      "explain": "Farklı uygulamaları ve yapay zekâ araçlarını birbirine bağlayarak otomatik iş akışları oluşturmanı sağlayan bir platform."
+     },
+     {
+      "term": "OAuth2",
+      "explain": "Kullanıcı adı ve şifreni paylaşmadan, uygulamalara güvenli bir şekilde hesap erişim izni vermeni sağlayan bir yetkilendirme standardı."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-20T01:16:29Z"
    }
   },
   {
@@ -18841,130 +18930,6 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-12-09T05:58:29Z"
-   }
-  },
-  {
-   "id": "8c3bc1f75a65",
-   "title": "Nano Banana 3 ile görseli katmanlara ayırma",
-   "link": "https://yapaytu.com/nano-banana-3-katmanlara-ayirma/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-08T21:22:00Z",
-   "summary": "Nano Banana 3, düz bir görseli arka plan, nesne ve yazı katmanlarına bölüyor. Hangi araçta nasıl yapılacağını ve nerede işe yaradığını anlattık.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "Nano Banana 3 modeli, düz görselleri arka plan, nesneler ve yazı olarak şeffaf PNG katmanlarına ayırıp arkadaki boşlukları doldurabiliyor.",
-    "text": [
-     "Nano Banana 3 yapay zekâ modeli, düz haldeki görselleri arka plan, nesneler ve yazılar olmak üzere ayrı katmanlara bölebiliyor. Bu işlem sırasında nesnelerin arkasında kalan görünmeyen alanlar model tarafından doldurularak boşluk kalması engelleniyor. Böylece görseller üzerinde değişiklik yaparken diğer katmanların bozulmasının önüne geçiliyor.",
-     "Bu özellik Gemini uygulaması, Google Flow ve Gemini API üzerinden kullanılabiliyor. Tek bir istek sonucunda genellikle üç ile altı arasında katman elde ediliyor. Sıfır numaralı katman nesnelerden arındırılmış arka planı sunarken, diğer katmanlar şeffaf arka plana sahip bağımsız PNG dosyaları olarak kaydediliyor. İstek yaparken nesnelerin tam olarak hangi katmanlara ayrılacağının açıkça belirtilmesi daha net sonuçlar veriyor.",
-     "Katmanlara ayırma özelliği, özellikle afişlerdeki yazıları değiştirmek, ürün fotoğraflarını farklı arka planlara taşımak veya kaynak dosyası kaybolmuş eski tasarımları yeniden düzenlemek için büyük kolaylık sağlıyor. Ancak arka plandaki doldurulan alanların yapay zekânın tahmini olduğu unutulmamalı ve sonuçlar dikkatle kontrol edilmelidir.",
-     "API kullanımında modelin doğru sürümünün seçilmesi, çıktı biçiminin PNG olarak ayarlanması ve karmaşık sahneler için yüksek düşünme seviyelerinin tercih edilmesi öneriliyor. Bu sayede tasarımlar çok daha hassas bir şekilde katmanlarına ayrılarak farklı düzenleme programlarında rahatlıkla kullanılabiliyor."
-    ],
-    "points": [
-     "Düz görseller arka plan, nesne ve yazı olarak katmanlara ayrılıyor.",
-     "Yapay zekâ, nesnelerin arkasında kalan görünmeyen alanları kendisi dolduruyor.",
-     "Çıktılar, şeffaf arka plana sahip PNG formatındaki katmanlar olarak alınıyor."
-    ],
-    "glossary": [
-     {
-      "term": "PNG",
-      "explain": "Arka planı şeffaf yapabilme özelliğiyle bilinen, internette sıkça kullanılan bir görsel formatıdır."
-     },
-     {
-      "term": "API",
-      "explain": "Farklı yazılımların birbirleriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan aracı sistemdir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-09T05:58:33Z"
-   }
-  },
-  {
-   "id": "e030a1f6c347",
-   "title": "Nano Banana 3 nasıl kullanılır, ücretsiz mi?",
-   "link": "https://yapaytu.com/nano-banana-3-nasil-kullanilir/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-08T21:21:00Z",
-   "summary": "Nano Banana 3'ü Gemini, Google Search ve Flow'da nasıl açacağını, ücretsiz kullanımın sınırlarını ve ilk düzenlemeni adım adım anlattık.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "Nano Banana 3 görsel modeli Gemini, Search ve Flow üzerinden 18 yaş üstü kullanıcılara sunulurken, temel özellikleri ücretsiz sürümlerde de yer alıyor.",
-    "text": [
-     "Nano Banana 3 adlı görsel modeli kullanmaya başlamak için ekstra bir uygulama indirmeye gerek kalmıyor; model, Gemini uygulaması ve arama motoru üzerinden erişime açılıyor. 18 yaş ve üzerindeki tüm kullanıcılar bu teknolojiden yararlanabiliyor.",
-     "Temel özellikler ücretsiz hesaplar için erişilebilir durumda bulunuyor. Ücretsiz sürümde tek seferde dört görsel üretilebilirken, Google AI Pro ve Ultra aboneliklerinde bu sayı ona çıkıyor ve Docs, Slides gibi araçlarda kullanım kilidi kalkıyor.",
-     "Modelin sunduğu yeni düzenleyici sayesinde görsel üzerindeki tek bir nesneyi seçip değiştirmek mümkün oluyor. Komutlarda renk için hex kodu kullanmak ve yazıları tırnak içinde belirtmek doğru sonuç almayı kolaylaştırıyor.",
-     "Üretilen tüm görsellerde SynthID filigranı ve C2PA içerik bilgisi yer alıyor. İlk denemeler için Gemini uygulamasının ücretsiz sürümü öneriliyor."
-    ],
-    "points": [
-     "Nano Banana 3, 18 yaş üstü Gemini kullanıcılarına ücretsiz sunuluyor.",
-     "Ücretsiz hesaplarda tek seferde dört, ücretli sürümlerde on görsel üretiliyor.",
-     "Tüm yapay zekâ çıktıları SynthID filigranı ve içerik bilgisi taşıyor."
-    ],
-    "glossary": [
-     {
-      "term": "SynthID",
-      "explain": "Yapay zekâ ile üretilen görsellerin veya içeriklerin içine dışarıdan fark edilmeyen dijital izler ekleyen bir filigran teknolojisidir."
-     },
-     {
-      "term": "C2PA",
-      "explain": "Dijital içeriklerin kaynağını ve yapay zekâ tarafından üretilip üretilmediğini belgelemeye yarayan açık bir standarttır."
-     },
-     {
-      "term": "Hex kodu",
-      "explain": "Renkleri dijital ortamda kesin olarak belirlemek için kullanılan altı haneli bir kod sistemidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-09T05:58:38Z"
-   }
-  },
-  {
-   "id": "fabea3128bfc",
-   "title": "Google, Nano Banana 3 görsel modelini duyurdu",
-   "link": "https://yapaytu.com/google-nano-banana-3-duyurusu/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-08T21:20:00Z",
-   "summary": "Google, 8 Aralık'ta Nano Banana 3'ü yayınladı. Model görseli katmanlara ayırıyor, tek nesneyi düzenliyor, şeffaf arka plan üretiyor. Kimler kullanabilir?",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "Google DeepMind, görsellerdeki nesneleri tek tek seçip katmanlara ayırmaya ve şeffaf PNG üretmeye olanak tanıyan Nano Banana 3 modelini duyurdu.",
-    "text": [
-     "Google DeepMind, gelişmiş özellikleriyle dikkat çeken Nano Banana 3 isimli yeni görsel modelini kullanıma sundu. Yapılan duyuruya göre bu model, mevcut fotoğraflardaki veya üretilen görsellerdeki nesnelerin bağımsız olarak seçilip düzenlenmesine imkan tanıyor. Eskiden bir görsel üzerinde değişiklik yapabilmek için tüm içeriği baştan oluşturmak gerekirken, yeni sürüm bu süreci oldukça kolaylaştırıyor.",
-     "Yeni model, kullanıcıların bir görseli arka plan, yazılar ve farklı nesneler olmak üzere katmanlara ayırmasına olanak tanıyor. Ayrıca seçilen bir nesnenin rengi özel renk kodlarıyla değiştirilebiliyor, şeffaf arka plana sahip sticker veya logolar üretilebiliyor. Çözünürlük konusunda da gelişen sistem, çıktıları yüksek kalitelere kadar büyütebiliyor ve metinlerin okunabilirliğini artırıyor.",
-     "Nano Banana 3, Gemini uygulaması, Google Search ve Gemini Notebook üzerinden 18 yaş ve üzerindeki kullanıcılara ücretsiz olarak sunuluyor. Bunun yanı sıra abonelik paketleri bulunan profesyoneller, tasarımcılar ve yazılımcılar için de çeşitli entegrasyonlar ve API erişimleri sağlanıyor. Şirket, üretilen tüm görsellerin yapay zekâ tarafından yapıldığının anlaşılması için görünmez özel filigranlar ve içerik bilgileri ekliyor."
-    ],
-    "points": [
-     "Görseldeki nesneler tek tek seçilip bağımsız olarak düzenlenebiliyor.",
-     "Model, görselleri arka plan, nesne ve yazı olarak katmanlara ayırabiliyor.",
-     "Üretilen tüm görsellere görünmez SynthID filigranı ve C2PA bilgisi ekleniyor."
-    ],
-    "glossary": [
-     {
-      "term": "SynthID filigranı",
-      "explain": "Yapay zekâ tarafından üretilen içeriklerin tespit edilebilmesi için görsellere yerleştirilen gözle görülmeyen dijital bir izdir."
-     },
-     {
-      "term": "API",
-      "explain": "Farklı yazılımların birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüz sistemidir."
-     },
-     {
-      "term": "SVG",
-      "explain": "Kalitesi bozulmadan istenildiği kadar büyütülebilen vektörel tabanlı bir görsel dosya formatıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-09T05:58:43Z"
    }
   }
  ]
