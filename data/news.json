@@ -126,7 +126,33 @@
    "published": "2026-12-20T16:00:00Z",
    "summary": "Microsoft, NSA'nın yapay zeka kaynaklı kriptografi uyarısının ardından kuantum sonrası şifrelemeye geçiş takvimini 2027'ye çekerek kritik ürün ve hizmetlerinin güvenliğini artırmayı hedefliyor.",
    "image": "https://www.donanimhaber.com/images/images/haber/214444/1200x675microsoft-kuantum-sonrasi-sifrelemeye-gecisini-hizlandiriyor.jpg",
-   "ai_tries": 1
+   "ai": {
+    "relevant": false,
+    "summary": "Microsoft, gelecekteki kuantum bilgisayarların yaratacağı tehditlere karşı şifreleme sistemlerini yenileme takvimini 2027 sonuna çekti.",
+    "text": [
+     "Microsoft, kuantum bilgisayarların getirebileceği tehlikelere karşı şifreleme altyapısını güncelleme takvimini 2027 yılının sonuna çektiğini duyurdu. Ulusal Güvenlik Ajansı'nın (NSA) uyarılarıyla şekillenen bu süreçte, mevcut güvenlik yöntemleri ile yeni nesil algoritmaları harmanlayan hibrit bir şifreleme sistemi kullanılacak. Bu strateji sayesinde, güvenlik mekanizmaları tamamen kapatılmadan yeni sistemlere geçiş yapılabilecek ve olası riskler en aza indirgenecek.",
+     "Kriptografik dönüşüm hamlesi yalnızca Microsoft ile sınırlı kalmıyor; Google ve Mozilla da tarayıcılarda uzun süredir kullanılan eski standartlardan uzaklaşma planlarını paylaştı. İnternetin temel güvenliğinde kullanılan bu standartların değişmesi, sektör genelinde daha büyük dönüşümlerin habercisi olarak değerlendiriliyor. Bu değişimi desteklemek amacıyla şirket, Linux Vakfı'na bağlı Kuantum Sonrası Kriptografi İttifakı'na da dâhil oldu.",
+     "Bu ittifak bünyesinde, kurumların yazılımlarını sıfırdan yazmadan şifreleme algoritmalarını değiştirebilmesini sağlayan ortak standartlar geliştiriliyor. Kriptografik çeviklik adı verilen bu esneklik, yeni tehditler belirdiğinde altyapıların hızla güncellenmesine olanak tanıyor. Ayrıca şirket, 2027'nin başlarında işletmelerin eskiyen algoritmalarını ve güvenlik açıklarını tespit edip önceliklendirmesini sağlayacak yeni güvenlik araçlarını da kullanıcıların hizmetine sunacak."
+    ],
+    "points": [
+     "Microsoft, kuantum sonrası şifreleme takvimini 2027 sonuna çekti.",
+     "Geçiş sürecinde geleneksel ve yeni algoritmaları birleştiren hibrit şifreleme kullanılacak.",
+     "Şirket, işletmelerin risklerini tespit etmesi için yeni güvenlik araçları çıkaracak."
+    ],
+    "glossary": [
+     {
+      "term": "Hibrit kriptografi",
+      "explain": "Mevcut geleneksel şifreleme yöntemleri ile yeni nesil güvenlik algoritmalarının birlikte kullanılması."
+     },
+     {
+      "term": "Kriptografik çeviklik",
+      "explain": "Yazılım altyapılarının ve şifreleme algoritmalarının yeni tehditlere karşı hızlı bir şekilde güncellenebilme yeteneği."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-20T22:36:10Z"
+   }
   },
   {
    "id": "d556b3a40de2",
