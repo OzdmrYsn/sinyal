@@ -1,6 +1,88 @@
 {
  "items": [
   {
+   "id": "59219df18556",
+   "title": "Gemini Decision 2 duyuruldu: Saniyeler içinde yüzlerce yanıt veriyor!",
+   "link": "https://www.donanimhaber.com/gemini-decision-2-duyuruldu-saniyeler-icinde-yuzlerce-yanit--214433",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-20T06:30:00Z",
+   "summary": "Google, daha hızlı ve doğru sonuçlar sunan Gemini Decision 2 modelini yayınladı. Yeni model, büyük veri kümelerini analiz ederek yüzlerce soruya tek adımda yanıt verebiliyor.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214433/1200x675gemini-decision-2-duyuruldu-saniyeler-icinde-yuzlerce-yanit.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, metin ve görselleri tek seferde analiz ederek saniyeler içinde yüzlerce yanıt üretebilen yeni yapay zekâ modeli Gemini Decision 2'yi tanıttı.",
+    "text": [
+     "Google, veri analizini çok daha hızlı hale getiren en yeni yapay zekâ teknolojisi Gemini Decision 2 modelini görücüye çıkardı. Klasik büyük dil modelleri girdileri kelime kelime işlerken, bu yeni sürüm sabit sorularla birlikte metin, görsel ve video gibi farklı biçimleri aynı anda ele alabiliyor.",
+     "Sistem, belirlenen seçenekler için doğrudan ihtimal puanları hesaplıyor. Bu sayede yüzlerce soru milisaniyeler içinde yanıtlanabiliyor; özellikle hukuk ve benzeri alanlarda çok sayıda dosyanın belirli kurallara göre incelenmesi kolaylaşıyor.",
+     "Google bu modeli şimdiden kendi platformlarına entegre etmiş durumda. YouTube'da içerik kalitesi ölçütleri bu sistemle değerlendirilirken, Google Alışveriş platformunda ise bütçe dostu tekliflerin öne çıkarılmasında rol oynuyor.",
+     "Hız ve doğruluk konularında önemli geliştirmeler barındıran teknoloji, performans testlerinde en üst sırada bulunuyor. Geliştiriciler, ilgili API'yi Google AI Studio üzerinden herhangi bir ek masraf yapmadan deneyebiliyor."
+    ],
+    "points": [
+     "Gemini Decision 2, metin ve videoları tek seferde analiz ederek çok hızlı yanıt veriyor.",
+     "Model, YouTube ve Google Alışveriş sistemlerine entegre edilerek kullanılmaya başlandı.",
+     "Geliştiriciler yeni yapay zekâ modelini Google AI Studio üzerinden test edebiliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Büyük Dil Modeli (LLM)",
+      "explain": "İnsan dilini anlamak ve metin üretmek için devasa veri setleriyle eğitilmiş yapay zekâ sistemidir."
+     },
+     {
+      "term": "API",
+      "explain": "Farklı yazılım sistemlerinin birbiriyle iletişim kurmasını ve veri paylaşmasını sağlayan arayüzdür."
+     },
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modellerinin metinleri işlerken böldüğü kelime veya kelime parçası birimleridir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-20T06:40:25Z"
+   }
+  },
+  {
+   "id": "4479b02838e9",
+   "title": "Grok Build, ajanlara sanal Mac ve Android emülatörü açtı",
+   "link": "https://yapaytu.com/grok-build-sanal-mac-android-emulatoru/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-20T06:15:00Z",
+   "summary": "Grok Build, kodlama ajanlarına Xcode yüklü sanal Mac ve Android emülatörü ekledi. Geliştiriciler değişiklikleri ekran kaydıyla inceleyebiliyor; macOS betada.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Grok Build bulut ajanlarına eklenen sanal Mac ve Android emülatör desteği, yapay zekânın mobil uygulamaları derleyip test etmesine ve ekran kaydı sunmasına imkân tanıyor.",
+    "text": [
+     "Grok Build yazılım geliştirme aracı, bulut tabanlı yapay zekâ ajanları için sanal Mac ve Linux üzerinde Android emülatörü desteğini beta kapsamında kullanıma sundu. Bu yeni özellik sayesinde geliştiriciler, mobil uygulamalar üzerindeki değişiklikleri doğrudan test edebilen ve sonuçları ekran kaydıyla paylaşabilen akıllı sistemlerle çalışabiliyor.",
+     "Sanal macOS ortamı, Apple silicon işlemciler ve Xcode ile iOS Simulator araçlarını hazır olarak sunuyor. Ajanlar bu ortamda uygulamaları derleyebiliyor, simülatör üzerinde çalıştırabiliyor ve kod inceleme isteklerine görsel kanıtlar ekleyebiliyor. Üstelik bu süreç için herhangi bir Apple hesabı veya kod imzalama adımı gerekmiyor. Geliştiriciler dilerlerse buluttaki bu sanal makinelerin kontrolünü devralıp uygulamayı bizzat deneyebiliyor.",
+     "Android tarafında ise Linux bulut ortamlarında iç içe sanallaştırma özelliği aktif hale getirildi. Bu sayede donanım hızlandırmalı Android emülatörleri çalıştırılabiliyor ve ajanlar hataları simüle ederek çözümleri doğrulayabiliyor. Koordinatör ajanlar ise görevleri farklı işletim sistemindeki alt ajanlara dağıtarak ortak projelerin yürütülmesini sağlıyor.",
+     "Mevcut beta sürecinde macOS ajanları Cloud Agents içeren planlara dahil ediliyor ve ek bir ücret talep edilmiyor. Ancak ağ kısıtlamaları veya özel şifreleme anahtarları kullanan kurumsal yapılar için bazı erişim engelleri bulunuyor. Uzmanlar, bu tür yeni araçların hassas veri barındırmayan küçük projelerde denenmesini tavsiye ediyor."
+    ],
+    "points": [
+     "Sanal Mac desteği ile ajanlar Xcode ve iOS Simulator kullanabiliyor.",
+     "Android emülatörleri Linux ortamlarında donanım hızlandırmasıyla çalışıyor.",
+     "Beta süresince macOS ajanları için ek bir ücret alınmıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Emülatör",
+      "explain": "Bir bilgisayar sisteminin donanımını veya yazılımını başka bir sistem üzerinde taklit eden yazılımdır."
+     },
+     {
+      "term": "İç içe sanallaştırma",
+      "explain": "Bir sanal makinenin içinde başka bir sanal işletim sisteminin çalıştırılmasına imkân veren teknolojidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-20T06:40:29Z"
+   }
+  },
+  {
    "id": "8112a47dc61a",
    "title": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak",
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855",
@@ -10,7 +92,38 @@
    "published": "2026-12-19T23:52:34Z",
    "summary": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını bildirdi.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Anthropic, güvenlik önlemlerinden yoksun güçlü sistemlerin gelişimini kontrol altında tutmak amacıyla Claude modellerinin yeni sürümlerinde ön eğitim araştırmalarını kısıtlayacak.",
+    "text": [
+     "Yapay zekâ şirketi Anthropic, kurucu ortaklarından Sam McCandlish aracılığıyla yaptığı açıklamada, Claude modelinin gelecekteki sürümlerinde yeni bir kısıtlamaya gidileceğini duyurdu. Yapılan değişiklikle birlikte, bir sonraki Opus modelinden başlayarak büyük dil modellerinin ön eğitimine yönelik araştırmalar engellenecek.",
+     "Şirket yetkilileri, Fable 5.2 modelinden bu yana uygulanan bazı eğitim değişiklikleriyle kamuya açık modellerin büyük dil modelleri üzerine çalışma hızının zaten yavaşlatıldığını kaydetti. Geliştiricilerin aynı işlem gücüyle daha güçlü sistemler üretmesine olanak tanıyan algoritmaların keşfiyle birlikte yapay zekâ geliştirme hızının belirgin şekilde arttığına dikkat çekildi.",
+     "Getirilen bu yeni kısıtlamaların tüm akademik ya da teknik araştırmaları kapsamadığı özellikle vurgulandı. Günlük yazılım kodlama faaliyetleri, finans, öneri mekanizmaları ve dolandırıcılık tespiti gibi alanlardaki farklı makine öğrenimi çalışmaları bu kısıtlamanın dışında tutuluyor.",
+     "Kurum tarafından paylaşılan ek bilgilendirmede, bu hamle ile güvenlik standartlarından yoksun güçlü yapay zekâ modellerinin ortaya çıkışının engellenmesinin amaçlandığı ifade edildi. Amaç, teknolojinin gelişim hızının insan denetiminin sınırlarını aşmasının önüne geçmek olarak belirtildi."
+    ],
+    "points": [
+     "Anthropic, Claude modellerinin ön eğitim araştırmalarında kullanımını kısıtlama kararı aldı.",
+     "Kısıtlama bir sonraki Opus modelinden itibaren uygulanmaya başlanacak.",
+     "Adımın temel amacı kontrolsüz ve güçlü yapay zekâ gelişiminin önüne geçmek."
+    ],
+    "glossary": [
+     {
+      "term": "Büyük Dil Modelleri",
+      "explain": "İnsan dilini anlama, yorumlama ve metin üretme yeteneğine sahip gelişmiş yapay zekâ sistemleridir."
+     },
+     {
+      "term": "Ön Eğitim",
+      "explain": "Bir yapay zekâ modeline temel dil becerilerini kazandırmak amacıyla çok büyük veri setleriyle yapılan ilk ve en kapsamlı öğrenme aşamasıdır."
+     },
+     {
+      "term": "Makine Öğrenimi",
+      "explain": "Bilgisayarların verilerden yola çıkarak kendi kendine öğrenmesini ve tahminlerde bulunmasını sağlayan bir yapay zekâ dalıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-20T06:40:33Z"
+   }
   },
   {
    "id": "37081decb985",
@@ -18845,91 +18958,6 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-12-19T06:35:16Z"
-   }
-  },
-  {
-   "id": "90f3958abf89",
-   "title": "Nano Banana 3 API fiyatı ve kullanımı",
-   "link": "https://yapaytu.com/nano-banana-3-api-fiyati-kullanimi/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-08T21:24:00Z",
-   "summary": "Nano Banana 3 API'de görsel başına kaça geliyor, ücretsiz katman var mı, nasıl çağrılır? Resmi fiyat tablosu ve Python örneğiyle anlattık.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "Nano Banana 3 modeli için Gemini API fiyatlandırması ve kullanım detayları açıklandı, ücretsiz katmanı bulunmuyor.",
-    "text": [
-     "Nano Banana 3 modeli, Gemini API üzerinden erişime açıldı ve modelin ücretsiz bir kullanım katmanı bulunmuyor. Geliştiricilerin bu aracı kullanabilmesi için Google AI Studio üzerinden ücretli bir API anahtarına ya da ilgili abonelik paketlerine sahip olması gerekiyor.",
-     "Modelin maliyeti görsel çözünürlüğüne göre değişiklik gösteriyor. Yazı tarihindeki standart fiyatlara göre bin adet görsel üretimi 1K çözünürlükte yaklaşık 0,034 dolar, 8K çözünürlükte ise 0,340 dolara mal oluyor. Toplu işlemler için sunulan batch seçeneği ise fiyatları yarı yarıya düşürüyor.",
-     "API anahtarı alındıktan sonra Python programlama dili ve resmi kütüphane aracılığıyla hızlıca istek gönderilebiliyor. Yeni nesil özelliklerden yararlanabilmek için v1beta sürümünün tercih edilmesi gerekiyor. Ayrıca şeffaf arka planlar için JPEG yerine PNG formatının kullanılması şart koşan detaylar arasında yer alıyor.",
-     "Geliştiricilerin bütçelerini koruması için komutları önce düşük çözünürlükte test etmesi ve acil olmayan işlerde batch yöntemini seçmesi öneriliyor. E-ticaret siteleri ve otomasyon projeleri için uygun olan bu model, manuel olarak yapılan birçok görsel işleme sürecini otomatik hale getiriyor."
-    ],
-    "points": [
-     "Nano Banana 3 modelinin Gemini API'de ücretsiz katmanı bulunmuyor.",
-     "Toplu batch kullanım seçeneği görsel üretim maliyetlerini yarıya indiriyor.",
-     "Şeffaf arka planlı görseller için PNG formatının kullanılması gerekiyor."
-    ],
-    "glossary": [
-     {
-      "term": "API",
-      "explain": "Farklı yazılımların birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüz."
-     },
-     {
-      "term": "Token",
-      "explain": "Yapay zekâ modellerinin metinleri veya görselleri işlerken böldüğü en küçük veri parçası."
-     },
-     {
-      "term": "Batch",
-      "explain": "Birden fazla işlemin aynı anda ve toplu olarak kuyruğa alınıp işlenmesi yöntemi."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-09T05:58:24Z"
-   }
-  },
-  {
-   "id": "edd346a1ada0",
-   "title": "Nano Banana 3 ile şeffaf arka planlı PNG yapma",
-   "link": "https://yapaytu.com/nano-banana-3-seffaf-arka-plan-png/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-08T21:23:00Z",
-   "summary": "Nano Banana 3 sticker, logo ve ikonları doğrudan şeffaf arka planla üretiyor, fotoğraftan nesne ayırıyor. Gemini, Flow ve API'de nasıl yapılır?",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "Nano Banana 3 modeli, kullanıcıların komut vererek veya fotoğraflardan nesne ayırarak doğrudan şeffaf arka planlı PNG formatında görseller üretmesine olanak tanıyor.",
-    "text": [
-     "Nano Banana 3, sticker, logo ve ikon tasarımlarında en çok zaman harcanan arka plan temizleme adımını ortadan kaldırıyor. Model, sıfırdan şeffaf arka planlı görseller üretebildiği gibi mevcut fotoğraflardaki kişileri ya da nesneleri de arka plandan ayırabiliyor. Saç, tüy ve cam gibi ince ayrıntıların kenarlarını koruyacak şekilde tasarlanan bu özellik, kullanıcılara nesneleri orijinal konumunda tutma ya da kareye ortalanmış tek parça olarak alma seçenekleri sunuyor.",
-     "Şeffaf arka planlı görsel elde etmek için Gemini uygulamasında komut verirken bu isteğin açıkça belirtilmesi gerekiyor. Aksi takdirde model arka plan çizebiliyor. Google Flow platformunda ise şeffaf PNG'ler doğrudan indirilebiliyor ve gerektiğinde SVG vektör formatına dönüştürülebiliyor. Gemini API üzerinden yapılan çalışmalarda ise \"background\" ayarının \"transparent\" olarak seçilmesi ve MIME türünün PNG olarak belirlenmesi şart koşuluyor; JPEG formatı şeffaflığı desteklemediği için bu tür istekler hata alıyor.",
-     "Gelişmiş API özellikleri sayesinde tek bir komutla fotoğraftan birden fazla nesneyi aynı anda ayırmak mümkün hale geliyor. Ayrıca eldeki şeffaf bir PNG görselin rengi, ışığı veya malzemesi değiştirilirken alfa kanalı korunarak şeffaflık bozulmuyor. E-ticaret, oyun tasarımları, sunumlar ve sosyal medya içerikleri için büyük kolaylık sağlayan bu araç, tasarım sürecini tek bir platformda birleştiriyor."
-    ],
-    "points": [
-     "Nano Banana 3, sıfırdan şeffaf arka planlı PNG üretebiliyor ve fotoğraftan nesne ayırabiliyor.",
-     "Gemini uygulamasında şeffaflığın komutta açıkça belirtilmesi gerekiyor.",
-     "API kullanımında JPEG şeffaflığı desteklemediği için yalnızca PNG formatı kabul ediliyor."
-    ],
-    "glossary": [
-     {
-      "term": "PNG",
-      "explain": "Saydam arka planları destekleyen yüksek kaliteli bir dijital görsel formatıdır."
-     },
-     {
-      "term": "Alfa kanalı",
-      "explain": "Bir görselin piksellerindeki şeffaflık derecesini belirleyen veri katmanıdır."
-     },
-     {
-      "term": "SVG",
-      "explain": "Büyütüldüğünde veya küçültüldüğünde kalitesi asla bozulmayan vektörel bir görsel formatıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-09T05:58:29Z"
    }
   }
  ]
