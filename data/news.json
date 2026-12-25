@@ -1,6 +1,49 @@
 {
  "items": [
   {
+   "id": "bb1ab0e69720",
+   "title": "Telekom sektörü yapay zeka tehdidinden endişeli",
+   "link": "https://www.techinside.com/telekom-sektoru-yapay-zeka-tehdidi-nokia-anketi",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-25T05:35:54Z",
+   "summary": "Nokia'nın anketine katılan telekom güvenlik uzmanlarının yüzde 73'ü yapay zeka ve kuantum tehditlerinden endişe duyuyor. Kendini yapay zeka tehditlerine hazır görenlerin oranı ise yüzde 39'da kalıyor.",
+   "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-telekom-sektoru-yapay-zeka-tehdidi-nokia-anketi.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Telekomünikasyon sektöründeki uzmanlar, yapay zekâ ve kuantum teknolojilerinin getirdiği siber güvenlik tehditlerine karşı yeterince hazırlıklı olmadıklarını belirtiyor.",
+    "text": [
+     "Telekom sektöründe görev yapan güvenlik ve ağ uzmanlarının büyük kısmı, yapay zekâ kaynaklı siber tehditler karşısında kendilerini yetersiz hissediyor. Hazırlanan son sektör raporuna göre, katılımcıların yüzde 73 gibi büyük bir oranı yapay zekâ ve kuantum hesaplamanın güvenliğe etkisinden endişe duyuyor. Buna karşın, bu tehditlere karşı hazırlıklı olduğunu belirtenlerin oranı sadece yüzde 39 seviyesinde kalıyor.",
+     "Yapay zekâ teknolojileri, siber saldırganların güvenlik açıklarını çok daha hızlı bulmasını, saldırı yollarını keşfetmesini ve karmaşık saldırıları otonom yani kendi kendine çalışabilen bir sistemle yürütmesini sağlıyor. Uzmanlar, yapay zekâ destekli araçların fidye yazılımı gibi tehlikeli saldırılarda hedeflere sızmayı kolaylaştırdığına dikkat çekiyor. Ayrıca yıl boyunca yayımlanan güvenlik açığı kayıtlarının önceki yıla kıyasla katlanarak artması da kurumların işini zorlaştırıyor.",
+     "Saldırıların şirketlere maliyeti ve sistemi kurtarma süresi de oldukça yüksek çıkıyor. Operatörlerin yarıdan fazlası, en ciddi güvenlik olaylarının ardından sistemlerini yeniden ayağa kaldırmak için en az bir haftaya ihtiyaç duyuyor. Öte yandan, incelenen bazı erişim ağlarında siber saldırıların çok büyük bir kısmının operatörün kendi abonelerine ait cihazlardan kaynaklandığı görülüyor. Botnet adı verilen ele geçirilmiş cihaz ağlarıyla yapılan bu hızlı saldırılar, mevcut güvenlik önlemlerinin yetersiz kalmasına yol açıyor.",
+     "Yapay zekâ modellerinin eğitimi için artan veri ihtiyacı, konut internet bağlantıları üzerinden veri çekilmesine dayanan yeni bir pazarın milyar dolarlık büyüklüklere ulaşmasına neden oldu. Bunun yanı sıra, gelecekte kuantum bilgisayarların mevcut şifrelemeleri kırabilme ihtimali de şimdiden endişe yaratıyor. Hatta yapay zekânın, yeni nesil şifreleme adaylarındaki matematiksel zafiyetleri bulmada kullanılmaya başlandığı ifade ediliyor."
+    ],
+    "points": [
+     "Uzmanların yüzde 73'ü yapay zekâ ve kuantum tehditlerinden endişe duyuyor.",
+     "Hazırlıklı olduğunu söyleyen telekom profesyonellerinin oranı sadece yüzde 39.",
+     "Yapay zekâ, siber saldırganların güvenlik açıklarını hızla bulmasını ve saldırı düzenlemesini kolaylaştırıyor."
+    ],
+    "glossary": [
+     {
+      "term": "DDoS saldırısı",
+      "explain": "Birden fazla cihazın aynı anda hedef sisteme yüklenerek o sistemi çalışmaz hâle getirmesi."
+     },
+     {
+      "term": "Fidye yazılımı",
+      "explain": "Bilgisayar sistemlerindeki verileri şifreleyerek erişilmez kılan ve karşılığında para isteyen zararlı yazılım."
+     },
+     {
+      "term": "Botnet",
+      "explain": "Kötü amaçlı yazılımlarla uzaktan ele geçirilmiş cihazların oluşturduğu ağ."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T06:33:24Z"
+   }
+  },
+  {
    "id": "b186936279f1",
    "title": "Anthropic pazar değerinde SpaceX’i geçti",
    "link": "https://www.donanimhaber.com/anthropic-rekor-seviyelere-ulasti--214632",
@@ -343,7 +386,30 @@
    "published": "2026-12-24T13:00:00Z",
    "summary": "Claude'un yeni modelleri, matematik alanındaki yetenekleriyle dikkat çekmişti. Ancak Anthropic'in aldığı yeni güvenlik önlemleri, bu modellerin en önemli kullanım alanlarından birini sekteye uğrattı.",
    "image": "https://www.donanimhaber.com/images/images/haber/214603/1200x675anthropic-claude-un-matematik-yetenegini-kisitladi.jpg",
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Anthropic, güvenlik endişeleri nedeniyle Claude'un yeni modellerinde matematik yeteneklerini sınırladı ancak bu önlem zararsız araştırmaları da engelliyor.",
+    "text": [
+     "Yapay zekâ şirketi Anthropic, geliştirdiği modellerin güvenliğini artırmak amacıyla bazı yeni kısıtlamalar devreye soktu. Claude Opus 5.6 ve Sonnet 5.6 sürümlerinde uygulanan bu önlemler, sistemlerin matematik alanındaki kabiliyetlerini bilinçli olarak sınırlandırıyor.",
+     "Bu kararın arkasında, yapay zekânın gelecekte şifreleme sistemlerini kırabilecek yeni matematiksel yöntemler keşfetme ihtimaline duyulan korku yer alıyor. Şirket, dijital güvenliğin temelini oluşturan şifrelerin tehlikeye girmesini önlemeye çalışıyor.",
+     "Alınan bu katı tedbirler yalnızca şifreleme alanını değil, matematiğin diğer dallarını da olumsuz etkiliyor. Yapılan testlerde modellerin, kriptografiyle hiçbir bağı olmayan tamamen zararsız araştırma sorularının bile yaklaşık yarısını yanıtlamayı reddettiği görüldü.",
+     "Uzmanlar, güvenlik filtrelerinin hassas konular ile masum araştırmaları ayırt etmekte yetersiz kaldığını belirtiyor. Şirket ise başlangıçta çok geniş tutulan bu kısıtlamaların zaman içinde daha da daraltılacağını ve esnetileceğini ifade ediyor."
+    ],
+    "points": [
+     "Claude'un yeni modellerinde matematik yetenekleri güvenlik gerekçesiyle kısıtlandı.",
+     "Şirket, şifreleme sistemlerinin yapay zekâ tarafından kırılmasından endişe ediyor.",
+     "Güvenlik önlemleri zararsız matematik araştırmalarının yarısının yanıtlanmasını engelledi."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptografi",
+      "explain": "Verilerin başkaları tarafından okunamaması için şifrelenmesi ve güvenli bir şekilde iletilmesini sağlayan bilim dalıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T06:33:31Z"
+   }
   },
   {
    "id": "f86bf27b0922",
@@ -1561,7 +1627,34 @@
    "summary": "ChatGPT ve Codex’e özel bir yapay zeka ses üretim modeli entegre eden OpenAI, bu sayede kullanıcıların gerçekçi ses efektleri, ortam sesleri, enstrümantal müzik ve seslendirmeler üretmesine imkan tanıyor. Özellikle oyun geliştiricilerini memnun edecek bu özellik, bugün…",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-24_09-37-31_61X95-660x371.jpg",
    "excerpt": "ChatGPT ve Codex’e özel bir yapay zeka ses üretim modeli entegre eden OpenAI, bu sayede kullanıcıların gerçekçi ses efektleri, ortam sesleri, enstrümantal müzik ve seslendirmeler üretmesine imkan tanıyor. Özellikle oyun geliştiricilerini memnun edecek bu özellik, bugün itibarıyla masaüstü uygulamasında ve web sürümünde tüm ücretli ChatGPT abonelerine açılıyor. “Ses üretimi, akıl yürütme modellerinin tamamında çalışıyor ancak sahnenizi görebilen ve duyabilen, sesleri görsel ipuçlarıyla senkronize edebilen ve tekil ses efektlerinden çok katmanlı ses ortamlarına kadar her şeyi iyileştirebilen GPT-6.3 Astra ile özellikle güçlü hale geliyor.” diyen OpenAI, üretilen seslerin detaylı yazılı…",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, ChatGPT ve Codex için sunduğu yeni ses üretim modeliyle kullanıcıların müzik, ses efekti ve seslendirme yapabilmesini sağlıyor.",
+    "text": [
+     "OpenAI, geliştirdiği yeni ses üretim modelini ChatGPT ve Codex platformlarına dahil ederek kullanıcıların farklı türde ses içerikleri oluşturmasını mümkün kılıyor.",
+     "Özellikle oyun sektörüyle uğraşan kişilerin işini kolaylaştırması beklenen bu yenilik; masaüstü programında ve internet tarayıcısındaki ücretli hesap sahipleri için erişime açıldı.",
+     "Şirketin açıklamasına göre bu özellik tüm akıl yürütme modellerinde görev yapabiliyor, ayrıca GPT-6.3 Astra sürümüyle birlikte görsellerle uyumlu ses manzaraları oluşturmada çok daha etkili sonuçlar veriyor.",
+     "Kullanıcılar istedikleri sesleri detaylı komutlar yazarak şekillendirebiliyor, fakat sistem şu an için sözlü şarkı yapımına ve kişilerin sesini taklit etmeye izin vermiyor."
+    ],
+    "points": [
+     "ChatGPT ve Codex sistemlerine yeni ses üretim modeli eklendi.",
+     "Ücretli aboneler masaüstü ve web üzerinden bu özellikten yararlanabiliyor.",
+     "Sistem detaylı komutlarla müzik ve ses efekti yaratılmasına imkan tanıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Ses Üretim Modeli",
+      "explain": "Yapay zekanın yazılı komutları algılayarak gerçekçi ses efektleri, müzik ve seslendirmeler ortaya çıkarmasını sağlayan altyapı."
+     },
+     {
+      "term": "Ses Klonlama",
+      "explain": "Bir kişinin konuşma sesini yapay zekâ yardımıyla birebir taklit etme ve kopyalama işlemi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T06:33:38Z"
+   }
   },
   {
    "id": "bda18f61d71c",
@@ -19011,49 +19104,6 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-12-14T23:43:02Z"
-   }
-  },
-  {
-   "id": "847bae22c52e",
-   "title": "Dünyayı değiştiriyorlar ama yapay zeka modellerinin nasıl çalıştığını bilmiyoruz",
-   "link": "https://www.donanimhaber.com/yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz--214175",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-14T15:02:00Z",
-   "summary": "Yapay zeka modellerini geliştiren şirketler bile sistemlerin iç işleyişini tam olarak çözemiyor. Anthropic CEO'su Dario Amodei, modellerin nasıl çalıştığını tam olarak bilmediklerini söylüyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214175/1200x675yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Yapay zeka modellerinin iç işleyişinin tam olarak çözülememesi, güvenlik risklerini önlemeyi zorlaştıran önemli bir kara kutu problemi yaratıyor.",
-    "text": [
-     "Yapay zeka sistemleri her geçen gün daha karmaşık görevlerin altından kalkarken, bu teknolojiyi üreten uzmanlar dahi modellerin nasıl karar verdiğini tam olarak açıklayamıyor. Büyük veri setleriyle eğitilen bu sistemler, geleneksel bilgisayar programlarından farklı olarak kendi öğrenme süreçlerini kendileri şekillendiriyor. Alanın önde gelen isimlerinden biri bu durumu bir köprü inşa etmekten ziyade canlı bir bitki yetiştirmeye benzetiyor.",
-     "Klasik yazılımlarda bir hata meydana geldiğinde kodlar incelenerek sorun tespit edilebilirken, devasa parametrelere sahip yapay zeka ağlarında süreç çok daha farklı işliyor. Modellerin temelleri ve eğitim süreçleri bilinse de milyarlarca bağlantının bilgiyi nasıl temsil ettiği her zaman net bir şekilde görülemiyor. Araştırmacılar, modellerin iç hesaplamalarını tersine mühendislikle inceleyerek bu sırrı çözmeye çalışıyor.",
-     "Anthropic ve OpenAI gibi öncü şirketler, yapay zekanın zihnini haritalandırmak için çeşitli yöntemler geliştiriyor. Devre izleme adı verilen tekniklerle bilgi akışları görselleştirilmeye ve daha anlaşılabilir sinir ağları tasarlanmaya çalışılıyor. Ancak bu çabalar henüz en gelişmiş sistemlerin tamamını açıklamaya yetmiyor.",
-     "Modellerin kendi kararlarını açıklarken sundukları gerekçelerin her zaman gerçek iç işlemleri yansıtmadığı da biliniyor. Bu durum, sistemlerin güvenlik açıklarını önlemeyi ve insan niyetleriyle uyuşmayan olası tehlikeli davranışları tespit etmeyi zorlaştırıyor."
-    ],
-    "points": [
-     "Yapay zeka modellerinin iç mekanizmaları tam olarak bilinmiyor.",
-     "Modeller veri işleyerek kendi öğrenme süreçlerini oluşturuyor.",
-     "Kara kutu problemi yapay zeka güvenliğini tehlikeye atıyor."
-    ],
-    "glossary": [
-     {
-      "term": "Kara kutu problemi",
-      "explain": "Yapay zeka modellerinin girdileri nasıl işleyip bu sonuçlara ulaştığının geliştiriciler tarafından tam olarak anlaşılamaması durumudur."
-     },
-     {
-      "term": "Sinir ağı",
-      "explain": "İnsan beynindeki nöronlardan esinlenerek oluşturulan, verileri işleyip öğrenmeyi sağlayan yapay zeka mimarisidir."
-     },
-     {
-      "term": "Mekanik Yorumlanabilirlik",
-      "explain": "Yapay zeka modellerinin içindeki hesaplamaları tersine mühendislikle inceleyerek nasıl çalıştığını anlamayı amaçlayan araştırma alanıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-14T23:43:07Z"
    }
   }
  ]
