@@ -1,6 +1,49 @@
 {
  "items": [
   {
+   "id": "d89fcb60b0ab",
+   "title": "Yapay zeka modeli QR koduna sığdırıldı: Sadece 2,8 KB boyutunda",
+   "link": "https://www.donanimhaber.com/yapay-zeka-modeli-qr-koduna-sigdirildi-sadece-2-8-kb-boyutunda--214665",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-25T16:07:00Z",
+   "summary": "Nepal merkezli Ampixa Labs, yalnızca 2.795 bayt boyutundaki metinden sese modelini tek bir QR koduna sığdırdı. Model, herhangi bir indirme işlemine gerek kalmadan tarayıcı üzerinden çalışabiliyor.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214665/1200x675yapay-zeka-modeli-qr-koduna-sigdirildi-sadece-2-8-kb-boyutunda.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Ampixa Labs, geliştirdiği metinden sese dönüştürme yapay zekâ modelini özel bir sıkıştırma yöntemi kullanarak yalnızca 2,8 kilobayt boyutuna indirmeyi ve tek bir QR koduna sığdırmayı başardı.",
+    "text": [
+     "Ampixa Labs adlı teknoloji ekibi, metni sese dönüştüren sanoTTS isimli yapay zekâ modelini özel bir sıkıştırma tekniğiyle küçülttü. Başlangıçta 18,3 kilobayt olan model, sayısal değerlerin veri temsil oranının düşürülmesiyle 2.795 bayta kadar indirildi ve tek bir QR kodunun içine yerleştirildi.",
+     "Sistem doğrudan ses üretmek yerine konuşmanın tonunu, perdesini ve ses birimlerinin süresini hesaplıyor. Bu veriler açık kaynaklı farklı bir yazılımla sese dönüştürülüyor. Ekip, İngilizce telaffuz kurallarını da ikinci bir koda ekleyerek toplamda 5.590 baytlık bir yapı oluşturdu. Sistem bir kez yüklendikten sonra internet bağlantısına gerek duymadan çalışabiliyor.",
+     "Modelin bu kadar küçültülmesi önemli bir mühendislik başarısı olsa da ses kalitesinden ödün veriliyor. Yapılan testlerde en küçük sürümde kelime hata oranının yüzde 11 seviyesinde olduğu, model büyüdükçe bu oranın düştüğü gözlemlendi. Geliştiriciler bu çalışmayı bir gösteri olarak görürken, asıl hedeflerinin bu teknolojiyi çok küçük donanımlarda çalıştırmak olduğunu belirtiyor.",
+     "Şirket daha önce mikrodenetleyicilerde gerçek zamanlı ses üretimi yapılabileceğini göstermişti. Bu tür çalışmalar, yapay zekâ modellerinin her zaman devasa sunuculara veya güçlü işlemcilere ihtiyaç duymadığını kanıtlıyor. Özellikle internete sürekli bağlanamayan akıllı cihazlar için bu tarz mini modeller gelecekte geniş bir kullanım alanı bulabilir."
+    ],
+    "points": [
+     "Yapay zekâ modeli özel sıkıştırma yöntemiyle 2,8 kilobayt boyuta düşürüldü.",
+     "Küçültülen metinden sese modeli tek bir QR koduna sığdırıldı.",
+     "Model, internet bağlantısı olmadan uçak modunda dahi çalışabiliyor."
+    ],
+    "glossary": [
+     {
+      "term": "QR kodu",
+      "explain": "Akıllı telefonların kameralarıyla okunarak hızlıca internet sitesine veya veriye ulaşmayı sağlayan kare şeklindeki barkod."
+     },
+     {
+      "term": "Mikrodenetleyici",
+      "explain": "Küçük elektronik cihazları ve sistemleri yönetmek için kullanılan, üzerinde işlemci barındıran mini bilgisayar çipi."
+     },
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modellerinin öğrenme sürecinde verileri analiz etmek için kullandığı sayısal ayarlar."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:42:49Z"
+   }
+  },
+  {
    "id": "549694132913",
    "title": "Google, Antigravity kullanıcılarının Gemini kullanım limitlerini sıfırladı",
    "link": "https://webrazzi.com/2026/12/25/google-antigravity-kullanicilarinin-gemini-kullanim-limitlerini-sifirladi/",
@@ -510,7 +553,35 @@
    "lang": "tr",
    "published": "2026-12-25T09:34:08Z",
    "summary": "Sony, PlayStation gizlilik politikasında kişisel bilgilerin yapay zeka modellerini eğitmek için kullanılabileceğini yazdı. Kullanıcı tercihleri arasında bu kullanım için ayrı bir kapatma seçeneği yok.",
-   "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-playstation-gizlilik-yapay-zeka.webp"
+   "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-playstation-gizlilik-yapay-zeka.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Sony, güncellenen gizlilik politikasıyla PlayStation kullanıcılarına ait kişisel bilgilerin yapay zekâ modellerini eğitmek amacıyla kullanılabileceğini duyurdu.",
+    "text": [
+     "Sony, yenilenen gizlilik sözleşmesinde kullanıcıların kişisel verilerinin yapay zekâ ve makine öğrenimi sistemlerini eğitmek için kullanılabileceğini duyurdu. E-posta yoluyla kullanıcılara bildirilen bu değişiklik, Türkiye'deki hesapları da kapsayan gizlilik ilkesinin onuncu sürümünde yer alıyor.",
+     "Politika metnine göre şirket; konsol kimliği, IP adresi, oyun içi eylemler, menü gezintileri ve satın alma geçmişi gibi birçok veriyi toplayabiliyor. Hangi oyunların ne kadar oynandığı, sohbet sıklığı ve sepet içerikleri de bu kapsamda işlenebiliyor.",
+     "Kullanıcılar, hesap veya cihaz ayarları üzerinden kişiselleştirilmiş reklamlar ya da pazarlama e-postaları gibi bazı tercihleri yönetebiliyor. Ancak mevcut ayarlar arasında, verilerin yapay zekâ eğitiminde kullanılmasını engelleyen ayrı bir kapatma düğmesi bulunmuyor.",
+     "Türkiye'deki kullanıcılar, kişisel verileriyle ilgili sorularını politikada belirtilen iletişim adresleri aracılığıyla Türk Veri Sorumlusu Temsilcisi'ne iletebiliyor. Şirket, toplanan verilerin yeni teknolojileri ve oyun performansını geliştirmek amacıyla işlenebileceğini ifade ediyor."
+    ],
+    "points": [
+     "Sony gizlilik politikası yapay zekâ eğitimi maddesi ekledi.",
+     "Türkiye'deki PlayStation hesapları da yeni politikaya dahil.",
+     "Yapay zekâ eğitimini durdurmak için özel bir kapatma seçeneği yok."
+    ],
+    "glossary": [
+     {
+      "term": "Makine öğrenimi",
+      "explain": "Bilgisayarların verilerden yola çıkarak istatistiksel yöntemlerle yeni şeyler öğrenmesini ve tahmin yürütmesini sağlayan bir yapay zekâ alt dalıdır."
+     },
+     {
+      "term": "IP adresi",
+      "explain": "İnternete bağlanan her cihazın ağ üzerinden birbirini tanımak ve veri alışverişi yapmak için kullandığı benzersiz sayısal kimliktir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:42:53Z"
+   }
   },
   {
    "id": "956510d8aece",
@@ -522,7 +593,30 @@
    "published": "2026-12-25T09:05:51Z",
    "summary": "HABER MERKEZİ - Son yıllarda popülerliği artan yapay zeka destekli akıllı gözlükler, kişisel verilerin korunmasına ilişkin tartışmaları da beraberinde getiriyor. Hollanda'daki tüketici ve dijital hak kuruluşları, Meta'nın akıllı gözlüklerinin kişilerin bilgisi ve izni dışında…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b2e31eac60868e1cf903028.jpg",
-   "excerpt": "HABER MERKEZİ - Son yıllarda popülerliği artan yapay zeka destekli akıllı gözlükler, kişisel verilerin korunmasına ilişkin tartışmaları da beraberinde getiriyor.\n\nHollanda'daki tüketici ve dijital hak kuruluşları, Meta'nın akıllı gözlüklerinin kişilerin bilgisi ve izni dışında görüntülenmesini kolaylaştırdığını savunuyor. Kuruluşlar, bu soruna çözüm bulunana kadar gözlüklerin satışının durdurulmasını talep ediyor.\n\nUYARI IŞIĞININ YETERLİLİĞİ TARTIŞILIYOR\n\nMeta, gözlüklerinde video kaydı sırasında yanan bir uyarı ışığı bulunduğunu ve bu ışığın engellenmesi durumunda kayıt işleminin otomatik olarak durduğunu belirtiyor."
+   "excerpt": "HABER MERKEZİ - Son yıllarda popülerliği artan yapay zeka destekli akıllı gözlükler, kişisel verilerin korunmasına ilişkin tartışmaları da beraberinde getiriyor.\n\nHollanda'daki tüketici ve dijital hak kuruluşları, Meta'nın akıllı gözlüklerinin kişilerin bilgisi ve izni dışında görüntülenmesini kolaylaştırdığını savunuyor. Kuruluşlar, bu soruna çözüm bulunana kadar gözlüklerin satışının durdurulmasını talep ediyor.\n\nUYARI IŞIĞININ YETERLİLİĞİ TARTIŞILIYOR\n\nMeta, gözlüklerinde video kaydı sırasında yanan bir uyarı ışığı bulunduğunu ve bu ışığın engellenmesi durumunda kayıt işleminin otomatik olarak durduğunu belirtiyor.",
+   "ai": {
+    "relevant": true,
+    "summary": "Meta'nın yapay zekâ destekli akıllı gözlüklerinin gizlilik kurallarını ihlal ettiği iddiasıyla Avrupa'da yasaklanma riski bulunuyor.",
+    "text": [
+     "Son dönemde oldukça popüler hale gelen yapay zekâ özellikli akıllı gözlükler, gizlilik tartışmalarını da beraberinde getirdi. Hollanda merkezli tüketici ve dijital hak kuruluşları, bu cihazların çevredekilerin izni olmadan gizlice görüntü almayı kolaylaştırdığını savunarak ürün satışlarının askıya alınmasını istiyor.",
+     "Şirket yetkilileri, video kaydı sırasında cihaz üzerinde yanan bir uyarı ışığının bulunduğunu ve bu ışık engellendiğinde çekimin durduğunu ifade ediyor. Buna karşın Hollandalı tüketici birliği Consumentenbond, yaptığı testlerde uyarı lambasının üzeri kapatılsa dahi kayıt yapılabildiğini kanıtladı.",
+     "Almanya'da yürütülen bir kamuoyu araştırması da halkın bu konudaki endişelerini gözler önüne serdi. Bitkom tarafından bin binden fazla katılımcıyla yapılan ankette, insanların yüzde 76'sı akıllı gözlükler aracılığıyla kaydedilmek istemediğini belirtti. Amsterdam mahkemesinden çıkacak karar, bu ürünlerin kıtadaki geleceği açısından belirleyici olacak."
+    ],
+    "points": [
+     "Hollandalı hak kuruluşları Meta gözlüklerinin satışının durdurulmasını talep ediyor.",
+     "Yapılan testlerde uyarı ışığı kapatılsa bile video kaydı yapılabildiği ortaya çıktı.",
+     "Almanya'daki ankete katılanların yüzde 76'sı akıllı gözlüklerle kaydedilmek istemiyor."
+    ],
+    "glossary": [
+     {
+      "term": "Kişisel Veri",
+      "explain": "Kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:42:58Z"
+   }
   },
   {
    "id": "9c706be0b242",
@@ -534,7 +628,35 @@
    "published": "2026-12-25T08:22:08Z",
    "summary": "Ekşi Sözlük, 21 Aralık tarihinde bir veri sızıntısı yaşandığını duyurdu. Bu konuda platformdan yapılan resmi açıklama şöyle oldu: “22 Aralık 2026 tarihinde saat 00.38’de, sistemlerimizde gerçekleştirdiğimiz kontroller sırasında yapay zeka destekli olduğunu düşündüğümüz yetkisiz…",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-25_11-21-00_239I5-660x371.jpg",
-   "excerpt": "Ekşi Sözlük, 21 Aralık tarihinde bir veri sızıntısı yaşandığını duyurdu. Bu konuda platformdan yapılan resmi açıklama şöyle oldu: “22 Aralık 2026 tarihinde saat 00.38’de, sistemlerimizde gerçekleştirdiğimiz kontroller sırasında yapay zeka destekli olduğunu düşündüğümüz yetkisiz bir erişim tespit ettik. Gerekli müdahaleleri gerçekleştirerek saat 00.55’te bu erişimi sonlandırdık. Yaptığımız incelemelerde, 21 Aralık 2026 saat 04.03’te yaşanan veri sızıntısının, bir güvenlik açığından yararlanılarak çalışanlarımızdan birinin oturumunun ele geçirilmesi sonucunda gerçekleştiğini ve bu süreçte bazı verilere erişildiğini tespit ettik."
+   "excerpt": "Ekşi Sözlük, 21 Aralık tarihinde bir veri sızıntısı yaşandığını duyurdu. Bu konuda platformdan yapılan resmi açıklama şöyle oldu: “22 Aralık 2026 tarihinde saat 00.38’de, sistemlerimizde gerçekleştirdiğimiz kontroller sırasında yapay zeka destekli olduğunu düşündüğümüz yetkisiz bir erişim tespit ettik. Gerekli müdahaleleri gerçekleştirerek saat 00.55’te bu erişimi sonlandırdık. Yaptığımız incelemelerde, 21 Aralık 2026 saat 04.03’te yaşanan veri sızıntısının, bir güvenlik açığından yararlanılarak çalışanlarımızdan birinin oturumunun ele geçirilmesi sonucunda gerçekleştiğini ve bu süreçte bazı verilere erişildiğini tespit ettik.",
+   "ai": {
+    "relevant": true,
+    "summary": "Popüler sözlük platformu Ekşi Sözlük, 28 yıllık tarihinde ilk kez bir veri sızıntısı yaşandığını ve yapay zekâ destekli olduğundan şüphelenilen yetkisiz bir erişim tespit edildiğini açıkladı.",
+    "text": [
+     "Türkiye'nin köklü internet platformlarından Ekşi Sözlük, 21 Aralık tarihinde veri güvenliğini ihlal eden bir olayla karşılaştı. Platform yönetimi tarafından yapılan açıklamada, sistem kontrolleri sırasında yapay zekâ araçları kullanıldığı düşünülen yetkisiz bir erişimin fark edildiği ve kısa süre içinde durdurulduğu belirtildi.",
+     "Yapılan detaylı incelemeler sonucunda, bir güvenlik açığı aracılığıyla çalışanlardan birinin oturum bilgilerinin ele geçirildiği ve bu yolla bazı verilere ulaşıldığı anlaşıldı. Yaşanan durumun ardından platform, çeyrek asrı aşan tarihinde ilk defa böyle bir sorunla karşılaştıklarını belirterek kullanıcılardan özür diledi.",
+     "Sızıntıdan tüm üyelerin etkilenmediği, sadece belirli bir kesimin etkilendiği ifade edildi. Etkilenenler arasında yer alan aktif kullanıcılara mesaj, aktif olmayanlara ise e-posta yoluyla bilgi verileceği aktarıldı. İhlalden etkilenen veriler arasında kullanıcı adları, e-posta adresleri, doğum tarihleri, son giriş yapılan IP adresleri, bazı destek talebi dosyaları ve şikâyet edilmiş özel mesaj içerikleri yer alıyor.",
+     "Buna karşın kullanıcı parolalarının, silinmiş içeriklerin, ödeme ve abonelik bilgilerinin güvende olduğu ve bu verilere erişilmediği vurgulandı. Şirket, güvenlik açığının kapatıldığını, tüm yetkili hesap şifrelerinin yenilendiğini ve ilgili makamlara yasal bildirimlerin yapıldığını duyurdu."
+    ],
+    "points": [
+     "Ekşi Sözlük 28 yıllık tarihinde ilk kez veri sızıntısı yaşadı.",
+     "Yetkisiz erişimin yapay zekâ destekli olduğu tahmin ediliyor.",
+     "Kullanıcı parolaları ve ödeme bilgileri güvende kaldı."
+    ],
+    "glossary": [
+     {
+      "term": "IP adresi",
+      "explain": "İnternete bağlanan cihazların ağ üzerindeki konumunu belirten sayısal kimlik numarasıdır."
+     },
+     {
+      "term": "veri sızıntısı",
+      "explain": "Gizli veya kişisel bilgilerin yetkisiz kişilerin eline geçmesi durumudur."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:43:04Z"
+   }
   },
   {
    "id": "7ec3f19591f9",
@@ -545,7 +667,35 @@
    "lang": "tr",
    "published": "2026-12-25T08:18:00Z",
    "summary": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK), gelecek yıl Türk yapay zekası BİLGE temelinde yeni yapay zeka türevleri ve uygulamaları geliştirilmesi amacıyla iki ulusal yarışma düzenleyecek.",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-yapay-zekasi-bilge-2509859.jpg"
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-yapay-zekasi-bilge-2509859.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "TÜBİTAK, yerli Türkçe büyük dil modeli ailesi BİLGE'nin yeteneklerini geliştirmek ve yenilikçi uygulamalar üretmek amacıyla Ulusal BİLGE Yarışmaları düzenleyecek.",
+    "text": [
+     "TÜBİTAK, ulusal yapay zekâ ekosistemini güçlendirmek ve yenilikçi ürünlerin ortaya çıkmasını desteklemek amacıyla Ulusal BİLGE Yarışmaları düzenlemeye hazırlanıyor. Bu yarışmalarla araştırmacıların ortak bir teknolojik altyapı üzerinden farklı bilimsel yaklaşımlar ve özgün modeller geliştirmesi teşvik ediliyor.",
+     "BİLGE 9B ile Model Geliştirme Yarışması'nda, sıfırdan Türkçe odaklı eğitilen 9 milyar parametreli temel model kullanılacak. Katılımcılar bu modeli kullanarak Türkçe dil yetkinliğini, talimatları izleme ve akıl yürütme becerilerini artırmaya çalışacak. Diğer yandan, BİLGE Embedding ile Uygulama Geliştirme Yarışması'nda ise metinleri anlam ilişkilerini koruyarak vektörlere dönüştüren modelle günlük yaşam ve sanayi ihtiyaçlarına yönelik projeler üretilmesi hedefleniyor.",
+     "Öğrencilerden şirketlere kadar geniş bir katılımcı kitlesine açık olan yarışmalar bireysel veya takımlar halinde ücretsiz olarak yapılabilecek. Başvuru yapacak kişilere teknik belgeler, örnek kodlar ve hesaplama kaynaklarına erişim gibi konularda destek sağlanacak.",
+     "Başvuruların 2027'nin ilk aylarında başlaması öngörülürken, kesin takvim ve şartname bilgileri resmî kanallar üzerinden duyurulacak. Dereceye giren modellerin ve projelerin ekosisteme kazandırılması, ayrıca başarılı uygulamaların pilot kullanım alanlarında değerlendirilmesi planlanıyor."
+    ],
+    "points": [
+     "TÜBİTAK, Türkçe yapay zekâ modellerini geliştirmek için Ulusal BİLGE Yarışmaları düzenliyor.",
+     "Yarışmalar kapsamında BİLGE 9B ve BİLGE Embedding modelleri kullanılacak.",
+     "Başvuruların 2027 yılının ilk aylarında eş zamanlı olarak açılması bekleniyor."
+    ],
+    "glossary": [
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modellerinin öğrenme sürecinde veriler arasındaki ilişkileri yakalamak için kullandığı ayarlanabilir sayısal değerler."
+     },
+     {
+      "term": "Vektör",
+      "explain": "Metinlerin veya verilerin, bilgisayarların matematiksel işlemler yapabilmesi için sayısal dizilere dönüştürülmüş hâli."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:43:07Z"
+   }
   },
   {
    "id": "403c38c01406",
@@ -556,7 +706,39 @@
    "lang": "tr",
    "published": "2026-12-25T08:14:20Z",
    "summary": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK), gelecek yıl Türk yapay zekası BİLGE temelinde yeni yapay zeka türevleri ve uygulamaları geliştirilmesi amacıyla iki ulusal yarışma düzenleyecek.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "TÜBİTAK, yerli yapay zekâ modeli BİLGE'nin geliştirilmesi ve yaygınlaştırılması amacıyla 2027 yılında iki farklı ulusal yarışma düzenleyecek.",
+    "text": [
+     "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK), yerli büyük dil modeli BİLGE'yi temel alan yeni yapay zekâ türevleri üretilmesi için önümüzdeki yıl iki ulusal yarışma düzenlemeye hazırlanıyor. Bu hamleyle sadece ulusal modeller tasarlamak değil, aynı zamanda bu teknolojileri çeşitlendirip yenilikçi ürünlere dönüştürebilecek güçlü bir teknoloji ekosistemi kurulması amaçlanıyor.",
+     "Düzenlenecek ilk etkinlik olan BİLGE-9B ile Model Geliştirme Yarışması'nda, sıfırdan eğitilmiş Türkçe odaklı dokuz milyar parametreli temel model kullanılacak. Katılımcılar; farklı eğitim stratejileriyle modelin dil yetkinliğini, talimat izleme ve akıl yürütme becerilerini artırmaya çalışırken, sistemin güvenilirliğini ve verimliliğini geliştirmek için de ter dökecekler.",
+     "İkinci etkinlik olan BİLGE Embedding ile Uygulama Geliştirme Yarışması'nda ise metinleri anlam ilişkilerini bozmadan sayısal verilere dönüştüren bir milyar parametreli model değerlendirilecek. Geliştiriciler bu altyapıyı kullanarak kamu, sanayi, akademi ve günlük yaşamın ihtiyaçlarına çözüm sunan işlevsel uygulamalar ortaya koyacaklar.",
+     "Öğrencilerden araştırmacılara ve şirketlere kadar geniş bir yelpazede katılımın mümkün olduğu bu yarışmalarda, geliştiricilere çeşitli teknik destekler ve hesaplama kaynakları sağlanacak. Başvuruların 2027 yılının ilk aylarında başlaması beklenirken, dereceye giren yenilikçi projeler çeşitli ödüllerle desteklenecek."
+    ],
+    "points": [
+     "TÜBİTAK, yerli yapay zekâ altyapısını geliştirmek üzere iki ulusal yarışma düzenliyor.",
+     "Yarışmalardan biri model geliştirme, diğeri ise bu modelle uygulama üretmeyi hedefliyor.",
+     "Öğrenciler ve araştırmacılar dahil tüm geliştiriciler yarışmalara ücretsiz katılabilecek."
+    ],
+    "glossary": [
+     {
+      "term": "Büyük dil modeli",
+      "explain": "İnsan dilini anlama, yorumlama ve metin üretme yeteneğine sahip gelişmiş yapay zekâ sistemidir."
+     },
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modelinin verilerden öğrenirken kullandığı ve karar vermesini sağlayan sayısal ağırlıklardır."
+     },
+     {
+      "term": "Vektör",
+      "explain": "Kelimelerin veya metinlerin bilgisayarların işleyebileceği matematiksel ve sayısal karşılıklarıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:43:14Z"
+   }
   },
   {
    "id": "86df314f4af1",
@@ -567,7 +749,38 @@
    "lang": "tr",
    "published": "2026-12-25T08:12:37Z",
    "summary": "Teknoloji alanında 2026 yılına, yapay zeka yarışında yeni nesil modeller, rekor altyapı yatırımları ve bu modellerin siber güvenlik üzerindeki etkisine ilişkin tartışmalar damga vurdu.",
-   "image": null
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "2026 yılı, yapay zekada rekor yatırımlar, yeni nesil modeller, güvenlik açıkları ve donanım krizleriyle küresel teknolojinin ana gündemi oldu.",
+    "text": [
+     "Yapay zekâ teknolojilerindeki hızlı gelişim 2026 yılında da devam ederken, büyük şirketler arasında yeni nesil modeller peş peşe tanıtıldı. OpenAI amiral gemisi modeli olan GPT-6 Astra'yı tanıtırken, Google ise Gemini ailesinin 4 serisi yeni sürümlerini duyurdu. Sektördeki bu yoğun rekabet, yazılım açıklarını otomatik bulan sistemlerin önemini artırdı. Anthropic, geliştirdiği modellerle kritik yazılımlarda binlerce sıfırıncı gün açığı tespit ettiğini açıkladı.",
+     "Büyük teknoloji firmalarının yapay zekâ altyapısı için planladığı sermaye harcamaları yüz milyarlarca dolara ulaşarak rekor kırdı. Veri merkezlerinin bellek talebi nedeniyle çip pazarında ciddi bir arz sıkıntısı yaşandı. Üreticilerin kapasitelerini yapay zekâ sunucularına kaydırması, bilgisayar ve akıllı telefonlarda kullanılan bellek fiyatlarının hızla yükselmesine ve cihaz sevkiyatlarının düşmesine neden oldu.",
+     "Teknoloji pazarındaki gelişmeler sadece yazılımla sınırlı kalmadı; insansı robotlar prototip aşamasından seri üretime geçti ve dev teknoloji şirketleri borsada tarihin en büyük halka arzlarına imza attı. Öte yandan, çocukların sosyal medya kullanımına yönelik dünya genelinde yaş kısıtlamaları ve yasaklar yürürlüğe girdi. ABD'de ise platformların genç kullanıcıları koruyamaması nedeniyle mahkemeler dev şirketleri yüksek tazminatlara mahkûm etti."
+    ],
+    "points": [
+     "OpenAI ve Google yeni nesil yapay zekâ modellerini tanıttı.",
+     "Yapay zekâ altyapı yatırımları ve veri merkezi harcamaları rekor kırdı.",
+     "Dünya genelinde çocukların sosyal medya kullanımına yönelik yasaklar arttı."
+    ],
+    "glossary": [
+     {
+      "term": "Sıfırıncı gün açığı",
+      "explain": "Yazılım geliştiricilerinin henüz haberdar olmadığı ve bu nedenle henüz yama veya çözümünün bulunmadığı güvenlik açıklarına denir."
+     },
+     {
+      "term": "Grafik işlemci birimi (GPU)",
+      "explain": "Yapay zekâ modellerinin eğitilmesi ve büyük veri işlemlerinin hızlandırılması için kullanılan güçlü işlemci türüdür."
+     },
+     {
+      "term": "Yüksek bant genişlikli bellek (HBM)",
+      "explain": "Yapay zekâ sunucularında veri aktarım hızını artırmak amacıyla geliştirilmiş özel bellek teknolojisidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:43:19Z"
+   }
   },
   {
    "id": "7a77a12db261",
@@ -578,7 +791,35 @@
    "lang": "tr",
    "published": "2026-12-25T08:07:45Z",
    "summary": "Ekşi Sözlük, 28 yıllık tarihinde ilk kez yapay zekâ destekli bir veri ihlali yaşadığını duyurdu.",
-   "image": "https://imgrosetta.webtekno.com/file/704566/704566-640xauto.jpg"
+   "image": "https://imgrosetta.webtekno.com/file/704566/704566-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Ekşi Sözlük'te yaşanan ilk büyük siber güvenlik ihlalinde, yapay zekâ destekli olduğu düşünülen saldırganlar bazı kullanıcı verilerine yetkisiz erişim sağladı.",
+    "text": [
+     "Türkiye'nin köklü internet platformlarından Ekşi Sözlük, 28 yıllık tarihinde ilk defa bu büyüklükte bir siber güvenlik kriziyle karşı karşıya kaldı. Yapılan resmi açıklamaya göre, bir güvenlik açığından faydalanarak çalışan oturumunu ele geçiren ve yapay zekâ destekli olduğu değerlendirilen saldırganlar, 21 Aralık 2026 tarihinde bazı kullanıcı verilerine yetkisiz olarak erişti.",
+     "Bir gün sonra fark edilen sızıntıya hızla müdahale edilerek yetkisiz erişim sonlandırıldı. İhlalden kullanıcıların bir kısmı ve destek kanalını kullanan bazı şikayetçiler etkilendi. Platform, etkilenen kullanıcılara site içi mesaj veya e-posta yoluyla bilgilendirme yapacağını duyurdu.",
+     "Yapılan teknik incelemelerde, sızdırılan veriler arasında bazı kullanıcı adları, e-posta adresleri, doğum tarihleri, kayıt ve son giriş tarihleri ile son bir yıla ait IP adresleri yer aldı. Ayrıca belirli bir tarih aralığındaki destek talepleri, bu taleplerin dosya ekleri ve şikayet edilen bazı özel mesajlar da ele geçirildi.",
+     "Yönetim, korumalı olarak saklanan şifrelerin, silinmiş içeriklerin ile mesajların, ödeme ve abonelik bilgilerinin güvende olduğunu belirtti. Sunuculara doğrudan erişilmediği ve verilerin değiştirilmediği vurgulandı. Güvenlik açıkları kapatılırken, ilgili resmi kurumlar bilgilendirildi ve yasal süreç başlatıldı."
+    ],
+    "points": [
+     "Yapay zekâ destekli saldırganlar bazı kullanıcı verilerine yetkisiz erişim sağladı.",
+     "E-posta adresleri, doğum tarihleri ve bazı destek talepleri ele geçirildi.",
+     "Kullanıcı şifreleri ve ödeme bilgileri güvenli durumda kaldı."
+    ],
+    "glossary": [
+     {
+      "term": "IP adresi",
+      "explain": "İnternete bağlanan cihazların birbirini tanımak ve veri alışverişi yapmak için kullandığı dijital kimlik numarasıdır."
+     },
+     {
+      "term": "KVKK",
+      "explain": "Kişisel verilerin gizliliğini korumak ve hukuka aykırı kullanımını önlemek amacıyla çıkarılan yasadır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:43:22Z"
+   }
   },
   {
    "id": "0c3adbb1d7bb",
@@ -589,7 +830,38 @@
    "lang": "tr",
    "published": "2026-12-25T07:48:00Z",
    "summary": "Çin'in 34 GW'lık yapay zeka veri merkezi yatırımı, 300 GW'lık elektrik üretim kapasitesine rağmen trafo yetersizliği nedeniyle yavaşlıyor. 2027'de enerji darboğazı derinleşebilir.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214628/1200x675cin-in-dev-ai-veri-merkezi-yatirimi-elektrik-sebekesine-takildi.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/214628/1200x675cin-in-dev-ai-veri-merkezi-yatirimi-elektrik-sebekesine-takildi.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Çin'in yapay zekâ yatırımlarıyla öne çıkan İç Moğolistan bölgesinde, dev veri merkezlerinin devasa elektrik tüketimi şebekeyi zorluyor ve yeni tesislerin bağlantısını geciktiriyor.",
+    "text": [
+     "Çin, ülkenin yapay zekâ altyapısını güçlendirmek amacıyla İç Moğolistan bölgesini devasa veri merkezlerinin üssü haline getirmeyi hedefliyor. Bölge; ucuz kömür ve yenilenebilir enerji kaynakları, düşük elektrik maliyetleri ile soğuk iklimi sayesinde teknoloji yatırımcılarının büyük ilgisini çekiyor. Özellikle Ulanqab kentindeki düşük yıllık sıcaklıklar, işletmelerin tesislerini yılın büyük bölümünde dış hava ile soğutabilmesini sağlarken, Pekin ile kurulan hızlı fiber optik bağlantılar da veri alışverişini hızlandırıyor.",
+     "Bölgenin toplam elektrik üretim kapasitesi çok yüksek olmasına rağmen, yapay zekâ odaklı tesislerin enerji ihtiyacı bu potansiyeli hızla tüketiyor. Ulanqab'daki veri merkezlerinin elektrik kullanımı son yıllarda katlanarak arttı ve kent 2025 yılında net elektrik ithalatçısı konumuna geldi. Tesislerin enerji tüketimi şehirdeki bütün hanelerin toplam tüketimini katbekat geride bırakırken, trafo merkezleri kapasite sınırına dayandı.",
+     "Mevcut enerji darboğazı nedeniyle yeni veri merkezlerinin elektrik şebekesine bağlanması gecikiyor ve planlanan 34 gigavatlık toplam yatırım hedefinin gerisinde kalınıyor. Bölgesel enerji grupları yeni dağıtım şebekeleri ve yenilenebilir enerji santralleri kurarak bu sorunu aşmaya çalışsa da, 2027 yılının yeni yatırımlar açısından oldukça zorlu geçmesi bekleniyor. Tüm bu altyapı sıkıntılarına rağmen, İç Moğolistan'daki veri merkezlerinin işlem gücünün büyük kısmı yapay zekâ iş yükleri için kullanılmaya devam ediyor."
+    ],
+    "points": [
+     "İç Moğolistan düşük maliyetli enerji ve soğuk iklimiyle yapay zekâ yatırımlarını çekiyor.",
+     "Veri merkezlerinin elektrik tüketimi hızla artarak trafo merkezlerini sınırlarına ulaştırdı.",
+     "Enerji darboğazı nedeniyle planlanan 34 gigavatlık yatırım hedefinin gerisinde kalındı."
+    ],
+    "glossary": [
+     {
+      "term": "Gigavat (GW)",
+      "explain": "Çok büyük miktarlardaki elektrik üretim veya tüketim kapasitesini ölçmek için kullanılan bir güç birimidir."
+     },
+     {
+      "term": "Trafo merkezi",
+      "explain": "Elektrik enerjisinin gerilimini düşürerek veya yükselterek farklı bölgelere güvenli bir şekilde dağıtılmasını sağlayan tesis."
+     },
+     {
+      "term": "Fiber optik",
+      "explain": "Işık sinyalleri yardımıyla çok yüksek hızlarda veri aktarımı yapan cam veya plastik tabanlı kablo teknolojisi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:43:28Z"
+   }
   },
   {
    "id": "c50654dd94e4",
@@ -601,7 +873,38 @@
    "published": "2026-12-25T07:10:01Z",
    "summary": "Fermion Research, 4,8 GB boyuta sıkıştırılan 26,4 milyar parametreli açık ağırlıklı akıl yürütme modeli Neutrino-2’yi Hugging Face üzerinden yayınladı. Thinking Machines tarafından geliştirilen Inkling-2-Mini isimli yapay zeka modeli sıkıştırılarak hazırlanan ve buna karşın…",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-25_10-00-35_9s1CK-660x371.jpg",
-   "excerpt": "Fermion Research, 4,8 GB boyuta sıkıştırılan 26,4 milyar parametreli açık ağırlıklı akıl yürütme modeli Neutrino-2’yi Hugging Face üzerinden yayınladı. Thinking Machines tarafından geliştirilen Inkling-2-Mini isimli yapay zeka modeli sıkıştırılarak hazırlanan ve buna karşın orijinal modelin doğruluk oranının yüzde 98,8’ini koruyabilen model, şirketin verilerine göre 16 GB RAM’e sahip fansız bir MacBook Air’de saniyede 102 token üretebiliyor. Neutrino-2, geliştiricinin paylaştığı sonuçlara göre disk boyutu kendisininkinin 142 katını bulan açık modellerden daha iyi sonuç verebiliyor."
+   "excerpt": "Fermion Research, 4,8 GB boyuta sıkıştırılan 26,4 milyar parametreli açık ağırlıklı akıl yürütme modeli Neutrino-2’yi Hugging Face üzerinden yayınladı. Thinking Machines tarafından geliştirilen Inkling-2-Mini isimli yapay zeka modeli sıkıştırılarak hazırlanan ve buna karşın orijinal modelin doğruluk oranının yüzde 98,8’ini koruyabilen model, şirketin verilerine göre 16 GB RAM’e sahip fansız bir MacBook Air’de saniyede 102 token üretebiliyor. Neutrino-2, geliştiricinin paylaştığı sonuçlara göre disk boyutu kendisininkinin 142 katını bulan açık modellerden daha iyi sonuç verebiliyor.",
+   "ai": {
+    "relevant": true,
+    "summary": "Fermion Research, 26,4 milyar parametreli ve 4,8 GB boyutundaki yeni açık ağırlıklı yapay zekâ modeli Neutrino-2'yi duyurdu.",
+    "text": [
+     "Teknoloji dünyasında yapay zekâ alanında çalışmalar yapan Fermion Research, Neutrino-2 adını verdiği yeni yapay zekâ modelini kullanıcıların erişimine sundu. Hugging Face platformu üzerinden paylaşılan bu açık ağırlıklı model, Thinking Machines tarafından geliştirilen Inkling-2-Mini modelinin küçültülmesiyle elde edildi. Boyutu sadece 4,8 GB seviyesine indirilen yapay zekâ sistemi, orijinal modelin doğruluk düzeyinin yüzde 98,8 gibi yüksek bir oranını korumayı başarıyor.",
+     "Paylaşılan bilgilere göre model, 16 GB belleğe sahip ve fansız tasarlanan MacBook Air bilgisayarlarda yüksek performansla çalışabiliyor. Apple çiplerinin gücünü arkasına alan sistem, küçük yardımcı tahmin bileşeni sayesinde saniyede yüze yakın metin parçası üretebiliyor. Bu hız, benzer kategorideki diğer alternatifleri katbekat geride bırakırken, ekran kartı devre dışı bırakılıp sadece ana işlemci kullanıldığında bile rakiplerinden daha hızlı sonuçlar verebiliyor.",
+     "Model, boyutuna kıyasla sunduğu performans ve akıl yürütme yetenekleriyle de dikkat çekiyor. Bilim, genel mantık yürütme, kodlama ve matematik gibi alanlarda kendisinden çok daha büyük bazı modellere üstünlük kurabiliyor. Geliştiriciler, yeni önbellek sıkıştırma teknolojisi sayesinde yüz binlerce kelimelik uzun metinlerin çok daha az bellek kullanarak işlenebildiğini ve güçlü sunucu kartlarında aynı anda binlerce isteğin yanıtlanabildiğini aktarıyor."
+    ],
+    "points": [
+     "Neutrino-2 modeli Hugging Face üzerinden paylaşıma açıldı.",
+     "Model 4,8 GB boyuta sıkıştırılmasına rağmen yüksek doğruluk oranını koruyor.",
+     "Standart dizüstü bilgisayarlarda yüksek hızda metin üretim performansı sunuyor."
+    ],
+    "glossary": [
+     {
+      "term": "Token",
+      "explain": "Yapay zekâ modellerinin kelimeleri veya heceleri işlemek için böldüğü en küçük metin parçalarıdır."
+     },
+     {
+      "term": "Parametre",
+      "explain": "Yapay zekâ modelinin öğrendiği bilgileri saklamak ve karar vermek için kullandığı sayısal ayar değerleridir."
+     },
+     {
+      "term": "Bağlam",
+      "explain": "Yapay zekâ modelinin aynı anda işleyebildiği ve aklında tutabildiği toplam veri miktarıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:43:36Z"
+   }
   },
   {
    "id": "240ef7a75614",
@@ -612,7 +915,30 @@
    "lang": "tr",
    "published": "2026-12-25T07:01:15Z",
    "summary": "İnternet altyapısı ve güvenlik platformu Cloudflare, yapay zeka destekli siber saldırıların artmasıyla 1 Aralık'tan bu yana müdahale taleplerinin yüzde 3.000 yükseldiğini açıkladı.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214627/1200x675cloudflare-ai-destekli-siber-saldirilarda-rekor-artis-yasaniyor.jpg"
+   "image": "https://www.donanimhaber.com/images/images/haber/214627/1200x675cloudflare-ai-destekli-siber-saldirilarda-rekor-artis-yasaniyor.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Cloudflare, yapay zeka destekli siber saldırıların artmasıyla müdahale taleplerinin yüzde üç bin yükseldiğini ve özellikle zayıf test ortamlarının hedef alındığını bildirdi.",
+    "text": [
+     "İnternet altyapı sağlayıcısı Cloudflare, yapay zeka destekli siber saldırıların yaygınlaşmasıyla birlikte müdahale ekiplerine gelen başvurularda yüzde 3.000 oranında büyük bir artış yaşandığını duyurdu. Şirket, kötü niyetli kişilerin yapay zeka araçları sayesinde çok daha hızlı ve kapsamlı operasyonlar yürüttüğünü belirtti.",
+     "Açıklanan bilgilere göre saldırganlar, ajan tabanlı sistemler kullanarak farklı teknikleri kendi kendilerine deneyebiliyor ve geniş kimlik bilgisi listelerini tarayarak sistemlere sızmaya çalışıyor. Özellikle güvenlik önlemlerinin üretim sistemlerine kıyasla daha zayıf olduğu test ve geliştirme ortamları bu otomatik saldırıların odağında yer alıyor.",
+     "Uzmanlar, kuruluşların internete açık olan tüm varlıklarını eksiksiz şekilde belirlemesi ve güvenlik envanteri oluşturması gerektiğini vurguluyor. Bu kapsamda ana ve alt alan adları ile diğer tüm dijital bileşenlerin en yüksek güvenlik standartlarıyla korunması tavsiye ediliyor."
+    ],
+    "points": [
+     "Siber saldırılara müdahale talepleri yüzde 3.000 oranında artış gösterdi.",
+     "Yapay zeka araçları saldırganların farklı teknikleri hızla denemesini sağlıyor.",
+     "Zayıf güvenlik önlemlerine sahip test ve geliştirme ortamları hedef alınıyor."
+    ],
+    "glossary": [
+     {
+      "term": "API uç noktası",
+      "explain": "Farklı yazılım sistemlerinin birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan bağlantı noktasıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:43:40Z"
+   }
   },
   {
    "id": "f68d8c2ee870",
@@ -623,7 +949,30 @@
    "lang": "tr",
    "published": "2026-12-25T06:53:01Z",
    "summary": "Güney Kore Gümrük İdaresi, yapay zekayla yapıldığından şüphelenilen bir siber saldırıda yaklaşık 860 bin kişinin kişisel verilerinin açığa çıkmış olabileceğini açıkladı.",
-   "image": "https://im.haberturk.com/l/2026/12/25/ver1798181573/3937713/jpg/200x113"
+   "image": "https://im.haberturk.com/l/2026/12/25/ver1798181573/3937713/jpg/200x113",
+   "ai": {
+    "relevant": true,
+    "summary": "Güney Kore Gümrük İdaresi'ne yapılan yapay zekâ destekli siber saldırıda yaklaşık 860 bin yolcunun kişisel verisi tehlikeye girdi.",
+    "text": [
+     "Güney Kore Gümrük İdaresi, ülkenin çevrim içi gümrük beyan sistemine yönelik bir siber saldırı gerçekleştiğini duyurdu. Yapılan ilk incelemelerde, bu siber saldırının arkasında yapay zekâ teknolojilerinin kullanılmış olabileceği ihtimali üzerinde duruluyor. Olay sonucunda yaklaşık 860 bin kişinin kişisel bilgilerinin tehlike altında kalmış olabileceği bildirildi.",
+     "Yetkililer, gümrük sistemindeki olağan dışı veri erişimini 22 Aralık Salı günü fark ettiklerini belirtti. Durumun anlaşılmasının ardından sistem güvenliğini sağlamak amacıyla acil önlemler devreye sokuldu ve yetkisiz erişim durduruldu. Buna rağmen saldırının tam olarak hangi yöntemlerle yapıldığı ve boyutunun ne olduğu hâlâ detaylı bir şekilde araştırılıyor.",
+     "Yerel basın kaynaklarına göre hedef alınan sistem, yolcuların yanlarında getirdikleri eşyaları bildirdikleri internet sitesi oldu. Bu güvenlik açığı nedeniyle risk altında olduğu düşünülen kişisel veriler arasında isimler, doğum tarihleri ve pasaport numaralarının bir kısmı yer alıyor."
+    ],
+    "points": [
+     "Güney Kore Gümrük İdaresi yapay zekâ şüpheli siber saldırıya uğradı.",
+     "Yaklaşık 860 bin yolcunun kişisel verileri risk altında kaldı.",
+     "İsim, doğum tarihi ve pasaport numaraları ele geçirilmiş olabilir."
+    ],
+    "glossary": [
+     {
+      "term": "Siber saldırı",
+      "explain": "Bilgisayar sistemlerine veya ağlara zarar vermek ya da gizli bilgileri ele geçirmek amacıyla yapılan kötü amaçlı dijital müdahaledir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-25T20:43:45Z"
+   }
   },
   {
    "id": "bb1ab0e69720",
@@ -18814,18 +19163,6 @@
     "v": 2,
     "at": "2026-12-15T06:52:33Z"
    }
-  },
-  {
-   "id": "fb295ad5c784",
-   "title": "OpenAI, Mac'i sesle kontrol eden Skydive'ı açtı",
-   "link": "https://yapaytu.com/openai-skydive-mac-bilgisayar-kontrolu/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-15T06:15:00Z",
-   "summary": "OpenAI, Skydive ile ChatGPT'nin Mac ekranını görüp uygulamalarda işlem yapmasını sağlıyor. Pro ve Business Premium erişiminde ortak kullanım kotası geçerli.",
-   "image": null,
-   "ai_tries": 3
   }
  ]
 }
