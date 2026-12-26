@@ -107,7 +107,38 @@
    "published": "2026-12-26T14:55:00Z",
    "summary": "Perplexity Computer nedir, nasıl kullanılır? İlk görevini hazır prompt ile başlat; ücretsiz erişimi, Pro kullanım hakkını ve kredi ayarlarını adım adım öğren.",
    "image": null,
-   "ai_tries": 2
+   "ai": {
+    "relevant": true,
+    "summary": "Perplexity Computer, internette araştırma yapıp Excel gibi düzenlenebilir dosyalar hazırlayabilen çok adımlı bir yapay zekâ ajanıdır.",
+    "text": [
+     "Perplexity Computer, web araştırması yapma, kod çalıştırma ve belge ya da sunum hazırlama gibi çok adımlı görevleri yerine getiren bir yapay zekâ ajanıdır. Web sürümündeki mesaj kutusundan ilgili mod seçilerek herhangi bir kurulum yapmadan kullanılabilir.",
+     "Bu araç, kullanıcıların verdiği hedefleri adımlara bölerek çalışır ve bilgileri düzenlenebilir çalışma dosyalarına dönüştürebilir. Örneğin birden fazla eğitim programının başvuru koşullarını araştırıp bunları istenen sütunlarla bir Excel dosyası haline getirebilir. Görev sırasında eklentiler kullanılarak harici hesaplardaki belgelerle de çalışılabilir.",
+     "Araç genellikle ücretli planlarda yer alırken bazı ücretsiz hesaplara da sınırlı deneme hakkı tanınabilir. Kullanıcılar tüketim oranlarını kullanım ekranından takip edebilir ve otomatik kredi alımı gibi ayarları yönetebilirler.",
+     "Ortaya çıkan dosyaların doğruluğunu kontrol etmek ve eksik ya da hatalı bilgileri düzeltmek için çıktıları incelemek önemlidir. İlk denemelerde net talimatlar vermek ve belirli web sayfalarını kaynak olarak sunmak daha doğru sonuçlar elde edilmesini sağlar."
+    ],
+    "points": [
+     "Çok adımlı işleri yürüten bir yapay zekâ ajanıdır.",
+     "Verileri düzenlenebilir Excel dosyaları haline getirebilir.",
+     "Kullanım hakları hesap türüne ve plana göre değişiklik gösterir."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Verilen hedefleri gerçekleştirmek için kendi başına adımlar planlayıp uygulayabilen akıllı yazılımdır."
+     },
+     {
+      "term": "Bağlayıcı",
+      "explain": "Yapay zekâ aracının başka bir hizmetteki hesabınızla veya verilerinizle çalışmasını sağlayan bağlantıdır."
+     },
+     {
+      "term": "Artifact",
+      "explain": "Bir yapay zekâ görev sürecinde üretilen dosya veya bağlantı için kullanılan addır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-26T23:49:32Z"
+   }
   },
   {
    "id": "e14b3945cbdf",
