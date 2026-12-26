@@ -1,6 +1,40 @@
 {
  "items": [
   {
+   "id": "850eed32ad08",
+   "title": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekayı anlamanın giderek zorlaştığını söyledi",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamanin-giderek-zorlastigini-soyledi/4171972",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-26T16:09:42Z",
+   "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zeka modellerinin karmaşık işlemleri gerçekleştirirken izledikleri adımları açıkça ortaya koymamasının, bu sistemlerin nasıl karar verdiğini anlamayı zorlaştırdığını belirtti.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Nobel ödüllü Geoffrey Hinton ve diğer uzmanlar, yapay zekanın karmaşık akıl yürütme süreçleri nedeniyle insanlar tarafından anlaşılmasının giderek zorlaştığını belirtiyor.",
+    "text": [
+     "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zeka sistemlerinin nasıl karar verdiğini çözmenin gittikçe zorlaştığına dikkat çekti. Bilim insanı, bu teknolojinin temelini oluşturan yapay sinir ağlarının bağlantıları değiştirerek öğrendiğini ancak süreçteki bilgi işleme adımlarının tam olarak çözülemediğini ifade etti.",
+     "Yeni nesil modellerin karmaşık problemleri çözerken izledikleri adımları tek tek açıklama gereksinimi duymadığını vurgulayan Hinton, yapay zekanın akıl yürütme mekanizmasını takip etmenin güçleştiğini belirtti. Bu durum, sistemlerin kararlarını hangi mantıkla aldığını şeffaf bir şekilde görmeyi engelliyor.",
+     "Massachusetts Teknoloji Enstitüsünden Jacob Andreas ise modellerin hızlı sonuç almak adına akıl yürütme süreçlerini kısalttığını aktardı. Andreas, sistemlerin ilerleyen süreçte insan dilinden uzaklaşarak yalnızca makinelerin anlayabileceği sayısal bir dile yönlenebileceği konusunda uyarıda bulundu."
+    ],
+    "points": [
+     "Geoffrey Hinton, yapay zekanın karar verme süreçlerinin anlaşılamadığını belirtti.",
+     "Modeller, öğrenme sürecinde insan beynindeki sinir ağlarını taklit ediyor.",
+     "Uzmanlar, yapay zekanın zamanla tamamen makine diline dönebileceği konusunda uyarıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay sinir ağları",
+      "explain": "İnsan beynindeki sinir hücrelerinin çalışma biçimini bilgisayar ortamında taklit eden öğrenme sistemidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-26T20:13:49Z"
+   }
+  },
+  {
    "id": "84bcab0a9077",
    "title": "WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı",
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950",
@@ -39,7 +73,29 @@
    "published": "2026-12-26T15:00:00Z",
    "summary": "Samsung, Galaxy Store için yapay zeka destekli uygulama özetleri geliştiriyor. One UI 9.5 beta sürümünde tespit edilen özellik, uygulama indirme deneyimini daha bilinçli hale getirebilir.",
    "image": "https://www.donanimhaber.com/images/images/haber/214694/1200x675samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor.jpg",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Samsung, Galaxy Store için uzun uygulama açıklamalarını kısaltan yapay zeka destekli yeni bir özet özelliği hazırlıyor.",
+    "text": [
+     "Samsung, uygulama mağazası Galaxy Store içerisinde kullanıcı deneyimini iyileştirmek amacıyla yapay zeka temelli yeni bir özellik üzerinde çalışıyor. Uygulama Özeti adı verilen bu sistem, geliştiricilerin yazdığı uzun metinleri kısa ve anlaşılır bilgilere dönüştürerek kullanıcıların aradıkları detaylara hızlıca erişmesini hedefliyor.",
+     "Yapılan testlerde, bu özetlerin uygulama puanlarının hemen altında renkli özel bir kart üzerinde yer aldığı görüldü. İçeriğin yapay zeka tarafından üretildiğini belirten bir ibareye sahip olan kart, uygulama amacını özetleyen bir cümle ve beş maddelik temel işlev listesinden oluşuyor. Böylece kullanıcılar, klasik açıklamalarla yapay zeka özetlerini kolayca ayırt edebiliyor.",
+     "İlk test aşamasında şimdilik sadece Korece dil desteğiyle görülen yeniliğin, ilerleyen dönemde farklı dillere de uyarlanması bekleniyor. Şirket henüz bu özelliğin çıkış takvimiyle ilgili resmi bir bilgi paylaşmazken, benzer bir uygulamanın daha önce Google tarafından da hayata geçirildiği biliniyor."
+    ],
+    "points": [
+     "Yapay zeka, uzun uygulama açıklamalarını kısa ve net özetlere dönüştürüyor.",
+     "Özetler, uygulama derecelendirmelerinin altında renkli özel bir kartta yer alıyor.",
+     "Şimdilik test aşamasında olan özellik ilk olarak Korece dil desteğiyle göründü."
+    ],
+    "glossary": [
+     {
+      "term": "Beta",
+      "explain": "Bir yazılımın henüz tamamlanmamış, kullanıcılar tarafından test edilerek hatalarının bulunması amaçlanan erken sürümü."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-26T20:13:54Z"
+   }
   },
   {
    "id": "e4f913f9dc8d",
@@ -51,7 +107,7 @@
    "published": "2026-12-26T14:55:00Z",
    "summary": "Perplexity Computer nedir, nasıl kullanılır? İlk görevini hazır prompt ile başlat; ücretsiz erişimi, Pro kullanım hakkını ve kredi ayarlarını adım adım öğren.",
    "image": null,
-   "ai_tries": 1
+   "ai_tries": 2
   },
   {
    "id": "e14b3945cbdf",
@@ -178,7 +234,34 @@
    "published": "2026-12-26T11:20:00Z",
    "summary": "Tencent, Hy4.1 Flash modelinin ağırlıklarını açtı. Metin ve görsel işleyen model, belge düzenleme ve bilgisayar kullanımında daha yüksek başarı hedefliyor.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Tencent, ofis işleri, belge düzenleme ve bilgisayar kullanımına odaklanan yeni yapay zekâ modeli Hy4.1 Flash'ı yayımladı.",
+    "text": [
+     "Tencent, metin ve görsel işleme yeteneğine sahip yeni yapay zekâ modeli Hy4.1 Flash'ın ağırlıklarını erişime açtı. Ofis görevleri, sunum düzenleme ve bilgisayar kullanımı gibi alanlarda performans artışı sunan bu model, geliştiriciler ve dosya düzenlemek isteyen kullanıcılar için hazırlandı.",
+     "Toplam 220 milyar parametre barındıran model, her adımda modelin tamamı yerine belirli kısımları çalıştıran uzmanların karışımı anlamına gelen MoE mimarisini kullanıyor. Yaklaşık bir milyon token bağlam kapasitesi sunan Hy4.1 Flash, web sayfalarında gezinme ve form doldurma gibi adımları içeren görevleri yerine getirebiliyor.",
+     "Şirketin paylaştığı bilgilere göre model, OSWorld 2.1 testlerinde görevlerin önemli bir kısmını tamamladı. Ancak uzmanlar, birden fazla uygulama arasındaki karmaşık iş akışlarının hâlâ geliştirme aşamasında olduğunu belirtiyor. Türkçe belgelerle ilgili resmi bir başarı ölçümü paylaşılmadığı için kullanıcıların kendi denemelerini yapması öneriliyor.",
+     "Model ağırlıkları Hugging Face gibi platformlar üzerinden indirilebilir durumda bulunuyor. Tencent Hy License koşullarıyla sunulan modeli kendi sisteminde denemek isteyenler, kurulum yönergelerini inceleyebilir ve küçük ölçekli testlerle performansı gözlemleyebilir."
+    ],
+    "points": [
+     "Hy4.1 Flash modeli metin ve görselleri işleyebiliyor.",
+     "Model, bir milyon token bağlam penceresini destekliyor.",
+     "Ağırlıklar Hugging Face üzerinden indirilebilir durumda."
+    ],
+    "glossary": [
+     {
+      "term": "Token",
+      "explain": "Yapay zekânın metni işlerken böldüğü kelime veya kelime parçalarına verilen addır."
+     },
+     {
+      "term": "Bağlam penceresi",
+      "explain": "Yapay zekâ modelinin tek seferde işleyebileceği maksimum veri miktarını ifade eder."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-26T20:14:03Z"
+   }
   },
   {
    "id": "b3e8047ab116",
@@ -19058,49 +19141,6 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-12-15T23:28:50Z"
-   }
-  },
-  {
-   "id": "150b3357112d",
-   "title": "Meta, yapay zeka eğitimi için milyonlarca basılı kitabı satın alıp taradı",
-   "link": "https://www.log.com.tr/meta-yapay-zeka-egitimi-icin-milyonlarca-basili-kitabi-satin-alip-taradi/",
-   "source": "LOG",
-   "source_id": "log",
-   "lang": "tr",
-   "published": "2026-12-15T08:59:08Z",
-   "summary": "Politico, Meta’nın yapay zeka odaklı “Vellum” projesine ilişkin dikkat çekici ayrıntılar paylaştı. Aktarılanlara göre şirket, yapay zeka modellerini eğitmek için çok sayıda basılı kitap satın alıp sayfalarını taramaya dayanan bir strateji geliştirdi. Sosyal medya devini bu…",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/04/meta-son-ceyrekte-20-milyon-kullanici-kaybetti-660x371.jpg",
-   "excerpt": "Politico, Meta’nın yapay zeka odaklı “Vellum” projesine ilişkin dikkat çekici ayrıntılar paylaştı. Aktarılanlara göre şirket, yapay zeka modellerini eğitmek için çok sayıda basılı kitap satın alıp sayfalarını taramaya dayanan bir strateji geliştirdi. Sosyal medya devini bu yönteme iten gelişme ise bir yargıcın geçtiğimiz yılın haziran ayında korsan kitapları internetten toplu halde indirip saklamanın yasa dışı olduğuna hükmetmesi oldu. Meta, geçtiğimiz yıl 82 TB’lık korsan kitap arşivini torrent üzerinden indirdiğini kabul etmiş, ancak bu dosyaları başkalarına dağıtmamak, yani “seed” etmemek için önlem aldığını savunmuştu.",
-   "ai": {
-    "relevant": true,
-    "summary": "Meta, yapay zekâ modellerini eğitmek amacıyla milyonlarca basılı kitabı satın alıp tarayarak dijital ortama aktardığı bir projeyi hayata geçirdi.",
-    "text": [
-     "Teknoloji devi Meta, yapay zekâ sistemlerini geliştirmek üzere yürüttüğü Vellum adlı proje kapsamında milyonlarca basılı kitabı satın alarak taratmaya başladı. Şirket, telif haklarıyla ilgili yasal engelleri aşmak ve yapay zekâ modellerini beslemek için bu fiziksel kitap toplama ve dijitalleştirme yöntemini seçti.",
-     "Şirketin bu stratejiyi izlemesinde, daha önce korsan kitapların internetten toplu olarak indirilmesinin hukuka aykırı bulunmasının etkili olduğu belirtiliyor. Meta yönetimi daha önce devasa bir korsan arşivini indirdiğini kabul etmiş ancak dosyaları internette paylaşmadığını savunmuştu. Vellum projesi doğrultusunda kısa süre içinde milyonlarca eserin dijitalleştirilmesi, bu uğurda büyük bütçeler ayrılması ve taranan fiziksel kitapların imha edilmesi planlanıyor.",
-     "Ortaya çıkan şirket içi belgelere göre, belirli bir tarihe kadar milyonlarca kitap temin edilmiş ve önemli bir kısmının taraması tamamlanmıştır. Yazarlar ve yayınevleri tarafından açılan telif hakkı davaları sayesinde gün yüzüne çıkan bu süreç, yapay zekâ şirketlerinin veri toplama yöntemlerini bir kez daha tartışmaya açtı. Benzer şekilde başka yapay zekâ firmaları da telif ihlalleri nedeniyle milyar dolarlık tazminat anlaşmalarına imza atmıştı."
-    ],
-    "points": [
-     "Meta, Vellum projesiyle milyonlarca basılı kitabı tarayıp dijitalleştirdi.",
-     "Yazarlar ve yayınevleri telif hakkı ihlali nedeniyle şirkete dava açtı.",
-     "Benzer bir davada başka bir yapay zekâ şirketi milyarlık ödemeyi kabul etmişti."
-    ],
-    "glossary": [
-     {
-      "term": "Vellum",
-      "explain": "Meta'nın yapay zekâ modellerini eğitmek için milyonlarca basılı kitabı tarayıp dijitalleştirmeyi amaçlayan özel projesidir."
-     },
-     {
-      "term": "Muse Spark",
-      "explain": "Yazarların eserlerinin izinsiz kopyalarıyla eğitildiği iddia edilen Meta'ya ait yapay zekâ modelidir."
-     },
-     {
-      "term": "Torrent",
-      "explain": "Dosyaların merkezi bir sunucu yerine internet kullanıcıları arasında doğrudan paylaşıldığı bir dosya transfer sistemidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-15T23:28:53Z"
    }
   }
  ]
