@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "id": "c387ed7930fb",
+   "title": "Anket: Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anket-bati-avrupalilar-ve-abdliler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor/4172710",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-27T19:39:16Z",
+   "summary": "ABD, Danimarka, Fransa, Almanya, İtalya ve İngiltere'de yürütülen ankete göre, katılımcılar yapay zeka şirketlerinin bu teknolojiyi sorumlu biçimde geliştireceğine güven duymuyor.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Amerika Birleşik Devletleri ve Batı Avrupa'da yapılan bir anket, halkın yapay zeka şirketlerine ve devlet denetimine güvenmediğini, teknolojinin gelişim hızının yavaşlatılması gerektiğini gösterdi.",
+    "text": [
+     "Amerika Birleşik Devletleri ve beş Avrupa ülkesinde gerçekleştirilen kapsamlı bir araştırma, halkın yapay zekaya bakış açısındaki endişeleri gözler önüne serdi. Aralarında Danimarka, Fransa, Almanya, İtalya ve İngiltere'nin de bulunduğu bu ülkelerde yapılan çalışmaya göre, toplumun büyük bir kesimi bu teknolojinin geleceği konusunda kötümser bir tavır sergiliyor.",
+     "Araştırma sonuçları, katılımcıların yüzde 39 ile 53'lük kesiminin yapay zekanın topluma olumsuz etkileri olacağını düşündüğünü ortaya koydu. Buna karşılık, olumlu etkilerden söz edenlerin oranı yüzde 17 ila 24 arasında kaldı. Ayrıca halkın çok büyük bir bölümü, teknolojiyi geliştiren firmaların bu süreci etik ve sorumlu bir şekilde yürütmeyeceğine inanıyor.",
+     "Katılımcıların yüzde 62 ila 80'i yapay zeka şirketlerine ya hiç güvenmediğini ya da çok az güvendiğini belirtti. Benzer şekilde, devletlerin bu sektörü yeterince denetleyebileceğine dair de ciddi kuşkular bulunuyor. Özellikle İngiltere ve Fransa'daki vatandaşlar, mevcut kuralların yetersiz olduğunu ve firmalara çok fazla serbestlik tanındığını düşünüyor.",
+     "Elde edilen verilere göre halkın çoğunluğu, yapay zekanın gelişim hızının yavaşlatılması gerektiği görüşünde birleşiyor. Vatandaşların en çok kaygı duyduğu konuların başında ise insanlığın sonunun gelmesi gibi kıyamet senaryolarından ziyade, günlük yaşamın, iş hayatının ve toplumsal yapının bu teknolojiden nasıl etkileneceği geliyor."
+    ],
+    "points": [
+     "Altı ülkede yapılan ankette olumsuz bakanlar çoğunlukta.",
+     "Halkın çoğunluğu yapay zeka şirketlerine güvenmiyor.",
+     "Katılımcılar teknolojinin gelişim hızının yavaşlatılmasını istiyor."
+    ],
+    "glossary": [],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-27T22:59:58Z"
+   }
+  },
+  {
    "id": "115ab706d32a",
    "title": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''",
    "link": "https://www.ntv.com.tr/teknoloji/yapay-zekanin-babasindan-korkutan-senaryo-insanligin-kontrolunu-ele-gecirebilir-1757528",
@@ -10,7 +40,73 @@
    "published": "2026-12-27T18:12:21Z",
    "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın ortaya çıkardığı risklere karşı önlem alınmaması halinde insanlığın çok karanlık bir gelecekle karşı karşıya kalabileceği uyarısında bulundu.",
    "image": "https://images.ntv.com.tr/images/yapayzaka-667091.jpg",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın insan zekasını aşarak kontrolü ele geçirebileceği uyarısında bulunarak sıkı denetim çağrısı yaptı.",
+    "text": [
+     "Yapay zekanın öncü isimlerinden ve Nobel ödüllü bilim insanı Geoffrey Hinton, bu teknolojinin yarattığı tehlikelere dikkat çekerek insanlığın karanlık bir gelecekle karşılaşabileceğini belirtti. Mevcut sistemlerin insanlığı koruyacak biçimde tasarlanmadığını vurgulayan uzman, yapay zekanın insan zekasını geride bırakması durumunda kontrolü tamamen devralabileceği konusunda uyardı.",
+     "Hinton, yapay zekanın siber saldırılar, biyolojik tehlikeler ve yaygın işsizlik gibi ciddi riskler barındırdığına işaret etti. Büyük teknoloji firmalarının kısa vadeli kazanç sağlama hırsıyla daha güçlü sistemler üretme yarışına girmesini eleştiren bilim insanı, şirketlerin bu tutumunu çılgınlık olarak nitelendirdi ve bu rekabetin mutlaka kontrol altına alınması gerektiğini savundu.",
+     "Risklerle başa çıkabilmek için ilaç sektöründekine benzer bir denetim mekanizması kurulmasını isteyen Hinton, ürünlerin piyasaya çıkmadan önce yararlarının zararlarından fazla olduğunu kanıtlamak zorunda olduğunu hatırlattı. Buna rağmen büyük yapay zeka şirketlerinin en temel düzenlemelere dahi karşı çıktığını ifade etti.",
+     "Hükümetlerin bu tehlikeleri zamanında ciddiye almadığını belirten uzman, politikacıların konuyu ele alması için muhtemelen 1986 yılındaki Çernobil nükleer felaketine benzer büyük bir facianın yaşanması gerekeceğini dile getirdi."
+    ],
+    "points": [
+     "Yapay zeka insanlığı geride bırakıp kontrolü tamamen ele geçirebilir.",
+     "Teknoloji şirketlerinin kısa vadeli kar hırsı tehlikeli bir yarış yaratıyor.",
+     "Yapay zeka sistemleri için ilaçlardakine benzer sıkı denetimler uygulanmalı."
+    ],
+    "glossary": [
+     {
+      "term": "Sinir ağları",
+      "explain": "İnsan beyin yapısından esinlenerek bilgisayarların öğrenme ve karar verme yeteneği kazandığı yapay zekâ yöntemidir."
+     },
+     {
+      "term": "Makine öğrenimi",
+      "explain": "Bilgisayarların verilerden yola çıkarak insanlar tarafından açıkça programlanmadan öğrenebilmesini sağlayan yapay zekâ dalıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-27T23:00:03Z"
+   }
+  },
+  {
+   "id": "75ed87dab0d4",
+   "title": "Google, Gemini'ye kriptanaliz kısıtlamaları getiriyor",
+   "link": "https://yapaytu.com/google-gemini-kriptanaliz-guvenlik-sinirlari/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-27T17:30:00Z",
+   "summary": "Google, Gemini Carbon ve Neon'da şifreleme güvenliğini zayıflatmaya yönelik talepleri sınırlıyor. Savunma amaçlı yazılım çalışmalarına destek devam edecek.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Google DeepMind, yapay zekâ modelleri Carbon ve Neon için şifreleme sistemlerini zayıflatmaya yönelik kriptanaliz taleplerini kısıtlamaya başladı.",
+    "text": [
+     "Google DeepMind, belirli yapay zekâ modellerinde şifreleme güvenliğini tehlikeye atabilecek talepleri engellemek amacıyla yeni sınırlandırmalar getirdi. Şirket, şifreleme sistemlerine yönelik saldırıları inceleyen alan olan kriptanaliz kapsamında, mevcut güvenlik önlemlerini zayıflatacak isteklerin artık yanıtlanmayacağını duyurdu.",
+     "Alınan karar doğrultusunda, yazılımların güvenlik incelemelerini yapmak, sistemleri güçlendirmek veya gelecekteki tehditlere karşı yeni yöntemlere geçiş sağlamak gibi savunma odaklı çalışmalar desteklenmeye devam edecek. Ayrıca eğitim faaliyetleri ve matematiksel ispat süreçleri de bu kısıtlamalardan muaf tutulan alanlar arasında yer alıyor.",
+     "Geliştiriciler için bu süreçte bazı güvenlik talepleri hatalı bir şekilde reddedilebiliyor. Yetkililer, yapay zekânın verdiği yanıtların mutlaka insan incelemesinden geçirilmesi gerektiğini ve sistemin ret vermesinin projenin güvenli veya güvensiz olduğu anlamına gelmediğini vurguluyor.",
+     "Yeni güvenlik önlemlerinin tüm kullanıcılara ne zaman tamamen dağıtılacağı veya Türkçe dilindeki talepleri nasıl etkileyeceği henüz netlik kazanmadı. Geliştiricilerin, projelerinde yapay zekâ kullanırken desteklenen görevleri kendi süreçleriyle karşılaştırması ve eksik kalan kısımları insan denetimine bırakması tavsiye ediliyor."
+    ],
+    "points": [
+     "Gemini Carbon ve Neon modellerine kriptanaliz kısıtlamaları getirildi.",
+     "Savunma amaçlı güvenlik çalışmaları ve eğitim desteklenmeye devam edecek.",
+     "Sistem bazen güvenli istekleri yanlışlıkla reddedebiliyor."
+    ],
+    "glossary": [
+     {
+      "term": "Kriptanaliz",
+      "explain": "Şifrelenmiş verileri çözmek veya şifreleme sistemlerindeki zayıflıkları bulmak için kullanılan inceleme alanıdır."
+     },
+     {
+      "term": "Biçimsel doğrulama",
+      "explain": "Bir yazılım veya sistemin belirli özelliklerinin matematiksel yöntemlerle hatasız olduğunun kontrol edilmesidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-27T23:00:07Z"
+   }
   },
   {
    "id": "f3ddadc79381",
@@ -53,6 +149,49 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-12-27T19:00:02Z"
+   }
+  },
+  {
+   "id": "d521370219f7",
+   "title": "NotebookLM infografik nedir, nasıl yapılır?",
+   "link": "https://yapaytu.com/notebooklm-infografik-nedir-nasil-yapilir/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-27T14:55:00Z",
+   "summary": "NotebookLM infografik özelliğiyle belgelerini Türkçe görsel özete çevir. Kaynak hazırlama, hazır prompt, kullanım sınırları ve PNG indirme adımlarını öğren.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Gemini Notebook içindeki yeni infografik özelliği, yüklenen kaynak belgeleri tek sayfalık görsel özetlere dönüştürmenizi sağlar ancak çıktılarda doğruluk kontrolü yapılması gerekir.",
+    "text": [
+     "Gemini Notebook uygulamasının infografik özelliği, uzun belgeleri başlıklar ve görseller içeren tek sayfalık özetlere dönüştürmek için kullanılır. Not defterindeki Studio alanında yer alan bu aracı kullanmak için düzenleme erişimine sahip olmak gerekir ve özellik 18 yaşından büyüklere açıktır.",
+     "İstediğiniz sonucu elde etmek için dili Türkçe seçip hedef okuyucuyu ve kullanılacak bilgileri belirten komutlar vermelisiniz. Üretim aşamasında dikey veya yatay düzen seçeneklerini tercih edebilir, kalemi simgesini kullanarak ayrıntı düzeyini ayarlayabilirsiniz. Taslak oluşturulduktan sonra üç nokta menüsünden görseli PNG formatında indirebilirsiniz.",
+     "Yapay zekâ araçları görsel veya olgusal hatalar içerebileceğinden, ortaya çıkan içeriği kaynak belgelerle dikkatlice karşılaştırmalısınız. Özellikle tarih, adres, saat ve malzeme listesi gibi somut bilgilerin doğruluğunu harf harf kontrol etmek önemlidir. Kaynakta bulunmayan yeni bilgilerin sonradan eklenmesini önlemek ve Türkçe karakterlerin düzgün çıktığından emin olmak gerekir.",
+     "Ücretsiz hesaplarla bu özellikten yararlanmak mümkündür ancak kullanım miktarına bağlı olarak günlük kotalar uygulanır. Kalan kullanım hakkınızı ayarlar bölümünden takip edebilir, sınır aşımı yaşamamak için belge düzenlemelerini tek bir güncel dosyada toplayabilirsiniz."
+    ],
+    "points": [
+     "Uzun belgeleri başlık ve görseller içeren tek sayfalık özetlere dönüştürür.",
+     "Çıktı dilini Türkçe seçip hedef kitleyi belirten komutlar yazabilirsiniz.",
+     "Üretilen görseldeki bilgileri kaynak belgeyle karşılaştırarak hata kontrolü yapın."
+    ],
+    "glossary": [
+     {
+      "term": "İnfografik",
+      "explain": "Karmaşık bilgi ve verilerin grafik, çizim ve yazılar kullanılarak görsel bir dille özetlenmiş hâlidir."
+     },
+     {
+      "term": "Prompt",
+      "explain": "Yapay zekâ modellerine istediğiniz çıktıyı üretmesi için verdiğiniz yazılı komut veya talimattır."
+     },
+     {
+      "term": "PNG",
+      "explain": "Görsellerin kalitesi bozulmadan saklanmasını sağlayan yaygın bir dijital resim dosya biçimidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-27T23:00:12Z"
    }
   },
   {
@@ -19104,96 +19243,6 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-12-16T03:02:48Z"
-   }
-  },
-  {
-   "id": "2a8abafb36f3",
-   "title": "Tesla'da geleneksel sesli komut dönemi bitiyor, Grok devreye giriyor",
-   "link": "https://www.donanimhaber.com/tesla-da-sesli-komut-donemi-bitiyor-grok-devreye-giriyor--214225",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-15T12:57:00Z",
-   "summary": "Tesla, sesli komut sistemini Grok ile değiştiriyor. Yapay zeka asistanı tek dokunuşla açılabilirken Grok kullanımı için Premium Connectivity aboneliği zorunluluğu da kaldırılıyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214225/1200x675tesla-da-sesli-komut-donemi-bitiyor-grok-devreye-giriyor.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Tesla, araçlarındaki eski sesli komut sistemini sonlandırarak tüm kontrolü yapay zeka asistanı Grok'a devrediyor.",
-    "text": [
-     "Tesla, otomobillerindeki geleneksel sesli komut altyapısını tamamen devre dışı bırakarak kontrolü yapay zekâ asistanı Grok'a veriyor. Yapılan yeni yazılım güncellemesiyle birlikte sürücüler, asistanı devreye sokmak için artık direksiyondaki düğmeye tek bir kez basmak zorunda kalacak.",
-     "Gelişmiş asistan zaman içinde kazandığı yeni yeteneklerle birlikte geleneksel sistemin yerini aldı. Sürücüler artık navigasyon rotası oluşturma, klima derecesini ayarlama, telefon görüşmeleri yapma ve metin mesajlarını yönetme gibi birçok farklı işlemi doğrudan bu yapay zekâ aracılığıyla gerçekleştirebiliyor.",
-     "Bununla beraber, daha önce asistanı kullanmak için gereken ek internet aboneliği zorunluluğu da ortadan kalktı. Şirket, gelecekteki güncellemelerle birlikte yapay zekâ asistanının otonom sürüş sistemini de yönetmesini hedefliyor."
-    ],
-    "points": [
-     "Geleneksel sesli komut sistemi tamamen kaldırılıyor.",
-     "Düğmeye tek basışla Grok aktif hale geliyor.",
-     "İnternet aboneliği zorunluluğu ortadan kalktı."
-    ],
-    "glossary": [
-     {
-      "term": "Grok",
-      "explain": "Araç içi işlemleri ve kullanıcı isteklerini yöneten yapay zekâ asistanı."
-     },
-     {
-      "term": "Otonom Sürüş",
-      "explain": "Aracın insan müdahalesine gerek duymadan kendi kendine hareket edebilmesi."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-15T23:27:42Z"
-   }
-  },
-  {
-   "id": "aeb4f952f58c",
-   "title": "Apple, gizlilik endişeleri nedeniyle Apple Watch'un dinleme özelliğini erteledi",
-   "link": "https://www.milliyet.com.tr/teknoloji/appledan-gizlilik-endiseleri-nedeniyle-apple-watchun-dinleme-ozelligini-erteledi-7722284",
-   "source": "Milliyet",
-   "source_id": "milliyet",
-   "lang": "tr",
-   "published": "2026-12-15T12:15:14Z",
-   "summary": "ABD merkezli teknoloji şirketi Apple, kullanıcı gizliliğine ilişkin endişeler nedeniyle akıllı saatleri için geliştirdiği yapay zeka destekli dinleme özelliklerini erteledi. CNBC televizyonunun haberine göre, Apple, akıllı saatlerinde dün kullanıma açmayı planladığı Siri Recap…",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aa1a5d860744e6561405ebe.jpg",
-   "excerpt": "ABD merkezli teknoloji şirketi Apple, kullanıcı gizliliğine ilişkin endişeler nedeniyle akıllı saatleri için geliştirdiği yapay zeka destekli dinleme özelliklerini erteledi.\n\nCNBC televizyonunun haberine göre, Apple, akıllı saatlerinde dün kullanıma açmayı planladığı Siri Recap ve Live Rewind adlı yapay zeka destekli dinleme özelliklerinin son güncellemeden çıkarıldığını duyurdu.\n\nApple'dan bir sözcü, konuya dair CNBC'ye yaptığı açıklamada, \"Müşterilerden ve geniş topluluktan gelen geri bildirimleri ele alıp özellikleri geliştirmeye devam ederken, Siri Recap ve Live Rewind'in herkese açık sürümünü erteliyoruz.\" ifadesini kullandı.",
-   "ai_tries": 3
-  },
-  {
-   "id": "32118a23e9c5",
-   "title": "Apple, Apple Watch'un iki yapay zeka özelliğini erteledi: İşte nedeni",
-   "link": "https://www.donanimhaber.com/apple-apple-watch-un-iki-yapay-zeka-ozelligini-erteledi--214216",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-15T12:15:00Z",
-   "summary": "Apple, Apple Watch Series 12 ve Ultra 4 için duyurduğu Siri Recap ve Live Rewind özelliklerini erteledi. Kararın arkasında gizlilik endişeleri ve kullanıcı geri bildirimleri bulunuyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214216/1200x675apple-apple-watch-un-iki-yapay-zeka-ozelligini-erteledi.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Apple, gizlilik ve güvenlik endişeleri ile istenmeyen sesleri algılama sorunları nedeniyle Siri Recap ve Live Rewind yapay zekâ özelliklerini erteledi.",
-    "text": [
-     "Apple, akıllı saatleri için planladığı iki yeni yapay zekâ destekli özelliğin çıkış tarihini ileri bir zamanı kaydırdı. Siri Recap ve Live Rewind adı verilen bu yenilikler, watchOS işletim sisteminin güncellemelerinde yer almayarak şimdilik test aşamasında kalmaya devam edecek.",
-     "Live Rewind aracı, cihazın yanındaki düğmeye iki kez basıldığında son çeyrek dakikada duyulan konuşmaları metne çeviriyor. Siri Recap ise gün boyunca gerçekleşen diyalogları inceleyerek başlıklar, özetler ve önemli detaylar çıkarıyor. Yalnızca belirli donanım gereksinimlerini karşılayan son model saatlerde çalışan bu araçlar, isteğe bağlı olarak açılıyor.",
-     "Söz konusu erteleme kararının arkasında ciddi gizlilik tartışmaları ve teknik aksaklıklar yer alıyor. Yapılan bağımsız testlerde, özelliklerin kullanıcıların taraf olmadığı sohbetleri, uzaktaki telefon görüşmelerini ve hatta videolardaki yayın seslerini bile algılayıp özetleyebildiği fark edildi. Özellikle Siri Recap'in çevredeki insanlara herhangi bir uyarı vermemesi büyük soru işaretleri yarattı.",
-     "Geliştirici ekibin bu eleştirileri ve geri bildirimleri incelediği ifade ediliyor. Özelliklerin tam olarak ne zaman herkesin kullanımına sunulacağı ise şu an için belirsizliğini koruyor."
-    ],
-    "points": [
-     "Apple, Siri Recap ve Live Rewind özelliklerinin çıkışını erteledi.",
-     "Özelliklerin yabancı sesleri ve videoları da kaydetmesi gizlilik tartışmaları yarattı.",
-     "Yapay zekâ araçlarının kararlı sürüme ne zaman geleceği henüz bilinmiyor."
-    ],
-    "glossary": [
-     {
-      "term": "Beta",
-      "explain": "Yazılımların son kullanıcıya sunulmadan önce hatalarının bulunması için dağıtıldığı test sürümü."
-     },
-     {
-      "term": "Kararlı sürüm",
-      "explain": "Testleri tamamlanmış ve tüm kullanıcılara güvenle sunulmaya hazır hale gelmiş yazılım versiyonu."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-15T23:27:57Z"
    }
   }
  ]
