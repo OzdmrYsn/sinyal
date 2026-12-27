@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "id": "115ab706d32a",
+   "title": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''",
+   "link": "https://www.ntv.com.tr/teknoloji/yapay-zekanin-babasindan-korkutan-senaryo-insanligin-kontrolunu-ele-gecirebilir-1757528",
+   "source": "NTV",
+   "source_id": "ntv",
+   "lang": "tr",
+   "published": "2026-12-27T18:12:21Z",
+   "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın ortaya çıkardığı risklere karşı önlem alınmaması halinde insanlığın çok karanlık bir gelecekle karşı karşıya kalabileceği uyarısında bulundu.",
+   "image": "https://images.ntv.com.tr/images/yapayzaka-667091.jpg",
+   "ai_tries": 1
+  },
+  {
+   "id": "f3ddadc79381",
+   "title": "Yapay zekadaki bir sonraki devrim bu eskimiş fikir olabilir: Tekrarlayan sinir ağları",
+   "link": "https://www.donanimhaber.com/yapay-zekadaki-bir-sonraki-devrim-bu-eskimis-fikir-olabilir--214708",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-27T15:30:00Z",
+   "summary": "Yapay zeka dünyasında yıllardır kullanılan mimariler değişime hazırlanıyor. Daha hızlı, verimli ve düşük kaynak tüketen yeni modellerin 2027'de sektörde dengeleri değiştirmesi bekleniyor.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214708/1200x675yapay-zekadaki-bir-sonraki-devrim-bu-eskimis-fikir-olabilir.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zeka modellerinde maliyetleri düşürmek ve uzun metinleri hızla analiz etmek için Transformer mimarisinin yerini durum uzayı modelleri ve hibrit yaklaşımlar alıyor.",
+    "text": [
+     "Yapay zeka sistemlerinin temelini oluşturan Transformer mimarisi, büyük veri kümelerini işlerken karşılaştığı yüksek işlem maliyetleri nedeniyle yeni alternatiflerle yer değiştirmeye hazırlanıyor. Uzun metinlerin analiz edilmesi ve karmaşık görevlerin yerine getirilmesi sürecinde ortaya çıkan bu maliyetler, araştırmacıları geçmişte yaygın olarak kullanılan tekrarlayan sinir ağları temelli yaklaşımlara yöneltiyor. Bu alanda öne çıkan durum uzayı modelleri, daha az bellek ve işlem gücü gerektirerek gelecekte sektörde önemli bir konuma gelmeyi hedefliyor.",
+     "Günümüzdeki büyük dil modellerinin gelişimini sağlayan Transformer mimarisi, bir metindeki kelimeleri eş zamanlı işleyerek aralarındaki ilişkileri dikkat mekanizması sayesinde değerlendiriyor. Ancak bu mekanizma, işlenen veri miktarı arttıkça bellek ve hesaplama maliyetlerinin karesel olarak büyümesine yol açıyor. Buna karşın durum uzayı modelleri, her katmanda sabit boyutlu bir dahili bellek kullanarak verileri doğrusal bir maliyetle işliyor. Uzmanlar bu durumu, her şeyi kaydeden bir veritabanı ile bilgileri özetleyerek saklayan insan beyninin çalışma biçimine benzetiyor.",
+     "Zaman içinde geliştirilen Mamba gibi yeni nesil doğrusal modeller, kalite açısından Transformer sistemleriyle rekabet edebilecek seviyeye ulaştı. Bununla birlikte iki mimarinin farklı güçlü yönlerini birleştiren hibrit modeller de sektörde hızla yaygınlaşıyor. Şirketler, bazı verileri tam olarak hatırlayabilen dikkat mekanizmaları ile büyük veri kümelerini verimli biçimde özetleyen doğrusal katmanları bir arada kullanarak daha dengeli sistemler tasarlıyor.",
+     "Önümüzdeki yıllarda yapay zeka mimarilerinin gelişimini donanım uyumluluğu, yapay zeka ajanlarının destekleyici rolleri ve doğrudan karakter işleme yöntemleri şekillendirecek. Tek bir mimarinin hakimiyet kurmasından ziyade farklı ihtiyaçlara yanıt veren çeşitli yaklaşımların öne çıkması bekleniyor."
+    ],
+    "points": [
+     "Transformer mimarisi, artan işlem maliyetleri nedeniyle yerini yeni modellere bırakıyor.",
+     "Durum uzayı modelleri, verileri doğrusal işleyerek bellek ihtiyacını ciddi oranda azaltıyor.",
+     "İki mimarinin güçlü yönlerini birleştiren hibrit modeller sektöre yön veriyor."
+    ],
+    "glossary": [
+     {
+      "term": "Transformer Mimarisi",
+      "explain": "Yapay zeka modellerinin metin içindeki kelimeleri aynı anda işleyerek aralarındaki anlam ilişkilerini kurmasını sağlayan bir derin öğrenme yapısıdır."
+     },
+     {
+      "term": "Durum Uzayı Modelleri",
+      "explain": "Verileri sabit boyutlu bir dahili bellek kullanarak doğrusal bir maliyetle işleyen ve büyük veri setlerini hızlıca analiz eden bir yapay zeka yaklaşımıdır."
+     },
+     {
+      "term": "Dikkat Mekanizması",
+      "explain": "Yapay zeka modellerinin bir metin üretirken hangi kelimelere daha fazla odaklanması gerektiğini belirleyen bir bileşendir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-27T19:00:02Z"
+   }
+  },
+  {
    "id": "6469ccf1dd72",
    "title": "Yapay zeka şirketlerinde istifa dalgası: Araştırmacılar teknolojinin gelişim hızından endişeli",
    "link": "https://www.milliyet.com.tr/teknoloji/yapay-zeka-sirketlerinde-istifa-dalgasi-arastirmacilar-teknolojinin-gelisim-hizindan-endiseli-7827802",
@@ -11,7 +66,30 @@
    "summary": "HABER MERKEZİ - Yapay zeka şirketleri arasındaki rekabet her geçen gün daha da kızışırken teknolojinin ne kadar hızlı geliştirilmesi gerektiğine ilişkin tartışmalar şirketlerin kendi çalışanları arasında da büyüyor. TechCrunch tarafından yayımlanan kapsamlı inceleme, 2026…",
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6a85587bc94edb5656ee653f.jpg",
    "excerpt": "HABER MERKEZİ - Yapay zeka şirketleri arasındaki rekabet her geçen gün daha da kızışırken teknolojinin ne kadar hızlı geliştirilmesi gerektiğine ilişkin tartışmalar şirketlerin kendi çalışanları arasında da büyüyor.\n\nTechCrunch tarafından yayımlanan kapsamlı inceleme, 2026 yılında yapay zeka sektöründe yaşanan çalışan ayrılıklarını gündeme taşıdı. OpenAI, Anthropic ve Google DeepMind gibi şirketlerde yaşanan ayrılıkları değerlendiren yayın, güvenlik endişeleri nedeniyle görevlerinden ayrılan araştırmacıların oluşturduğu eğilimi \"pace-quitting\" olarak adlandırdı.",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ şirketlerindeki güvenlik ve hız endişeleri, araştırmacıların işten ayrılmasına neden olan yeni bir akımı tetikledi.",
+    "text": [
+     "Yapay zekâ alanındaki yarış kızışırken, teknolojinin ilerleme hızı şirket içinde de fikir ayrılıklarına yol açıyor. OpenAI, Anthropic ve Google DeepMind gibi öncü kurumlardan bazı araştırmacılar, güvenlik kaygıları yüzünden görevlerini bırakmayı tercih ediyor.",
+     "Gelişmiş modellerin artık yeni yazılımlar tasarlayabilmesi ve deneyler planlayabilmesi teknolojik gelişimi hızlandırıyor. Uzmanlar bu durumun bilimsel araştırmalara katkı sağladığını belirtirken, insan denetiminin bu hıza yetişemeyeceğinden endişe duyuyor.",
+     "Milyarlarca dolarlık yatırımlarla yarışan şirketlerin, ticari kaygılar ile güvenlik testleri arasında zorlu bir denge kurması gerekiyor. Bağımsız denetimler ve ortak güvenlik kuralları bu riskleri yönetmek için tartışılan çözümler arasında bulunuyor.",
+     "Araştırmacıların dile getirdiği bu kaygılar teknolojinin kontrol dışına çıktığını göstermese de, geliştirme aşamasındaki risklerin önemini artırıyor. Gelecek dönemde yapay zekâ yeteneklerinin yanı sıra bu sistemlerin nasıl denetleneceği en önemli gündem maddesi olacak."
+    ],
+    "points": [
+     "Güvenlik endişeleri taşıyan araştırmacılar şirketlerden ayrılıyor.",
+     "Yapay zekânın kendi kendini geliştirmesi kontrol kaygısı yaratıyor.",
+     "Ticari rekabet ile güvenlik testleri arasında denge aranıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ ajanı",
+      "explain": "Uzun süre bağımsız çalışabilen ve karmaşık görevleri yerine getirebilen yazılım sistemleridir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-27T19:00:05Z"
+   }
   },
   {
    "id": "0d422cc1bcaa",
@@ -91,7 +169,38 @@
    "published": "2026-12-27T08:57:20Z",
    "summary": "Girişim ekosisteminde gelecek yıl yapay zeka, robotik ve derin teknoloji alanlarının yatırımcıların ilgisini çekmesi bekleniyor.",
    "image": null,
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "2027 yılında girişim ekosisteminde yapay zeka, robotik ve derin teknoloji alanlarının yatırımcıların en büyük odak noktası olması bekleniyor.",
+    "text": [
+     "Türkiye girişim ekosisteminde 2027 yılı yatırım trendlerinin şekillenmeye başladığı ve yapay zeka odaklı girişimlerin öne çıkacağı öngörülüyor. Sektör temsilcilerine göre önümüzdeki dönemde yatırımcılar güçlü altyapıya sahip, sürdürülebilir gelir modeli sunan ve küresel pazarlarda büyüme potansiyeli barındıran projelere odaklanacak.",
+     "Geride bıraktığımız dönemin verileri incelendiğinde, erken aşama yatırımlarının toplam hacim içindeki payının yüksek olduğu görülüyor. Yabancı yatırımcıların işlem hacminin büyük bir kısmını oluşturması, Türkiye'deki girişimlere olan küresel ilginin sürdüğünü kanıtlıyor. Özellikle oyun sektörü yüksek hacimli yatırımlar alırken, yapay zeka alanındaki yatırımlar daha fazla sayıda işleme yayıldı.",
+     "Yapay zekanın sunduğu imkanlar sayesinde ürün geliştirme ve kodlama süreçlerinin hızlandığı belirtiliyor. Bu durum, yatırımcıların değerlendirme kriterlerini değiştirerek ürünün kendisinden ziyade kullanıcı sayısı, ciro ve veri analizleri gibi somut metriklere odaklanmalarına yol açtı.",
+     "Gelecek yıl endüstriyel yapay zeka, robotik, derin teknoloji, finans, sağlık ve siber güvenlik gibi alanların yatırım çekmeye devam edeceği ifade ediliyor. Ayrıca enerji verimliliği ve yeşil dönüşüm çözümleri de yatırımcıların radarında kalmayı sürdürecek."
+    ],
+    "points": [
+     "2027'de yapay zeka ve robotik yatırımların odağında büyüme potansiyeli olacak.",
+     "Yabancı yatırımcılar Türkiye'deki girişim ekosistemine olan ilgilerini sürdürüyor.",
+     "Yapay zeka araçları sayesinde yatırımcılar artık erken aşamada doğrudan verilere odaklanıyor."
+    ],
+    "glossary": [
+     {
+      "term": "Derin teknoloji",
+      "explain": "Bilimsel araştırmalara ve mühendislik yeniliklerine dayanan, toplumsal ve endüstriyel sorunlara köklü çözümler sunan ileri düzey teknolojiler."
+     },
+     {
+      "term": "Erken aşama yatırım",
+      "explain": "Bir girişimin henüz kuruluş veya ürün geliştirme safhasındayken aldığı ilk finansal destek."
+     },
+     {
+      "term": "Ölçeklenebilirlik",
+      "explain": "Bir iş modelinin maliyetleri aynı oranda artırmadan iş hacmini ve gelirini büyütebilme kapasitesi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-27T19:00:11Z"
+   }
   },
   {
    "id": "3934dd28b6a4",
@@ -19086,30 +19195,6 @@
     "v": 2,
     "at": "2026-12-15T23:27:57Z"
    }
-  },
-  {
-   "id": "052b6fd2ab87",
-   "title": "Apple'dan son dakika kararı! Dün duyurdu, bugün erteledi",
-   "link": "https://www.hurriyet.com.tr/teknoloji/appledan-son-dakika-karari-dun-duyurdu-bugun-erteledi-43415098",
-   "source": "Hürriyet",
-   "source_id": "hurriyet",
-   "lang": "tr",
-   "published": "2026-12-15T11:45:49Z",
-   "summary": "ABD merkezli teknoloji şirketi Apple, kullanıcı gizliliğine ilişkin endişeler nedeniyle akıllı saatleri için geliştirdiği yapay zeka destekli dinleme özelliklerini erteledi.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b21284e9a7be0d9c9fab2d6.jpg",
-   "ai_tries": 3
-  },
-  {
-   "id": "a340a2162307",
-   "title": "Apple, akıllı saatlerindeki dinleme özelliklerini gizlilik endişeleri nedeniyle erteledi",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/apple-akilli-saatlerindeki-dinleme-ozelliklerini-gizlilik-endiseleri-nedeniyle-erteledi/4159755",
-   "source": "Anadolu Ajansı",
-   "source_id": "anadolu-ajansi",
-   "lang": "tr",
-   "published": "2026-12-15T11:21:42Z",
-   "summary": "ABD merkezli teknoloji şirketi Apple, kullanıcı gizliliğine ilişkin endişeler nedeniyle akıllı saatleri için geliştirdiği yapay zeka destekli dinleme özelliklerini erteledi.",
-   "image": null,
-   "ai_tries": 3
   }
  ]
 }
