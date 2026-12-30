@@ -1,6 +1,592 @@
 {
  "items": [
   {
+   "id": "6bf0cc7fb027",
+   "title": "Wand, finansal veri şirketi Quantillium'u satın aldı",
+   "link": "https://webrazzi.com/2026/12/30/wand-ai-finansal-veri-sirketi-quantillium-u-satin-aldi/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-30T10:00:00Z",
+   "summary": "Otonom yapay zeka ajanları geliştiren Wand, finansal teknoloji şirketi Quantillium'u satın aldı. Satın alma kapsamında Wand, Quantillium'un küresel finansal veri altyapısını kendi yapay zeka platformu...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/wand-quantilium-kapak-799_240x135.png",
+   "ai_tries": 1
+  },
+  {
+   "id": "49d299b74960",
+   "title": "ChatGPT’nin Kullanım Limitleri Yenilendi: OpenAI Şimdilik ‘Son Kez’ Dedi",
+   "link": "https://www.webtekno.com/chatgpt-kullanim-limitleri-yenilendi-openai-son-kez-h231433.html",
+   "source": "Webtekno",
+   "source_id": "webtekno",
+   "lang": "tr",
+   "published": "2026-12-30T09:52:27Z",
+   "summary": "OpenAI, ChatGPT kullanım limitleri için ücretsiz bir sıfırlama dalgası daha başlattı. Bir süreliğine son kez devreye alınan bu takviye, değişebilen kota takviminden saklı haklara kadar kaçırmamanız gereken pratik detaylar barındırıyor.",
+   "image": "https://imgrosetta.webtekno.com/file/705182/705182-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "OpenAI, ChatGPT kullanıcıları için ücretsiz kullanım kotası yenilemesini bir süreliğine durdurduğunu duyurarak dikkat edilmesi gereken kuralları paylaştı.",
+    "text": [
+     "OpenAI bünyesindeki Codex ekibine liderlik eden Thibault Sottiaux, sosyal medya üzerinden yaptığı açıklamada ücretsiz kota yenilemesinin şimdilik rafa kaldırıldığını duyurdu. Plus, Pro ve Business planlarında kullanım limitlerinin aralık ayından beri Codex ile ortak bir havuzda yer aldığı belirtiliyor.",
+     "Yapılan bu düzenleme, kullanıcıların ellerindeki hakları daha dikkatli harcamasını gerektiriyor. Yeni sıfırlama sistemiyle ilgili olarak limitlerin üst üste eklenmediği, yani mevcut birikmiş hak ile yeni kotanın birleşerek yüzde iki yüzlük bir kullanım hakkı oluşturmadığı vurgulanıyor.",
+     "Sistem, otomatik yenilemenin hemen ardından yedek hakkın kullanılmasına izin vermiyor. Kotanın belli bir oranın altına düşmesi gerekiyor veya son kırk sekiz saatlik süre içinde web, masaüstü ve diğer arayüzler üzerinden bu hak devreye sokulabiliyor.",
+     "Ortak kota; gelişmiş muhakeme modelleri, sesli mod, görsel üretimi ve Codex işlemlerinde harcanıyor. Öte yandan, kota tamamen dolsa bile standart metin sohbetleri güvenlik önlemleri çerçevesinde sınırsız çalışmaya devam ediyor ve bu havuzdan düşmüyor.",
+     "Kampanyanın hangi paketleri veya ülkeleri kapsadığı net olarak paylaşılmadı. Kullanıcıların kendi hesaplarındaki güncel durumu ayarlar bölümünden kontrol etmesi önerilirken, şirket destek ekibinin ulaşmayan ücretsiz sıfırlamalar için telafi sağlamayacağı ifade ediliyor."
+    ],
+    "points": [
+     "OpenAI, ücretsiz ChatGPT kota yenilemesini bir süreliğine askıya aldı.",
+     "Yeni sıfırlamada mevcut haklar ve yenilenen kotalar birbiriyle toplanmıyor.",
+     "Kotanız dolsa bile standart metin sohbetlerini yapmaya devam edebilirsiniz."
+    ],
+    "glossary": [
+     {
+      "term": "Codex",
+      "explain": "Yazılım geliştirme süreçlerine yardımcı olan ve kod yazabilen bir yapay zekâ modelidir."
+     },
+     {
+      "term": "Kota",
+      "explain": "Kullanıcıların belirli bir zaman diliminde yapay zekâ araçlarını tüketebileceği miktar sınırıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:58:07Z"
+   }
+  },
+  {
+   "id": "633b05f6a36b",
+   "title": "KSB, yapay zeka girişimi ai-omatic'i satın aldı",
+   "link": "https://www.techinside.com/ksb-ai-omatic-satin-aldi-kestirimci-bakim",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-30T09:45:22Z",
+   "summary": "Alman pompa üreticisi KSB, Hamburg merkezli yapay zeka girişimi ai-omatic'in tamamını satın aldı. Hamburg ofisi grubun dijital izleme yazılımı merkezi olacak.",
+   "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-ksb-ai-omatic-3012.webp",
+   "ai_tries": 1
+  },
+  {
+   "id": "6fdbf9c923ce",
+   "title": "Trendyol'dan iş ortaklarına yapay zeka eğitimi",
+   "link": "https://www.haberturk.com/ekonomi/trendyol-is-ortaklarini-yapay-zeka-egitimleriyle-gelecege-hazirliyor-3938927",
+   "source": "Habertürk",
+   "source_id": "haberturk",
+   "lang": "tr",
+   "published": "2026-12-30T09:35:17Z",
+   "summary": "Trendyol, yapay zeka alanındaki bilgi birikimini ve teknoloji yetkinliklerini iş ortaklarıyla paylaşarak satıcılarının dijital dönüşümüne öncülük etmeyi sürdürüyor. Trendyol Akademi’nin her ölçekten 1.500’ü aşkın satıcıyı buluşturan canlı yayınında, Trendyol Grubu CTO’su Cenk…",
+   "image": "https://im.haberturk.com/l/2026/12/30/ver1798623212/3938927/jpg/200x113",
+   "excerpt": "Trendyol, yapay zeka alanındaki bilgi birikimini ve teknoloji yetkinliklerini iş ortaklarıyla paylaşarak satıcılarının dijital dönüşümüne öncülük etmeyi sürdürüyor. Trendyol Akademi’nin her ölçekten 1.500’ü aşkın satıcıyı buluşturan canlı yayınında, Trendyol Grubu CTO’su Cenk Çivici ve Trendyol Teknoloji Ürün Direktörü Erhan Harmankaya iş ortaklarına yapay zekadan günlük iş süreçlerinde nasıl etkin bir şekilde yararlanabileceklerini anlattı. Yayın sırasında düzenlenen ankete katılan satıcıların yüzde 87’si yapay zeka kullandığını belirtti",
+   "ai": {
+    "relevant": true,
+    "summary": "Trendyol, iş ortaklarının dijital dönüşümüne destek olmak amacıyla yapay zeka odaklı eğitimler başlattı ve canlı yayın rekoru kırdı.",
+    "text": [
+     "Trendyol, sahip olduğu yapay zeka birikimini satıcılarıyla paylaşarak onların dijitalleşme süreçlerine katkı sunmaya devam ediyor. Trendyol Akademi tarafından organize edilen ve katılım rekoru kırılan canlı yayında, her boyuttan bin beş yüzü aşkın satıcı bir araya geldi. Etkinlikte, yapay zekanın dünyadaki ilerleyişi ile e-ticaret sektörüne yansımaları ele alındı.",
+     "Canlı yayına katılan şirket yöneticileri, yapay zekanın küçük işletmeler için önemli fırsatlar yarattığına dikkat çekti. Hedeflerinin bu teknolojiyi karmaşık bir yapı olmaktan çıkarıp satıcılar için güvenilir bir iş yardımcısına dönüştürmek olduğu ifade edildi. Ayrıca satıcılara, geliştirdikleri asistan yazılımı vasıtasıyla mağaza verilerini analiz edip öneriler alabildikleri aktarıldı.",
+     "Yayın esnasında gerçekleştirilen ankete katılan satıcıların büyük bir kısmının yapay zeka araçlarından faydalandığı görüldü. Satıcıların en çok merak ettiği konular arasında veri güvenliği, rekabet avantajı ve görsel üretimi yer aldı. Etkinlik sonunda satıcılar, bu tarz uygulamalı eğitimlerin devam etmesini talep etti.",
+     "Öte yandan Trendyol, bu alandaki tecrübesini teknoloji dünyasıyla buluşturmaya hazırlanıyor. Beşinci kez düzenlenecek olan Yapay Zeka ve Makine Öğrenimi Zirvesi'nin 9 Ocak 2027 tarihinde gerçekleştirileceği ve alanında uzman isimleri bir araya getireceği bildirildi."
+    ],
+    "points": [
+     "Trendyol Akademi canlı yayını rekor katılım gerçekleştirdi.",
+     "Satıcıların yüzde 87'si yapay zeka kullandığını belirtti.",
+     "Beşinci Yapay Zeka Zirvesi 9 Ocak 2027'de yapılacak."
+    ],
+    "glossary": [
+     {
+      "term": "MCP",
+      "explain": "Yapay zeka asistanlarının kendi mağaza verilerinizle güvenli bir şekilde iletişim kurmasını sağlayan teknolojik altyapıdır."
+     },
+     {
+      "term": "KOBİ",
+      "explain": "Küçük ve orta büyüklükteki işletmeleri ifade eden ekonomik bir terimdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:58:15Z"
+   }
+  },
+  {
+   "id": "bb6fb73c7ec7",
+   "title": "Meta, yapay zeka eğitimi için 1 milyar dolarlık kitap satın almayı planlıyor",
+   "link": "https://www.milliyet.com.tr/teknoloji/meta-yapay-zeka-egitimi-icin-1-milyar-dolarlik-kitap-satin-almayi-planliyor-7834739",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-30T09:08:34Z",
+   "summary": "ABD merkezli teknoloji şirketi Meta'nın, yapay zeka modellerini geliştirmek amacıyla 20 milyona kadar basılı kitabı satın alıp dijitalleştirmek için yaklaşık 1 milyar dolar harcamayı planladığı ortaya çıktı. Wall Street Journal gazetesinin haberine göre, yazarların 2023'te…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/69f445a7fd3f11fc7f95aa32.jpg",
+   "excerpt": "ABD merkezli teknoloji şirketi Meta'nın, yapay zeka modellerini geliştirmek amacıyla 20 milyona kadar basılı kitabı satın alıp dijitalleştirmek için yaklaşık 1 milyar dolar harcamayı planladığı ortaya çıktı.\n\nWall Street Journal gazetesinin haberine göre, yazarların 2023'te Meta'ya karşı açtığı telif hakkı davası kapsamında kamuoyuna açıklanan yeni belgeler, şirketin kitap tedarikine yönelik çalışmalarının boyutunu gözler önüne serdi.\n\nBelgelere göre Meta, yapay zeka modellerinin eğitiminde kullanılacak verileri artırmak amacıyla başlattığı \"Project Vellum\" adlı girişim kapsamında 2025 sonuna kadar 20 milyona kadar kitabı satın alarak dijitalleştirmeyi planladı.",
+   "ai": {
+    "relevant": true,
+    "summary": "Meta, yapay zekâ modellerini eğitmek üzere milyonlarca kitabı dijitalleştirmek için yaklaşık 1 milyar dolar harcamayı planlıyor.",
+    "text": [
+     "Amerikalı teknoloji devi Meta, yapay zekâ sistemlerini geliştirmek amacıyla devasa bir kitap arşivini dijital ortama aktarmaya hazırlanıyor. Ortaya çıkan mahkeme belgelerine göre şirket, yapay zekânın öğrenme sürecinde ihtiyaç duyduğu verileri çoğaltmak için milyarlarca liralık bir bütçe ayırdı.",
+     "Project Vellum adı verilen girişim çerçevesinde, 20 milyona yakın basılı kitabın satın alınarak taranması hedeflendi. Meta bu hamleyle OpenAI, Anthropic ve Google gibi sektördeki rakipleriyle olan veri farkını kapatmayı amaçladı. Şirket bu süreçte kütüphanelerle ortaklık kurmayı ve Texas eyaletinde özel bir tarama tesisi kurmayı değerlendirdi.",
+     "Öte yandan dava dosyaları, şirketin yasal kaynakların yanı sıra korsan arşivlerden de faydalandığını ortaya koydu. 2022 ile 2024 yılları arasında yasa dışı arşivlerden milyonlarca eser indirildiği belirlendi. Bazı çalışanların bu durumun hukuki sonuçları konusunda endişe bildirdiği, ancak şirketin tepe yöneticisinin onayıyla Llama 3 modelinde bu kaynakların kullanıldığı anlaşıldı.",
+     "ABD'de mahkemelerin telif kararları ise teknoloji devlerinin stratejilerini değiştirdi. Yargının satın alınan kitapların taranmasını yasal bulurken korsan içeriklerin kullanımını aynı kapsamda değerlendirmemesi, şirketin veri havuzundaki milyonlarca kaynağı kaybetme riskiyle yüzleşmesine yol açtı."
+    ],
+    "points": [
+     "Meta, yapay zekâ eğitimi için kitaplara 1 milyar dolar harcamayı planlıyor.",
+     "Project Vellum girişimiyle 20 milyona yakın kitabın dijitalleştirilmesi hedefleniyor.",
+     "Şirket içi yazışmalarda korsan arşivlerin kullanımına onay verildiği ortaya çıktı."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ modeli",
+      "explain": "Bilgisayarların insan gibi öğrenmesini, metin üretmesini veya karar vermesini sağlayan gelişmiş yazılım sistemidir."
+     },
+     {
+      "term": "Üst Yönetici (CEO)",
+      "explain": "Bir şirketin en üst düzey karar alıcı ve yöneticisidir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:58:20Z"
+   }
+  },
+  {
+   "id": "c85e4daa7a40",
+   "title": "Microsoft AI CEO'sundan ürküten 2027 tahmini: Yapay zeka kontrolden çıkabilir",
+   "link": "https://www.donanimhaber.com/microsoft-ai-liderinden-2027-icin-carpici-yapay-zeka-tahminleri--214827",
+   "source": "DonanımHaber",
+   "source_id": "donanimhaber",
+   "lang": "tr",
+   "published": "2026-12-30T09:00:00Z",
+   "summary": "Microsoft AI CEO'su Mustafa Süleyman, yapay zekanın 2027'de insan zekasını aşabileceğini, milyonlarca işi otomatikleştirebileceğini ve ciddi güvenlik riskleri doğurabileceğini öngördü.",
+   "image": "https://www.donanimhaber.com/images/images/haber/214827/1200x675microsoft-ai-liderinden-2027-icin-carpici-yapay-zeka-tahminleri.jpg",
+   "ai_tries": 1
+  },
+  {
+   "id": "7aeb57d9d5e8",
+   "title": "Meta'nın yapay zeka eğitimi için yaklaşık 1 milyar dolar harcamayı planladığı ortaya çıktı",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/metanin-yapay-zeka-egitimi-icin-yaklasik-1-milyar-dolar-harcamayi-planladigi-ortaya-cikti/4175515",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-30T08:46:52Z",
+   "summary": "ABD merkezli teknoloji şirketi Meta'nın, yapay zeka modellerini geliştirmek amacıyla 20 milyona kadar basılı kitabı satın alıp dijitalleştirmek için yaklaşık 1 milyar dolar harcamayı planladığı ortaya çıktı.",
+   "image": null,
+   "ai": {
+    "relevant": true,
+    "summary": "Meta'nın yapay zekâ modellerini eğitmek için milyonlarca kitabı dijitalleştirmeye hazırlandığı ve bu süreçte yaklaşık bir milyar dolar bütçe ayırdığı ortaya çıktı.",
+    "text": [
+     "Teknoloji devi Meta'nın, yapay zekâ sistemlerini geliştirmek amacıyla milyonlarca basılı eseri dijital ortama aktarmak için devasa bir bütçe ayırdığı anlaşıldı. Yabancı basında yer alan bilgilere göre, yazarların açtığı telif davası dosyalarında ortaya çıkan belgeler, şirketin bu süreçteki mali planlarını gözler önüne serdi.",
+     "Project Vellum adı verilen girişim kapsamında, 2025 yılının sonuna kadar yirmi milyona yakın kitabın satın alınıp taranması hedeflendi. Bu doğrultuda yaklaşık bir milyar dolarlık harcama öngören şirketin temel amacı, sektördeki diğer büyük teknoloji rakipleriyle olan rekabet gücünü artırmak olarak açıklandı. Planlar çerçevesinde kütüphanelerle ortaklık kurulması ve Texas eyaletinde özel bir tarama tesisinin kapasitesinin artırılması da değerlendirildi.",
+     "Bununla birlikte, dava dosyalarında şirketin yasal olmayan dijital arşivlerden de faydalandığına dair bilgiler yer aldı. Belgelere yansıyan şirket içi yazışmalarda bazı çalışanların telif endişelerine rağmen, korsan arşivlerin kullanımına üst yönetim tarafından onay verildiği görüldü. Özellikle Library Genesis adlı korsan kaynaktan Llama 3 modelinin eğitiminde yararlanıldığı ifade edildi."
+    ],
+    "points": [
+     "Meta, yapay zekâ eğitimi için kitapları dijitalleştirmeye yaklaşık 1 milyar dolar harcamayı planladı.",
+     "Project Vellum girişimiyle 2025 sonuna kadar 20 milyon kitabın taranması hedeflendi.",
+     "Şirket içi yazışmalarda korsan kitap arşivlerinin kullanımına dair endişeler dile getirildi."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ modeli",
+      "explain": "Bilgisayarların insan gibi öğrenmesini, karar vermesini ve metin ya da görsel üretmesini sağlayan gelişmiş yazılım sistemidir."
+     },
+     {
+      "term": "Telif hakkı",
+      "explain": "Bir eserin yazar veya sanatçı tarafından oluşturulan haklarının yasayla korunması durumudur."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:58:29Z"
+   }
+  },
+  {
+   "id": "9b230d434edb",
+   "title": "Altman, Musk ve Zuckerberg dahil beş teknoloji CEO'su yapay zeka güvenliği için ABD Kongresi'nde ifade verecek",
+   "link": "https://webrazzi.com/2026/12/30/altman-musk-ve-zuckerberg-dahil-bes-teknoloji-ceosu-yapay-zeka-guvenligi-icin-abd-kongresinde-ifade-verecek/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-30T08:30:00Z",
+   "summary": "ABD Temsilciler Meclisi Enerji ve Ticaret Komitesi'nin yeni başkanı Frank Pallone, yapay zeka sektörünün önde gelen isimlerinin 9 Şubat 2027'de Kongre'de ifade vereceğini duyurdu. Söz konusu oturum, D...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/tech-ceos-17_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "Dünyanın önde gelen yapay zeka şirketlerinin yöneticileri, güvenlik ve yasal düzenlemeler hakkında Kongre'de ifade verecek.",
+    "text": [
+     "Amerika Birleşik Devletleri Temsilciler Meclisi Enerji ve Ticaret Komitesi, yapay zeka sektörüne yön veren en önemli isimleri Kongre'de ağırlamaya hazırlanıyor. Komite başkanı tarafından yapılan açıklamaya göre, kritik oturum 9 Şubat 2027 tarihinde gerçekleştirilecek. Bu buluşma, Demokratların Kongre'de çoğunluğu devralmasının ardından yapılacak ilk oturumlar arasında yer alıyor.",
+     "Paylaşılan katılımcı listesinde sektörün dev isimleri dikkat çekiyor. Oturuma OpenAI, Anthropic, Google ve Alphabet, Meta ile SpaceX şirketlerinin yöneticileri katılacak. Tüm bu üst düzey isimlerin toplantıya kendi istekleriyle katılmayı kabul ettiği bildirildi. Görüşmelerde yapay zeka modellerinin güvenlik sınırları, şirketlerin piyasadaki güçleri ve olası yeni yasal kurallar masaya yatırılacak.",
+     "Komite başkanı, Amerikan halkının artık net kurallar talep ettiğini ve güçlü düzenlemeler getirmeye hazır olduklarını vurguladı. Büyük teknoloji şirketlerinin kendi kendilerini denetlediği dönemin kapandığını belirten yetkililer, bağlayıcı yasal adımların yeni dönemin önceliklerinden biri olacağını ifade ediyor. Öte yandan bazı teknoloji yöneticileri de daha kapsayıcı federal denetimler yapılmasını savunuyor."
+    ],
+    "points": [
+     "Beş büyük teknoloji şirketinin CEO'su Kongre'de ifade verecek.",
+     "Oturumda yapay zeka güvenliği ve yeni yasal düzenlemeler tartışılacak.",
+     "Demokratlar şirketlerin kendi kendini denetlediği dönemin bittiğini belirtti."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zeka modeli",
+      "explain": "İnsan benzeri kararlar alabilen, öğrenebilen ve veri işleyebilen gelişmiş bilgisayar sistemleridir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:58:34Z"
+   }
+  },
+  {
+   "id": "c602ee031c20",
+   "title": "Google’ın En Gelişmiş Yapay Zekâ Modellerinden İkisine Ait Kodlar Çalındı",
+   "link": "https://www.webtekno.com/google-gemini-4-kodlari-calindi-h231415.html",
+   "source": "Webtekno",
+   "source_id": "webtekno",
+   "lang": "tr",
+   "published": "2026-12-30T07:58:33Z",
+   "summary": "Google, bir bulut test ortamına yapılan saldırıda Gemini 4 serisindeki iki modele ait kod kopyalarının ele geçirildiğini doğruladı.",
+   "image": "https://imgrosetta.webtekno.com/file/705148/705148-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, gelişmiş Gemini modellerine ait kodların bir çalışan hesabındaki güvenlik açığı nedeniyle çalındığını doğruladı.",
+    "text": [
+     "Google'ın çatı şirketi, kasım ayında kullanıma sunulan Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait bazı kodların çalındığını resmi olarak açıkladı. Şirket, saldırının 24-25 Aralık tarihlerinde bir çalışanın giriş bilgilerindeki güvenlik açığı aracılığıyla yapıldığını ve ana üretim sistemleri yerine ayrı bir bulut test ortamının hedef alındığını bildirdi.",
+     "Yetkililer, güvenlik ekiplerinin müdahalesiyle saldırganın erişiminin kesildiğini, müşteri verilerinin veya henüz duyurulmamış yeni nesil modellerin olaydan etkilenmediğini kaydetti. Failin belirlenmesi için federal kolluk kuvvetleriyle ortak bir soruşturma yürütülüyor.",
+     "Çalınan dosyaların kapsamı tam olarak açıklanmazken uzmanlar iki farklı senaryoya odaklanıyor. Sızan verinin yalnızca temel yazılım olmasının endişe yaratmayacağını belirten araştırmacılar, asıl riskin model ağırlıklarının ele geçirilmesi olduğunu vurguluyor. Model ağırlıklarını değerlendiren Juan Andres Guerrero-Saade, bunları \"devasa veri ve işlem gücü yatırımlarının süzülmüş özeti\" olarak nitelendiriyor.",
+     "Google, yapay zekâ sektörünün genel olarak kod sızdırma ve model damıtma girişimleriyle karşı karşıya olduğunu belirtti. Şirket, bu tür tehditlere karşı katmanlı güvenlik önlemleri uyguladığını ifade ederken, uzmanlar yapay zekâ destekli ihlallerin son dönemde ciddi bir hız kazandığına dikkat çekiyor."
+    ],
+    "points": [
+     "Google, Gemini 4 Hydrogen ve Carbon modellerinin kodlarının çalındığını doğruladı.",
+     "Saldırgan bir çalışanın giriş bilgilerindeki açıktan yararlanarak bulut test ortamına sızdı.",
+     "Uzmanlar, çalınan veriler arasında model ağırlıklarının olmasının büyük bir risk taşıdığını belirtiyor."
+    ],
+    "glossary": [
+     {
+      "term": "Bulut",
+      "explain": "Verilerin ve yazılımların internet üzerindeki uzak sunucularda depolanmasını ve çalıştırılmasını sağlayan sistem."
+     },
+     {
+      "term": "Model ağırlıkları",
+      "explain": "Yapay zekâ modelinin nasıl yanıt üreteceğini belirleyen sayısal parametreler bütünü."
+     },
+     {
+      "term": "Model damıtma",
+      "explain": "Gelişmiş bir yapay zekânın çıktılarından yararlanarak daha basit ve küçük bir modeli eğitme yöntemi."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:58:38Z"
+   }
+  },
+  {
+   "id": "ce053789228c",
+   "title": "Yapay Zekâ Şarkılarından Çok Çabuk Sıkıldık: Spotify'da 6 Ayda Yaşanan Düşüş Ortaya Çıktı",
+   "link": "https://www.webtekno.com/spotify-yapay-zeka-sarkicilari-dinleyici-kaybi-h231412.html",
+   "source": "Webtekno",
+   "source_id": "webtekno",
+   "lang": "tr",
+   "published": "2026-12-30T07:58:09Z",
+   "summary": "Spotify'da yapay zekâ şarkıcılarının bir dönem yakaladığı popülerlik epey kısa sürdü. Altı ay öncesine kadar milyonlarca kişinin dinlediği kimi isimler, bugün 200 bin dinleyiciye zar zor ulaşıyor.",
+   "image": "https://imgrosetta.webtekno.com/file/705142/705142-640xauto.jpg",
+   "ai": {
+    "relevant": true,
+    "summary": "Spotify üzerinde yapay zekâ ile müzik üreten sanatçıların aylık dinleyici sayıları son altı ayda ciddi bir düşüş yaşadı.",
+    "text": [
+     "Geçtiğimiz haziran ayında yapay zekâ teknolojisiyle şarkılar üreten V A E L O R A, Red Village ve The Naughty Jukebox gibi projeler milyonlarca aylık dinleyiciye ulaşmayı başarmıştı. Ancak yapılan son karşılaştırmalar, bu ilginin hızla azaldığını ve bahsi geçen projelerin dinleyici sayılarının bir milyonun altına gerilediğini gösteriyor.",
+     "Yapay zekâ müziklerini inceleyen bir platformun verilerine göre, takibe alınan 18 yapay zekâ sanatçısının haziran ayında 14,3 milyon olan toplam aylık dinleyici kitlesi, aralık ayında 4,9 milyona düştü. Spotify'ın bu hesaplamada son 28 gün içinde en az bir kez dinlemeyi baz aldığı, tekrar sayısının sonucu değiştirmediği belirtiliyor.",
+     "İncelenen dönemde genel tablo düşüş yönünde olsa da istisnalar da dikkat çekiyor. Örneğin Enlly Blue adlı proje, hazirandaki dinleyici sayısını artırarak aralıkta 256 bine ulaştırmayı başardı. Bunun yanı sıra, popüler bir şarkının yapay zekâ yorumuyla milyonlarca kişiye ulaşan mikeeysmind projesi, tek başına diğer tüm sanatçılardan çok daha yüksek dinlenme oranlarına sahip olmayı sürdürüyor."
+    ],
+    "points": [
+     "Yapay zekâ müzik projelerinin aylık dinleyici sayısı altı ayda hızla düştü.",
+     "On sekiz yapay zekâ sanatçısının toplam dinleyicisi 14,3 milyondan 4,9 milyona geriledi.",
+     "Tek bir popüler şarkıyla öne çıkan mikeeysmind, diğer sanatçılardan çok daha fazla dinleniyor."
+    ],
+    "glossary": [],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:58:49Z"
+   }
+  },
+  {
+   "id": "aa3c83d1e50d",
+   "title": "Meta yöneticisine göre yapay zeka, girişimcilerin yerini alacak",
+   "link": "https://www.milliyet.com.tr/teknoloji/meta-yoneticisine-gore-yapay-zeka-girisimcilerin-yerini-alacak-7834627",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-30T07:57:01Z",
+   "summary": "The New York Times (NYT) gazetesinin ulaştığı ve doğruladığı ses kaydına göre Wang, yaz aylarında Silikon Vadisi'ndeki girişimcilerin katıldığı basına kapalı bir etkinlikte yapay zekanın toplumsal ve ekonomik etkilerine ilişkin değerlendirmelerde bulundu. Yapay zekanın büyük…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aa7ef59fd15af693c1c08b4.jpg",
+   "excerpt": "The New York Times (NYT) gazetesinin ulaştığı ve doğruladığı ses kaydına göre Wang, yaz aylarında Silikon Vadisi'ndeki girişimcilerin katıldığı basına kapalı bir etkinlikte yapay zekanın toplumsal ve ekonomik etkilerine ilişkin değerlendirmelerde bulundu.\n\nYapay zekanın büyük miktarlarda servet yaratacağını ve hükümetlerin sosyal refah sağlayan devletlere dönüşeceğini iddia eden Wang, insanların ise yapay zekanın hakim olduğu bir toplumda kendilerine yeni roller bulması gerekeceğini belirtti.\n\nWang, \"Biz ne kadar geri zekalıyız. İnsanlar çok aptal. Yapay zeka, iş kurma konusunda kesinlikle insanlardan daha başarılı olacak.\" görüşünü paylaştı.",
+   "ai": {
+    "relevant": true,
+    "summary": "Meta yöneticisi Alexandr Wang, yapay zekanın ileride girişimcilerin yerini alacağını öne sürdüğü basına kapalı konuşması nedeniyle özür diledi.",
+    "text": [
+     "Meta şirketinin bir yöneticisi olan Alexandr Wang, geçtiğimiz yaz aylarında Silikon Vadisi'nde düzenlenen kapalı bir etkinlikte yapay zekanın geleceğine dair dikkat çekici açıklamalarda bulundu. Basına sızan ve doğrulanan ses kayıtlarına göre Wang, yapay zekanın çok büyük bir ekonomik servet üreteceğini ve devletlerin sosyal yapılarını değiştireceğini savundu.",
+     "Konuşmasında yapay zekanın şirket kurma konusunda insanlardan çok daha başarılı olacağını iddia eden yönetici, yapay zekanın hem çalışanların hem de girişimcilerin yerini alabileceğini öne sürdü. Wang,",
+     "Yapay zeka, iş kurma konusunda kesinlikle insanlardan daha başarılı olacak.",
+     "ifadelerini kullanarak insanların yeni roller bulması gerektiğini belirtti.",
+     "Etkinlikteki sözlerinin ortaya çıkmasının ardından sosyal medya hesabı üzerinden bir açıklama yapan Wang, sarf ettiği kırıcı sözler sebebiyle özür diledi. Konuşmasının bağlamından koparıldığını savunan yönetici, teknolojinin getirdiği riskleri önemsediğini ancak sunduğu fırsatlar konusunda hala umutlu olduğunu ifade etti."
+    ],
+    "points": [
+     "Meta yöneticisi Wang, yapay zekanın girişimcilerin yerini alacağını belirtti.",
+     "Yapay zekanın iş kurma konusunda insanlardan daha başarılı olacağı iddia edildi.",
+     "Tepki çeken sözlerinin ardından Wang sosyal medya hesabından özür diledi."
+    ],
+    "glossary": [
+     {
+      "term": "Silikon Vadisi",
+      "explain": "ABD'nin Kaliforniya eyaletinde bulunan ve dünyanın en büyük teknoloji ve yazılım şirketlerinin merkezlerinin yer aldığı bölge."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:58:59Z"
+   }
+  },
+  {
+   "id": "595492f2e94f",
+   "title": "Samsung C-Lab, CES 2027'ye 15 girişimle gidiyor",
+   "link": "https://www.techinside.com/samsung-c-lab-ces-2027-girisimler-rebostep",
+   "source": "TechInside",
+   "source_id": "techinside",
+   "lang": "tr",
+   "published": "2026-12-30T07:47:18Z",
+   "summary": "Samsung, C-Lab programından 15 girişimi CES 2027'de sergileyecek. Girişimler yapay zeka, robotik ve dijital sağlık alanlarındaki teknolojilerini tanıtacak.",
+   "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-samsung-c-lab-ces-2027.webp",
+   "ai": {
+    "relevant": true,
+    "summary": "Samsung, CES 2027 fuarında C-Lab programından yapay zeka, robotik ve dijital sağlık alanlarında çalışan 15 girişimini sergileyecek.",
+    "text": [
+     "Samsung, Las Vegas şehrinde düzenlenecek olan CES 2027 fuarında C-Lab programı kapsamında desteklediği 15 girişimin teknolojilerini sergileyecek. Fuar alanındaki Eureka Park bölgesinde yer alacak olan bu sergi, yapay zekâ, robotik ve dijital sağlık alanlarına odaklanan yenilikçi projeleri bir araya getirecek.",
+     "Öne çıkan girişimler arasında yer alan Rebodis, kıyafetlerin altına giyilebilen ve yürüme ile merdiven çıkma gibi günlük hareketleri kolaylaştıran robotik diz desteği ReboStep'i tanıtacak. Üç farklı kategoride ödül alan bu cihaz, motoru dize yerleştirmek yerine gücü kablolarla aktararak kullanım kolaylığı sağlıyor. Bir diğer girişim olan SconAI ise uluslararası toplantılar için gerçek zamanlı yapay zekâ destekli çeviri hizmeti sunuyor.",
+     "Fuar kapsamında malzeme araştırmalarını laboratuvar robotlarıyla birleştiren NanoForge AI ve sürekli şeker ölçüm verilerini öğün bilgileriyle analiz eden dijital sağlık girişimi Lansik de yer alacak. Samsung bugüne kadar binin üzerinde şirkete destek sağladığı bu programla, genç girişimlerin küresel pazarda kendilerini göstermesine imkan tanıyor."
+    ],
+    "points": [
+     "Samsung, CES 2027'de 15 girişimini sergileyecek.",
+     "ReboStep robotik diz desteği üç kategoride ödül aldı.",
+     "C-Lab programı bugüne kadar 1.000 girişimi destekledi."
+    ],
+    "glossary": [
+     {
+      "term": "Yapay zekâ",
+      "explain": "Bilgisayarların insan benzeri öğrenme, karar verme ve problem çözme gibi yetenekler kazanmasını sağlayan teknolojidir."
+     },
+     {
+      "term": "Robotik",
+      "explain": "Fiziksel makinelerin tasarımı, üretimi ve programlanmasıyla ilgilenen mühendislik dalıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:59:01Z"
+   }
+  },
+  {
+   "id": "48c9600d3aeb",
+   "title": "Samsung: “Yapay zekalı televizyonlar, ihtiyaçlarınızı anlayarak günlük yaşamı zenginleştirecek.”",
+   "link": "https://www.log.com.tr/samsung-yapay-zekali-televizyonlar-ihtiyaclarinizi-anlayarak-gunluk-yasami-zenginlestirecek/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-12-30T07:38:51Z",
+   "summary": "Samsung, CES 2027 öncesinde televizyonun geleceğine dair yeni vizyonunu paylaştı. Televizyon teknolojilerinde yeni bir dönemin eşiğinde olunduğuna dikkat çeken Samsung Electronics Görsel Ekran (VD) İş Birimi Başkanı Won-Jin Lee, yapay zekanın televizyonun rolünü yeniden…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-30_10-36-10_xdWMI-660x371.jpg",
+   "excerpt": "Samsung, CES 2027 öncesinde televizyonun geleceğine dair yeni vizyonunu paylaştı. Televizyon teknolojilerinde yeni bir dönemin eşiğinde olunduğuna dikkat çeken Samsung Electronics Görsel Ekran (VD) İş Birimi Başkanı Won-Jin Lee, yapay zekanın televizyonun rolünü yeniden tanımlayacağını vurguluyor. Lee’ye göre bugüne kadar izleme alışkanlıkları ve tercihler üzerinden şekillenen kişiselleştirme, Agentic AI sayesinde çok daha kapsamlı bir boyuta taşınacak. Televizyonlar, kullanıcıların yalnızca ne izlemek istediğini değil, ihtiyaçlarını ve içinde bulundukları bağlamı da anlayarak günlük yaşamı zenginleştiren deneyimler sunabilecek.",
+   "ai": {
+    "relevant": true,
+    "summary": "Samsung, CES 2027 öncesinde yapay zekanın televizyonların rolünü tamamen değiştirerek kullanıcıların ihtiyaçlarını anlayacak bir boyuta taşıyacağını duyurdu.",
+    "text": [
+     "Teknoloji devi Samsung, yaklaşan CES 2027 fuarı öncesinde ekran teknolojilerinin geleceğine yönelik perspektifini paylaştı. Şirketin görsel ekran birimi yöneticisi Won-Jin Lee, akıllı ekranların artık sadece izleme alışkanlıklarını dikkate almayacağını belirtti.",
+     "Yeni dönemde gelişmiş yapay zeka sistemlerinin devreye gireceğini aktaran yönetici, bu sayede cihazların kullanıcıların o anki durumlarını ve gereksinimlerini kavrayabileceğini ifade etti. Çoklu veri türlerini işleyebilen bu teknolojinin, ekranları evdeki yaşamı idrak eden birer yardımcıya dönüştüreceği aktarıldı.",
+     "Won-Jin Lee, bu dönüşümün \"Dünyayı evlerimize taşıyan bir televizyondan, evlerimizdeki dünyayı anlayan bir televizyona geçiş\" anlamına geldiğini dile getirdi. Ayrıca bu süreçte kullanıcı mahremiyetinin ve güvenin kritik önem taşıdığına dikkat çekildi.",
+     "Sistemlerin insan adına hangi adımları atabileceği konusundaki sınırların net olması gerektiği vurgulandı. Şirket yetkilisi, gerçek zekanın sadece anlamakla kalmayıp ne zaman müdahale edeceğini ve ne zaman kullanıcıya danışacağını bilmek olduğunu belirtti."
+    ],
+    "points": [
+     "Televizyonlar yapay zeka ile günlük yaşamı zenginleştirecek deneyimler sunacak.",
+     "Yeni sistemler kullanıcıların ne izlediğini değil, ihtiyaçlarını da kavrayacak.",
+     "Yapay zeka uygulamalarında kullanıcı onayı ve güven esasa alınacak."
+    ],
+    "glossary": [
+     {
+      "term": "Agentic AI",
+      "explain": "Kullanıcı adına karar alabilen ve özerk şekilde eylem gerçekleştirebilen yapay zeka türüdür."
+     },
+     {
+      "term": "Çok modlu yapay zeka",
+      "explain": "Metin, ses ve görüntü gibi farklı veri türlerini aynı anda işleyebilen sistemdir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:59:11Z"
+   }
+  },
+  {
+   "id": "e6008620d706",
+   "title": "Meta yöneticisi Wang, yapay zekanın iş kurma konusunda insanlardan daha başarılı olacağını savundu",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/meta-yoneticisi-wang-yapay-zekanin-is-kurma-konusunda-insanlardan-daha-basarili-olacagini-savundu/4175356",
+   "source": "Anadolu Ajansı",
+   "source_id": "anadolu-ajansi",
+   "lang": "tr",
+   "published": "2026-12-30T07:25:28Z",
+   "summary": "ABD merkezli teknoloji şirketi Meta'nın yapay zekadan sorumlu yöneticisi Alexandr Wang'ın, yapay zekanın gelecekte insanlardan daha başarılı işler kuracağını ve girişimcilerin yerini alacağını savunduğu ortaya çıktı.",
+   "image": null,
+   "ai_tries": 1
+  },
+  {
+   "id": "c19499a36c2b",
+   "title": "Google'a büyük siber saldırı: İki yapay zeka modelinin kodları çalındı",
+   "link": "https://www.milliyet.com.tr/teknoloji/googlea-buyuk-siber-saldiri-iki-yapay-zeka-modelinin-kodlari-calindi-7834542",
+   "source": "Milliyet",
+   "source_id": "milliyet",
+   "lang": "tr",
+   "published": "2026-12-30T07:05:49Z",
+   "summary": "HABER MERKEZİ - Son haftalarda teknoloji şirketlerini hedef alan siber saldırılara bir yenisi daha eklendi. Google, yapay zeka modellerinin test edilmesi için kullanılan bir bulut ortamına yetkisiz erişim sağlandığını duyurdu. Şirket tarafından yapılan açıklamada saldırganların…",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aec383a0e691fff90b20792.jpg",
+   "excerpt": "HABER MERKEZİ - Son haftalarda teknoloji şirketlerini hedef alan siber saldırılara bir yenisi daha eklendi. Google, yapay zeka modellerinin test edilmesi için kullanılan bir bulut ortamına yetkisiz erişim sağlandığını duyurdu.\n\nŞirket tarafından yapılan açıklamada saldırganların bir çalışanın erişim bilgileriyle ilişkili güvenlik zafiyetinden yararlandığı belirtildi. Saldırı sonucunda Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait kodların kopyalarının ele geçirildiği tespit edildi.\n\nKULLANICI VERİLERİNİN ETKİLENMEDİĞİ AÇIKLANDI\n\nGoogle, saldırganların yapay zeka modellerinde herhangi bir değişiklik yaptığına ilişkin kanıt bulunmadığını açıkladı.",
+   "ai": {
+    "relevant": true,
+    "summary": "Google, bir çalışanın güvenlik zafiyeti nedeniyle Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait kodların ele geçirildiğini duyurdu.",
+    "text": [
+     "Teknoloji sektörünü hedef alan siber saldırılara bir yenisi eklenirken Google, yapay zeka modellerinin test edildiği bulut ortamına yetkisiz erişim sağlandığını açıkladı. Şirket, saldırganların bir çalışanın erişim bilgileriyle bağlantılı bir güvenlik açığından faydalandığını bildirdi.",
+     "Yaşanan sızma olayı neticesinde Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait kaynak kodlarının birer kopyasının ele geçirildiği tespit edildi. Yapılan ilk incelemelerde saldırganların modeller üzerinde herhangi bir değişiklik yaptığına dair bir kanıta ulaşılmadı.",
+     "Google yetkilileri, kullanıcı verilerinin, müşteri bilgilerinin, eğitim verilerinin ve henüz duyurulmamış modellere ait bilgilerin güvende olduğunu ve saldırıdan etkilenmediğini vurguladı. Yapay zeka modellerinin kaynak kodlarının çalınması, şirketlerin fikri mülkiyet hakları ve sistem güvenliği açısından riskler barındırabiliyor.",
+     "Söz konusu siber olay, Fransız yapay zeka şirketi Mistral AI'ın kendi sistemlerinde yaşadığı güvenlik ihlalini duyurmasının hemen ardından ortaya çıktı. Yaşanan gelişmelere rağmen Google, mevcut tüm hizmetlerinin sorunsuz ve normal bir şekilde çalışmaya devam ettiğini belirtti."
+    ],
+    "points": [
+     "Google yapay zeka test ortamına yetkisiz erişim sağlandı.",
+     "Gemini 4 Hydrogen ve Carbon modellerinin kodları çalındı.",
+     "Kullanıcı verilerinin ve müşteri bilgilerinin etkilenmediği açıklandı."
+    ],
+    "glossary": [
+     {
+      "term": "Bulut ortamı",
+      "explain": "Verilerin ve programların kendi bilgisayarınızda değil, internet üzerindeki uzak sunucularda depolanıp çalıştırılması."
+     },
+     {
+      "term": "Kaynak kod",
+      "explain": "Bir yazılımın veya yapay zeka modelinin oluşturulmasını sağlayan ana programlama komutlarının bütünü."
+     },
+     {
+      "term": "Fikri mülkiyet",
+      "explain": "Bir kişinin veya kurumun zihinsel emeğiyle ortaya koyduğu çalışmaların yasal olarak korunan hakları."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:59:27Z"
+   }
+  },
+  {
+   "id": "4d8b13739293",
+   "title": "Sony, PlayStation kullanıcılarının verilerini yapay zeka eğitiminde kullanabilecek",
+   "link": "https://webrazzi.com/2026/12/30/sony-playstation-kullanicilarinin-verilerini-yapay-zeka-egitiminde-kullanabilecek/",
+   "source": "Webrazzi",
+   "source_id": "webrazzi",
+   "lang": "tr",
+   "published": "2026-12-30T07:00:00Z",
+   "summary": "Sony Interactive Entertainment, PlayStation kullanıcılarının kişisel verilerinin kullanım kapsamını genişletti. Paylaşılan bilgilere göre şirket, 26 Aralık itibarıyla PlayStation kullanıcılarına gönd...",
+   "image": "https://cdn.webrazzi.com/uploads/2026/12/playstation-587_240x135.png",
+   "ai": {
+    "relevant": true,
+    "summary": "Sony, güncellenen gizlilik politikasıyla PlayStation kullanıcılarının verilerini yapay zekâ modellerinin geliştirilmesinde kullanabileceğini duyurdu ancak bu süreci kapatmak için bir seçenek sunmuyor.",
+    "text": [
+     "Sony Interactive Entertainment, PlayStation kullanıcılarına gönderdiği e-postalarla gizlilik politikasındaki güncellemeleri duyurmaya başladı. Şirket, daha önce farklı bölgeler için ayrı hazırlanan politikaları tek bir küresel metin altında topladı.",
+     "Yeni düzenlemeye göre kullanıcıların kişisel bilgileri, yapay zekâ ve makine öğrenimi teknolojilerinin geliştirilmesinde kullanılabilecek. Toplanan veriler arasında hesap bilgileri, ödeme detayları, oyun içi hareketler, alınan puanlar, görüntü kayıtları ve mesaj içerikleri bulunuyor.",
+     "Hangi verilerin yapay zekâ eğitiminde kullanılacağı ise henüz netlik kazanmadı. Kullanıcılar kişiselleştirilmiş reklamlar veya içerik paylaşımı gibi konularda tercih yapabilirken, verilerinin yapay zekâ eğitiminde kullanılmasını engellemek için özel bir seçenek bulunmuyor.",
+     "Şirket, kullanıcıların bu süreci devre dışı bırakıp bırakamayacağına dair sorular karşısında şimdilik herhangi bir açıklama yapmadı."
+    ],
+    "points": [
+     "Sony, gizlilik politikasını güncelleyerek tek bir küresel belge haline getirdi.",
+     "Kullanıcı verileri yapay zekâ ve makine öğrenimi modellerinin eğitiminde kullanılabilecek.",
+     "Verilerin yapay zekâ eğitiminde kullanılmasını engellemek için şu an bir seçenek bulunmuyor."
+    ],
+    "glossary": [
+     {
+      "term": "Makine öğrenimi",
+      "explain": "Bilgisayarların verilerden yola çıkarak insanlar gibi öğrenmesini ve tahmin yürütmesini sağlayan bir yapay zekâ dalıdır."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T10:59:33Z"
+   }
+  },
+  {
+   "id": "b04804b6dc39",
+   "title": "Microsoft AI CEO’su Mustafa Suleyman, yapay zekada önümüzdeki 12 ayda yaşanmasını beklediği 15 gelişmeyi sıraladı",
+   "link": "https://www.log.com.tr/microsoft-ai-ceosu-mustafa-suleyman-yapay-zekada-onumuzdeki-12-ayda-yasanmasini-bekledigi-15-gelismeyi-siraladi/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-12-30T06:26:58Z",
+   "summary": "Microsoft AI CEO’su Mustafa Suleyman, kişisel X hesabından yaptığı son paylaşımda yapay zekada önümüzdeki 12 ayda yaşanmasını beklediği 15 gelişmeyi sıraladı. Suleyman’a göre alandaki öncü laboratuvar ve şirketler 100 kat fazla işlem gücüyle rakiplerinden kopacak ve en büyük üç…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-30_09-19-50_24E9C-660x371.jpg",
+   "excerpt": "Microsoft AI CEO’su Mustafa Suleyman, kişisel X hesabından yaptığı son paylaşımda yapay zekada önümüzdeki 12 ayda yaşanmasını beklediği 15 gelişmeyi sıraladı. Suleyman’a göre alandaki öncü laboratuvar ve şirketler 100 kat fazla işlem gücüyle rakiplerinden kopacak ve en büyük üç laboratuvar, model eğitimi için en az 3-4 GW güç kullanacak. Bunun yalnızca yıllık işletme maliyeti yaklaşık 30-40 milyar doları bulacak. Yapay zekanın kendi kendini geliştirmesinin (RSI) bir zeka patlamasına yol açacağını öngören Suleyman, bunu çok tehlikeli buluyor ve bu konuda resmi düzenlemeler gerektiğini belirterek koordineli bir yavaşlama çağrısı yapıyor.",
+   "ai_tries": 1
+  },
+  {
+   "id": "25d3fee7aad2",
+   "title": "Telegram, TinyASR ses modelini Apache 2.0 lisansına taşıdı",
+   "link": "https://yapaytu.com/telegram-tinyasr-turkce-cevrimdisi-ses/",
+   "source": "Yapay TU",
+   "source_id": "yapay-tu",
+   "lang": "tr",
+   "published": "2026-12-30T06:25:00Z",
+   "summary": "Telegram'ın TinyASR ses tanıma modeli Apache 2.0 lisansıyla sunuluyor. Türkçe destekleyen küçük dil paketleri, sesi cihaz üzerinde metne çevirmeyi sağlıyor.",
+   "image": null,
+   "ai_tries": 1
+  },
+  {
+   "id": "52739366ae88",
+   "title": "Meta’nın yapay zekadan sorumlu üst yöneticisi: “Tam bir geri zekalıyız. İnsanlar çok aptal.”",
+   "link": "https://www.log.com.tr/meta-nin-yapay-zekadan-sorumlu-ust-yoneticisi-tam-bir-geri-zekaliyiz-insanlar-cok-aptal/",
+   "source": "LOG",
+   "source_id": "log",
+   "lang": "tr",
+   "published": "2026-12-30T06:17:14Z",
+   "summary": "The New York Times’ın aktardığına göre Meta’nın yapay zekadan sorumlu üst yöneticisi Alexandr Wang, geçtiğimiz yaz katıldığı özel bir etkinlikte, “Yapay zekanın para kazanmada bizden daha iyi olacağı ortada, bunu hepimiz kabul edeceğiz. Tam bir geri zekalıyız. İnsanlar çok…",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-30_09-12-00_myC1e-660x371.jpg",
+   "excerpt": "The New York Times’ın aktardığına göre Meta’nın yapay zekadan sorumlu üst yöneticisi Alexandr Wang, geçtiğimiz yaz katıldığı özel bir etkinlikte, “Yapay zekanın para kazanmada bizden daha iyi olacağı ortada, bunu hepimiz kabul edeceğiz. Tam bir geri zekalıyız. İnsanlar çok aptal. Yapay zeka, şirket kurmada insanlardan kesinlikle daha iyi olacak.” ifadelerini kullandı. Bu sözleri kabul eden ve etkinlikteki dili için X üzerinden yaptığı paylaşımla özür dileyen Wang, kullandığı dilin “son derece aptalca ve yanlış” olduğunu belirtti.",
+   "ai_tries": 1
+  },
+  {
+   "id": "7da1b8efa414",
+   "title": "Microsoft AI CEO'sundan 2027 öngörüsü",
+   "link": "https://www.haberturk.com/ekonomi/microsoft-ai-ceo-sundan-2027-ongorusu-3938847",
+   "source": "Habertürk",
+   "source_id": "haberturk",
+   "lang": "tr",
+   "published": "2026-12-30T05:55:02Z",
+   "summary": "Microsoft AI CEO'su Mustafa Süleyman, avukatlardan muhasebecilere kadar bilgisayar başında çalışanların üstlendiği görevlerin çoğunun Ağustos 2027'ye kadar yapay zekayla otomatikleştirilebileceğini, iş kayıplarının ise beş yıl veya daha uzun bir sürede yaşanabileceğini öngördü",
+   "image": "https://im.haberturk.com/l/2026/12/30/ver1798609896/3938847/jpg/200x113",
+   "ai": {
+    "relevant": true,
+    "summary": "Microsoft AI CEO'su Mustafa Süleyman, 2027 yılına kadar ofis işlerinin çoğunun yapay zekayla otomatikleşeceğini ve teknolojinin güvenli yönetilmesi gerektiğini belirtti.",
+    "text": [
+     "Microsoft yapay zekâ biriminin yöneticisi Mustafa Süleyman, 2027 yılına dair geleceğe yönelik on beş farklı tahmini dijital ortamda paylaştı. Yapılan açıklamada, ofis ortamında görev yapan avukat ve muhasebe uzmanı gibi çalışanların sorumluluklarının büyük kısmının Ağustos 2027 itibarıyla otomatik hale gelebileceği ifade edildi. Görevlerin devredilmesine rağmen mesleklerin tamamen ortadan kalkmasının beş yıl veya daha uzun bir süreyi bulabileceği vurgulandı.",
+     "Teknolojinin insan zekasını yakalama sürecinde yaşananlardan duyduğu şaşkınlığı dile getiren yönetici, süper zekâ denilen sistemlerin insan değerleriyle uyumlu tutulmasının hayati önem taşıdığını belirtti. Gelişmiş laboratuvarların işlem gücünü katlayarak artıracağını ve kendi kendini geliştiren sistemlerin yeni sıçramalar yaratacağını kaydetti. Ayrıca sağlık alanındaki teşhis süreçlerinde yapay zekânın doktorları geride bırakabileceğine, robotik sektöründe ise yüz binin üzerinde insansı robotun sahaya sürüleceğine dikkat çekti.",
+     "Güvenliğin her şeyin üzerinde tutulması gerektiğini savunan açıklamada, ticari kaygıların bir kenara bırakılarak hükümetler, düzenleyiciler ve Batı ile Çin gibi küresel güçler arasında sıkı bir iş birliği yapılması gerektiği aktarıldı. Süleyman, büyük siber saldırı risklerine karşı hazırlıklı olunması ve felaketler yaşanmadan önce tedbir alınması çağrısında bulundu. Dijitalleşmenin getirdiği ekonomik dengesizliklere karşı ise vergi sistemlerinin yeniden düzenlenmesi ve evrensel temel gelir tartışmalarının gündeme gelmesi gerektiğini ifade etti."
+    ],
+    "points": [
+     "Ağustos 2027'ye kadar ofis çalışanlarının görevlerinin çoğu otomatikleşebilir.",
+     "Yapay zekâ destekli teşhis sistemleri gelecekte doktorları geride bırakabilir.",
+     "Gelecek yıl yüz binden fazla insansı robot piyasaya sürülecek."
+    ],
+    "glossary": [
+     {
+      "term": "Süper zekâ",
+      "explain": "Yapay zekânın insan zekasını ve yeteneklerini hemen her alanda geride bırakacağı varsayılan teorik aşama."
+     },
+     {
+      "term": "Model damıtma",
+      "explain": "Büyük ve karmaşık bir yapay zekâ modelinin yeteneklerini daha küçük ve verimli başka bir modele aktarma yöntemi."
+     },
+     {
+      "term": "Evrensel temel gelir",
+      "explain": "Devletin tüm vatandaşlara çalışma koşulu aramaksızın düzenli ve karşılıksız bir maddi destek sağlaması."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2026-12-30T11:00:08Z"
+   }
+  },
+  {
    "id": "9814ec4574b5",
    "title": "Google için felaket olabilir: Gemini 4 modellerinin kaynak kodları çalındı",
    "link": "https://www.donanimhaber.com/google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu--214824",
@@ -211,7 +797,7 @@
    "published": "2026-12-29T17:30:09Z",
    "summary": "ABD'de önde gelen yapay zeka şirketlerinden Anthropic, Alphabet, Meta, OpenAI ve SpaceX'in üst yöneticilerinin (CEO), 9 Şubat 2027'de düzenlenecek Kongre oturumuna katılacağı bildirildi.",
    "image": null,
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "54e3162a5d11",
@@ -257,7 +843,7 @@
    "published": "2026-12-29T17:17:53Z",
    "summary": "Google, Gemini yapay zeka modellerinin barındırıldığı bağımsız bulut test ortamına yönelik düzenlenen siber saldırıda, i...",
    "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/google-gemini-yapay-zeka-ai-aa-192837jpg-Uqcyz5pMpEKaorOmeSmOzQ.jpg",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "eaa3ae8eaa2e",
@@ -2198,7 +2784,7 @@
    "published": "2026-12-28T13:27:01Z",
    "summary": "Yapay zeka tabanlı arama motoru optimizasyon girişimi NetRanks, 1,2 milyon dolar yatırım aldı. Şirketin 1,2 milyon dolarlık tohum yatırım turu, Fark Labs ve Azimut Portföy iş birliğiyle kurulan Gelece...",
    "image": "https://cdn.webrazzi.com/uploads/2026/12/netranks-kapak-551_240x135.png",
-   "ai_tries": 2
+   "ai_tries": 3
   },
   {
    "id": "ec35e86f7a54",
@@ -18364,791 +18950,6 @@
     "model": "gemini-3.5-flash-lite",
     "v": 2,
     "at": "2026-12-17T21:23:33Z"
-   }
-  },
-  {
-   "id": "7212de01ddab",
-   "title": "ElevenLabs, Eleven Lipsync dudak eşleme modelini açtı",
-   "link": "https://yapaytu.com/elevenlabs-eleven-lipsync-dudak-esleme/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-17T17:15:00Z",
-   "summary": "ElevenLabs, konuşmacıların dudaklarını yeni ses kaydına eşleyen Eleven Lipsync modelini açtı. Model, dublaj ve replik değiştirme işlerinde kullanılabiliyor.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "ElevenLabs, videolardaki dudak hareketlerini yeni bir ses kaydına göre düzenleyen ilk dudak eşleme modeli Eleven Lipsync'i kullanıma sundu.",
-    "text": [
-     "Yapay zekâ alanında çalışmalar yürüten ElevenLabs, 17 Aralık 2026 tarihinde ilk dudak eşleme modeli olan Eleven Lipsync'i duyurdu. Bu model, kaynak bir video ile yeni bir ses kaydını birleştirerek ağız hareketlerinin yeni konuşmaya uyumlu hale getirilmesini sağlıyor. Özellikle farklı dillerde hazırlanan dublajların görüntü tarafını düzenlemek amacıyla geliştirilen bu sistem, içerik üreticileri ile eğitim videosu hazırlayan ekiplerin işini kolaylaştırmayı hedefliyor.",
-     "Yeni model, videoda konuşan kişilerin dudaklarını sağlanan ses dosyasına göre yeniden şekillendiriyor. Şirketin aktardığına göre sistem, aynı karede yer alan ancak konuşmayan kişilerin veya tepki veren dinleyicilerin yüz ifadelerini koruyacak şekilde eğitildi. Bununla birlikte, çeviri yapılmadan yalnızca replik değiştirilmek istendiğinde, yeni ses kaydının orijinal repliğin süresiyle birebir uyumlu olması gerekiyor.",
-     "Eleven Lipsync, şirketin kendi API altyapısı, yaratıcı araçları ve barındırdığı MCP üzerinden erişime açıldı. İlk duyuruda modelin işlem ücretleri, abonelik koşulları, azami video süresi veya desteklenen çözünürlük gibi teknik ayrıntılara yer verilmedi. Türkçe dil desteği konusunda ise resmi bir açıklama yapılmazken, sistemin performansının doğrudan kullanıcıların kendi denemeleriyle ölçülmesi öneriliyor."
-    ],
-    "points": [
-     "Eleven Lipsync, kaynak videodaki dudak hareketlerini yeni ses kaydına uyarlıyor.",
-     "Model, aynı karedeki konuşmayan kişilerin yüz ifadelerini korumak üzere tasarlandı.",
-     "Sistem API, ElevenCreative ve MCP üzerinden erişime sunuldu."
-    ],
-    "glossary": [
-     {
-      "term": "API",
-      "explain": "Farklı yazılımların birbirleriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüz."
-     },
-     {
-      "term": "MCP",
-      "explain": "Yapay zekâ uygulamalarının dış araçlara ve verilere güvenli bir şekilde bağlanmasını sağlayan protokol."
-     },
-     {
-      "term": "Dublaj",
-      "explain": "Bir film veya videodaki konuşmaların başka bir dile veya sese uyarlanarak yeniden seslendirilmesi."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T21:23:41Z"
-   }
-  },
-  {
-   "id": "b33a61c927ae",
-   "title": "Pentagon, askeri yapay zeka altyapısı için 50 milyar dolar istiyor",
-   "link": "https://www.donanimhaber.com/pentagon-askeri-yapay-zeka-altyapisi-icin-50-milyar-dolar-istiyo--214341",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-17T16:46:00Z",
-   "summary": "ABD Savunma Bakanlığı askeri amaçlı yapay zeka sistemleri için Kongre'den 50 milyar dolar bütçe istiyor. Bütçe, gelişmiş modellere erişim ve gizli veri merkezleri için kullanılacak.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214341/1200x675pentagon-askeri-yapay-zeka-altyapisi-icin-50-milyar-dolar-istiyo.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "ABD Savunma Bakanlığı, askeri yapay zeka altyapısı ve gelişmiş modellere erişim için Kongre'den 50 milyar dolar talep etti.",
-    "text": [
-     "ABD Savunma Bakanlığı, askeri alanlardaki kapasitesini artırmak amacıyla Kongre'den 50 milyar dolarlık devasa bir bütçe talep etti. Bu finansmanın büyük kısmının, gelişmiş yapay zeka sistemlerine erişim sağlamak ve güvenli veri merkezleri inşa etmek için harcanacağı belirtildi.",
-     "Talep edilen kaynağın önemli bir bölümü, OpenAI ve Anthropic gibi teknoloji şirketlerinin geliştirdiği ileri seviye modellere erişim masraflarını karşılayacak. Ayrıca hassas bilgilerin işleneceği ve askeri istihbarat faaliyetlerinde kullanılacak gizli veri merkezlerinin kurulması da planlar arasında yer alıyor.",
-     "Ortaya konulan bu devasa maliyet, ülkenin yıllık istihbarat bütçesinin neredeyse yarısına denk geliyor. Bakanlık yetkilileri özel sektörün trilyonlarca dolarlık yatırımlarına dikkat çekerek, talep edilen bu tutarın gelecekteki savaşlara hazırlık için hayati önem taşıdığını savundu."
-    ],
-    "points": [
-     "Pentagon, askeri yapay zeka altyapısı için 50 milyar dolar istiyor.",
-     "Bütçe, OpenAI ve Anthropic gibi şirketlerin gelişmiş modellerine erişim sağlayacak.",
-     "Tutar, ülkenin yıllık istihbarat bütçesinin neredeyse yarısına denk geliyor."
-    ],
-    "glossary": [
-     {
-      "term": "Veri merkezi",
-      "explain": "Büyük miktarda dijital verinin toplandığı, işlendiği ve saklandığı büyük sunucu sistemlerinin bulunduğu tesis."
-     },
-     {
-      "term": "İşlem gücü",
-      "explain": "Bilgisayar sistemlerinin verileri işleme, hesaplama yapma ve karmaşık görevleri yerine getirme kapasitesi."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-18T08:32:08Z"
-   }
-  },
-  {
-   "id": "4ab00512ac5e",
-   "title": "Gökbilimciler ‘Tesadüfen’ Tarihi Bir Keşif Yaptı: Büyük Patlama’dan Kalan Galaksi Bulundu!",
-   "link": "https://www.webtekno.com/gokbilimciler-tesadufen-tarihi-bir-kesif-yapti-h230851.html",
-   "source": "Webtekno",
-   "source_id": "webtekno",
-   "lang": "tr",
-   "published": "2026-12-17T15:12:57Z",
-   "summary": "Gökbilimciler, Büyük Patlama sonrası oluşan en saf ve ilkel galaksi UMP-DLA-1'i Gemini Güney teleskobuyla tesadüfen keşfetti.",
-   "image": "https://imgrosetta.webtekno.com/file/703546/703546-640xauto.jpg",
-   "ai": {
-    "relevant": false,
-    "summary": "Gökbilimciler, tesadüfen Büyük Patlama'dan kalan ve ağır elementler bakımından neredeyse tamamen saf olan eşsiz bir galaksi keşfetti.",
-    "text": [
-     "Uluslararası bir araştırma ekibi, Şili'deki Gemini Güney teleskobunu kullanarak Büyük Patlama döneminden kalan hidrojen ve helyum gazlarıyla kurulu UMP-DLA-1 adlı galaksiyi buldu. Tamamen yeni bir sınıfı temsil eden bu minik yapı, erken evrendeki yıldız oluşum süreçlerini doğrudan inceleme olanağı tanıyor.",
-     "Heidelberg Üniversitesi ve Max Planck Astronomi Enstitüsünden bilim insanlarının yürüttüğü çalışmalar sırasında bu yapı tamamen tesadüfen fark edildi. Uzak bir kuasarın yani aktif galaksi çekirdeğinin parlak ışığı bu galaksi tarafından soğuruldu ve varlığı bu sayede ortaya çıktı. Samanyolu galaksisinin yüz milyarlarca yıldızına kıyasla on binden daha az yıldıza sahip olduğu düşünülen galaksi, bu şanslı hizalanma gerçekleşmeseydi doğrudan görülemeyecekti.",
-     "Evrenin henüz 1,1 milyar yaşında olduğu döneme ait olan galaksinin en dikkat çekici yönü ilkel kimyasal yapısını koruması. Karbon oranının Güneş Sistemi'ndekinden on bir bin kat daha az olduğu bu ortam, ilk nesil yıldızların izlerini barındırıyor. Araştırmacılar, yapılacak detaylı gözlemlerle benzer yapıların bulunabileceğini ve evrenin kimyasal evriminin daha net anlaşılacağını belirtiyor."
-    ],
-    "points": [
-     "Büyük Patlama'dan kalan hidrojen ve helyumla kurulu yeni bir galaksi keşfedildi.",
-     "Keşif, uzak bir kuasarın ışığının soğrulması sayesinde tamamen tesadüfen gerçekleştirildi.",
-     "Galaksi, Samanyolu ile kıyaslandığında oldukça az sayıda yıldız barındırıyor."
-    ],
-    "glossary": [
-     {
-      "term": "Kuasar",
-      "explain": "Çok uzak mesafelerde yer alan, merkezinde devasa bir karadelik barındıran aşırı parlak ve aktif galaksi çekirdeğidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T16:44:08Z"
-   }
-  },
-  {
-   "id": "496fa68b58fb",
-   "title": "YouTube Premium’a 6 Yeni Özellik Geldi: İşte Yapabilecekleriniz",
-   "link": "https://www.webtekno.com/youtube-premium-a-6-yeni-ozellik-geldi-iste-yapabilecekleriniz-h230848.html",
-   "source": "Webtekno",
-   "source_id": "webtekno",
-   "lang": "tr",
-   "published": "2026-12-17T15:11:25Z",
-   "summary": "YouTube Premium aboneleri için altı yenilik duyuruldu. Uygulama simgesini değiştirmekten televizyonda video sırası oluşturmaya kadar pek çok yeniliğin yer aldığı güncellemeyle yapay zekâ destekli Ask Music de daha geniş bir kullanıcı kitlesine ulaşıyor.",
-   "image": "https://imgrosetta.webtekno.com/file/703543/703543-640xauto.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "YouTube, Premium aboneleri için uygulama simgesini değiştirebilme ve yapay zekâ destekli Ask Music aracının kapsamını genişletme gibi altı yeni yeniliği duyurdu.",
-    "text": [
-     "YouTube, abonelik paketine dahil olan kullanıcılar için altı yeni işlev ve iyileştirme duyurdu. Bu yenilikler arasında tamamen yeni olan tek özellik, mobil cihazlarda uygulama simgesinin değiştirilebilmesine imkân tanınması oldu.",
-     "Mobil cihazlarda sıklıkla kullanılan video sırası oluşturma işlevi artık televizyonlara da uyarlandı. Ayrıca dışarıdayken içeriklerin kesintisiz dinlenmesini sağlayan Hareket hâlinde modu iPhone kullanıcılarına sunulurken, kullanıcıların ilgi alanlarına göre ayrı video akışları hazırlayabildiği özel akışlar özelliği de yaygınlaştırıldı.",
-     "Platformda izlenen içeriğe göre oynatma hızını kendiliğinden ayarlayan otomatik hız işlevi daha fazla dili desteklemeye başladı. Bunun yanı sıra günlük konuşma diliyle özel çalma listeleri ve miksler hazırlatan yapay zekâ aracı Ask Music, aboneliğin desteklendiği tüm bölgelerdeki kullanıcılara açıldı.",
-     "Yalnızca mobil cihazlarda çalışan Ask Music aracı, Avrupa Birliği ülkeleri dahil bazı bölgelerde yaş sınırına tabi tutuluyor. Tüm bu yeni özelliklerin kademeli olarak dağıtıldığı ve hesaplarda görülmesinin biraz zaman alabileceği belirtiliyor."
-    ],
-    "points": [
-     "Kullanıcılar Android ve iOS cihazlarda YouTube uygulama simgesini değiştirebilecek.",
-     "Video sırası oluşturma özelliği artık televizyon uygulamasında da kullanılabilecek.",
-     "Yapay zekâ destekli Ask Music aracı tüm YouTube Music Premium ülkelerine geldi."
-    ],
-    "glossary": [
-     {
-      "term": "Ask Music",
-      "explain": "Günlük konuşma diliyle tarif edilerek kişiye özel çalma listeleri ve miksler hazırlayan yapay zekâ destekli bir araçtır."
-     },
-     {
-      "term": "Özel akış",
-      "explain": "Kullanıcıların görmek istedikleri içerikleri yazarak ilgi alanlarına göre ayrı video akışları oluşturmasını sağlayan bir özelliktir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T16:44:11Z"
-   }
-  },
-  {
-   "id": "d019cb7aa3ab",
-   "title": "Meta’dan sesli videolar oluşturabilen yapay zeka: Muse Video 2",
-   "link": "https://www.donanimhaber.com/meta-dan-sesli-videolar-olusturabilen-yapay-zeka-muse-video-2--214322",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-17T14:15:00Z",
-   "summary": "Meta, 30 saniyeye kadar ses ve görüntü senkronizasyonuna sahip videolar oluşturabilen Muse Video 2 modelini duyurdu. Yeni Muse Image 2 ise görsel üretimi geliştiriyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214322/1200x675meta-dan-sesli-videolar-olusturabilen-yapay-zeka-muse-video-2.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Meta, yazılan komutlarla sesle uyumlu 30 saniyelik videolar üreten Muse Video 2 ve daha gerçekçi görseller sunan Muse Image 2 modellerini tanıttı.",
-    "text": [
-     "Meta, içerik üretme süreçlerini ileri taşıyan Muse Video 2 ve Muse Image 2 adındaki yeni yapay zekâ modellerini duyurdu. Bu yenilikçi araçlar, kullanıcıların yazdığı komutlardan yola çıkarak çok daha kaliteli görsel ve işitsel içerikler ortaya koymayı hedefliyor.",
-     "Serinin video tarafındaki yeni üyesi Muse Video 2, kullanıcıların istekleri doğrultusunda sesle tam uyumlu 30 saniyeye kadar video klipler tasarlayabiliyor. Sahne geçişlerinde görsel ve işitsel bütünlüğü koruyan bu model, mevcut videoların düzenlenmesine, uzatılmasına ve farklı kliplerin birleştirilmesine imkân tanıyor.",
-     "Görsel odaklı Muse Image 2 ise portreler, posterler ve illüstrasyonlar gibi birçok farklı alanda daha gerçekçi sonuçlar veriyor. Geliştiriciler bu modellere API aracılığıyla erişebilirken, sistemler Instagram, WhatsApp ve Messenger gibi popüler uygulamalara entegre ediliyor.",
-     "Güvenlik konusunu göz ardı etmeyen şirket, yapay zekâ marifetiyle üretilen tüm içeriklere görünmez bir filigran ekliyor. Yeni modeller 16 Aralık tarihinden itibaren kademeli olarak kullanıcıların erişimine sunuluyor."
-    ],
-    "points": [
-     "Muse Video 2, komutlarla sesle uyumlu 30 saniyelik videolar üretebiliyor.",
-     "Muse Image 2 modeli, önceki sürüme kıyasla çok daha gerçekçi görseller hazırlıyor.",
-     "Yapay zekâ ile üretilen tüm içeriklere görünmez Content Seal filigranı ekleniyor."
-    ],
-    "glossary": [
-     {
-      "term": "API",
-      "explain": "Farklı yazılımların birbirleriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüzdür."
-     },
-     {
-      "term": "Filigran",
-      "explain": "Dijital içeriklerin üzerine eklenen ve onların kim tarafından üretildiğini belirten gizli veya görünür işaretlerdir."
-     },
-     {
-      "term": "Entegrasyon",
-      "explain": "Farklı sistemlerin veya uygulamaların birbiriyle uyumlu bir şekilde bir araya getirilmesidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-18T01:35:00Z"
-   }
-  },
-  {
-   "id": "00cd82581865",
-   "title": "STMicroelectronics, AWS'ye lazer tedarik edecek",
-   "link": "https://www.techinside.com/stmicroelectronics-aws-lazer-anlasmasi-st-lumiere",
-   "source": "TechInside",
-   "source_id": "techinside",
-   "lang": "tr",
-   "published": "2026-12-17T13:58:05Z",
-   "summary": "STMicroelectronics, Amazon Web Services ile yapay zeka veri merkezleri için ikinci çok yıllık anlaşmayı imzaladı. Şirket, optik bağlantı platformu ST Lumiere'i de tanıttı.",
-   "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-st-aws-lazer.webp",
-   "ai": {
-    "relevant": true,
-    "summary": "STMicroelectronics, yapay zekâ veri merkezlerindeki optik bağlantılar için AWS ile milyarlık lazer tedarik anlaşması imzaladı ve ST Lumiere platformunu duyurdu.",
-    "text": [
-     "Avrupalı çip üreticisi STMicroelectronics, bulut bilişim devi Amazon Web Services ile milyarlarca dolar değerinde ikinci bir çok yıllık tedarik anlaşması imzaladığını duyurdu. Bu iş birliği kapsamında şirket, yapay zekâ veri merkezlerindeki optik bağlantılar için indiyum fosfit tabanlı lazer ürünlerini yüksek hacimde üreterek tedarik edecek.",
-     "Anlaşma çerçevesinde STMicroelectronics, iş ortağına belirli koşullara bağlı olarak hisse satın alma hakkı tanıyan varantlar ihraç etti. Şirket yetkilisi Rémi El-Ouazzane, bu yeni anlaşmanın kendi üretim güçlerini kanıtladığını ve çözümlerinin doğrudan ilgili altyapıya güç vereceğini ifade etti.",
-     "Diğer yandan şirket, yapay zekâ altyapısında çipler arası veri taşımayı hızlandırmayı amaçlayan ST Lumiere adlı yeni optik bağlantı platformunu da tanıttı. Bu platform; ışık üreten lazer, ışığı yönlendiren silikon fotonik, sinyal işleme teknolojisi ve mikrodenetleyicileri tek bir çatı altında bir araya getiriyor.",
-     "Yeni platformun temelini oluşturan lazer teknolojisi için Fransız fotonik şirketiyle güç birliği yapılırken, üretim sürecinin Fransa'daki tesislerde büyütüleceği belirtildi. Şirket, geleneksel bakır kabloların yüksek hacimli yapay zekâ iş yüklerinde yetersiz kalması nedeniyle veriyi ışıkla taşıyan optik bağlantıların kritik önem taşıdığına dikkat çekti."
-    ],
-    "points": [
-     "STMicroelectronics ve AWS milyarlarca dolarlık lazer tedarik anlaşması imzaladı.",
-     "Yeni anlaşma yapay zekâ veri merkezlerindeki optik bağlantı ihtiyaçlarını hedefliyor.",
-     "ST Lumiere platformu yapay zekâ altyapısında veri taşımayı hızlandıracak."
-    ],
-    "glossary": [
-     {
-      "term": "Optik bağlantı",
-      "explain": "Verilerin elektrik sinyalleri yerine ışık kullanılarak çok daha hızlı ve yüksek kapasiteyle taşınmasını sağlayan sistemdir."
-     },
-     {
-      "term": "Silikon fotonik",
-      "explain": "İşlemciler arasında ışık kullanarak veri iletimi yapmayı sağlayan ve silikon tabanlı üretilen optik bileşen teknolojisidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T21:23:58Z"
-   }
-  },
-  {
-   "id": "0ebad7dcc230",
-   "title": "AMD Adrenalin 26.12.1 sürücüsü yayınlandı: 10'dan fazla sorunu çözüyor",
-   "link": "https://www.donanimhaber.com/amd-ekran-kartlari-icin-yeni-surucu-cikti-10-larca-sorun-cozuldu--214319",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-17T13:53:00Z",
-   "summary": "AMD, Adrenalin 26.12.1 sürücüsünü yayınladı. Yeni sürüm üç oyuna destek eklerken DirectX AI teknolojisini Radeon RX 9000 ve Ryzen AI MAX serisine getiriyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214319/1200x675amd-ekran-kartlari-icin-yeni-surucu-cikti-10-larca-sorun-cozuldu.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "AMD'nin yeni Adrenalin 26.12.1 sürücüsü, DirectX yapay zeka desteği getirirken popüler oyunlardaki çökmeleri ve sistem sorunlarını gideriyor.",
-    "text": [
-     "AMD, kullanıcıları için hazırladığı Adrenalin 26.12.1 ekran kartı sürücüsünü yayınladı. Bu yeni güncelleme, üç farklı yapım için oyuna destek sunarken aynı zamanda sistem performansını artırmayı hedefleyen çeşitli düzeltmeler barındırıyor.",
-     "Güncellemenin dikkat çeken en önemli yeniliklerinden biri, Microsoft DirectX Compute Graph Compiler desteğini yeni nesil ekran kartlarına getirmesi oldu. Bu teknoloji sayesinde geliştiriciler, yapay zeka iş yüklerini DirectX 12 aracılığıyla farklı üreticilerin donanımlarında çalıştırıp optimize edebiliyor. Söz konusu yenilik, özellikle Radeon RX 9000 serisi ve çeşitli yapay zeka odaklı işlemci modellerini kapsıyor.",
-     "Yeni sürüm, oyun dünyasında yaşanan pek çok teknik sıkıntıyı da ortadan kaldırıyor. Cyberpunk 2077, Delta Force ve Call of Duty gibi popüler oyunlarda karşılaşılan sürücü çökmeleri ile görüntü bozulmaları giderildi. Ayrıca RDNA mimarili kartlarda görülebilen sistem belleği sızıntıları ve video oynatma ile arayüz sorunları da çözülen problemler arasında yer alıyor.",
-     "Bununla birlikte bazı bilinen hataların henüz giderilmediği ve sonraki güncellemelerde ele alınacağı ifade edildi. Güncellemeyi edinmek isteyen kullanıcılar, AMD'nin resmi yazılım arayüzünü kullanarak yeni sürümü sistemlerine hemen kurabiliyor."
-    ],
-    "points": [
-     "Yeni Adrenalin 26.12.1 sürücüsü yayınlandı ve üç yeni oyuna destek eklendi.",
-     "DirectX yapay zeka teknolojisi yeni nesil ekran kartlarına getirildi.",
-     "Popüler oyunlardaki sürücü çökmeleri ve bellek sızıntısı sorunları tamamen çözüldü."
-    ],
-    "glossary": [
-     {
-      "term": "Sürücü",
-      "explain": "Bilgisayar donanımlarının işletim sistemiyle iletişim kurmasını ve düzgün çalışmasını sağlayan yazılımdır."
-     },
-     {
-      "term": "RDNA",
-      "explain": "AMD'nin ekran kartları için geliştirdiği yüksek performanslı grafik mimarisidir."
-     },
-     {
-      "term": "Bellek sızıntısı",
-      "explain": "Bir programın işi bittiği halde RAM'deki alanı serbest bırakmaması sonucu sistemin yavaşlamasına yol açan hatadır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T16:44:31Z"
-   }
-  },
-  {
-   "id": "4ac77f1dfd33",
-   "title": "Google'dan geri adım: Okullar, yapay zekayı devre dışı bırakabilecek",
-   "link": "https://www.donanimhaber.com/google-dan-geri-adim-okullar-devre-disi-birakabilecek--214318",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-17T13:32:00Z",
-   "summary": "Google, okulların AI Overviews, AI Mode ve Lens özelliklerini devre dışı bırakmasına izin verecek. Benzer seçenek, ebeveynlerin çocuk hesapları için de sunulacak.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214318/1200x675google-dan-geri-adim-okullar-devre-disi-birakabilecek.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Google, kopya çekme endişeleri ve gelen tepkiler üzerine okulların ve velilerin arama motorundaki yapay zekâ araçlarını devre dışı bırakabilmesine imkân tanıyan yeni bir güncelleme hazırlıyor.",
-    "text": [
-     "Google, okullardan ve velilerden gelen yoğun tepkiler sonucunda arama motorundaki yapay zekâ özelliklerinin kapatılabilmesini sağlayacak yeni bir düzenlemeye hazırlanıyor. Şirket daha önce bu araçların devre dışı bırakılmasına izin vermiyordu ancak öğrencilerin kopya çekebileceğine yönelik endişeler bu kararın değişmesinde etkili oldu. Önümüzdeki aylarda sunulacak güncellemeyle birlikte eğitim kurumları bu araçları kapatabilecek.",
-     "Yeni seçenek hayata geçirildiğinde Google Arama'nın web, görseller, videolar, haberler ve kitaplar sekmeleri normal şekilde çalışmaya devam edecek. Buna karşın yapay zekâ tabanlı yanıt sistemleri ve görsel arama araçları engellenebilecek. Böylece öğrenciler, arama sonuçlarında doğrudan yapay zekâ tarafından hazırlanan yanıtlarla karşılaşmayacak. Benzer bir denetim mekanizması velilerin çocuk hesapları için de sunulacak.",
-     "Şirket, yapay zekânın eğitimde tamamen kaldırılması yerine öğrenmeyi destekleyecek biçimde kullanılmasını savunuyor. Bu doğrultuda geliştirilen pilot bir özellik, kullanıcılara doğrudan cevap vermek yerine problemleri adım adım çözmelerinde rehberlik ediyor. Diğer taraftan teknoloji devi, 13 yaşından küçük çocukların hesaplarıyla ilgili yürütülen süreçler kapsamında ABD kurumlarıyla anlaşarak yüksek meblağlı bir ödeme yapmayı kabul etti."
-    ],
-    "points": [
-     "Okullar arama motorundaki yapay zekâ araçlarını kapatabilecek.",
-     "Güncellemeyle öğrenciler doğrudan yapay zekâ yanıtlarıyla karşılaşmayacak.",
-     "Şirket çocuk hesaplarıyla ilgili süreçleri uzlaşmayla sonlandırdı."
-    ],
-    "glossary": [
-     {
-      "term": "Yapay zekâ",
-      "explain": "Bilgisayarların insan benzeri düşünme, öğrenme ve problem çözme yetenekleri kazanmasını sağlayan teknolojidir."
-     },
-     {
-      "term": "Gemini",
-      "explain": "Google tarafından geliştirilen ve metin, görsel gibi farklı içerikleri işleyebilen yapay zekâ modelidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T21:24:06Z"
-   }
-  },
-  {
-   "id": "019b6c367998",
-   "title": "Yılın kelimelerinde \"yapay zeka endişesi\"",
-   "link": "https://www.haberturk.com/ekonomi/yapay-zeka-caginin-kaygilari-2026-nin-yilin-kelimelerine-yon-verdi-3935773",
-   "source": "Habertürk",
-   "source_id": "haberturk",
-   "lang": "tr",
-   "published": "2026-12-17T13:20:50Z",
-   "summary": "Dünyanın önde gelen sözlük kurumlarının 2026 yılı için belirlediği \"yılın kelimeleri\", yapay zeka teknolojilerinin hızla yaygınlaşmasıyla birlikte artan toplumsal endişeleri ve insanın teknoloji karşısındaki konumuna dair arayışları yansıttı",
-   "image": "https://im.haberturk.com/l/2026/12/17/ver1797513597/3935773/jpg/200x113",
-   "ai": {
-    "relevant": true,
-    "summary": "Dünyanın önde gelen sözlük kurumları, yapay zekanın yaygınlaşmasıyla birlikte artan toplumsal kaygıları ve irade arayışlarını 2026 yılının kelimeleriyle özetledi.",
-    "text": [
-     "Küresel ölçekte kabul gören sözlük kurumları, yapay zekanın hızla yayılmasıyla birlikte ortaya çıkan toplumsal kaygıları ve insanın teknolojideki yerini 2026 yılının kelimeleriyle gözler önüne serdi. Son yıllarda günlük yaşamdan siyaset ve siber güvenliğe kadar pek çok alanı dönüştüren teknoloji, dil üzerinde de belirgin bir etki yarattı.",
-     "İngiltere merkezli Cambridge Sözlüğü, makine ile insan arasındaki sınırların tartışılması ve bağımlılık endişeleri nedeniyle \"insan\" kelimesini yılın kelimesi ilan etti. Baş Editör Colin McIntosh, teknolojinin düşünme süreçlerini devralmasının getirdiği risklere dikkat çekerek, bu durumun insan olmanın ne anlama geldiğine dair sorgulamaları artırdığını vurguladı. Aynı sözlükte insan kontrolü olmadan çalışan \"agent\" ile dijital içermeyen faaliyetleri tanımlayan \"analog\" gibi kavramlar da listede kendine yer buldu.",
-     "Oxford İngilizce Sözlüğü ise yapay zeka ürünü düşük kaliteli içerikler ile propagandanın birleşiminden oluşan \"slopaganda\" kelimesini seçti. Bu tercihte, seçim dönemlerinde yapay zekanın duyguları yönlendirmek için kullanılmasının payı büyük oldu. Merriam-Webster ise insanların teknoloji karşısında kontrolü yitirme korkusunu ve iradeyi temsil eden \"agency\" kelimesini öne çıkardı.",
-     "Geçmiş yıllarda Collins'in doğrudan \"yapay zeka\" kavramını, Oxford'un ise \"beyin çürümesi\" ifadesini seçmesi, tartışmaların evrildiğini gösteriyor. 2026 yılındaki tercihler; odak noktasının artık sadece teknolojinin varlığından çıkıp bilişsel özerkliğe, bilgi güvenliğine ve insan iradesine kaydığını net bir şekilde ortaya koydu."
-    ],
-    "points": [
-     "Cambridge Sözlüğü, yapay zeka bağımlılığı ve sınır tartışmaları nedeniyle 2026'nın kelimesini \"insan\" seçti.",
-     "Oxford, yapay zeka destekli düşük kaliteli propaganda içeriklerini tanımlayan \"slopaganda\"yı öne çıkardı.",
-     "Merriam-Webster, yapay zeka karşısında irade ve kontrolü koruma çabasını anlatan \"agency\" kelimesini belirledi."
-    ],
-    "glossary": [
-     {
-      "term": "agent",
-      "explain": "İnsan kontrolü gerekmeden karmaşık işlemleri kendi başına yapabilen yapay zeka sistemlerini ifade eder."
-     },
-     {
-      "term": "slopaganda",
-      "explain": "Yapay zeka araçlarıyla üretilen ve kitlelerin görüşlerini etkilemeyi amaçlayan düşük kaliteli propaganda içerikleridir."
-     },
-     {
-      "term": "agency",
-      "explain": "Bir bireyin kendi iradesini ortaya koyabilme, eylemleriyle sonuç ve etki yaratabilme özgürlüğüdür."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T21:24:13Z"
-   }
-  },
-  {
-   "id": "2efd6961cce3",
-   "title": "ABD'de film gibi kovalamaca: 200 milyon dolarlık Nvidia çipleri kurtarıldı",
-   "link": "https://www.milliyet.com.tr/teknoloji/abdde-film-gibi-kovalamaca-200-milyon-dolarlik-nvidia-cipleri-kurtarildi-7723717",
-   "source": "Milliyet",
-   "source_id": "milliyet",
-   "lang": "tr",
-   "published": "2026-12-17T12:54:19Z",
-   "summary": "HABER MERKEZİ - Yapay zeka teknolojilerine yönelik artan talep, Nvidia'nın geliştirdiği donanımları hırsızların da hedefi haline getirmiş durumda. Daha önce NVidia çiplerinin yasa dışı yollarla kaçırıldığına dair birçok haberle karşılaşmıştık. ABD'ninKaliforniya eyaletinde…",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b23d02e1f0ca03add049f62.jpg",
-   "excerpt": "HABER MERKEZİ - Yapay zeka teknolojilerine yönelik artan talep, Nvidia'nın geliştirdiği donanımları hırsızların da hedefi haline getirmiş durumda. Daha önce NVidia çiplerinin yasa dışı yollarla kaçırıldığına dair birçok haberle karşılaşmıştık. ABD'ninKaliforniya eyaletinde yaşanan son olay ise hem polisin müdehalesi, hem de çalınan donanımların maddi değeriyle dikkat çekiyor.\n\nCBS News'in haberine göre Güney Kaliforniya'da faaliyet gösteren ve birden fazla polis teşkilatının yer aldığı kargo hırsızlığıyla mücadele birimi, 200 milyon dolardan fazla değere sahip Nvidia çiplerini ele geçirdi.",
-   "ai": {
-    "relevant": true,
-    "summary": "ABD'de polis ekipleri, piyasa değeri 200 milyon doları aşan çalıntı Nvidiaçiplerini düzenledikleri operasyonla ele geçirdi ve iki şüpheliyi tutukladı.",
-    "text": [
-     "Yapay zekâ teknolojilerine duyulan ilginin artması, bu alanda kritik rol oynayan donanımları suçluların odağı haline getirdi. Amerika Birleşik Devletleri'nin Kaliforniya eyaletinde yaşanan son olayda, emniyet güçleri devasa değere sahip teknolojik malzemelere ulaştı.",
-     "Güvenlik birimleri, çalınan bir tır ihbarı üzerine otoyolda uzun süren bir takip gerçekleştirdi. Tırın durdurulmasıyla birlikte yirmi beş yaşındaki sürücü gözaltına alınırken, genişletilen soruşturma kapsamında bir kişi daha tutuklandı. Büyük çaplı hırsızlıkla suçlanan şüpheliler suçlamaları kabul etmezken, olayla bağlantılı olabilecek diğer kişilerin tespiti için çalışmalar sürüyor.",
-     "Bu durum, yüksek fiyatlara satılan bu donanımların hedef alındığı ilk olay olarak kayıtlara geçmiyor. Geçtiğimiz aylarda farklı bölgelerde de benzer sevkiyat hırsızlıkları yaşanmış, milyonlarca dolar değerindeki ürünler kaybolmuştu. Hatta bazı vakalarda hırsızların hedefindeki araçlardan teknolojik ürün yerine yalnızca tonlarca kum çıkmıştı."
-    ],
-    "points": [
-     "Polis ekipleri 200 milyon dolar değerinde Nvidia çipi ele geçirdi.",
-     "Otoyoldaki kovalamacanın ardından tır sürücüsü tutuklandı.",
-     "Yüksek fiyatlı teknoloji donanımları son dönemde sıkça hırsızların hedefi oluyor."
-    ],
-    "glossary": [
-     {
-      "term": "Nvidia",
-      "explain": "Yapay zekâ teknolojileri ve bilgisayarlar için güçlü işlemciler ile ekran kartları üreten büyük bir teknoloji şirketidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T21:24:15Z"
-   }
-  },
-  {
-   "id": "8bc296a68f49",
-   "title": "OpenAI, yapay zekasının 1 milyon dolar ödüllü matematiksel varsayımı ispatladığını öne sürdü",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-yapay-zekasinin-1-milyon-dolar-odullu-matematiksel-varsayimi-ispatladigini-one-surdu/4162736",
-   "source": "Anadolu Ajansı",
-   "source_id": "anadolu-ajansi",
-   "lang": "tr",
-   "published": "2026-12-17T12:29:28Z",
-   "summary": "ABD merkezli teknoloji şirketi OpenAI, geliştirdiği yapay zeka modelinin, üzerine 1 milyon dolar ödül konulmuş matematiksel varsayımı ispatladığını iddia etti.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "OpenAI, gizli bir yapay zekâ modelinin milyonlarca dolar ödüllü Beal Varsayımı'nı ispatladığını açıkladı.",
-    "text": [
-     "Yapay zekâ alanında öncü şirketlerden biri olan OpenAI, yeni bir teknolojik gelişmeyle gündeme geldi. Şirket, ismi henüz paylaşılmayan yapay zekâ modelinin, üzerinde uzun süredir çalışılan ve 1 milyon dolar ödül vadeden karmaşık bir matematik problemini çözdüğünü duyurdu.",
-     "Büyük yankı uyandıran bu çalışmada, yapay zekânın ele aldığı konunun Beal Varsayımı olduğu açıklandı. İlk kez 1993 yılında ortaya atılan bu matematiksel problem, iki pozitif tam sayının kuvvetleri toplamının başka bir sayının kuvvetine eşit olması durumunda tabanların ortak bir asal böleni bulunmasını şart koşuyordu.",
-     "Şirket yetkilileri, elde edilen bulguların sadece bu varsayımla sınırlı kalmadığını belirtti. Araştırmanın, geçmişte çözülmüş olan Fermat'nın Son Teoremi adlı ünlü problem için de alternatif bir ispat yolu sunabileceği ifade edildi."
-    ],
-    "points": [
-     "OpenAI, yapay zekasının Beal Varsayımı'nı ispatladığını öne sürdü.",
-     "Çözüme ulaşıldığı iddia edilen problem için 1 milyon dolar ödül konulmuştu.",
-     "Elde edilen bulgular Fermat'nın Son Teoremi için de yeni bir ispat sunabilir."
-    ],
-    "glossary": [
-     {
-      "term": "Beal Varsayımı",
-      "explain": "1993 yılında ortaya atılan ve doğruluğunu kanıtlayana 1 milyon dolar ödül verileceği duyurulan bir matematik problemidir."
-     },
-     {
-      "term": "Asal Bölen",
-      "explain": "Yalnızca kendisine ve 1 sayısına bölünebilen asal sayıların bir başka sayıyı kalansız bölebilmesidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T21:24:24Z"
-   }
-  },
-  {
-   "id": "3002d1bde2be",
-   "title": "YouTube Premium'a yepyeni özellikler geldi",
-   "link": "https://www.donanimhaber.com/youtube-premium-a-yepyeni-ozellikler-geldi--214315",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-17T12:28:00Z",
-   "summary": "YouTube Premium, Android, iOS ve web kullanıcıları için yeni özellikler kazandı. Özel uygulama simgeleri, TV'de video kuyruğu ve yapay zeka destekli müzik araması bunlar arasında.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214315/1200x675youtube-premium-a-yepyeni-ozellikler-geldi.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "YouTube Premium, uygulama simgelerini değiştirme, televizyonda video kuyruğu oluşturma ve yapay zekâ destekli Ask Music gibi yeni özellikleri kullanıcıların hizmetine sundu.",
-    "text": [
-     "YouTube Premium, kullanıcıların platform deneyimini zenginleştirecek birçok yeni özelliği kullanıma sundu. Yapılan güncellemelerle birlikte abonelere daha kişiselleştirilmiş ve işlevsel araçlar sağlanıyor.",
-     "Yeni güncellemeyle beraber Android ve iOS kullanıcıları, telefonlarının ana ekranında yer alan uygulama simgesini diledikleri gibi değiştirebilecekler. Ayrıca daha önce telefonlarda bulunan video kuyruğu oluşturma özelliği televizyonlara da taşındı. Bu sayede televizyon kullanıcıları da izlemek istedikleri içerikleri sıraya koyarak kesintisiz bir izleme deneyimi yaşayabilecekler. Hareket halindeyken odaklanmayı artıran On-the-go modu ise artık Apple cihaz kullananlara da ulaşıyor.",
-     "Platform ayrıca ilgi alanlarına göre akışlar hazırlamaya imkan tanıyan kişiselleştirilmiş akış özelliğini genişletti. Ücretsiz hesaplar üç akış oluşturabilirken, Premium üyeler bu sınırın sekize çıkarıldığını görecekler. Öte yandan, müzik uygulamasındaki yapay zekâ destekli Ask Music aracı, kullanıcıların yazdığı günlük konuşma dilindeki isteklere göre özel çalma listeleri hazırlayabiliyor ve yeni içerikler keşfetmeyi kolaylaştırıyor.",
-     "Tüm bu yenilikler dünya genelindeki abonelere kademeli olarak dağıtılmaya başlandı. Sistemlerin bölgesel ve platform bazlı geçiş süreçleri nedeniyle bazı kullanıcıların bu yenilikleri uygulamalarında görmesi kısa sürebilir."
-    ],
-    "points": [
-     "Android ve iOS kullanıcıları YouTube uygulama simgesini değiştirebilecek.",
-     "Video kuyruğu oluşturma özelliği televizyon ekranlarına taşındı.",
-     "Yapay zekâ destekli Ask Music özelliği daha geniş kitlelere açılıyor."
-    ],
-    "glossary": [
-     {
-      "term": "Ask Music",
-      "explain": "Kullanıcıların doğal dildeki isteklerine göre otomatik müzik listeleri oluşturan yapay zekâ aracı."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T16:45:04Z"
-   }
-  },
-  {
-   "id": "f07899877dd7",
-   "title": "Çin ile ABD arasında yapay zeka çiplerinde kedi fare oyunu",
-   "link": "https://www.donanimhaber.com/cin-ile-abd-arasinda-yapay-zeka-ciplerinde-kedi-fare-oyunu--214314",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-17T12:07:00Z",
-   "summary": "ABD'nin çip ambargosu sürerken Çinli şirketler Nvidia işlemcilerine ulaşmak için yeni yollar buluyor. Kaçakçılık rotaları genişlemesiyle kontrol giderek zorlaşıyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214314/1200x675cin-ile-abd-arasinda-yapay-zeka-ciplerinde-kedi-fare-oyunu.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Amerika ile Çin arasındaki yapay zeka çipi kısıtlamaları devam ederken, Çinli şirketler uzaktan erişim ve kaçakçılık rotalarıyla bu engelleri aşmaya çalışıyor.",
-    "text": [
-     "Amerika Birleşik Devletleri ile Çin arasında yapay zekâ teknolojilerinde kullanılan gelişmiş çipler nedeniyle yaşanan kısıtlama mücadelesi devam ediyor. Çinli teknoloji devleri, doğrudan donanım satın almalarına getirilen yasakları aşmak için farklı yöntemler deniyor. Bu kapsamda Tencent ve Alibaba gibi şirketlerin, Amerika'daki veri merkezlerinde bulunan gelişmiş işlemcileri uzaktan kullanmak için araştırmalar yaptığı belirtiliyor.",
-     "Washington yönetimi, bu uzaktan erişim yöntemini de engellemek amacıyla yeni düzenlemeler hazırlıyor. Yurt dışındaki veri merkezlerinin Çinli kullanıcılara sağlayabileceği işlem gücüne sınır getirilmesi planlanırken, kongre üyeleri bu konuyu tamamen kısıtlayacak yeni yasal adımlar üzerinde çalışıyor. Öte yandan, kısıtlamaları delmek isteyen yapılar için Doğu Avrupa ve Güney Kore üzerinden yeni kaçakçılık rotalarının kurulduğu görülüyor.",
-     "Yapılan incelemelere göre, ihracatı yasaklanan bazı güçlü işlemciler Hong Kong ve Shenzhen pazarlarında açıkça alıcı bulabiliyor. Amerika ise çip kaçakçılığını engellemek için paravan şirketleri ve şüpheli bulut bilişim firmalarını ticaret kara listesine ekliyor. Ancak donanımların doğrudan Amerika dışından sevk edilmesi ve karmaşık şirket yapıları, denetim süreçlerini oldukça zorlaştırıyor.",
-     "İki ülke arasındaki bu çekişmenin temelinde, Amerika'nın Pekin yönetiminin askeri kapasitesini frenleme ve yapay zekâ alanındaki liderliğini koruma hedefi yer alıyor. Alınan tüm önlemlere karşın kaçak yollarla ülkeye sokulan işlemcilerin, gelecekte Çin'in toplam yapay zekâ kapasitesinin önemli bir kısmını oluşturacağı tahmin ediliyor."
-    ],
-    "points": [
-     "Çinli şirketler ABD veri merkezlerinden uzaktan işlem gücü kiralamaya çalışıyor.",
-     "Nvidia'nın gelişmiş çipleri Avrupa ve Güney Kore üzerinden kaçırılıyor.",
-     "Kaçak çiplerin gelecekte Çin'in yapay zeka kapasitesinin çoğunu oluşturması bekleniyor."
-    ],
-    "glossary": [
-     {
-      "term": "Veri merkezi",
-      "explain": "Büyük miktarda dijital verinin depolandığı ve internet üzerinden sunulduğu devasa sunucu tesisleridir."
-     },
-     {
-      "term": "Bulut bilişim",
-      "explain": "Verilerin ve yazılımların kendi bilgisayarınız yerine internet üzerindeki uzak sunucularda saklanması ve çalıştırılmasıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T16:45:13Z"
-   }
-  },
-  {
-   "id": "d9d30cf54a02",
-   "title": "ABD Adalet Bakanlığı da yapay zeka destekli siber saldırıya uğradı",
-   "link": "https://www.donanimhaber.com/abd-adalet-bakanligi-da-siber-saldiriya-ugradi--214321",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-17T11:25:00Z",
-   "summary": "ABD Adalet Bakanlığı, Microsoft'un IIS güvenlik açığından yararlanan yapay zeka destekli bir siber saldırıya uğradı. Saldırıda federal çalışanların bazı verilerinin ele geçirildiği bildirildi.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214321/1200x675abd-adalet-bakanligi-da-siber-saldiriya-ugradi.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "ABD Adalet Bakanlığı, Microsoft sunucularındaki açıkları yapay zekayla analiz eden geniş kapsamlı bir siber saldırıya uğradı.",
-    "text": [
-     "ABD Adalet Bakanlığı, ülke genelinde devam eden yapay zekâ destekli geniş çaplı siber saldırıların son hedefi oldu. Microsoft yazılımlarında yer alan bir güvenlik açığından faydalanan saldırganlar, kurumun eski bir sistemine erişim sağladı.",
-     "Bir siber güvenlik şirketinin raporuna göre, saldırganlar sisteme sızdıktan sonra yapay zekâ araçlarıyla güvenlik açıklarını otomatik olarak analiz etti. Bu süreçte bazı federal çalışanlara ait telefon numaraları ve mesaj kayıtları gibi verilerin kopyalandığı tespit edildi.",
-     "Yetkililer, saldırının kullanımdan kaldırılma aşamasındaki eski bir sistemi etkilediğini ve önemli bir hizmet aksaması yaşanmadığını bildirdi. Soruşturmanın sürdüğü ve çalınan verilerin tam kapsamının henüz netleşmediği ifade edildi.",
-     "Aynı yöntemle NASA, Enerji Bakanlığı ve onlarca kamu kurumunun da hedef alındığı belirtiliyor. Uzmanlar, yapay zekâ teknolojilerinin saldırı süreçlerini otomatikleştirmek ve açıkları hızla tespit etmek amacıyla kullanıldığına dikkat çekiyor."
-    ],
-    "points": [
-     "ABD Adalet Bakanlığı yapay zekâ destekli siber saldırıya uğradı.",
-     "Saldırganlar Microsoft sunucularındaki bir güvenlik açığından faydalandı.",
-     "NASA ve Enerji Bakanlığı dahil çok sayıda kurum hedef alındı."
-    ],
-    "glossary": [
-     {
-      "term": "Siber saldırı",
-      "explain": "Bilgisayar sistemlerine, ağlara veya vergilere zarar vermek ya da bunları ele geçirmek amacıyla yapılan dijital müdahale."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T16:45:16Z"
-   }
-  },
-  {
-   "id": "54c5303d60c5",
-   "title": "Meta, Muse Video 2 ve Muse Image 2'yi kullanıma açtı",
-   "link": "https://yapaytu.com/meta-muse-video-2-image-2-duyurusu/",
-   "source": "Yapay TU",
-   "source_id": "yapay-tu",
-   "lang": "tr",
-   "published": "2026-12-17T11:15:00Z",
-   "summary": "Meta, Muse Video 2 ile 30 saniyeye kadar sesli video üretimini açtı. Muse Image 2 de yayımlandı; iki modele Muse ve API üzerinden erişilebiliyor.",
-   "image": null,
-   "ai": {
-    "relevant": true,
-    "summary": "Meta, metin ve referans dosyalarıyla sesli video ve görsel üreten Muse Video 2 ile Muse Image 2 modellerini kullanıma sundu.",
-    "text": [
-     "Meta, yapay zekâ teknolojilerini genişleterek Muse Video 2 ve Muse Image 2 modellerini erişime açtı. Geliştiriciler bu modellere doğrudan platform üzerinden ya da uygulama programlama arayüzü olan API vasıtasıyla ulaşabiliyor. Yeni sistemler, içerik üreticilerinin metin komutları ve görsel veya ses gibi referans dosyaları kullanarak detaylı içerikler oluşturmasına olanak tanıyor.",
-     "Muse Video 2 modeli, tek bir istekte 4 ile 30 saniye uzunluğunda, 720p çözünürlüğe sahip sesli videolar üretebiliyor. Kullanıcılar sisteme birden fazla görsel, video ve ses kaydı vererek karakterlerin görünümünü ya da sahnenin geçtiği mekânı belirleyebiliyor. Ayrıca bir klibin son karesinden devam eden yeni sahneler üretmek mümkün olsa da, kliplerin birleştirilmesi işlemi geliştiricilere kalıyor. Teknik belgeler, referans kullanımına rağmen karakter veya ses tutarlılığının her zaman tam olarak korunamayabileceğine dikkat çekiyor.",
-     "Muse Image 2 ise metin tabanlı komutlarla görsel hazırlama ve düzenleme görevlerini üstleniyor. Birçok giriş görselini aynı anda işleyebilen model, özellikle gerçekçi detaylar ve yazılar konusunda iddialı sonuçlar sunuyor. Ancak modelin geçmiş sohbetleri tutmama özelliği nedeniyle, her düzenleme adımında son görselin yeniden sisteme yüklenmesi gerekiyor.",
-     "Yeni modellerin API maliyetleri video için saniye başına, görsel için ise adet başına belirlenmiş durumda. Üretilen dosyalar sistemde yalnızca otuz gün saklandığı için kullanıcıların içeriklerini kendi arşivlerine kaydetmesi öneriliyor. Öte yandan, Türkiye'den erişim ve Türkçe dil desteği konusunda resmi belgelerde henüz net bir açıklama yer almıyor."
-    ],
-    "points": [
-     "Muse Video 2, 4 ile 30 saniye uzunluğunda sesli videolar üretebiliyor.",
-     "Muse Image 2 metinlerden görsel üretip on adede kadar görseli düzenleyebiliyor.",
-     "Sistemler API üzerinden erişime sunulurken dosyalar 30 gün boyunca saklanıyor."
-    ],
-    "glossary": [
-     {
-      "term": "API",
-      "explain": "Farklı yazılımların birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüzdür."
-     },
-     {
-      "term": "Çözünürlük",
-      "explain": "Bir ekrandaki veya görseldeki piksel sayısını belirten, görüntünün netliğini gösteren ölçüdür."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T21:24:26Z"
-   }
-  },
-  {
-   "id": "84856a048610",
-   "title": "Eski Çalışanların İddiaları Ortalığı Karıştırdı: OpenAI ve Anthropic Hakkında Ağır Suçlamalar",
-   "link": "https://www.webtekno.com/openai-ve-anthropic-hakkinda-agir-suclamalar-h230812.html",
-   "source": "Webtekno",
-   "source_id": "webtekno",
-   "lang": "tr",
-   "published": "2026-12-17T11:09:54Z",
-   "summary": "Eski araştırmacılar, OpenAI ve Anthropic'in rekabette geri kalmamak için yapay zekâ güvenlik standartlarını esnettiğini iddia etti.",
-   "image": "https://imgrosetta.webtekno.com/file/703465/703465-640xauto.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "OpenAI ve Anthropic şirketlerinin eski çalışanları, ticari kaygılar ve finansal baskılar nedeniyle yapay zekâ güvenlik önlemlerinin göz ardı edildiğini iddia etti.",
-    "text": [
-     "Dört eyalet başsavcısının yapay zekâ çalışmalarının bağımsız denetime tabi tutulması için açtığı dava dosyasına, sektörün önde gelen iki şirketinin eski araştırmacılarının yeminli ifadeleri eklendi.",
-     "Anthropic'ten ayrılan Mrinank Sharma, yeni model çıkarılmadan hemen önce güvenlik politikalarının esnetildiğini ve biyolojik silah riskine yönelik bazı tedbirlerin listeden çıkarıldığını öne sürdü. Sharma, yüksek finansal kazançlar ile şirket içindeki baskı ortamının güvenlik açıklarına karşı sessiz kalınmasına yol açtığını belirtti.",
-     "OpenAI cephesinde ise işten çıkarılan araştırmacılar Jasmine Wang ve Tomek Korbak, şirket içinde ürün lansman ekiplerinin kendi güvenlik değerlendirmelerini onayladığını ve model kusurlarının olduğundan daha iyi gösterilmesinin istendiğini iddia etti. İki şirkette de görev yapmış olan Jeffrey Wu, süreçlerin arkasındaki asıl gücün ticari kazanım arzusu olduğunu vurguladı.",
-     "Yaşanan gelişmelerin ardından OpenAI bazı eğitim süreçlerini askıya alıp model çıkışını ertelerken, Anthropic dış denetimlere ağırlık verdi ancak son risk raporlarında bazı güvenlik açıklarının sürdüğünü kabul etti."
-    ],
-    "points": [
-     "Eski araştırmacılar, ticari baskıların güvenlik kararlarını gölgelediğini öne sürdü.",
-     "Anthropic'in yeni modellerin çıkışı öncesinde bazı güvenlik politikalarını gevşettiği iddia edildi.",
-     "OpenAI çalışanları, lansman ekiplerinin kendi güvenlik değerlendirmelerini onayladığını belirtti."
-    ],
-    "glossary": [
-     {
-      "term": "Lansman",
-      "explain": "Bir ürünün tanıtılarak piyasaya sürülmesi ve satışa çıkarılması sürecidir."
-     },
-     {
-      "term": "Bağımsız Denetim",
-      "explain": "Şirket faaliyetlerinin tarafsız ve dışarıdan uzman kurumlarca incelenip doğrulanmasıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T21:24:35Z"
-   }
-  },
-  {
-   "id": "6813f19bba6c",
-   "title": "Meta, yeni görsel ve video üretim modelleri Muse Image 2 ve Muse Video 2'yi tanıttı",
-   "link": "https://webrazzi.com/2026/12/17/meta-yeni-gorsel-ve-video-uretim-modelleri-muse-image-2-ve-muse-video-2-yi-tanitti/",
-   "source": "Webrazzi",
-   "source_id": "webrazzi",
-   "lang": "tr",
-   "published": "2026-12-17T11:00:00Z",
-   "summary": "Meta, görsel ve video üretimine odaklanan yeni yapay zeka modelleri Muse Image 2 ve Muse Video 2'yi tanıttı. Şirket, yeni modelleriyle birlikte yapay zeka asistanı Muse'un içerik üretme ve düzenleme y...",
-   "image": "https://cdn.webrazzi.com/uploads/2026/12/muse-video-2-526_240x135.png",
-   "ai": {
-    "relevant": true,
-    "summary": "Meta, gelişmiş görsel ve video üretim modelleri Muse Image 2 ile Muse Video 2'yi tanıttı ve bu araçları popüler uygulamalarına entegre etti.",
-    "text": [
-     "Meta, görsel ve video üretimi odaklı yeni yapay zekâ modelleri olan Muse Image 2 ile Muse Video 2'yi duyurdu. Bu yeniliklerle birlikte şirketin asistanı Muse'un içerik üretme becerileri artırılırken, Instagram, WhatsApp, Messenger ve Edits platformlarına da çeşitli özellikler eklendi.",
-     "Muse Video 2, sese ve diyaloglara uyumlu, otuz saniyeye varan uzunlukta videolar üretebiliyor. Kullanıcılar, tek komutla birden çok sahneyi birleştirebiliyor, karakter ile ışık tutarlılığını koruyarak mevcut videoları uzatabiliyor veya belirli bir kareden sonra açı değişikliği isteyebiliyor. Gerçekleştirilen performans testlerinde model, rakiplerini geride bırakarak zirveye yerleşti.",
-     "Geliştiriciler için Meta Model API ve Muse Code üzerinden erişime açılan video modelinde, otuz saniyelik bir içeriğin maliyeti iki doları buluyor. Öte yandan Muse Image 2 modeli; portre, afiş ve illüstrasyon kalitesini artırırken metinlerin okunabilirliğini de iyileştiriyor ve görsel başına düşük bir ücretle sunuluyor.",
-     "Yeni teknolojiler, reklamverenler için Advantage+ creative ve Ads Creative Studio araçlarına da entegre ediliyor. Ayrıca yapay zekâ ile üretilen tüm içerikler, Content Seal adı verilen görünmez bir dijital filigranla etiketlenerek kullanıcıların bilgisine sunuluyor."
-    ],
-    "points": [
-     "Muse Video 2, otuz saniyeye kadar sesli ve diyaloglu videolar üretebiliyor.",
-     "Performans testlerinde Muse Video 2, rakiplerini geride bırakarak ilk sıraya yerleşti.",
-     "Yapay zekâ ile üretilen tüm içerikler görünmez dijital filigranla etiketlenecek."
-    ],
-    "glossary": [
-     {
-      "term": "API",
-      "explain": "Farklı yazılımların birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüzdür."
-     },
-     {
-      "term": "İllüstrasyon",
-      "explain": "Bir metni ya da fikri görselleştirmek amacıyla yapılan dijital veya el yapımı çizimdir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T21:24:42Z"
-   }
-  },
-  {
-   "id": "70ea89c262c2",
-   "title": "YİTED sanayide yapay zekaya odaklanacak",
-   "link": "https://www.techinside.com/sanayide-yapay-zeka-yited-akademi-is-birligi",
-   "source": "TechInside",
-   "source_id": "techinside",
-   "lang": "tr",
-   "published": "2026-12-17T10:04:04Z",
-   "summary": "Balıkesir'de kurulan YİTED, işletmelerin üretim ve kalite ihtiyaçlarını akademiyle eşleştirip sanayide yapay zeka projelerine dönüştürmeyi hedefliyor.",
-   "image": "https://www.techinside.com/static/dikey-haber/kapak-yerel/2026/12/ti-sanayide-yapay-zeka-yited.webp",
-   "ai": {
-    "relevant": true,
-    "summary": "Balıkesir'de kurulan YİTED, sanayide yapay zekâ uygulamalarını yaygınlaştırmak amacıyla işletmeleri ve akademiyi ortak projelerde buluşturuyor.",
-    "text": [
-     "Balıkesir merkezli olarak kurulan Yapay Zekâ, İnovasyon ve Teknoloji Derneği (YİTED), sanayi kuruluşları ile akademik dünyayı aynı çatı altında bir araya getiriyor. Dernek, işletmelerin üretim, kalite kontrol ve karar alma mekanizmalarındaki ihtiyaçlarını belirleyerek bunları akademik bilgi birikimiyle eşleştirmeyi hedefliyor. Kurucu başkanlığını Ahmet Acaroğulları'nın üstlendiği yapı, kentin bu alandaki teknoloji geliştirme kapasitesini artırmayı amaçlıyor.",
-     "Derneğin kurucu kadrosunda üniversite temsilcileri ile iş insanları birlikte yer alıyor. Balıkesir Üniversitesi'nden akademisyenler kontrol sistemleri, üretim hatlarında görüntü işleme, doğal dil işleme ve algoritmik yöntemler gibi konulardaki uzmanlıklarıyla ekibe katkı sağlarken, ticaret odası ve genç iş insanları derneği yöneticileri de iş dünyasını temsil ediyor. Kurucu Başkan Ahmet Acaroğulları derneğin kuruluş amacını \"Hedefimiz, Balıkesir'i yapay zekada öncü şehirlerden biri haline getirmek\" sözleriyle özetliyor.",
-     "YİTED yalnızca sanayi odaklı çalışmalar yürütmüyor, aynı zamanda gençlerin araştırma ve tasarım süreçlerine katılımını da önemsiyor. Eğitimler, atölye çalışmaları ve deneyim paylaşımı programları aracılığıyla genç girişimcilerin fikirlerini hayata geçirmesi destekleniyor. İnsan odaklılık ve etik sorumluluk ilkeleriyle hareket eden dernek; üniversiteleri, kamu kurumlarını, özel sektörü ve sivil toplum kuruluşlarını ortak çalışmalara davet ediyor."
-    ],
-    "points": [
-     "YİTED, sanayi işletmeleri ile akademiyi yapay zekâ projelerinde bir araya getiriyor.",
-     "Dernek, üretim ve kalite süreçlerindeki ihtiyaçları akademik bilgiyle eşleştirmeyi amaçlıyor.",
-     "Genç girişimcilere mentorluk, eğitim ve atölye imkânları sunuluyor."
-    ],
-    "glossary": [
-     {
-      "term": "Görüntü işleme",
-      "explain": "Bilgisayarların dijital görselleri analiz ederek nesneleri ve durumları anlamasını sağlayan bir yapay zekâ dalıdır."
-     },
-     {
-      "term": "Doğal dil işleme",
-      "explain": "Bilgisayarların insan dilini anlamasını, yorumlamasını ve metin analizi yapmasını sağlayan yapay zekâ teknolojisidir."
-     },
-     {
-      "term": "Mekatronik",
-      "explain": "Makine, elektronik, bilgisayar ve kontrol mühendisliğinin ortak çalışmasını içeren mühendislik dalıdır."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T10:14:57Z"
-   }
-  },
-  {
-   "id": "16f5e4dd01d4",
-   "title": "Google'dan 1 milyar dolarlık uzlaşma sonrası okullara yapay zekasız arama seçeneği",
-   "link": "https://webrazzi.com/2026/12/17/google-dan-1-milyar-dolarlik-uzlasma-sonrasi-okullara-yapay-zekasiz-arama-secenegi/",
-   "source": "Webrazzi",
-   "source_id": "webrazzi",
-   "lang": "tr",
-   "published": "2026-12-17T10:00:00Z",
-   "summary": "Google, çocukların yapay zeka araçlarına erişimi konusunda okul yöneticilerine ve ebeveynlere daha fazla kontrol sağlayacağını duyurdu. Şirketin bu kararı, ABD Federal Ticaret Komisyonu (FTC) ile çocu...",
-   "image": "https://cdn.webrazzi.com/uploads/2026/12/google-school-707_240x135.png",
-   "ai": {
-    "relevant": true,
-    "summary": "Google, çocukların çevrim içi gizliliği konusunda FTC ile 1 milyar dolarlık uzlaşmaya vararak okullara yapay zekâ içermeyen arama seçeneği sunacağını açıkladī.",
-    "text": [
-     "Google, ABD Federal Ticaret Komisyonu ile çocukların çevrim içi gizlilik kurallarını ihlal ettiği iddiasıyla 1 milyar dolar ödemeyi kabul etti. Bu gelişmenin ardından şirket, okullara ve ebeveynlere çocukların yapay zekâ araçlarına erişimi konusunda daha geniş kontrol imkânı tanıyacağını bildirdi.",
-     "Önümüzdeki aylarda küresel çapta ilkokuldan liseye kadar tüm eğitim kurumları, arama motorunun yapay zekâ araçlarını barındırmayan versiyonunu seçebilecek. Bu özel sürümde web, görseller, video, haberler ve kitaplar sekmeleri aktif kalmaya devam ederken, aileler de denetim uygulamaları aracılığıyla benzer kısıtlamaları kendi çocukları için uygulayabilecek.",
-     "Kurum, şirketin 13 yaş altı kullanıcılar için yapay zekâ sohbet özelliklerini ebeveyn ve okul izni olmadan varsayılan biçimde açık hale getirdiğini öne sürmüştü. Varılan uzlaşma neticesinde Google, istisnai durumlar haricinde yapay zekâ üzerinden çocuklardan topladığı kişisel verileri silmek zorunda kalacak.",
-     "Şirketin eğitim yöneticisi Chris Phillips, eğitimcilerden ve ailelerden gelen geri bildirimler doğrultusunda öğrencilerin dijital araçları kullanımında söz sahibi olmak istediklerini gördüklerini ifade etti. Google, öğrencilerin doğrudan hazır cevaplar almak yerine eleştirel düşünme becerilerini geliştirmelerini destekleyen yeni teknolojiler geliştirmeyi sürdürecek."
-    ],
-    "points": [
-     "Google, çocukların gizliliği nedeniyle 1 milyar dolar ceza içeren uzlaşmayı kabul etti.",
-     "Okullar, arama motorunun yapay zekâ barındırmayan sürümünü tercih edebilecek.",
-     "Ebeveynler, çocuklarının hesap ayarlarını özel denetim uygulamasıyla yönetebilecek."
-    ],
-    "glossary": [
-     {
-      "term": "AI Overviews",
-      "explain": "Arama motoru sonuçlarında kullanıcıların sorularına yapay zekâ yardımıyla doğrudan özet yanıtlar sunan özellik."
-     },
-     {
-      "term": "Gemini",
-      "explain": "Metin, görsel ve kod üretebilen gelişmiş bir yapay zekâ modeli."
-     },
-     {
-      "term": "COPPA",
-      "explain": "Çocukların internet üzerindeki kişisel verilerinin gizliliğini korumayı amaçlayan bir yasal düzenleme."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T21:24:45Z"
-   }
-  },
-  {
-   "id": "2804b57db05f",
-   "title": "Google, siber saldırılara karşı geliştirdiği en güçlü yapay zekâsını tanıttı: Gemini Titanium",
-   "link": "https://www.donanimhaber.com/google-siber-saldirilara-karsi-egittigi-yapay-zekasini-tanitti--214309",
-   "source": "DonanımHaber",
-   "source_id": "donanimhaber",
-   "lang": "tr",
-   "published": "2026-12-17T09:20:00Z",
-   "summary": "Siber saldırıları otomatikleştiren yapay zekâlara karşı Google da harekete geçti. Şirketin yeni modeli Gemini Titanium, güvenlik açıklarını bulma ve giderme konusunda iddialı sonuçlar ortaya koyuyor.",
-   "image": "https://www.donanimhaber.com/images/images/haber/214309/1200x675google-siber-saldirilara-karsi-egittigi-yapay-zekasini-tanitti.jpg",
-   "ai": {
-    "relevant": true,
-    "summary": "Google, siber güvenlik açıklarını otomatik bulan ve testlerde rakiplerini geride bırakan yeni yapay zekâ modeli Gemini Titanium'u tanıttı.",
-    "text": [
-     "Google, siber güvenlik alanındaki en gelişmiş yapay zekâ modeli olan Gemini Titanium'u duyurdu. Yazılımlardaki güvenlik açıklarını otomatik olarak tespit edebilen bu yeni model, şirketin paylaştığı verilere göre önceki sürümüne kıyasla sızma testlerinde büyük bir performans artışı sunuyor.",
-     "Model, Chrome üzerinde yapılan testlerde önceden bilinmeyen yüz kırk yeni güvenlik açığı ortaya çıkardı ve bu açıklar için etkili yamalar hazırladı. Ayrıca bağımsız araştırmacılar, kırk sekiz saatlik kısa bir süre içinde modelin yardımıyla yüzü aşkın kritik sıfırıncı gün açığı keşfetmeyi başardı.",
-     "Siber güvenlik süreçlerinde devrim yaratabilecek bu güçlü teknolojinin kötü niyetli kişilerin eline geçmesini engellemek amacıyla Google, erişimi katı kurallara bağlıyor. Teknoloji şimdilik yalnızca kamu kurumları, kritik altyapı işletmecileri ve onaylanmış güvenlik araştırma kuruluşlarıyla sınırlı tutuluyor."
-    ],
-    "points": [
-     "Google, en güçlü siber güvenlik yapay zekâsı Gemini Titanium'u tanıttı.",
-     "Model, Chrome testlerinde daha önce bilinmeyen 140 güvenlik açığı buldu.",
-     "Kötüye kullanım riskine karşı modelin erişimi katı güvenlik kurallarıyla sınırlandırıldı."
-    ],
-    "glossary": [
-     {
-      "term": "Sızma testi",
-      "explain": "Bir bilgisayar sisteminin güvenliğini test etmek için gerçek bir saldırgan gibi kontrollü saldırılar yapılmasıdır."
-     },
-     {
-      "term": "Sıfırıncı gün açığı",
-      "explain": "Yazılım geliştiricilerin henüz haberdar olmadığı ve bu yüzden henüz yaması yapılmamış güvenlik açıklarına denir."
-     },
-     {
-      "term": "Tersine mühendislik",
-      "explain": "Hazır bir yazılımın veya nesnenin nasıl çalıştığını çözmek için parçalarına ayrılarak incelenmesidir."
-     }
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "v": 2,
-    "at": "2026-12-17T16:45:41Z"
    }
   }
  ]
