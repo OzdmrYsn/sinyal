@@ -52,7 +52,34 @@
    "published": "2027-01-01T17:30:00Z",
    "summary": "Jeotermal enerji, derin sondaj ve yeni nesil teknolojilerle büyük bir dönüşüme hazırlanıyor. Yapay zeka veri merkezlerinin artan elektrik ihtiyacı, 2027'de sektöre ivme kazandırabilir.",
    "image": "https://www.donanimhaber.com/images/images/haber/214915/1200x675jeotermal-enerji-2027-de-sebekeleri-degistirmeye-hazirlaniyor.jpg",
-   "ai_tries": 1
+   "ai": {
+    "relevant": true,
+    "summary": "Yapay zekâ veri merkezlerinin artan elektrik ihtiyacı, gelişmiş sondaj, lazer ve mikrodalga teknolojileriyle desteklenen jeotermal enerjiyi 2027 yılında küresel çapta önemli bir alternatif haline getirmeye hazırlanıyor.",
+    "text": [
+     "Jeotermal enerji, yer altındaki sıcak su kaynaklarından elektrik üretmenin ötesine geçerek geleceğin en büyük temiz enerji kaynaklarından biri olma yolunda ilerliyor. Özellikle yapay zekâ veri merkezlerinin hızla artan elektrik tüketimi, bu alana yapılan yatırımların ivme kazanmasında kritik bir rol oynuyor. Güneş ve rüzgâr enerjisinden farklı olarak hava şartlarına bağımlı kalmayan jeotermal santraller, günün her saati kesintisiz elektrik sağlayabilme özellikleriyle dikkat çekiyor.",
+     "Sektördeki bu dönüşümün öncülerinden olan Fervo Energy, petrol ve doğal gaz arama sondaj tekniklerini jeotermal alanlara uyarlayarak büyük ölçekli projeler geliştiriyor. Şirketin Utah eyaletindeki tesisinin üretim kapasitesi artırılırken Google gibi büyük teknoloji devleri de bu enerji türünün önemli müşterileri arasında yer alıyor. Diğer yandan Quaise ve TerraWave gibi yeni nesil girişimler, binlerce metre derinlikteki süper sıcak kayalara ulaşmak için metal uçlar yerine mikrodalga radyasyonu ve lazer teknolojileri kullanarak sondaj süreçlerini hızlandırmayı hedefliyor.",
+     "Yerin binlerce metre altında sıcaklığın 400 santigrat dereceyi aşmasıyla oluşan süperkritik su akışkanları, normal sudan çok daha fazla enerji taşıyabiliyor. Bu durum, daha az sondaj kuyusu açarak maliyetleri düşürmeyi ve doğalgaz santrallerinin bile altına çekebilmeyi mümkün kılıyor. Ayrıca Bedrock Energy ve Zanskar gibi firmalar, binaların iklimlendirilmesi için toprak kaynaklı pompalar geliştirerek veya yapay zekâ destekli analizlerle eski sahaları yeniden faaliyete geçirerek elektrik şebekesindeki yükü hafifletmeye çalışıyor.",
+     "Tüm bu teknolojik yenilikler ve yatırımlar, 2027 yılını jeotermal enerji sektörü açısından bir dönüm noktası haline getiriyor. Üretim maliyetlerinin düşmesi ve kesintisiz enerji arzı sağlanması durumunda, bu kaynak küresel elektrik sistemlerinin yapısını tamamen değiştirebilecek bir potansiyel barındırıyor."
+    ],
+    "points": [
+     "Yapay zekâ veri merkezlerinin artan enerji ihtiyacı jeotermal yatırımlarını hızlandırıyor.",
+     "Gelişmiş sondaj, lazer ve mikrodalgalarla süper sıcak kayalardan elektrik üretiliyor.",
+     "2027 yılı jeotermal enerjinin küresel elektrik şebekelerini dönüştüreceği kritik bir eşik olarak görülüyor."
+    ],
+    "glossary": [
+     {
+      "term": "Jeotermal enerji",
+      "explain": "Yerin derinliklerinde yer alan ısıdan faydalanılarak elde edilen yenilenebilir bir enerji türüdür."
+     },
+     {
+      "term": "Süperkritik akışkan",
+      "explain": "Yüksek sıcaklık ve basınç altında sıvı ile gaz özelliklerini aynı anda taşıyan özel bir maddedir."
+     }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "v": 2,
+    "at": "2027-01-02T02:04:32Z"
+   }
   },
   {
    "id": "944ee917184e",
